@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T23:21:53Z",
+  "generated_at": "2026-12-21T23:58:49Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-21T21:00:00Z",
-    "end": "2026-12-21T23:21:53Z"
+    "end": "2026-12-21T23:58:49Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 104,
+      "items_fetched": 106,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 247,
+      "items_fetched": 246,
       "errors": []
     },
     {
@@ -803,7 +803,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-21T23:21:53Z",
+      "first_seen_at": "2026-12-21T23:58:49Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1444,7 +1444,7 @@
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:51:12Z",
       "is_new": false,
-      "cluster_size": 34,
+      "cluster_size": 35,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
@@ -1708,6 +1708,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T16:12:29Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO warns AI is 'finding vulnerabilities everywhere' - Source ONE News",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNmJmVVFkMnlDeEwxc25OQXMxcVQ4X2ZIRTFwLUx6VUl0M1lsWmYxTzFQb3dPRkxIY1hTSHRhUUItWVVyV0w4cFdqMllfbU12RjVHQjBxN0UyamEwTmlycngyQVdfUk1zYzcyWkZBSHdTVmtWVFlUTnMxSjR1cV80OXJMcTFOcnlhSmJIcWptMEExRlk3TThUSE1CcW5ERkVDMmphaFVEZTAwUTliaXloUnF4MWZqLV9pQUY5dHB0OU5wTHpEa1ZEaHJlNDNld0hhcXdreE81amY4VU5zNHJVeWRGWQ?oc=5",
+          "publisher": "Source ONE News",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T16:30:00Z",
           "form": null,
           "accession": null
         },
