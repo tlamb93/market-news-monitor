@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T18:03:43Z",
+  "generated_at": "2026-12-21T18:54:18Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-18T21:00:00Z",
-    "end": "2026-12-21T18:03:43Z"
+    "end": "2026-12-21T18:54:18Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 100,
+      "items_fetched": 99,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 251,
+      "items_fetched": 252,
       "errors": []
     },
     {
@@ -619,6 +619,41 @@
       ]
     },
     {
+      "id": "822ff340f38a",
+      "ticker": "NVDA",
+      "event_type": "Capital Return",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia)",
+      "what_happened": "Micron's $71 billion stock buyback program could unlock a powerful earnings growth catalyst that Wall Street is overlooking",
+      "key_numbers": [],
+      "why_it_matters": "Signals management's view of cash generation and valuation; compare size to market cap and free cash flow.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T18:20:02Z",
+      "first_seen_at": "2026-12-21T18:54:18Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base capital_return_program 65",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia)",
+          "url": "https://www.fool.com/investing/2026/12/21/prediction-this-artificial-intelligence-ai-chipmaker-will-be-the-top-performing-semiconductor-stock-in-2027-hint-it-s-not-nvidia/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T18:20:02Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "a11282357768",
       "ticker": "SHOP",
       "event_type": "M&A / Contract",
@@ -735,7 +770,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-21T18:03:43Z",
+      "first_seen_at": "2026-12-21T18:54:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1334,7 +1369,7 @@
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:51:12Z",
       "is_new": true,
-      "cluster_size": 24,
+      "cluster_size": 28,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
@@ -1542,6 +1577,16 @@
           "accession": null
         },
         {
+          "title": "Microsoft CEO Warns AI Enables Hackers to Launch Nation-State-Level Cyberattacks - GBHackers News",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hWmhlQmJOeE56MzN4ZHZ5bThzODhIMV96SHVGT2R4R0ZGTlNNOE1tQml2N3h0bDVqSTlBM1piNDBLLTZhV3dNTlNMUzFIMmY4UUx5T3I4QjDSAV5BVV95cUxPR1RvQTBKaWlueXNxSjZ0dTRSN0gwRGo5SURsQkRUQzgyYnZKdzgzalRVbmxiNzRPN3pmSm1YLU1UQlczSkp3SUtSRy1xM3R6S0xKcUFyWGtleUpDaV93?oc=5",
+          "publisher": "GBHackers News",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T13:31:30Z",
+          "form": null,
+          "accession": null
+        },
+        {
           "title": "Microsoft CEO Warns of a 'Permanent Tax' From AI Cyberattacks",
           "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-warns-permanent-tax-143048456.html?.tsrc=rss",
           "publisher": "Yahoo Finance",
@@ -1578,6 +1623,36 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T16:12:29Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO warns AI could impose a ‘permanent tax’ on cybersecurity - Stuff",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXdJdXRTdzhwZks4elBaZVp3WE1qQUV6ZXYwcU1obHc1YlN5YWgtMXlXYWZHLXN1Q0ZlSUR6bVJOTElWZkVTQXVGMkMxS0t2bnhSZFRVaXdpVEs5Sk9KODlObzVQVUZRQW42eUY0RURVQ2NKQ256TThOajJWX2phQVVsaTVYWG4tNnhqMmVSS1BZc3BLTVNXU0dFZG0?oc=5",
+          "publisher": "Stuff",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T16:48:15Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella warns cost of defending against AI hackers could impose 'permanent tax on the world' - New York Post",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZVdrbFFQZlkwRktjOVp2ejlwMUFNMGlncm5DOWRUam9fQ3dLa3lCWUdYS3pSOW5zMkpEU2RxZEJ0OUlQSDU0dHUtYU9GRGdfZFU2eW9DVDdFY1dZWG85bHFlXzBsNk1VdEhVcURhYUxTQzJ1c2dRUDJFRkgtcEdVcTFNVjFEd1d2YV9kQm1qWm5yWjNiLWVUVnhxTUh3MjZ6OEZQYlYzZG5uYTQ1TmN4VG9TRnZJRl9GeFp5bEM1M1JRREEzbUo5dkZBdXNoNDVFS3VOaUtwaEVpaktpZ2pOU1dBeXY?oc=5",
+          "publisher": "New York Post",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T18:38:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella warns costs of defending against AI hackers could impose ‘permanent tax on the world’",
+          "url": "https://nypost.com/2026/12/21/business/microsoft-ceo-satya-nadella-warns-cost-of-defending-against-ai-hackers-could-impose-permanent-tax-on-the-world/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T18:38:41Z",
           "form": null,
           "accession": null
         }
