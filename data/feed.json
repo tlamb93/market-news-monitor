@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T11:51:12Z",
+  "generated_at": "2026-12-21T12:45:04Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-18T21:00:00Z",
-    "end": "2026-12-21T11:51:12Z"
+    "end": "2026-12-21T12:45:04Z"
   },
   "source_health": [
     {
@@ -22,7 +22,7 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 241,
+      "items_fetched": 246,
       "errors": []
     },
     {
@@ -872,25 +872,35 @@
       "watch": false,
       "materiality": 50,
       "tier": "Medium",
-      "headline": "Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities",
+      "headline": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
       "what_happened": "Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities.",
       "key_numbers": [],
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
-      "published_at": "2026-12-20T21:54:49Z",
+      "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:51:12Z",
       "is_new": true,
-      "cluster_size": 3,
+      "cluster_size": 16,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers"
       ],
       "sources": [
         {
+          "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense - The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmtKSXo0TW4wbFd4WTUtb01nbHJISzJkM3lfRl9kM3h6M09Ma0hsN19EM1VzWEtwY29nbmFPLVJQbzBmNlpIQnpjNGFGQTRKcUhXYWdfdzZXcG1XdWh1eUVLVXFPZExNTWlVUTZuY0dVWmFDNjNlR3BpUWFWNDJyX0c0WDZwa2tzdkZuM1Y2X0tsZm1WYTBxT1d0R3BnSTdROGdUazNNb1Q2M2twYkIwMkJPUlp1aTRpeWt6Mg?oc=5",
+          "publisher": "The Decoder",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T16:38:16Z",
+          "form": null,
+          "accession": null
+        },
+        {
           "title": "Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities - Anadolu Ajansı",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORjh4azJZMHBOalFSRnNpemdFQy05Q2JJU3pKUDB3UG9iQWpsbl9ac25WSTlRejFCRmE2ZE1CeVZzRl9yaHRwbmp0aEF3UkRDYjRIdWZCZ2duVGhseERCR3J0R1pjU3paSFZSNFg0ZkxqZnhLY3BYaFpONmxnR3kzdEl1Zjh0el9aM016cEhhb0hPTTNxQnlWMThIUERiWmljenp0Skg2X1JZajd2MUpla2FZQlBMaUEyLWlXYg?oc=5",
           "publisher": "Anadolu Ajansı",
-          "role": "primary",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-20T21:54:49Z",
           "form": null,
@@ -907,46 +917,12 @@
           "accession": null
         },
         {
-          "title": "Microsoft CEO warns AI gives individuals nation-state attack capabilities - Yeni Safak English",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZTh1eWJoV0ZhQ1p2TWwtYVlaWENQbGxlMVB1azJzdTlJNVF4VU5qWDhnak9QV0VIcnJYWnJlTko0N0dQSzU0SDdWX2ZXbEs3ZDBaSHFBdkRTbi1xb294TkRTZWxsMG11djlvdU80RVc2cGhxaDJrZENLOTdKUm5sWnlMNjF1MlR0TFNrWVdnRGN5N3hkTXhMaGFodk03OF9UR2MxdGN1M09yWThmQVlCMEFXal9DQjlw?oc=5",
-          "publisher": "Yeni Safak English",
+          "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers - Cryptonews.net",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Bd29hM0ltUGVYZWZSVkJIenZBYkdaeFJlUTFnaWN1c2pwU252Y1NBbjNDSUFYYzAtX1JSOXJ6UWZfaXRfc19tZ2NoY3kzWF94d0NXQzl2a1NQUQ?oc=5",
+          "publisher": "Cryptonews.net",
           "role": "secondary",
           "kind": "news",
-          "published_at": "2026-12-21T08:43:18Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "57770bfc9343",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
-      "what_happened": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-20T16:38:16Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": true,
-      "cluster_size": 11,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "+5 corroborated by 3+ distinct publishers"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense - The Decoder",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmtKSXo0TW4wbFd4WTUtb01nbHJISzJkM3lfRl9kM3h6M09Ma0hsN19EM1VzWEtwY29nbmFPLVJQbzBmNlpIQnpjNGFGQTRKcUhXYWdfdzZXcG1XdWh1eUVLVXFPZExNTWlVUTZuY0dVWmFDNjNlR3BpUWFWNDJyX0c0WDZwa2tzdkZuM1Y2X0tsZm1WYTBxT1d0R3BnSTdROGdUazNNb1Q2M2twYkIwMkJPUlp1aTRpeWt6Mg?oc=5",
-          "publisher": "The Decoder",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-20T16:38:16Z",
+          "published_at": "2026-12-21T02:35:06Z",
           "form": null,
           "accession": null
         },
@@ -1001,6 +977,16 @@
           "accession": null
         },
         {
+          "title": "Microsoft CEO warns AI gives individuals nation-state attack capabilities - Yeni Safak English",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZTh1eWJoV0ZhQ1p2TWwtYVlaWENQbGxlMVB1azJzdTlJNVF4VU5qWDhnak9QV0VIcnJYWnJlTko0N0dQSzU0SDdWX2ZXbEs3ZDBaSHFBdkRTbi1xb294TkRTZWxsMG11djlvdU80RVc2cGhxaDJrZENLOTdKUm5sWnlMNjF1MlR0TFNrWVdnRGN5N3hkTXhMaGFodk03OF9UR2MxdGN1M09yWThmQVlCMEFXal9DQjlw?oc=5",
+          "publisher": "Yeni Safak English",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T08:43:18Z",
+          "form": null,
+          "accession": null
+        },
+        {
           "title": "Microsoft CEO Nadella Warns AI Is Fueling Cyberattacks, Calls For Cheaper Defences - Arise News",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSkhkZTc4NUgwVFhzd281RVAyZkRjNjhEeDFubEQ5eHJkMlplWGVabS1FMHZjSHdQWHl2dURVVlhjRk83dkI4UnVMa1VvZHVJMG5tWFdLQ3ZnQVgwbXRyTGJTUHBQZ2d4QzNaN0RDU1dhS1k1ZjlxTk5FVTVGWGZBZlhCLW1Xc0htVTI5VHhraldXN1Nud25DSmk4T3J5ZHp5N3ZwYXBB?oc=5",
           "publisher": "Arise News",
@@ -1037,6 +1023,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T10:55:35Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "AI Makes Cyberattacks Easier, Microsoft CEO Nadella Warns as Security Risks Grow - Modern Diplomacy",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWUNhN1puSUo5V2cxeFNPcUNpUXlwT0dQbGZNaVJxR3VWOTl6S00yYWRGQ2NlRzRfVGE2ZnFqYXhvZk1RNFdiWFBVcEVTM1d1WEZIOVRhRGJXams3S1EzOW5BczVFUlAybUU4bC1xY1UyWUpVSmhoY3B3bllWM1BKWmNLMTJHZ01WeTBpYWdRNElXVUVIZVktTHNlbGZHRmV3cFNnbWhQeS04a25FZHRXZmFaQ3JnSnFjQ1E?oc=5",
+          "publisher": "Modern Diplomacy",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T11:10:56Z",
           "form": null,
           "accession": null
         },
@@ -1207,7 +1203,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-18T21:36:39Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
+      "first_seen_at": "2026-12-21T12:45:04Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1340,41 +1336,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-18T14:13:49Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "3ffb13f79d04",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Palo Alto Networks clutches ninth acquisition of the year",
-      "what_happened": "Palo Alto Networks clutches ninth acquisition of the year.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T12:02:14Z",
-      "first_seen_at": "2026-12-19T00:08:49Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks clutches ninth acquisition of the year - SDxCentral",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRk5lbWdmX3hudVE0UzkyVWZadTlaRnd6TDZMZEpUUGl0TDVDbmtMYTRwOGpSVHNPbm5YOFBXSHRscWIyOGgxVmRLMFd6U2lEY09lME5IVGlEWTY0bzBmVHJQemptTFNBX0VrSk5URUl6eTYxUzdRY2w1VXhId3A1Zk9sVzNwUmg0T0tNWGdGVXRYSlFU?oc=5",
-          "publisher": "SDxCentral",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T12:02:14Z",
           "form": null,
           "accession": null
         }
@@ -1523,39 +1484,6 @@
       ]
     },
     {
-      "id": "10df9c8bad29",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-      "what_happened": "Microsoft CEO warns AI risks tipping the scales in favor of hackers.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T02:35:06Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers - Cryptonews.net",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Bd29hM0ltUGVYZWZSVkJIenZBYkdaeFJlUTFnaWN1c2pwU252Y1NBbjNDSUFYYzAtX1JSOXJ6UWZfaXRfc19tZ2NoY3kzWF94d0NXQzl2a1NQUQ?oc=5",
-          "publisher": "Cryptonews.net",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T02:35:06Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "bf5965ca3e64",
       "ticker": "NET",
       "event_type": "Executive Statement",
@@ -1675,33 +1603,35 @@
       ]
     },
     {
-      "id": "5a4bf912ff35",
-      "ticker": "PLTR",
-      "event_type": "Executive Statement",
+      "id": "3ffb13f79d04",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Palantir CEO Alex Karp reveals his hiring strategy, says he looks for ‘unusually jagged’ talent often fired elsewhere | Trending",
-      "what_happened": "Palantir CEO Alex Karp reveals his hiring strategy, says he looks for ‘unusually jagged’ talent often fired elsewhere | Trending.",
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Palo Alto Networks clutches ninth acquisition of the year",
+      "what_happened": "Palo Alto Networks clutches ninth acquisition of the year.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-20T12:05:46Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
+      "published_at": "2026-12-18T12:02:14Z",
+      "first_seen_at": "2026-12-19T00:08:49Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
-        "base executive_statement 45"
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
       ],
       "sources": [
         {
-          "title": "Palantir CEO Alex Karp reveals his hiring strategy, says he looks for ‘unusually jagged’ talent often fired elsewhere | Trending - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPcjZpalpYdnc4amg1YUFJOUFRUlFzOWZ6WTNyN1ZTbWpvaG52VDY3aktOOEVDZFhiMWV3NVlVaTdITEpKR19UTmV1RzdEY3hUN3ItaGdadHA1OUMxWmZEQW52R2pZU3lIbXJLS3NaQlNSTzZhcUcyejJ6QjRmYU54WFl2OUFVaWJXb3ItOC1WZ1VhZE9RZHljRUNLeV9ZWlpHckRma0lGcElGR20wdXBPT3Z3RnFwUWtYRFk4OXM1UUN3R3BIVWN4Z3EyZF9JTWRGbnpCcjhUYmtBVHlHU3Z6ZkNTWjJnWkNlVFFhMDRFckFBUlNHMy14bzF0TEtEWTA1dmJxaGJn0gGLAkFVX3lxTE9vbEF3a1ViUTRLOWZsZ0VCZjZDRVd6TjhfSjIySFdYWVZGYmt6UTJQYWNxTzZzdmxwTHRTbWVEeXZsdFg1R1ZLenQ4RnZyNW9MVUJmeUpWUWN5SndVWjFSSUdCakxuY3ZLVmtTbjlWQnpqM1lmMEhocXRTellNNGJ5VlB1RDIzWkF2bC1ia1lkU09ONGNWVV9Lam9fZU9mSTRVNkF5bHNPZzRoTUNVY1lfaUQ1NkFrU1hBbXJaOXpOTGhnVjJDTkw2eEZmaU5uaDhnVWRrMm1JZkJONlZoRkNyOW9ZZUNtM1hfY1M1V1RwOWlnd0pybUk0M2F5RHRLMmxPemFoZkJ0VDc3cw?oc=5",
-          "publisher": "Hindustan Times",
+          "title": "Palo Alto Networks clutches ninth acquisition of the year - SDxCentral",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRk5lbWdmX3hudVE0UzkyVWZadTlaRnd6TDZMZEpUUGl0TDVDbmtMYTRwOGpSVHNPbm5YOFBXSHRscWIyOGgxVmRLMFd6U2lEY09lME5IVGlEWTY0bzBmVHJQemptTFNBX0VrSk5URUl6eTYxUzdRY2w1VXhId3A1Zk9sVzNwUmg0T0tNWGdGVXRYSlFU?oc=5",
+          "publisher": "SDxCentral",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-20T12:05:46Z",
+          "published_at": "2026-12-18T12:02:14Z",
           "form": null,
           "accession": null
         }
@@ -2013,6 +1943,40 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T11:59:34Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "5a4bf912ff35",
+      "ticker": "PLTR",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Palantir CEO Alex Karp reveals his hiring strategy, says he looks for ‘unusually jagged’ talent often fired elsewhere | Trending",
+      "what_happened": "Palantir CEO Alex Karp reveals his hiring strategy, says he looks for ‘unusually jagged’ talent often fired elsewhere | Trending.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-20T12:05:46Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir CEO Alex Karp reveals his hiring strategy, says he looks for ‘unusually jagged’ talent often fired elsewhere | Trending - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPcjZpalpYdnc4amg1YUFJOUFRUlFzOWZ6WTNyN1ZTbWpvaG52VDY3aktOOEVDZFhiMWV3NVlVaTdITEpKR19UTmV1RzdEY3hUN3ItaGdadHA1OUMxWmZEQW52R2pZU3lIbXJLS3NaQlNSTzZhcUcyejJ6QjRmYU54WFl2OUFVaWJXb3ItOC1WZ1VhZE9RZHljRUNLeV9ZWlpHckRma0lGcElGR20wdXBPT3Z3RnFwUWtYRFk4OXM1UUN3R3BIVWN4Z3EyZF9JTWRGbnpCcjhUYmtBVHlHU3Z6ZkNTWjJnWkNlVFFhMDRFckFBUlNHMy14bzF0TEtEWTA1dmJxaGJn0gGLAkFVX3lxTE9vbEF3a1ViUTRLOWZsZ0VCZjZDRVd6TjhfSjIySFdYWVZGYmt6UTJQYWNxTzZzdmxwTHRTbWVEeXZsdFg1R1ZLenQ4RnZyNW9MVUJmeUpWUWN5SndVWjFSSUdCakxuY3ZLVmtTbjlWQnpqM1lmMEhocXRTellNNGJ5VlB1RDIzWkF2bC1ia1lkU09ONGNWVV9Lam9fZU9mSTRVNkF5bHNPZzRoTUNVY1lfaUQ1NkFrU1hBbXJaOXpOTGhnVjJDTkw2eEZmaU5uaDhnVWRrMm1JZkJONlZoRkNyOW9ZZUNtM1hfY1M1V1RwOWlnd0pybUk0M2F5RHRLMmxPemFoZkJ0VDc3cw?oc=5",
+          "publisher": "Hindustan Times",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T12:05:46Z",
           "form": null,
           "accession": null
         }
