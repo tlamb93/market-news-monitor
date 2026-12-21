@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T22:44:53Z",
+  "generated_at": "2026-12-21T23:21:53Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-21T21:00:00Z",
-    "end": "2026-12-21T22:44:53Z"
+    "end": "2026-12-21T23:21:53Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 103,
+      "items_fetched": 104,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 249,
+      "items_fetched": 247,
       "errors": []
     },
     {
@@ -619,6 +619,74 @@
       ]
     },
     {
+      "id": "24d39ff1a0a6",
+      "ticker": "PANW",
+      "event_type": "Guidance",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Palo Alto Networks (NASDAQ:PANW) Beats Guidance, Lifts Outlook and Plans an AI Deal",
+      "what_happened": "Palo Alto Networks (NASDAQ:PANW) Beats Guidance, Lifts Outlook and Plans an AI Deal.",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T23:08:00Z",
+      "first_seen_at": "2026-12-21T23:21:53Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks (NASDAQ:PANW) Beats Guidance, Lifts Outlook and Plans an AI Deal - Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYlRqdS1ySmJwMzA0dWFzRlBTNGVqX3R4MzdvVW9xT0NTaDFNN0dBNUNBVjlHa1RTVk8xem10OGtrM1FqY1ZhVTVGYTlUMk9lb0pqa05CcFE3QmVRaE4zVk5pQ0Zibzc1MlF5Y2gtd2hmc081Qkswd1RLOW81VEdtTEYxSXlFRmJmc2IzNlBsN0Y0WmpKU1V2cXBxdDFtUWlqb2NEX25rbnJsSnhKM2JmemJKS21xX3dEVzF4bUJzSTBRNFE?oc=5",
+          "publisher": "Kalkine Media",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T23:08:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "ea20f3b18091",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Leading Dems Urge DOJ to Consider Blocking Nvidia’s Acquisition of Hugging Face",
+      "what_happened": "Leading Dems Urge DOJ to Consider Blocking Nvidia’s Acquisition of Hugging Face.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T22:59:54Z",
+      "first_seen_at": "2026-12-21T23:21:53Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Leading Dems Urge DOJ to Consider Blocking Nvidia’s Acquisition of Hugging Face - Gizmodo",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNekVxSjE1UTRISzZsVWZ6b0VtSVlwdzJZcVR4TVE2ME1nOV9sZ21FNlRpMFlJR2ktS3ZuZ2VpdHR6NmZKQ2pFMFhPUW5SNWFrVVBxNllBRmdldzBNcXhGZjJWMTFKZWVsU3g0Ull4ME1VOElseFp6NnNxVS1qRVpSVGp3OXFEUXo2c0g3NlNaY21UOFdTUW1IMjVzcFVwOUhfYVV2T2dtVHhzZ0pLcEE?oc=5",
+          "publisher": "Gizmodo",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T22:59:54Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "a11282357768",
       "ticker": "SHOP",
       "event_type": "M&A / Contract",
@@ -735,7 +803,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-21T22:44:53Z",
+      "first_seen_at": "2026-12-21T23:21:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1376,7 +1444,7 @@
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:51:12Z",
       "is_new": false,
-      "cluster_size": 33,
+      "cluster_size": 34,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
@@ -1710,6 +1778,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T20:11:09Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO warns AI cyberattacks risk imposing a ‘permanent tax on the world’ as costs mount - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU0Z3Vm5OR0p2QTRIblYwN0dFMGJKWUxfanZUc2s4UkRDcTBBa3JCb19TUEVnM2NLVGlNZkppVHRVeS01VlBSZTJzMktwUlJsNThwSTJDc2psVEJlbjNYMlNvRXdwMnI2aDZzWjZqSEZhQ2ZNSW5nOWNNQkIxT0RhM2pvQmpIbzl0X0hjQUhRMFFpTmRvdjFRNWtET0wtUy1BNGxSX2ZTcFlLWHRsOFRudU53?oc=5",
+          "publisher": "Fortune",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T22:39:00Z",
           "form": null,
           "accession": null
         }
