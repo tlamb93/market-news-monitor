@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T12:45:04Z",
+  "generated_at": "2026-12-21T13:48:10Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-18T21:00:00Z",
-    "end": "2026-12-21T12:45:04Z"
+    "end": "2026-12-21T13:48:10Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 105,
+      "items_fetched": 102,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 246,
+      "items_fetched": 243,
       "errors": []
     },
     {
@@ -619,6 +619,109 @@
       ]
     },
     {
+      "id": "16e6a870c191",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
+      "what_happened": "The contract is part of approximately $67 million in aggregate contract value Exascale has signed since its Nasdaq listing in August 2026 The two companies also plan to validate SUNON’s cooling solutions for AI data centers HOUSTON, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Exascale Labs Holdings Inc. (Nasdaq: XLAB) (“Exascale”), a next-generation AI infrastructure provider operating a software-defined GPU compute platform…",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T13:30:00Z",
+      "first_seen_at": "2026-12-21T13:48:10Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
+          "url": "https://finance.yahoo.com/technology/ai/articles/exascale-sunon-establish-partner-owned-133000225.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T13:30:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "8d321f64c963",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand",
+      "what_happened": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T13:10:47Z",
+      "first_seen_at": "2026-12-21T13:48:10Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaGtaakpocnlxdWFjeFdNSUdCYWRudTFoaXFTWjFkU2FCem5EdU83cWpieXdqY0ZqWnFBUlp2WGJwTWk2SVR5TXRRaU1CU0ZPMEFxTk5fVnQ3dzFWT1RNUXFneTlLWmp3LVJ6b0tFbkZRSG9jR092NEg0OE11Q3FCRHpCVndxa243dWJkdlJXN2dWWnB6d193Qjlkcm9zbzdpZHhta3lDSTJSVHk0ajdxMjd1bllGSHNNUVNEbGRiUGFHUUdINWVpNS1xNU0yeHNXOUhDbW90VQ?oc=5",
+          "publisher": "Benzinga",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T13:10:47Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "4251ac75ea98",
+      "ticker": "IONQ",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "IonQ Expands Quantum Computing Push in India With New Partnerships",
+      "what_happened": "IONQ is strengthening its presence in India's quantum computing market through partnerships with IISc and C-DAC, expanding research collaboration and technology access",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T11:41:00Z",
+      "first_seen_at": "2026-12-21T13:48:10Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "IonQ Expands Quantum Computing Push in India With New Partnerships",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ionq-expands-quantum-computing-push-114100908.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T11:41:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "026940df80d3",
       "ticker": "NVDA",
       "event_type": "Executive Change",
@@ -880,7 +983,7 @@
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:51:12Z",
       "is_new": true,
-      "cluster_size": 16,
+      "cluster_size": 17,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers"
@@ -1013,6 +1116,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T10:15:09Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Warns of Rising AI-Driven Threats - Root-Nation.com",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOGFzRWtPTjJjSThsNVVYTU5PSVdPQ0h5d1pLVERHeUZLdDlYZFJTS3lyajVBbVJnTG16cEN0TE5BOU94dk5OalhBb1dDQXYzS0tsdTBGWmdWX251V1dxZW1KQzFLb25Da0pjWnVlM2xsS1BMdG9vYkczTG1CdnpFVE1WUWQ3RWhibzh3?oc=5",
+          "publisher": "Root-Nation.com",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T10:39:28Z",
           "form": null,
           "accession": null
         },
@@ -1203,7 +1316,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-18T21:36:39Z",
-      "first_seen_at": "2026-12-21T12:45:04Z",
+      "first_seen_at": "2026-12-21T13:48:10Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
