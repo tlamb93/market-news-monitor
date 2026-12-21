@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T14:38:43Z",
+  "generated_at": "2026-12-21T15:32:13Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-18T21:00:00Z",
-    "end": "2026-12-21T14:38:43Z"
+    "end": "2026-12-21T15:32:13Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 97,
+      "items_fetched": 101,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 248,
+      "items_fetched": 252,
       "errors": []
     },
     {
@@ -701,7 +701,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-21T14:38:43Z",
+      "first_seen_at": "2026-12-21T15:32:13Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -983,7 +983,7 @@
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:51:12Z",
       "is_new": true,
-      "cluster_size": 20,
+      "cluster_size": 22,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers"
@@ -1016,6 +1016,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-20T22:57:18Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Nadella Warns AI Is Lowering the Bar for Cyberattacks, Raising Security Costs - bloomingbit",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EU2JCRzRDY0N1TkVvbF9CekMyanBEbkZ5QlFGT3Q1MkRILVk0bEx3ZVRaQzk1X3E0cGs0QjhWZW95RG9OT2ZoY21KRzQ3aE10Wk9qMw?oc=5",
+          "publisher": "bloomingbit",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T02:24:06Z",
           "form": null,
           "accession": null
         },
@@ -1183,6 +1193,16 @@
           "title": "Microsoft CEO Warns of a 'Permanent Tax' From AI Cyberattacks",
           "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-warns-permanent-tax-143048456.html?.tsrc=rss",
           "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T14:30:48Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Warns of a 'Permanent Tax' From AI Cyberattacks - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM0NJNnpaZ1ZsZDRpUS1ESnFYX1Y1dFBJdEc2djFURU9XZjFLMXloWGRKZmt4dzdtRDJYSFdoaEVwVWl6dWNQZWZBaEFnWWQyZVREaFROVGlsVFAtbWlmZmRPbVpSRElsWTM1dENBUkh1RmRiY2NJeUJuMDlpS2EtSnpxYkFnTnpEemw4SFVjUEV1b3BhUlk2ZmdrNk03R0duVHo2RjlqT1EyS3dvTmZMaGw1NjlxREs3NVNZ?oc=5",
+          "publisher": "TradingView",
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T14:30:48Z",
@@ -1362,42 +1382,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-18T16:37:31Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "4ecd6dd34e73",
-      "ticker": "QBTS",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
-      "what_happened": "D-Wave's bookings are exploding and analysts see more than double the upside, yet the cash pile keeps shrinking and shares keep multiplying. One fourth-quarter delivery could tip the stock toward a very different verdict",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T15:27:33Z",
-      "first_seen_at": "2026-12-18T16:04:05Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
-          "url": "https://247wallst.com/investing/2026/12/18/hold-d-wave-quantum-near-current-levels-503-4m-in-cash-buys-time-but-55-9m-in-quarterly-opex-bites/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T15:27:33Z",
           "form": null,
           "accession": null
         }
@@ -1622,43 +1606,36 @@
       ]
     },
     {
-      "id": "d3ffc2156e29",
-      "ticker": "PLTR",
-      "event_type": "Executive Statement",
+      "id": "4ecd6dd34e73",
+      "ticker": "QBTS",
+      "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI",
-      "what_happened": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI.",
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
+      "what_happened": "D-Wave's bookings are exploding and analysts see more than double the upside, yet the cash pile keeps shrinking and shares keep multiplying. One fourth-quarter delivery could tip the stock toward a very different verdict",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-20T15:30:40Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": true,
-      "cluster_size": 2,
+      "published_at": "2026-12-18T15:27:33Z",
+      "first_seen_at": "2026-12-18T16:04:05Z",
+      "is_new": false,
+      "cluster_size": 1,
       "score_breakdown": [
-        "base executive_statement 45"
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
       ],
       "sources": [
         {
-          "title": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI - Coinpaper",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPakJ5S2ZnUjVkVExZREZhdTZnMEZfZV9pS2ZNZUpqMHZlR3BqQWdFRmF2ellPLW5hVG1yZ0huNHVoSDQ5aXVkQmJJcVJrZkFXcGNkeFZ6ZFdIOU5xTy1tVDZtSWdOT3NHRmItQWRGMkhVeWd6SFhVQTY0Y3didVRycl96YktfMWhOOVUtem52Q2k?oc=5",
-          "publisher": "Coinpaper",
+          "title": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
+          "url": "https://247wallst.com/investing/2026/12/18/hold-d-wave-quantum-near-current-levels-503-4m-in-cash-buys-time-but-55-9m-in-quarterly-opex-bites/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-20T15:30:40Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI - CryptoRank",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOUZpMDJWa1pYa1Q5eERoY3FFZ0d5UzUzV01acjdGRzR2azVKdVBaU3ZLVDBBNWxXUFlMNUR2Qm5CUU56X0RuSG14aXIxWDlKSWlIdTZ3X3lUMXlRUkVkZ1FEV1I5T09jTmxpdWRFR0lYZUpJcDltUHZpLXBKU2RoanRxT0dEeG1QSkhNamkxbE5ic1VLbVg2ek9FdTFtZw?oc=5",
-          "publisher": "CryptoRank",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T00:43:17Z",
+          "published_at": "2026-12-18T15:27:33Z",
           "form": null,
           "accession": null
         }
@@ -2050,6 +2027,50 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T11:59:34Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "d3ffc2156e29",
+      "ticker": "PLTR",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI",
+      "what_happened": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-20T15:30:40Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI - Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPakJ5S2ZnUjVkVExZREZhdTZnMEZfZV9pS2ZNZUpqMHZlR3BqQWdFRmF2ellPLW5hVG1yZ0huNHVoSDQ5aXVkQmJJcVJrZkFXcGNkeFZ6ZFdIOU5xTy1tVDZtSWdOT3NHRmItQWRGMkhVeWd6SFhVQTY0Y3didVRycl96YktfMWhOOVUtem52Q2k?oc=5",
+          "publisher": "Coinpaper",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T15:30:40Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI - CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOUZpMDJWa1pYa1Q5eERoY3FFZ0d5UzUzV01acjdGRzR2azVKdVBaU3ZLVDBBNWxXUFlMNUR2Qm5CUU56X0RuSG14aXIxWDlKSWlIdTZ3X3lUMXlRUkVkZ1FEV1I5T09jTmxpdWRFR0lYZUpJcDltUHZpLXBKU2RoanRxT0dEeG1QSkhNamkxbE5ic1VLbVg2ek9FdTFtZw?oc=5",
+          "publisher": "CryptoRank",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T00:43:17Z",
           "form": null,
           "accession": null
         }
