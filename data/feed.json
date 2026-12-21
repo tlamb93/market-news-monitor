@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T18:54:18Z",
+  "generated_at": "2026-12-21T19:49:32Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-18T21:00:00Z",
-    "end": "2026-12-21T18:54:18Z"
+    "end": "2026-12-21T19:49:32Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 99,
+      "items_fetched": 100,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 252,
+      "items_fetched": 250,
       "errors": []
     },
     {
@@ -632,7 +632,7 @@
       "why_it_matters": "Signals management's view of cash generation and valuation; compare size to market cap and free cash flow.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T18:20:02Z",
-      "first_seen_at": "2026-12-21T18:54:18Z",
+      "first_seen_at": "2026-12-21T19:49:32Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -770,7 +770,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-21T18:54:18Z",
+      "first_seen_at": "2026-12-21T19:49:32Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1354,6 +1354,39 @@
       ]
     },
     {
+      "id": "da2b62a5d5db",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust",
+      "what_happened": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T19:19:00Z",
+      "first_seen_at": "2026-12-21T19:49:32Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVW5idXFxS3l1SDVpXzZnMFZOU1Q5Vm9BSTd2d3V4Ty1GLUhhc201dC1zNzkyc3pzYURYb2Q1SkpOR2IxUzBLLXBGN1JtOG04ajV6QWV3OGRuWHVVSzdjRjR1SDcxNV9vbWRrb3RsRXdjZjlWczFnaGp0SjVkb3ZwYklOWElmNDRhamFxekxhcGc?oc=5",
+          "publisher": "Business Insider",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T19:19:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "3d0108c58294",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
@@ -1369,7 +1402,7 @@
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:51:12Z",
       "is_new": true,
-      "cluster_size": 28,
+      "cluster_size": 30,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
@@ -1577,6 +1610,16 @@
           "accession": null
         },
         {
+          "title": "'The floor for cyber attacks has fallen': Microsoft CEO Satya Nadella says drastic action is needed to combat AI security threats - IT Pro",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVFk0NDlWQ3pWYzVYOGJ2N25xYUl6eUtQYkc5XzNzMktscWlzYmwtQTVONHdyQkhDeUVodWV0WDZmWGpTcUQ0TWJaal9IVGVkWEdPV3NUeXkxUmpySUktakJETThHNXpPcjNLMHRHb19mX1lRcnZHcThfQ2dPT2h4QmJndWFUd3A3azM4X2VmN2k4RjJjUWNkZnZkUVMwNFlkZTJmRnFQUm8tZjg0MU12OXNKR0RENTBJWEI3S3JQZ0xJVkZzYnJ2aEFBdWRWVDI0MFVMZ1RNZUhJVk9lRXVVSW50NmVETVhHeS1pdUYtLWpmXzh1?oc=5",
+          "publisher": "IT Pro",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T12:41:01Z",
+          "form": null,
+          "accession": null
+        },
+        {
           "title": "Microsoft CEO Warns AI Enables Hackers to Launch Nation-State-Level Cyberattacks - GBHackers News",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hWmhlQmJOeE56MzN4ZHZ5bThzODhIMV96SHVGT2R4R0ZGTlNNOE1tQml2N3h0bDVqSTlBM1piNDBLLTZhV3dNTlNMUzFIMmY4UUx5T3I4QjDSAV5BVV95cUxPR1RvQTBKaWlueXNxSjZ0dTRSN0gwRGo5SURsQkRUQzgyYnZKdzgzalRVbmxiNzRPN3pmSm1YLU1UQlczSkp3SUtSRy1xM3R6S0xKcUFyWGtleUpDaV93?oc=5",
           "publisher": "GBHackers News",
@@ -1633,6 +1676,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T16:48:15Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft’s CEO Says AI Could Make Cybersecurity More Expensive Forever - Gadget Review",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHNWalplelY0bFhmUDJwS2tRdFRESDlRLUdfVmlTMzZFN2ZEOUZRZE9NQnc4WXJQNDRCNFo2SUFTS1pBWGlWdTRCSE5BWko1dzNxZEJxWEdNeFhzZ01rVl9EQ0J2WGFPRGhfeU9RMm1hR3ZrTVFpSS01a3hOXzlFbURGNjFVVVpoamM1Y0k3MzR6cHpIa3hZaXJhS2tMdUd4?oc=5",
+          "publisher": "Gadget Review",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T18:06:47Z",
           "form": null,
           "accession": null
         },
