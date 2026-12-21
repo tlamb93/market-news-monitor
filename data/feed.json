@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T13:48:10Z",
+  "generated_at": "2026-12-21T14:38:43Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-18T21:00:00Z",
-    "end": "2026-12-21T13:48:10Z"
+    "end": "2026-12-21T14:38:43Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 102,
+      "items_fetched": 97,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 243,
+      "items_fetched": 248,
       "errors": []
     },
     {
@@ -701,7 +701,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-21T13:48:10Z",
+      "first_seen_at": "2026-12-21T14:38:43Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -983,7 +983,7 @@
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:51:12Z",
       "is_new": true,
-      "cluster_size": 17,
+      "cluster_size": 20,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers"
@@ -1110,6 +1110,16 @@
           "accession": null
         },
         {
+          "title": "Microsoft CEO warns businesses AI savings could be eaten up by rising cybersecurity costs - Storyboard18",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkt1Z0FxMXBRZ2c2aS04ZmhNR3VVb1pna3NIMmRUd0xOT3BnUFd1MUcxNEdPbkpFdDJOakRoWThOTXQ0OERlcTNBd2NqdVNYZFNuVXhMTXZvV29GZnZvYnh4cHhtbnNPOE1YQnhYZGxFZ3pXdWVXUmY1TWhMRm01U3MtMUdrSlRoTVJIcUdkc0RYeXZzX1RBOGhTb3ZJQkFZdlI5NE0zZnBiWjk4RjZv0gG0AUFVX3lxTE5HVkh0TkVuOEhsTjNZajZrQ3Q5a2VMT0JjckpSemlwZy02TlllUEZHYUszNXJXZXZCM2o5UkMwVS1VYUM5TTBidU40b1ZkenZ0VU0xNlI1QzJ4VkpPMTROUzNjWDZFNlJZa3ZiMlAyb2dqaG9RdUFJWDVHMnlXRjZ2RmxGOXhtdGxMV2JjNmpTcmplY1NESS1TY2wwYzdhUXpZQXNXUU1VZjI3OUp6aU44TmhfWg?oc=5",
+          "publisher": "Storyboard18",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T10:01:02Z",
+          "form": null,
+          "accession": null
+        },
+        {
           "title": "Microsoft CEO Warns AI Is Accelerating Cyberattacks and Raising Security Costs - POLITIS - To the point",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSDZnQkRYYzVTUEVRQU5wamdLdW1MYWlkV1dyRXQ1cTM3MmVxS1I2ZjBCT2RrNGw2SWdKLVlNZk4tcUR2VmtaQmY4OGRsNWZNaWx4bnEzdVkyMWRyN3hXMHVTYWF6ekF4RTdIb0xJWHJUNk5CRURYUnk1bzBRSmktQXNwMTdPRUNibzhQRmRkTzd6MkFETkdyXzlXUEF5cWJZOVFjdDBFd2lYcFlxTk83RzdXYVpnQWxYS0JMUXBZZw?oc=5",
           "publisher": "POLITIS - To the point",
@@ -1140,6 +1150,16 @@
           "accession": null
         },
         {
+          "title": "AI: Microsoft CEO Satya Nadella Warns of Rising Cybersecurity Costs - WinBuzzer",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeU03TXRwSnNOOURBX2ozOElMTVJtVFBrUDRKVnFwWFlac2JoZEFuVnpnZzRXRWlWNmZDcEYzenVzZmVTQU9MSlZET056Z2JMZ0JmaE9TM3djNERmMUNyQW9qdklBSllmYmRoc0lqb1lmWFRFOWFsY3hTUHktSU1fTjQ5UHdIOHkxWGtfd2QwdjJPY25aS2dmcnpRanJGSlE?oc=5",
+          "publisher": "WinBuzzer",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T11:02:47Z",
+          "form": null,
+          "accession": null
+        },
+        {
           "title": "AI Makes Cyberattacks Easier, Microsoft CEO Nadella Warns as Security Risks Grow - Modern Diplomacy",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWUNhN1puSUo5V2cxeFNPcUNpUXlwT0dQbGZNaVJxR3VWOTl6S00yYWRGQ2NlRzRfVGE2ZnFqYXhvZk1RNFdiWFBVcEVTM1d1WEZIOVRhRGJXams3S1EzOW5BczVFUlAybUU4bC1xY1UyWUpVSmhoY3B3bllWM1BKWmNLMTJHZ01WeTBpYWdRNElXVUVIZVktTHNlbGZHRmV3cFNnbWhQeS04a25FZHRXZmFaQ3JnSnFjQ1E?oc=5",
           "publisher": "Modern Diplomacy",
@@ -1156,6 +1176,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T11:43:50Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Warns of a 'Permanent Tax' From AI Cyberattacks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-warns-permanent-tax-143048456.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T14:30:48Z",
           "form": null,
           "accession": null
         }
@@ -1303,42 +1333,6 @@
       ]
     },
     {
-      "id": "cbb6fde6cbc8",
-      "ticker": "CRWV",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Renting GPUs Now Means Paying “as Much as 40% or 50%” Upfront. That’s Bad News for CoreWeave",
-      "what_happened": "Key TakeawaysThree-year GPU rentals from neoclouds can now require 40% to 50% of the contract upfront, up from about 30% six months ago, Modal CEO Erik Bernhardsson said. That tilts buyers toward owning GPUs, which is bad news for CoreWeave and Nebius, whose growth rests on long rental contracts",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T21:36:39Z",
-      "first_seen_at": "2026-12-21T13:48:10Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Renting GPUs Now Means Paying “as Much as 40% or 50%” Upfront. That’s Bad News for CoreWeave",
-          "url": "https://www.tikr.com/blog/renting-gpus-now-means-paying-as-much-as-40-or-50-upfront-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261218-8j55hqmm&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T21:36:39Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "96e0ac5de35b",
       "ticker": "AVGO",
       "event_type": "M&A / Contract",
@@ -1404,51 +1398,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-18T15:27:33Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "55c01c6ae35b",
-      "ticker": "IBM",
-      "event_type": "Earnings",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM)",
-      "what_happened": "Voya Investment Management released its third-quarter 2026 investor letter for its “Voya Large Cap Value Fund.” The letter cna be downloaded here. Large-cap equities rose in Q3 2026, while mid- and small-cap indices declined, with value stocks generally outperforming growth.",
-      "key_numbers": [],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T14:13:49Z",
-      "first_seen_at": "2026-12-18T14:33:09Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base earnings 90",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM) - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON2VyaDUzS2Q2RDhBS1BuejY5MWJVLU1wSTQ0M1RFcXRhM1MxR3BkcTdzR0N3Q0lkRDJWZUktR1h2NXFxZ2hkaDY4RkdNNkVGbnp4bXo2U0ZvVGNHOUg0VTg2VmxEVVFIa0VHRzZxOVBuNlpNR3Yta25vMlQ1UDNCZEFMY1dtNnBVbVBzNFZ3OHZuSGltRXNpQUl2aFRmaHBNSm9zQ2NvbGxjOWc0?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T14:13:49Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/disappointing-q2-earnings-software-weakness-141349237.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-18T14:13:49Z",
           "form": null,
           "accession": null
         }
@@ -1710,6 +1659,51 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T00:43:17Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "55c01c6ae35b",
+      "ticker": "IBM",
+      "event_type": "Earnings",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM)",
+      "what_happened": "Voya Investment Management released its third-quarter 2026 investor letter for its “Voya Large Cap Value Fund.” The letter cna be downloaded here. Large-cap equities rose in Q3 2026, while mid- and small-cap indices declined, with value stocks generally outperforming growth.",
+      "key_numbers": [],
+      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T14:13:49Z",
+      "first_seen_at": "2026-12-18T14:33:09Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base earnings 90",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM) - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON2VyaDUzS2Q2RDhBS1BuejY5MWJVLU1wSTQ0M1RFcXRhM1MxR3BkcTdzR0N3Q0lkRDJWZUktR1h2NXFxZ2hkaDY4RkdNNkVGbnp4bXo2U0ZvVGNHOUg0VTg2VmxEVVFIa0VHRzZxOVBuNlpNR3Yta25vMlQ1UDNCZEFMY1dtNnBVbVBzNFZ3OHZuSGltRXNpQUl2aFRmaHBNSm9zQ2NvbGxjOWc0?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T14:13:49Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/disappointing-q2-earnings-software-weakness-141349237.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-18T14:13:49Z",
           "form": null,
           "accession": null
         }
@@ -2310,42 +2304,6 @@
       ]
     },
     {
-      "id": "e2c748d40aca",
-      "ticker": "SHOP",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment",
-      "what_happened": "LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T14:15:00Z",
-      "first_seen_at": "2026-12-18T17:57:38Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment - Business Wire",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWXZnN1Q2Rzl3SDE3MW5pZkZGdmxtTXhtUW1ka0duZHJHUUhYSmNlUHZZYlNqVFotZkV4dFkyR2pUMUZ6dE1QcWEzZURNNU55NFBZQlUyTzUxelpXdkFhX19SY0xQaGk1b0JiaDJRT0k2bXB2ZXZManpFRV9IVGpmdmxpdVk3aUtUVXdvUGFWNjFGUGwwZkdvZDIxbHVldGpIdVRsYUREVUlKQXh5OHNBYS12Rnc5NmcwbTVnMVFzT0kxOE9nRjZUeXB3TWlkNDRHcDFpZ1ZSMnJsQ28?oc=5",
-          "publisher": "Business Wire",
-          "role": "primary",
-          "kind": "press_release",
-          "published_at": "2026-12-18T14:15:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "28dd9880c2d1",
       "ticker": "RGTI",
       "event_type": "Other",
@@ -2431,6 +2389,42 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "e2c748d40aca",
+      "ticker": "SHOP",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment",
+      "what_happened": "LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T14:15:00Z",
+      "first_seen_at": "2026-12-18T17:57:38Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment - Business Wire",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWXZnN1Q2Rzl3SDE3MW5pZkZGdmxtTXhtUW1ka0duZHJHUUhYSmNlUHZZYlNqVFotZkV4dFkyR2pUMUZ6dE1QcWEzZURNNU55NFBZQlUyTzUxelpXdkFhX19SY0xQaGk1b0JiaDJRT0k2bXB2ZXZManpFRV9IVGpmdmxpdVk3aUtUVXdvUGFWNjFGUGwwZkdvZDIxbHVldGpIdVRsYUREVUlKQXh5OHNBYS12Rnc5NmcwbTVnMVFzT0kxOE9nRjZUeXB3TWlkNDRHcDFpZ1ZSMnJsQ28?oc=5",
+          "publisher": "Business Wire",
+          "role": "primary",
+          "kind": "press_release",
+          "published_at": "2026-12-18T14:15:00Z",
           "form": null,
           "accession": null
         }
