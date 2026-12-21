@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T16:25:16Z",
+  "generated_at": "2026-12-21T17:20:33Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-18T21:00:00Z",
-    "end": "2026-12-21T16:25:16Z"
+    "end": "2026-12-21T17:20:33Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 101,
+      "items_fetched": 99,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 245,
+      "items_fetched": 246,
       "errors": []
     },
     {
@@ -701,7 +701,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-21T16:25:16Z",
+      "first_seen_at": "2026-12-21T17:20:33Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -968,13 +968,296 @@
       ]
     },
     {
+      "id": "6a6affd545ab",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies",
+      "what_happened": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-20T03:22:16Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies - Pressenza - International Press Agency",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQalU0YlMtVWRSeWdyQkFKSWxDTUM1T2FvT2ExaHFqNDBUVDltYjdBTnhhcVNKaGx3ZG5fSC1EMHhMUlVQU0MtaUk0ZExuczJZVS1rZmZKSnFrMVVqZGZobnlKaWlHM1NuSHNZM21ucks2b0tXd195d2M1ZFhISTFkYVdrYmN0eGZXSHJVU1Q1WDVxNWdFTnhNZGtST2ZSQ2djOTFsRlRzOVpIV044aVRuTEgxWE9oUEpfTUh6RUZPV3MtMlFkNmo2TWpvNzNpQ2RNWExHWm4zaHd2dmFpT0lHOENNejZxMGtJQ1VFMg?oc=5",
+          "publisher": "Pressenza - International Press Agency",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T03:22:16Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "87e07c31dc82",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Palantir Technologies (PLTR) Alumni Built AI Firm Acquired To Scale Federal Projects",
+      "what_happened": "Palantir Technologies (NasdaqGS:PLTR) alumni founded Foxtrot Professional Services, which has been acquired by Washington Harbour Partners. The deal centers on Foxtrot's AI engineering services used in commercial and federal projects built by former Palantir engineers.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-19T05:12:23Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir Technologies (PLTR) Alumni Built AI Firm Acquired To Scale Federal Projects",
+          "url": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-alumni-built-051223070.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-19T05:12:23Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "d60975389f02",
+      "ticker": "MSFT",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer",
+      "what_happened": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-19T01:12:01Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer - KOB 4",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdktzQjRMQVQyR0J3WF9sS0FuVnJDZFBBQzR2RG5nUjloV3gtME41VFQtbkNWdzZ6b0IzeWlaLXIzdEc3VlFaRVQyUW5qdGIxMXRzM0VxdXptTVhxUzRrQ0k2eF9kS05JRWhtemQwYWl1NTRHZlg5MThrdjdEbURYS1pOVlR3Z2NfOUZiRUd5ZG1wQnM3Q2RHYUVZT0c0QU0?oc=5",
+          "publisher": "KOB 4",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-19T01:12:01Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "51596e31a018",
+      "ticker": "CRWD",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+      "what_happened": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T21:41:58Z",
+      "first_seen_at": "2026-12-18T22:17:38Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+          "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-stock.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T21:41:58Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "5e95bd967257",
+      "ticker": "PANW",
+      "event_type": "Executive Change",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Palo Alto Networks files 8-K: Item 5.02 Departure/Appointment of Certain Officers; Item 5.07 Submission of Matters to a Vote of Security Holders",
+      "what_happened": "Palo Alto Networks files 8-K: Item 5.02 Departure/Appointment of Certain Officers; Item 5.07 Submission of Matters to a Vote of Security Holders.",
+      "key_numbers": [],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-10T19:00:06Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base officer_director_change 55",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 5.02 Departure/Appointment of Certain Officers; Item 5.07 Submission of Matters to a Vote of Security Holders",
+          "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/d141289d8k.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-10T19:00:06Z",
+          "form": "8-K",
+          "accession": "0001193125-26-492721"
+        }
+      ]
+    },
+    {
+      "id": "b25bdedad5a8",
+      "ticker": "NVDA",
+      "event_type": "SEC Filing",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "NVIDIA files 10-Q: 10-Q",
+      "what_happened": "NVIDIA files 10-Q: 10-Q.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-10T02:41:29Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "10-Q: 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-10T02:41:29Z",
+          "form": "10-Q",
+          "accession": "0001045810-26-000101"
+        }
+      ]
+    },
+    {
+      "id": "6c1fd3c25263",
+      "ticker": "MSFT",
+      "event_type": "Executive Change",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Microsoft files 8-K: Item 5.07 Submission of Matters to a Vote of Security Holders",
+      "what_happened": "Microsoft files 8-K: Item 5.07 Submission of Matters to a Vote of Security Holders.",
+      "key_numbers": [],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-10T02:11:18Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base officer_director_change 55",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 5.07 Submission of Matters to a Vote of Security Holders",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-10T02:11:18Z",
+          "form": "8-K",
+          "accession": "0001193125-26-492053"
+        }
+      ]
+    },
+    {
+      "id": "006a5c38def2",
+      "ticker": "PATH",
+      "event_type": "SEC Filing",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "UiPath files 10-Q: 10-Q",
+      "what_happened": "UiPath files 10-Q: 10-Q.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-09T02:08:35Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "10-Q: 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000058/path-20261031.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-09T02:08:35Z",
+          "form": "10-Q",
+          "accession": "0001734722-26-000058"
+        }
+      ]
+    },
+    {
       "id": "3d0108c58294",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
+      "materiality": 40,
+      "tier": "Low",
       "headline": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
       "what_happened": "Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities.",
       "key_numbers": [],
@@ -986,7 +1269,8 @@
       "cluster_size": 24,
       "score_breakdown": [
         "base executive_statement 45",
-        "+5 corroborated by 3+ distinct publishers"
+        "+5 corroborated by 3+ distinct publishers",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
@@ -1232,154 +1516,13 @@
       ]
     },
     {
-      "id": "6a6affd545ab",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies",
-      "what_happened": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-20T03:22:16Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies - Pressenza - International Press Agency",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQalU0YlMtVWRSeWdyQkFKSWxDTUM1T2FvT2ExaHFqNDBUVDltYjdBTnhhcVNKaGx3ZG5fSC1EMHhMUlVQU0MtaUk0ZExuczJZVS1rZmZKSnFrMVVqZGZobnlKaWlHM1NuSHNZM21ucks2b0tXd195d2M1ZFhISTFkYVdrYmN0eGZXSHJVU1Q1WDVxNWdFTnhNZGtST2ZSQ2djOTFsRlRzOVpIV044aVRuTEgxWE9oUEpfTUh6RUZPV3MtMlFkNmo2TWpvNzNpQ2RNWExHWm4zaHd2dmFpT0lHOENNejZxMGtJQ1VFMg?oc=5",
-          "publisher": "Pressenza - International Press Agency",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-20T03:22:16Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "87e07c31dc82",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Palantir Technologies (PLTR) Alumni Built AI Firm Acquired To Scale Federal Projects",
-      "what_happened": "Palantir Technologies (NasdaqGS:PLTR) alumni founded Foxtrot Professional Services, which has been acquired by Washington Harbour Partners. The deal centers on Foxtrot's AI engineering services used in commercial and federal projects built by former Palantir engineers.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-19T05:12:23Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palantir Technologies (PLTR) Alumni Built AI Firm Acquired To Scale Federal Projects",
-          "url": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-alumni-built-051223070.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-19T05:12:23Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "d60975389f02",
-      "ticker": "MSFT",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer",
-      "what_happened": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-19T01:12:01Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer - KOB 4",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdktzQjRMQVQyR0J3WF9sS0FuVnJDZFBBQzR2RG5nUjloV3gtME41VFQtbkNWdzZ6b0IzeWlaLXIzdEc3VlFaRVQyUW5qdGIxMXRzM0VxdXptTVhxUzRrQ0k2eF9kS05JRWhtemQwYWl1NTRHZlg5MThrdjdEbURYS1pOVlR3Z2NfOUZiRUd5ZG1wQnM3Q2RHYUVZT0c0QU0?oc=5",
-          "publisher": "KOB 4",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-19T01:12:01Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "51596e31a018",
-      "ticker": "CRWD",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-      "what_happened": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T21:41:58Z",
-      "first_seen_at": "2026-12-18T22:17:38Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-          "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-stock.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T21:41:58Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "96e0ac5de35b",
       "ticker": "AVGO",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
+      "materiality": 40,
+      "tier": "Low",
       "headline": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise",
       "what_happened": "Musk shot down the report in two words, but analysts had already pointed to a mystery customer inside Broadcom's books. Follow the clues, and the financing pressure behind SpaceX's AI ambitions, to see why the denial may not settle anything",
       "key_numbers": [],
@@ -1392,7 +1535,7 @@
       "score_breakdown": [
         "base major_contract 70",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
+        "-20 older than 72 hours"
       ],
       "sources": [
         {
@@ -1402,224 +1545,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-18T16:37:31Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "5e95bd967257",
-      "ticker": "PANW",
-      "event_type": "Executive Change",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Palo Alto Networks files 8-K: Item 5.02 Departure/Appointment of Certain Officers; Item 5.07 Submission of Matters to a Vote of Security Holders",
-      "what_happened": "Palo Alto Networks files 8-K: Item 5.02 Departure/Appointment of Certain Officers; Item 5.07 Submission of Matters to a Vote of Security Holders.",
-      "key_numbers": [],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-10T19:00:06Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base officer_director_change 55",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 5.02 Departure/Appointment of Certain Officers; Item 5.07 Submission of Matters to a Vote of Security Holders",
-          "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/d141289d8k.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-10T19:00:06Z",
-          "form": "8-K",
-          "accession": "0001193125-26-492721"
-        }
-      ]
-    },
-    {
-      "id": "b25bdedad5a8",
-      "ticker": "NVDA",
-      "event_type": "SEC Filing",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "NVIDIA files 10-Q: 10-Q",
-      "what_happened": "NVIDIA files 10-Q: 10-Q.",
-      "key_numbers": [],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-10T02:41:29Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base periodic_report 60",
-        "+10 primary source (SEC filing or company release)",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "10-Q: 10-Q",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-10T02:41:29Z",
-          "form": "10-Q",
-          "accession": "0001045810-26-000101"
-        }
-      ]
-    },
-    {
-      "id": "6c1fd3c25263",
-      "ticker": "MSFT",
-      "event_type": "Executive Change",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Microsoft files 8-K: Item 5.07 Submission of Matters to a Vote of Security Holders",
-      "what_happened": "Microsoft files 8-K: Item 5.07 Submission of Matters to a Vote of Security Holders.",
-      "key_numbers": [],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-10T02:11:18Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base officer_director_change 55",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 5.07 Submission of Matters to a Vote of Security Holders",
-          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-10T02:11:18Z",
-          "form": "8-K",
-          "accession": "0001193125-26-492053"
-        }
-      ]
-    },
-    {
-      "id": "006a5c38def2",
-      "ticker": "PATH",
-      "event_type": "SEC Filing",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "UiPath files 10-Q: 10-Q",
-      "what_happened": "UiPath files 10-Q: 10-Q.",
-      "key_numbers": [],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-09T02:08:35Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base periodic_report 60",
-        "+10 primary source (SEC filing or company release)",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "10-Q: 10-Q",
-          "url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000058/path-20261031.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-09T02:08:35Z",
-          "form": "10-Q",
-          "accession": "0001734722-26-000058"
-        }
-      ]
-    },
-    {
-      "id": "bf5965ca3e64",
-      "ticker": "NET",
-      "event_type": "Executive Statement",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Cloudflare CFO Says Its Network Will Have Post-Quantum Encryption by March 2027. AI Is Accelerating the Race Against the Clock. - 24/7 Wall St",
-      "what_happened": "Cloudflare tore up its 2029 encryption plan after a federal warning about AI-assisted math research. Its CEO expects two years of disruption, and the financial payoff is far less direct than investors might assume",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-20T17:13:00Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Cloudflare CFO Says Its Network Will Have Post-Quantum Encryption by March 2027. AI Is Accelerating the Race Against the Clock. - 24/7 Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNk9hMzhaLWQzRTNVaXZ1OG5JZkkzR2ZFTjR4eWRHSDZGTUpleGFtTXljX25NcENHQ0FpLTlWeDdCWWdPTzZhZzludUtqczUzU2xKY05rLVFmZWVhbEM1QzNkQWxfbkpVQTRFTkYwS3hzOWdJMzB5Z1NSZ1hubTQ3WE9OVGlXNHJZUWVnbkk2eXJwV0JidFA0b3ZJTV8teTR4Q2dWVGNIMTFlU2RMeTNBVk43amdKc212TV9KejVxcmtUNUpIdjRORWJqMEJNMUxXdEU0QVd4ajRtNDRyeTk3cE5WZEhnSnBld0dhaEt2LWU3ZzNNdEU5U2l5SmotUQ?oc=5",
-          "publisher": "24/7 Wall St.",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-20T17:13:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Cloudflare CFO Says Its Network Will Have Post-Quantum Encryption by March 2027. AI Is Accelerating the Race Against the Clock",
-          "url": "https://247wallst.com/investing/2026/12/20/cloudflare-cfo-says-its-network-will-have-post-quantum-encryption-by-march-2027-ai-is-accelerating-the-race-against-the-clock/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-20T17:13:12Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "ef13a1f5af75",
-      "ticker": "PLTR",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Palantir CEO has a blunt message for AI copycats",
-      "what_happened": "Alex Karp says rivals selling Palantir’s sovereign AI pitch don’t understand what they’re copying",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-20T17:03:00Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Palantir CEO has a blunt message for AI copycats",
-          "url": "https://www.thestreet.com/investing/stocks/palantir-ceo-has-a-blunt-message-for-ai-copycats?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-20T17:03:00Z",
           "form": null,
           "accession": null
         }
@@ -2047,6 +1972,84 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T11:59:34Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "bf5965ca3e64",
+      "ticker": "NET",
+      "event_type": "Executive Statement",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Cloudflare CFO Says Its Network Will Have Post-Quantum Encryption by March 2027. AI Is Accelerating the Race Against the Clock. - 24/7 Wall St",
+      "what_happened": "Cloudflare tore up its 2029 encryption plan after a federal warning about AI-assisted math research. Its CEO expects two years of disruption, and the financial payoff is far less direct than investors might assume",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-20T17:13:00Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cloudflare CFO Says Its Network Will Have Post-Quantum Encryption by March 2027. AI Is Accelerating the Race Against the Clock. - 24/7 Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNk9hMzhaLWQzRTNVaXZ1OG5JZkkzR2ZFTjR4eWRHSDZGTUpleGFtTXljX25NcENHQ0FpLTlWeDdCWWdPTzZhZzludUtqczUzU2xKY05rLVFmZWVhbEM1QzNkQWxfbkpVQTRFTkYwS3hzOWdJMzB5Z1NSZ1hubTQ3WE9OVGlXNHJZUWVnbkk2eXJwV0JidFA0b3ZJTV8teTR4Q2dWVGNIMTFlU2RMeTNBVk43amdKc212TV9KejVxcmtUNUpIdjRORWJqMEJNMUxXdEU0QVd4ajRtNDRyeTk3cE5WZEhnSnBld0dhaEt2LWU3ZzNNdEU5U2l5SmotUQ?oc=5",
+          "publisher": "24/7 Wall St.",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T17:13:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cloudflare CFO Says Its Network Will Have Post-Quantum Encryption by March 2027. AI Is Accelerating the Race Against the Clock",
+          "url": "https://247wallst.com/investing/2026/12/20/cloudflare-cfo-says-its-network-will-have-post-quantum-encryption-by-march-2027-ai-is-accelerating-the-race-against-the-clock/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-20T17:13:12Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "ef13a1f5af75",
+      "ticker": "PLTR",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Palantir CEO has a blunt message for AI copycats",
+      "what_happened": "Alex Karp says rivals selling Palantir’s sovereign AI pitch don’t understand what they’re copying",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-20T17:03:00Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir CEO has a blunt message for AI copycats",
+          "url": "https://www.thestreet.com/investing/stocks/palantir-ceo-has-a-blunt-message-for-ai-copycats?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T17:03:00Z",
           "form": null,
           "accession": null
         }
