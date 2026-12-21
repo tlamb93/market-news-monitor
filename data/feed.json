@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T19:49:32Z",
+  "generated_at": "2026-12-21T20:27:47Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-18T21:00:00Z",
-    "end": "2026-12-21T19:49:32Z"
+    "end": "2026-12-21T20:27:47Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 100,
+      "items_fetched": 104,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 250,
+      "items_fetched": 253,
       "errors": []
     },
     {
@@ -619,41 +619,6 @@
       ]
     },
     {
-      "id": "822ff340f38a",
-      "ticker": "NVDA",
-      "event_type": "Capital Return",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia)",
-      "what_happened": "Micron's $71 billion stock buyback program could unlock a powerful earnings growth catalyst that Wall Street is overlooking",
-      "key_numbers": [],
-      "why_it_matters": "Signals management's view of cash generation and valuation; compare size to market cap and free cash flow.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T18:20:02Z",
-      "first_seen_at": "2026-12-21T19:49:32Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base capital_return_program 65",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia)",
-          "url": "https://www.fool.com/investing/2026/12/21/prediction-this-artificial-intelligence-ai-chipmaker-will-be-the-top-performing-semiconductor-stock-in-2027-hint-it-s-not-nvidia/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T18:20:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "a11282357768",
       "ticker": "SHOP",
       "event_type": "M&A / Contract",
@@ -770,7 +735,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-21T19:49:32Z",
+      "first_seen_at": "2026-12-21T20:27:47Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1350,6 +1315,49 @@
           "published_at": "2026-12-09T02:08:35Z",
           "form": "10-Q",
           "accession": "0001734722-26-000058"
+        }
+      ]
+    },
+    {
+      "id": "808d31223fa6",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
+      "what_happened": "Nvidia CEO Jensen Huang sent a letter to employees ahead of the holidays, acknowledging his mistakes and saying he's 'all in' on the company",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T20:06:18Z",
+      "first_seen_at": "2026-12-21T20:27:47Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlA5XzZscDM4eGIxa1lRZXBJbWplcTdLVWh6QTQwS3AtdEJSNV9iZE1CTnpxajM1clNuTGJJRnUxMFJ6NmNrdlBfSTFrRjZlYWJNTzVzVTdtdmxqeEdxWVNPSGd1OWw1QUtYdzNkejJhM2JNX2NmZUVxN2RLeFRIWGhDUFBtZnNtQVJpVTNQVXl5MWhXcVUyYTUtNUNUbUxScFZRcl8zTmtHRV83ZTh0Tm43VndSdXA0bXhTTlZ3LU15Vkg3ZWVneVJMa0lrU2E1NkFNT2o1OFZubXBBQmI2NDloOFlSQQ?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T20:06:18Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T20:06:18Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
