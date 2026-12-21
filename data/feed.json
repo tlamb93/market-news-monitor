@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T15:32:13Z",
+  "generated_at": "2026-12-21T16:25:16Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-18T21:00:00Z",
-    "end": "2026-12-21T15:32:13Z"
+    "end": "2026-12-21T16:25:16Z"
   },
   "source_health": [
     {
@@ -22,7 +22,7 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 252,
+      "items_fetched": 245,
       "errors": []
     },
     {
@@ -701,7 +701,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-21T15:32:13Z",
+      "first_seen_at": "2026-12-21T16:25:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -983,7 +983,7 @@
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:51:12Z",
       "is_new": true,
-      "cluster_size": 22,
+      "cluster_size": 24,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers"
@@ -1206,6 +1206,26 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T14:30:48Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO warns AI is 'finding vulnerabilities everywhere' - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUHM0TmE5V25YYVktbmJxU2lhLWFBdHdRaFh6S0taRTBJLVdlWmdSY2Y0R2JINkU5Wk11d3RSRmZEd0ZfbUtJTWstc29TUnFUYlVjV2lUT20yQm9ya2NjaVJ5cVVtdXVhYjlBMXNneWo1aUQzcDgzVTRzSklJQ1RJaThhLXdRODdXSXdlS1RLS1M5VGN5RFRuTUxB0gGfAUFVX3lxTE4wUTk1Ty1JQzlKd28zeFRHUW9tQ0Rvc2UydDNoa1MwdDB6SnZpRlRUVW5XNUhLOXpCckN1TmJEX21kNnZfQkMweERERnRjMXp3QWozeldpWUptUmJMVnVlZ3ZwS3BrdXp6RDI0aWV5UFVkTkFpUXVCZm5oR1N6VVA2RUloUm5XYml6TTVSWFZZczhFbUJvYWF2aVEwWElsaw?oc=5",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T15:31:13Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella Says AI Labs Must Arm Defenders Against Cyberattacks - PYMNTS.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVU5ucGkwSHlsZUJXYlR1UWxPV0JYS25RVmR6eTFKa2VVd1YxR3Y3RFYtM1dnb1FENFVZWG9tRjZlWWxNS0hnWElVZ3ZSRlhOb2xHblNsS21OLVZUUWJjeW1IVTdCbVB4ODBBM2RHZWFlLVBsXzVNVWtLckczR1QxLXhsWU44YWx4MGJ5MzNZS1RqSnh0amZKZ3NZZUFVV0ZZN1ZDWHdfSmNibGxNMjFPMHBWcW5xZExiQTdVMDd6emY?oc=5",
+          "publisher": "PYMNTS.com",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T16:12:29Z",
           "form": null,
           "accession": null
         }
@@ -2291,40 +2311,6 @@
       ]
     },
     {
-      "id": "30673faddf1e",
-      "ticker": "PLTR",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Palantir Technologies Stock (PLTR) Soars on Friday Following CEO Alex Karp’s Sovereign AI Comments",
-      "what_happened": "Palantir Technologies Stock (PLTR) Soars on Friday Following CEO Alex Karp’s Sovereign AI Comments.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T15:34:47Z",
-      "first_seen_at": "2026-12-18T16:04:05Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palantir Technologies Stock (PLTR) Soars on Friday Following CEO Alex Karp’s Sovereign AI Comments - TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQekk0RE1uRlVnOTExRlZWanl5cWJuYjlUc1ZUNzlnNVduOWFNSmJBVUpuT2VfcWZ4YTFSVG4yUk5jVzBWb045OFJTRnJ4UEljbVlTZDlOa3dFODkwc1E4dHhKQmJXMEhGY1d0LW5FX29LRm5CbWlJWXdwbXpzUjZkenJuUmN5WEpIT1dYcG5URk5zelR4WGFkU0VpM0JRMkZLdWQ3T0hWTGJwbHlZbkNLckRlQi1UTUNoVXNrMWFFUDdsbWc?oc=5",
-          "publisher": "TipRanks",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T15:34:47Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "28dd9880c2d1",
       "ticker": "RGTI",
       "event_type": "Other",
@@ -2410,6 +2396,40 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "30673faddf1e",
+      "ticker": "PLTR",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Palantir Technologies Stock (PLTR) Soars on Friday Following CEO Alex Karp’s Sovereign AI Comments",
+      "what_happened": "Palantir Technologies Stock (PLTR) Soars on Friday Following CEO Alex Karp’s Sovereign AI Comments.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T15:34:47Z",
+      "first_seen_at": "2026-12-18T16:04:05Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir Technologies Stock (PLTR) Soars on Friday Following CEO Alex Karp’s Sovereign AI Comments - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQekk0RE1uRlVnOTExRlZWanl5cWJuYjlUc1ZUNzlnNVduOWFNSmJBVUpuT2VfcWZ4YTFSVG4yUk5jVzBWb045OFJTRnJ4UEljbVlTZDlOa3dFODkwc1E4dHhKQmJXMEhGY1d0LW5FX29LRm5CbWlJWXdwbXpzUjZkenJuUmN5WEpIT1dYcG5URk5zelR4WGFkU0VpM0JRMkZLdWQ3T0hWTGJwbHlZbkNLckRlQi1UTUNoVXNrMWFFUDdsbWc?oc=5",
+          "publisher": "TipRanks",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T15:34:47Z",
           "form": null,
           "accession": null
         }
