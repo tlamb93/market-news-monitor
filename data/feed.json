@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T00:50:15Z",
+  "generated_at": "2026-12-21T11:51:12Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-18T21:00:00Z",
-    "end": "2026-12-19T00:50:15Z"
+    "end": "2026-12-21T11:51:12Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 25,
+      "items_fetched": 24,
       "errors": []
     },
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 117,
+      "items_fetched": 105,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 328,
+      "items_fetched": 241,
       "errors": []
     },
     {
@@ -45,7 +45,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 95,
+      "materiality": 85,
       "tier": "Critical",
       "headline": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
       "what_happened": "Palo Alto Networks® (NASDAQ: PANW), the global AI cybersecurity leader, announced today its intent to acquire Clutch Security, a pioneer in Non-Human Identity (NHI) Security. Clutch discovers AI agents, maps their underlying non-human, agentic, and human identity relationships across endpoints, SaaS, and cloud environments, prevents identity threats in real time, and governs the lifecycle of these identities.",
@@ -61,7 +61,7 @@
         "+10 primary source (SEC filing or company release)",
         "+5 corroborated by 3+ distinct publishers",
         "+5 contains a quantified figure",
-        "-10 older than 24 hours"
+        "-20 older than 72 hours"
       ],
       "sources": [
         {
@@ -147,72 +147,6 @@
       ]
     },
     {
-      "id": "5f7dce1b8b72",
-      "ticker": "QBTS",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 90,
-      "tier": "Critical",
-      "headline": "D-Wave Quantum files 8-K: Item 7.01 Regulation FD Disclosure",
-      "what_happened": "D-Wave Quantum files 8-K: Item 7.01 Regulation FD Disclosure.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T12:00:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 4,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 7.01 Regulation FD Disclosure",
-          "url": "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000196/qbts-20261216.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-16T17:01:34Z",
-          "form": "8-K",
-          "accession": "0001907982-26-000196"
-        },
-        {
-          "title": "QuantumCT Enters into $15M Purchase Agreement for a D-Wave Gate-Model Quantum Computer",
-          "url": "https://finance.yahoo.com/technology/ai/articles/quantumct-enters-15m-purchase-agreement-120000628.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-16T12:00:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "D-Wave Secures First Gate-Model Quantum Computer Customer Through $15 Million QuantumCT Agreement",
-          "url": "https://investorshub.advfn.com/market-news/article/41988/d-wave-secures-first-gate-model-quantum-computer-customer-through-15-million-quantumct-agreement?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-16T13:50:07Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "D-Wave Quantum Sells First Gate-Model System Since Acquisition",
-          "url": "https://finance.yahoo.com/m/38442543-8fa0-3154-8c81-506cffcf6c29/d-wave-quantum-sells-first.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-16T14:47:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "82ca85863ac3",
       "ticker": "AVGO",
       "event_type": "Earnings",
@@ -281,6 +215,72 @@
           "published_at": "2026-12-04T02:13:11Z",
           "form": "8-K",
           "accession": "0001734722-26-000053"
+        }
+      ]
+    },
+    {
+      "id": "5f7dce1b8b72",
+      "ticker": "QBTS",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 80,
+      "tier": "High",
+      "headline": "D-Wave Quantum files 8-K: Item 7.01 Regulation FD Disclosure",
+      "what_happened": "D-Wave Quantum files 8-K: Item 7.01 Regulation FD Disclosure.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-16T12:00:00Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 4,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 7.01 Regulation FD Disclosure",
+          "url": "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000196/qbts-20261216.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-16T17:01:34Z",
+          "form": "8-K",
+          "accession": "0001907982-26-000196"
+        },
+        {
+          "title": "QuantumCT Enters into $15M Purchase Agreement for a D-Wave Gate-Model Quantum Computer",
+          "url": "https://finance.yahoo.com/technology/ai/articles/quantumct-enters-15m-purchase-agreement-120000628.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-16T12:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "D-Wave Secures First Gate-Model Quantum Computer Customer Through $15 Million QuantumCT Agreement",
+          "url": "https://investorshub.advfn.com/market-news/article/41988/d-wave-secures-first-gate-model-quantum-computer-customer-through-15-million-quantumct-agreement?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-16T13:50:07Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "D-Wave Quantum Sells First Gate-Model System Since Acquisition",
+          "url": "https://finance.yahoo.com/m/38442543-8fa0-3154-8c81-506cffcf6c29/d-wave-quantum-sells-first.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-16T14:47:02Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -547,42 +547,6 @@
       ]
     },
     {
-      "id": "c125eb2658b1",
-      "ticker": "AVGO",
-      "event_type": "SEC Filing",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 70,
-      "tier": "High",
-      "headline": "Broadcom files 10-K: 10-K",
-      "what_happened": "Broadcom files 10-K: 10-K.",
-      "key_numbers": [],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T02:55:54Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base periodic_report 60",
-        "+10 primary source (SEC filing or company release)",
-        "+10 restatement/material weakness/going concern",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "10-K: 10-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-17T02:55:54Z",
-          "form": "10-K",
-          "accession": "0001730168-26-000094"
-        }
-      ]
-    },
-    {
       "id": "0d8aa28c2f07",
       "ticker": "NET",
       "event_type": "M&A / Contract",
@@ -655,218 +619,212 @@
       ]
     },
     {
-      "id": "51596e31a018",
-      "ticker": "CRWD",
-      "event_type": "M&A / Contract",
+      "id": "026940df80d3",
+      "ticker": "NVDA",
+      "event_type": "Executive Change",
       "sentiment": "Neutral",
-      "watch": false,
+      "watch": true,
       "materiality": 60,
       "tier": "Medium",
-      "headline": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-      "what_happened": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones",
+      "headline": "Nvidia reinstates Jensen Huang as CEO 11 days after resignation amid scandals",
+      "what_happened": "Nvidia reinstates Jensen Huang as CEO 11 days after resignation amid scandals.",
       "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-18T21:41:58Z",
-      "first_seen_at": "2026-12-18T22:17:38Z",
+      "published_at": "2026-12-21T11:09:23Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
-        "base ma_definitive 85",
+        "base exec_change_c_suite 80",
         "capped at 60 (no primary source or tier-1 outlet)"
       ],
       "sources": [
         {
-          "title": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-          "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-stock.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
+          "title": "Nvidia reinstates Jensen Huang as CEO 11 days after resignation amid scandals - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZWJHQnFRTnVFS1lmU2NQS0I5VmJWMDAyOE1lalpZTWRqZFVFUno3a0xZYURvVW1lYjJ4b0h0VUlhb3A3eE1TRFg1TEwtNDhaN3BHUTdBa0Q4TjlPaVpXcjI5TXcxSXFYVlExLW4wcExxXzJMaFk3WDFZSjRON1hmNm54dEhCR3RkTmFGVEtDaUVReEZ2ZWZTdnVhbUlOQkE3MXd4Y2dyR3Q?oc=5",
+          "publisher": "Crypto Briefing",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-18T21:41:58Z",
+          "published_at": "2026-12-21T11:09:23Z",
           "form": null,
           "accession": null
         }
       ]
     },
     {
-      "id": "cbb6fde6cbc8",
-      "ticker": "CRWV",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Renting GPUs Now Means Paying “as Much as 40% or 50%” Upfront. That’s Bad News for CoreWeave",
-      "what_happened": "Key TakeawaysThree-year GPU rentals from neoclouds can now require 40% to 50% of the contract upfront, up from about 30% six months ago, Modal CEO Erik Bernhardsson said. That tilts buyers toward owning GPUs, which is bad news for CoreWeave and Nebius, whose growth rests on long rental contracts",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T21:36:39Z",
-      "first_seen_at": "2026-12-19T00:50:15Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Renting GPUs Now Means Paying “as Much as 40% or 50%” Upfront. That’s Bad News for CoreWeave",
-          "url": "https://www.tikr.com/blog/renting-gpus-now-means-paying-as-much-as-40-or-50-upfront-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261218-8j55hqmm&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T21:36:39Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "96e0ac5de35b",
-      "ticker": "AVGO",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise",
-      "what_happened": "Musk shot down the report in two words, but analysts had already pointed to a mystery customer inside Broadcom's books. Follow the clues, and the financing pressure behind SpaceX's AI ambitions, to see why the denial may not settle anything",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T16:37:31Z",
-      "first_seen_at": "2026-12-18T18:52:15Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise",
-          "url": "https://247wallst.com/investing/2026/12/18/elon-musk-says-not-true-on-spacex-ai-chip-deal-with-broadcom-wall-street-has-good-reason-to-think-otherwise/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T16:37:31Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "4ecd6dd34e73",
-      "ticker": "QBTS",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
-      "what_happened": "D-Wave's bookings are exploding and analysts see more than double the upside, yet the cash pile keeps shrinking and shares keep multiplying. One fourth-quarter delivery could tip the stock toward a very different verdict",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T15:27:33Z",
-      "first_seen_at": "2026-12-18T16:04:05Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
-          "url": "https://247wallst.com/investing/2026/12/18/hold-d-wave-quantum-near-current-levels-503-4m-in-cash-buys-time-but-55-9m-in-quarterly-opex-bites/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T15:27:33Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "55c01c6ae35b",
+      "id": "4cfc7ce02621",
       "ticker": "IBM",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "IBM Wins $488M FAA ATLAS Legacy IT Modernization Contract",
+      "what_happened": "IBM Wins $488M FAA ATLAS Legacy IT Modernization Contract.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T10:33:45Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "IBM Wins $488M FAA ATLAS Legacy IT Modernization Contract - GovCon Wire",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ1E1TEJfTDh5UkNOOEV3dUZXZjRnUmk0R2N4WDRadFhDV015UUJWUUFEMk1GdGhXb0Y1NXpSNF9KcDd1ZTFTWDUtTE00eDFtQUllMWRsMTE2NGh1UmZnYXUzMGRjSUdrSDVaaGlFdnpWSVlMeklxYVBkWS04bzY4aEtyUU1jNlVpa25BeFBUUQ?oc=5",
+          "publisher": "GovCon Wire",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T10:33:45Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "fd5083369305",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Israel's Sheba Medical Center announces partnership with Nvidia, days after chip giant said that it would",
+      "what_happened": "Israel's Sheba Medical Center announces partnership with Nvidia, days after chip giant said that it would.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T08:28:00Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Israel's Sheba Medical Center announces partnership with Nvidia, days after chip giant said that it would - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQZVI5WV9IZlg0Wmp2U3d0TlN3Y3RvMExNZ0tZUjByUDZOSjcxYThjT3B4VTkxMGpoVEU5Y2FTcnUwQVF4SHFkZnNjVUlGeTl5NVI5TllkQm4yUDdrMlBNV0FScUFsMUQ2ZzJKWnZ4UlAwWHRvdTZKeDl4Y3dIR2VqREhnVjR0TXB4NE44RW1uczhWVE9qd2U5SVVWMjA1dTI1RGNoY2t1LXFQZ2RMd2VUMkx0ZER2dnRHMFItTlRZbHppemY1UUl5OGE3TEoteVJLcktqY1l4Q0NWY0xIdTdRWVZSM0Vna3BRM01VOUs0V3hQWi1tbUhsbVhSTzdER3VsNDhKdkZyLWlCbC1SZ2o0aDVlLVRrM3o0Q2c0QlVmUDhCMERkcF9iaXV0eHlPS1ZBbEJFOWtBUk1pUEduLWF1V2l4VnFNeV92TGxVZXFUZU1MbDdjMDhmWVJzaENkbnFnV2xOdG9sVnR2ZkxhZHJ1clJlRnkzYnlCc1ROUHpaSXZ6SEpINFZTR29EWVkyV0JNckZ5T2hfZ2lXcVBBUWVTenBqMW93RWw4ZGppXzAzZFViQ1VZOElfbFl5TGtwVmI4VnpfUGZCaGJwTkR2cWFqOGpZUnhFMDMzZTRtWng3QdIB5ANBVV95cUxORHMzOERvNVhMc0Q5TkhmZnhuR0NnVTdNTWdwMHBVUXI4bTY2MnN1cHlDUmtxY1k2bjZLSnprUWZXWTZFNFh0N1Q3OW4yVTdNaVZIbEFoa1dkR2Q3TUQ2cTBWVGlleG00YThSWGJUYzBaS3FMekY3VjQxM2YweUxpbW9DODNpeVNFTWlsNjVfeF92Z2tRb3k1LV9rbEZETVFwdy1JUjVnbTh0Y19VNDVsbk0zUjZPd21fZkpwYkUyck9VMXhVTGdKMFhLWS1LSXZKU19TY0ktUF9QRlNORTRtT0pudkpzT3BLeHpSbkxLeWZSMDhvaHlKamJjZ0hmbkRZMGlmblBqdFN0Uk43dFFzT3R3ME5BWEFsWHdKZ1dzTGlCR0owbGN4SU54VUJiSDZQTF9keFZDMDd1Ty1PWFk3ZUVkYnNxLWhFdlQtU0dtNy1tNFUyVUFsQ2hjX2lic2dUd1B2UGRXeVRsT0wybEhrMkJTOU1vSWF4TllFLWlIcklva1hZajk0ajY4azRvc3licy1SakxtXzBfd0praE04QjNpTzBoVXNmcGpfZnRKODRWZWdwSGVNZVZBOHotWHlSQXRHa3gzbG1yTHZTYUU1T3lMa0hLeDJ5VmYyOUVGeFdaUms5?oc=5",
+          "publisher": "The Times of India",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T08:28:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "38147337f7fc",
+      "ticker": "AVGO",
       "event_type": "Earnings",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 60,
       "tier": "Medium",
-      "headline": "Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM)",
-      "what_happened": "Voya Investment Management released its third-quarter 2026 investor letter for its “Voya Large Cap Value Fund.” The letter cna be downloaded here. Large-cap equities rose in Q3 2026, while mid- and small-cap indices declined, with value stocks generally outperforming growth.",
+      "headline": "Nvidia, Broadcom, Microsoft and Micron Will Deliver “Half of the Expected 16% Growth” in S&P Earnings, Talkington Says",
+      "what_happened": "Key TakeawaysBryn Talkington said on CNBC’s Halftime Report that Nvidia, Broadcom, Microsoft and Micron will supply 8 of the 16 points of S&P 500 earnings growth expected next year. She said Micron alone adds 2",
       "key_numbers": [],
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
-      "published_at": "2026-12-18T14:13:49Z",
-      "first_seen_at": "2026-12-18T14:33:09Z",
-      "is_new": false,
-      "cluster_size": 2,
+      "published_at": "2026-12-21T06:28:10Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
+      "cluster_size": 1,
       "score_breakdown": [
         "base earnings 90",
+        "+5 contains a quantified figure",
         "capped at 60 (no primary source or tier-1 outlet)"
       ],
       "sources": [
         {
-          "title": "Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM) - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON2VyaDUzS2Q2RDhBS1BuejY5MWJVLU1wSTQ0M1RFcXRhM1MxR3BkcTdzR0N3Q0lkRDJWZUktR1h2NXFxZ2hkaDY4RkdNNkVGbnp4bXo2U0ZvVGNHOUg0VTg2VmxEVVFIa0VHRzZxOVBuNlpNR3Yta25vMlQ1UDNCZEFMY1dtNnBVbVBzNFZ3OHZuSGltRXNpQUl2aFRmaHBNSm9zQ2NvbGxjOWc0?oc=5",
+          "title": "Nvidia, Broadcom, Microsoft and Micron Will Deliver “Half of the Expected 16% Growth” in S&P Earnings, Talkington Says",
+          "url": "https://www.tikr.com/blog/nvidia-broadcom-microsoft-and-micron-will-deliver-half-of-the-expected-16-growth-in-sp-earnings-talkington-says?ref=yahoofinance&tlnk=yf-261221-58358943&.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-18T14:13:49Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/disappointing-q2-earnings-software-weakness-141349237.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-18T14:13:49Z",
+          "published_at": "2026-12-21T06:28:10Z",
           "form": null,
           "accession": null
         }
       ]
     },
     {
-      "id": "3ffb13f79d04",
-      "ticker": "PANW",
+      "id": "f5d9b1e953f8",
+      "ticker": "NET",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 60,
       "tier": "Medium",
-      "headline": "Palo Alto Networks clutches ninth acquisition of the year",
-      "what_happened": "Palo Alto Networks clutches ninth acquisition of the year.",
+      "headline": "A $8.6 Billion Reason to Buy Cloudflare Stock Now",
+      "what_happened": "Cloudflare's landmark AI agreement could generate a major new source of compute revenue as demand for CPU capacity expands alongside AI agents",
       "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-18T12:02:14Z",
-      "first_seen_at": "2026-12-19T00:08:49Z",
+      "published_at": "2026-12-20T20:30:03Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
         "capped at 60 (no primary source or tier-1 outlet)"
       ],
       "sources": [
         {
-          "title": "Palo Alto Networks clutches ninth acquisition of the year - SDxCentral",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRk5lbWdmX3hudVE0UzkyVWZadTlaRnd6TDZMZEpUUGl0TDVDbmtMYTRwOGpSVHNPbm5YOFBXSHRscWIyOGgxVmRLMFd6U2lEY09lME5IVGlEWTY0bzBmVHJQemptTFNBX0VrSk5URUl6eTYxUzdRY2w1VXhId3A1Zk9sVzNwUmg0T0tNWGdGVXRYSlFU?oc=5",
-          "publisher": "SDxCentral",
+          "title": "A $8.6 Billion Reason to Buy Cloudflare Stock Now",
+          "url": "https://www.barchart.com/story/news/9372761/a-8-6-billion-reason-to-buy-cloudflare-stock-now?.tsrc=rss",
+          "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-18T12:02:14Z",
+          "published_at": "2026-12-20T20:30:03Z",
           "form": null,
           "accession": null
+        }
+      ]
+    },
+    {
+      "id": "c125eb2658b1",
+      "ticker": "AVGO",
+      "event_type": "SEC Filing",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Broadcom files 10-K: 10-K",
+      "what_happened": "Broadcom files 10-K: 10-K.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T02:55:54Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "+10 restatement/material weakness/going concern",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "10-K: 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T02:55:54Z",
+          "form": "10-K",
+          "accession": "0001730168-26-000094"
         }
       ]
     },
@@ -907,20 +865,208 @@
       ]
     },
     {
-      "id": "5e013cb5fba3",
-      "ticker": "IONQ",
+      "id": "3d0108c58294",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities",
+      "what_happened": "Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-20T21:54:49Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
+      "cluster_size": 3,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities - Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORjh4azJZMHBOalFSRnNpemdFQy05Q2JJU3pKUDB3UG9iQWpsbl9ac25WSTlRejFCRmE2ZE1CeVZzRl9yaHRwbmp0aEF3UkRDYjRIdWZCZ2duVGhseERCR3J0R1pjU3paSFZSNFg0ZkxqZnhLY3BYaFpONmxnR3kzdEl1Zjh0el9aM016cEhhb0hPTTNxQnlWMThIUERiWmljenp0Skg2X1JZajd2MUpla2FZQlBMaUEyLWlXYg?oc=5",
+          "publisher": "Anadolu Ajansı",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T21:54:49Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO warns AI puts nation-state cyberattack capabilities in individual hands - TRT World",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PSUhvY1Zwbm9LdUUyWUdiQUEweFNFU0xrbzRnU2pQR2VFQ1l6eWRUWU8tZW95dlYzanh6U3Z1OGVGeHhvSFhhNFV6MDJjS3RBajU4SERoSHE?oc=5",
+          "publisher": "TRT World",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-20T22:57:18Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO warns AI gives individuals nation-state attack capabilities - Yeni Safak English",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZTh1eWJoV0ZhQ1p2TWwtYVlaWENQbGxlMVB1azJzdTlJNVF4VU5qWDhnak9QV0VIcnJYWnJlTko0N0dQSzU0SDdWX2ZXbEs3ZDBaSHFBdkRTbi1xb294TkRTZWxsMG11djlvdU80RVc2cGhxaDJrZENLOTdKUm5sWnlMNjF1MlR0TFNrWVdnRGN5N3hkTXhMaGFodk03OF9UR2MxdGN1M09yWThmQVlCMEFXal9DQjlw?oc=5",
+          "publisher": "Yeni Safak English",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T08:43:18Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "57770bfc9343",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+      "what_happened": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-20T16:38:16Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
+      "cluster_size": 11,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense - The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmtKSXo0TW4wbFd4WTUtb01nbHJISzJkM3lfRl9kM3h6M09Ma0hsN19EM1VzWEtwY29nbmFPLVJQbzBmNlpIQnpjNGFGQTRKcUhXYWdfdzZXcG1XdWh1eUVLVXFPZExNTWlVUTZuY0dVWmFDNjNlR3BpUWFWNDJyX0c0WDZwa2tzdkZuM1Y2X0tsZm1WYTBxT1d0R3BnSTdROGdUazNNb1Q2M2twYkIwMkJPUlp1aTRpeWt6Mg?oc=5",
+          "publisher": "The Decoder",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T16:38:16Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella Warns AI Is Tilting the Cyber Battle Toward Attackers - Yahoo Tech",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU25BYnB6QlhtakhjVXNwSlhEVlhzNWY2NFQ0bEF0ZTBDVWhmRTJWY05CNUtocWhLX1JpbG95V18yZ2wxSG9vTXdsVmo1MXdJcUJsTVRRS05tdE5nMjZVQzVjcTN6UUVqVS0zQ1UyX09FYkxKcVcySFRVR0JINkwxeUFsZTBsdjlGNHRQUmtRM0dKUWczNnV1QjB3?oc=5",
+          "publisher": "Yahoo Tech",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T02:45:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "'New physics of cyber': Microsoft CEO Satya Nadella warns AI is transforming cyber warfare, giving hackers unprecedented power - WION",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOcmpQaXBtNXJJcTZqMDh1MGRBWEstVk9lYW1Gc056QVpkSmNta0lmcS1nd3NWaDA2NkNCbFp3ZERBdjVsY3l6RFpzVHZiTndMSjFjVFdaQ1Z4MHJxbEhJRml4dDZpV2dVTUZERzNDQ3RUVDk3VFg5RjJTczFKWmY3R05LWUNZQWZsek04bDNHQjExa0VtMXFoR1hLQUVWb0RwcVNlcXJXSHZJWVJMWmlyZkZJVHVLZWp3bk14a2tJTDN0UWUzcjQ3d3A2Zl9XVkVHMndVWENqdlM0d2Z6V0FMY1FXOEt2RmN2bG9PLVFIYTVYRkN0UWJYZWpsRERjb1BN0gGGAkFVX3lxTE9FN012cGV6S1RKUjk3ZVktaFM1NmxyMXlsTWQ3OWp1Y3lkVGhKUjladlNTNGI4QV82Z0Z2QWs0YU15SHB6bUl3MnA2YTNFaGNCS1plVEpuaUQ1Y1VVaktnQUFoY3RUNEU0NjNYaEtmMVRMeWdwTUNrQ3R0ZUNMSDJtdjdGa3I0YzZlZnpiZFF3SV9kR2ZwdFg3U0VHMkFmZl85WkhSSHZhd1JDOUdJZzdvT3BEVE9YOVVZQXE4ZEV0NE15ODFSVWJXbU9ZU1ExU2ZsR2EtS1RrMEZ0Y01ab1FnZlN6Umwwc2ZxWkg5VVBKLUVZOG9NMnJ6dERlT08wOUhIMUtwT0E?oc=5",
+          "publisher": "WION",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T04:43:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Nadella warns AI is making cyberattacks easier and urges cheaper defences - PrimeXBT",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZVpLUWZiQW9IYk1qRXlpZzllY09pZ1pJdnZnNE85VktZREV1aWItYVg4SGNRMWo4RHZUV0Y5b1pBSmF3MTVjdnpzZUJ0MVB1WE94MXlKX1NTc0djMlp4UHhJUlU2WDZJNkhvOHM5VnJqX09QbDdQa1ZIa3dVN3labVozYjhtTTBsSkpqNXVkQ2hBVVdUYUJueXU3TUdwa3ZKamRQUDNUem1hbnc?oc=5",
+          "publisher": "PrimeXBT",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T07:02:01Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO warns AI is making cyberattacks easier and cheaper - Latest news from Azerbaijan",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWURyS1hKTnhJVkVpZlZVbGtrdXhuc3U2UkUwTGJqWldCZFVieFBFWmtaMks1U1BIdTFDeDl5WFdpMEN0eU9lT0lQOXU5aXpOOXdXSlpzcGdLNm5IN0dTclFvcXF4RGpHcl9BVEhlNUcteWtKSmEyVm5tYnVtNUx3cnFvZVowVGZEemVhTzd3?oc=5",
+          "publisher": "Latest news from Azerbaijan",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T07:17:38Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft’s CEO warns AI could impose a ‘permanent tax’ on businesses - ITP.net",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQlZfT0ozLTlyZzFiT3JrdFpEdFRUQllhNG1uVjN3UTNaRVllRUNuQmJIOEI2ODFTSXJIYUJrdnJFZDJlcW1RZXJpZF9VN05WVGQ4Q0VRVjBaU0V6MWRZajJRakpaZ09vOHk2cGgxbktNYnMxbnN3eC1WdGxfbU5mNE5HZWQ2Z0ptMjduZGI2cEE4ZTBEcEE?oc=5",
+          "publisher": "ITP.net",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T07:24:07Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Nadella Warns AI Is Fueling Cyberattacks, Calls For Cheaper Defences - Arise News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSkhkZTc4NUgwVFhzd281RVAyZkRjNjhEeDFubEQ5eHJkMlplWGVabS1FMHZjSHdQWHl2dURVVlhjRk83dkI4UnVMa1VvZHVJMG5tWFdLQ3ZnQVgwbXRyTGJTUHBQZ2d4QzNaN0RDU1dhS1k1ZjlxTk5FVTVGWGZBZlhCLW1Xc0htVTI5VHhraldXN1Nud25DSmk4T3J5ZHp5N3ZwYXBB?oc=5",
+          "publisher": "Arise News",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T08:46:29Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Warns AI Is Making Cyberattacks Easier, Faster - The Whistler Newspaper",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZzlhNURBU0ZWcnAta3pRLXd5RGY2MEh1SWIxdEZuUzZFMDktb3llXzhVSXZSUFFUeEdoN200bWxjMVBJRDgxbElnOERleEJKUE5CYXVReDU4SEhmVFM4VWNrVmdWSjZrR19RUkRRSDZiT1Nqbkx4cTM0Wm4wdi0tY2VrTHNKaGtmSDlr?oc=5",
+          "publisher": "The Whistler Newspaper",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T09:20:20Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Warns AI Is Accelerating Cyberattacks and Raising Security Costs - POLITIS - To the point",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSDZnQkRYYzVTUEVRQU5wamdLdW1MYWlkV1dyRXQ1cTM3MmVxS1I2ZjBCT2RrNGw2SWdKLVlNZk4tcUR2VmtaQmY4OGRsNWZNaWx4bnEzdVkyMWRyN3hXMHVTYWF6ekF4RTdIb0xJWHJUNk5CRURYUnk1bzBRSmktQXNwMTdPRUNibzhQRmRkTzd6MkFETkdyXzlXUEF5cWJZOVFjdDBFd2lYcFlxTk83RzdXYVpnQWxYS0JMUXBZZw?oc=5",
+          "publisher": "POLITIS - To the point",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T10:15:09Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOXI3SzNoanBqdXBSem5vR0Rtb0ZJaHdyOWtIcmZxNmFCV21mWVNEUTFnaFItejBQX1hjOHhVTnFlbWlfODNKWW9Zd29DcUJGd0xWWTZGZS01VkN1N0hCalhUWi1memRsZVlQYVdiUFpCZThENmdweDFBYWZMSjkxTWNGZ0xFenNzd3Z30gGQAUFVX3lxTE9ZNFpqc0d0UVI1YmtpZ3c0V0k0TFQxVGpYNE4yQy1MRDE2YVI2OGF6YWFHeWtKeXp1U3hRaVdZM19LMDEzcE5QdWVLS2RQLWRQRnU1a056Z2xxYkN2Q1U0bmZ4SG9UX2lSX28zMzRaYlFzNjZteUdRNjJxY09KdUNDb0FLY01aZFdNVllBejd0eg?oc=5",
+          "publisher": "CNBC",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T10:55:35Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Warns Anyone Could Launch Nation-State-Level Cyberattacks Using AI Agents - CyberSecurityNews",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JRVl0aXRJT0N6SERPWWo1RzZUeGdoU2lPVG5xSGtCMGpMRTliT1Y5dHFoM3RjZTJ4ZFpKcUpPYXJXdVRvQmRCQjlMNXV4R0tSSTVpVzl1VXV0ZWliN2pwZ19tNlp6cE9jdVVhZmFoLUJPNjZGaXBZ0gF8QVVfeXFMUFYtWWVQRW1FaTVocUJHOTh1OXM4WUp5SXFrVEZkcmhTM1ZXZUN2aWJFVWNYOG5zUVk2Ykh5X3pxZlE3SGptUGZZajcyMXRIUlM4TzFldXJHMkNKOEp4aXlnZDRaTkt5ZS1Xa0tQMEUzbmh4eWNDZUp0d3d4dQ?oc=5",
+          "publisher": "CyberSecurityNews",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T11:43:50Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "6a6affd545ab",
+      "ticker": "PLTR",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 50,
       "tier": "Medium",
-      "headline": "IonQ (IONQ) Expands Into India With A Quantum Computing Centre",
-      "what_happened": "IonQ (NYSE: IONQ) and the Indian Institute of Science agreed to create a joint Centre of Excellence for quantum computing in Bengaluru. The collaboration supports India’s National Quantum Mission by combining IonQ hardware access with academic research and application development at IISc.",
+      "headline": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies",
+      "what_happened": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies.",
       "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-17T20:09:42Z",
-      "first_seen_at": "2026-12-19T00:50:15Z",
+      "published_at": "2026-12-20T03:22:16Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -930,33 +1076,68 @@
       ],
       "sources": [
         {
-          "title": "IonQ (IONQ) Expands Into India With A Quantum Computing Centre",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ionq-ionq-expands-india-quantum-200942640.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
+          "title": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies - Pressenza - International Press Agency",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQalU0YlMtVWRSeWdyQkFKSWxDTUM1T2FvT2ExaHFqNDBUVDltYjdBTnhhcVNKaGx3ZG5fSC1EMHhMUlVQU0MtaUk0ZExuczJZVS1rZmZKSnFrMVVqZGZobnlKaWlHM1NuSHNZM21ucks2b0tXd195d2M1ZFhISTFkYVdrYmN0eGZXSHJVU1Q1WDVxNWdFTnhNZGtST2ZSQ2djOTFsRlRzOVpIV044aVRuTEgxWE9oUEpfTUh6RUZPV3MtMlFkNmo2TWpvNzNpQ2RNWExHWm4zaHd2dmFpT0lHOENNejZxMGtJQ1VFMg?oc=5",
+          "publisher": "Pressenza - International Press Agency",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-17T20:09:42Z",
+          "published_at": "2026-12-20T03:22:16Z",
           "form": null,
           "accession": null
         }
       ]
     },
     {
-      "id": "6cadd1609012",
-      "ticker": "AVGO",
+      "id": "87e07c31dc82",
+      "ticker": "PLTR",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 50,
       "tier": "Medium",
-      "headline": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
-      "what_happened": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers.",
+      "headline": "Palantir Technologies (PLTR) Alumni Built AI Firm Acquired To Scale Federal Projects",
+      "what_happened": "Palantir Technologies (NasdaqGS:PLTR) alumni founded Foxtrot Professional Services, which has been acquired by Washington Harbour Partners. The deal centers on Foxtrot's AI engineering services used in commercial and federal projects built by former Palantir engineers.",
       "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-17T09:21:17Z",
-      "first_seen_at": "2026-12-18T11:34:54Z",
-      "is_new": false,
+      "published_at": "2026-12-19T05:12:23Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir Technologies (PLTR) Alumni Built AI Firm Acquired To Scale Federal Projects",
+          "url": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-alumni-built-051223070.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-19T05:12:23Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "d60975389f02",
+      "ticker": "MSFT",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer",
+      "what_happened": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-19T01:12:01Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -966,172 +1147,234 @@
       ],
       "sources": [
         {
-          "title": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZUxIbEo3aVc1Q3lTazd6UWJmRWJxV1VFWmkxXzk4UXJ1WnRBRWVFQU1HX2JEMzlzN05FaFFjajY0S0s2b2R4eDFxV01pbngxVWhxQjdhWWlyLTBKVnNvX1VzRklNQVFaYWhURkJyQVZSa29RWnVjQjJJdy0zaG5JSmxCNGc4R2lEQkFyNkN3N0xWSE1ZcFdWeUtITkhreHd2VXVONGNuRXdSeFZmLUEySnFWa2R3OGtBWnZBdUVMemYxbmpXZndmRmNWM1ZIVDAzLWN1bnVJdENpLTZjV2pLMHZqZjFDTFAwRFE?oc=5",
-          "publisher": "Yahoo Finance",
+          "title": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer - KOB 4",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdktzQjRMQVQyR0J3WF9sS0FuVnJDZFBBQzR2RG5nUjloV3gtME41VFQtbkNWdzZ6b0IzeWlaLXIzdEc3VlFaRVQyUW5qdGIxMXRzM0VxdXptTVhxUzRrQ0k2eF9kS05JRWhtemQwYWl1NTRHZlg5MThrdjdEbURYS1pOVlR3Z2NfOUZiRUd5ZG1wQnM3Q2RHYUVZT0c0QU0?oc=5",
+          "publisher": "KOB 4",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-17T09:21:17Z",
+          "published_at": "2026-12-19T01:12:01Z",
           "form": null,
           "accession": null
         }
       ]
     },
     {
-      "id": "134881025ac9",
+      "id": "51596e31a018",
+      "ticker": "CRWD",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+      "what_happened": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T21:41:58Z",
+      "first_seen_at": "2026-12-18T22:17:38Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+          "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-stock.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T21:41:58Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "cbb6fde6cbc8",
+      "ticker": "CRWV",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Renting GPUs Now Means Paying “as Much as 40% or 50%” Upfront. That’s Bad News for CoreWeave",
+      "what_happened": "Key TakeawaysThree-year GPU rentals from neoclouds can now require 40% to 50% of the contract upfront, up from about 30% six months ago, Modal CEO Erik Bernhardsson said. That tilts buyers toward owning GPUs, which is bad news for CoreWeave and Nebius, whose growth rests on long rental contracts",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T21:36:39Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Renting GPUs Now Means Paying “as Much as 40% or 50%” Upfront. That’s Bad News for CoreWeave",
+          "url": "https://www.tikr.com/blog/renting-gpus-now-means-paying-as-much-as-40-or-50-upfront-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261218-8j55hqmm&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T21:36:39Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "96e0ac5de35b",
       "ticker": "AVGO",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 50,
       "tier": "Medium",
-      "headline": "SpaceX Is Developing Its Own AI Chip in Partnership with Broadcom — Reuters",
-      "what_happened": "SpaceX Is Developing Its Own AI Chip in Partnership with Broadcom — Reuters.",
+      "headline": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise",
+      "what_happened": "Musk shot down the report in two words, but analysts had already pointed to a mystery customer inside Broadcom's books. Follow the clues, and the financing pressure behind SpaceX's AI ambitions, to see why the denial may not settle anything",
       "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-16T21:13:18Z",
-      "first_seen_at": "2026-12-18T22:17:38Z",
+      "published_at": "2026-12-18T16:37:31Z",
+      "first_seen_at": "2026-12-18T18:52:15Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise",
+          "url": "https://247wallst.com/investing/2026/12/18/elon-musk-says-not-true-on-spacex-ai-chip-deal-with-broadcom-wall-street-has-good-reason-to-think-otherwise/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T16:37:31Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "4ecd6dd34e73",
+      "ticker": "QBTS",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
+      "what_happened": "D-Wave's bookings are exploding and analysts see more than double the upside, yet the cash pile keeps shrinking and shares keep multiplying. One fourth-quarter delivery could tip the stock toward a very different verdict",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T15:27:33Z",
+      "first_seen_at": "2026-12-18T16:04:05Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
+          "url": "https://247wallst.com/investing/2026/12/18/hold-d-wave-quantum-near-current-levels-503-4m-in-cash-buys-time-but-55-9m-in-quarterly-opex-bites/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T15:27:33Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "55c01c6ae35b",
+      "ticker": "IBM",
+      "event_type": "Earnings",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM)",
+      "what_happened": "Voya Investment Management released its third-quarter 2026 investor letter for its “Voya Large Cap Value Fund.” The letter cna be downloaded here. Large-cap equities rose in Q3 2026, while mid- and small-cap indices declined, with value stocks generally outperforming growth.",
+      "key_numbers": [],
+      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T14:13:49Z",
+      "first_seen_at": "2026-12-18T14:33:09Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base earnings 90",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM) - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON2VyaDUzS2Q2RDhBS1BuejY5MWJVLU1wSTQ0M1RFcXRhM1MxR3BkcTdzR0N3Q0lkRDJWZUktR1h2NXFxZ2hkaDY4RkdNNkVGbnp4bXo2U0ZvVGNHOUg0VTg2VmxEVVFIa0VHRzZxOVBuNlpNR3Yta25vMlQ1UDNCZEFMY1dtNnBVbVBzNFZ3OHZuSGltRXNpQUl2aFRmaHBNSm9zQ2NvbGxjOWc0?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T14:13:49Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/disappointing-q2-earnings-software-weakness-141349237.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-18T14:13:49Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "3ffb13f79d04",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Palo Alto Networks clutches ninth acquisition of the year",
+      "what_happened": "Palo Alto Networks clutches ninth acquisition of the year.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T12:02:14Z",
+      "first_seen_at": "2026-12-19T00:08:49Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
-        "base major_contract 70",
+        "base ma_definitive 85",
         "capped at 60 (no primary source or tier-1 outlet)",
         "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "SpaceX Is Developing Its Own AI Chip in Partnership with Broadcom — Reuters - Oninvest",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTm03REZRYURid0RZRVhBcU5IY0NUY0dNVlZBX1psUHhmdXkwZlhoci0xd3FVa051aGdlY05hY2o2SHBnc1BuUEJlV3U5Mk0zdDROMGdZeHlSQkI4TV9WNEQzMnBWNUNFQ2NITHMyN3J1N2hVTHUzS0FnUVRzRF9LcUg1b3RxV056b2Y4UXVwT0JUbDRXYXdyRFRGQ0ZNNlI5S09UNWZlZUg?oc=5",
-          "publisher": "Oninvest",
+          "title": "Palo Alto Networks clutches ninth acquisition of the year - SDxCentral",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRk5lbWdmX3hudVE0UzkyVWZadTlaRnd6TDZMZEpUUGl0TDVDbmtMYTRwOGpSVHNPbm5YOFBXSHRscWIyOGgxVmRLMFd6U2lEY09lME5IVGlEWTY0bzBmVHJQemptTFNBX0VrSk5URUl6eTYxUzdRY2w1VXhId3A1Zk9sVzNwUmg0T0tNWGdGVXRYSlFU?oc=5",
+          "publisher": "SDxCentral",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-16T21:13:18Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "baaf722d2e44",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR)",
-      "what_happened": "Zeta Global recently announced an expanded partnership with Palantir Technologies that integrates Tealium’s first-party customer data into Foundry and supports planned post-training AI capabilities, while preserving data and model sovereignty for eligible enterprise clients. The collaboration shifts Palantir’s AI story further toward real-time, first-party data infrastructure.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T20:10:04Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR) - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjNrQlYxQ0ZSNlE1U0RybEFSZjBJc3EzLVBwR2lUUDZ2R1Nqa3RVVzZlNmlLWl9TUEd2NDVQTXRseUdRaHB5MmVNejV1cFZfbXJETHpsU280MWs2YzZfYXZPLUszUWRYelJPTHFsekRhSDlYdVVPQW04bUMtNUhlSF9KM0sxa0VNaTFlVnJiZjJmZWl5cW1SR3pWeWtuXzJ6MlBj?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T20:10:04Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/data-partnership-expansion-could-big-201004736.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-16T20:10:04Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "874a3c206abc",
-      "ticker": "PLTR",
-      "event_type": "Executive Change",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Palantir CEO Alex Karp hires ‘unusually jagged’ talent that often gets fired elsewhere",
-      "what_happened": "Palantir CEO Alex Karp hires ‘unusually jagged’ talent that often gets fired elsewhere.",
-      "key_numbers": [],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T15:54:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base exec_change_c_suite 80",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palantir CEO Alex Karp hires ‘unusually jagged’ talent that often gets fired elsewhere - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNWwxWTFubEdrek9ldHZuWkZyN1plaG9pOHV5SmRGLWFOSFZMamlOaXF3U3hvVkFVY0ZYYjBBa21CVXZlTUlHaVdiNnpJbGpuVDJzRTV3czF1YTJ0NWdJYmRMcnR0Y29fRmRJZl9odWQwaGh0eHY5Um9JOGsxUTNTY0dYNlctTHV0cXFzaTB4TEFkMFBSUTQ1WVQwWXFEQ3l1YnlMWktUYXNrNEItNnJiYi1SbTY0RHlyTGs3ZzlLd3YzY3V4WTJCcXdMMFRBZw?oc=5",
-          "publisher": "Fortune",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T15:54:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "05ffdad0f991",
-      "ticker": "IONQ",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "IonQ Deepens Partnership With Honeywell on Quantum Navigation",
-      "what_happened": "IONQ's Honeywell MOU builds on flight tests and aims to move quantum navigation toward real-world aircraft testing",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T12:21:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "IonQ Deepens Partnership With Honeywell on Quantum Navigation - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNExPX01feGxlV2ROcGxqQ0pEZ1ZKWEV1Q0s0aExMN3B2eG5HZ0V0cDhPY3J5Q0F1QTE3bTN0LWtydy1pRWJ6TDlHXzB5bTlLUkJCZjdNVkx3elFJajJrOFkxMWdES3JwWUN4OEtYZnFxUGh0Yk1haTNuU0J6MUFmMGhfbElGWGVLc1UyeFQ0TzU3Mm41d2J6MXVSLU5BRjhWRzA5eFlnSEI3UQ?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T12:21:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "IonQ Deepens Partnership With Honeywell on Quantum Navigation",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ionq-deepens-partnership-honeywell-quantum-122100583.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-16T12:21:00Z",
+          "published_at": "2026-12-18T12:02:14Z",
           "form": null,
           "accession": null
         }
@@ -1280,68 +1523,381 @@
       ]
     },
     {
-      "id": "30673faddf1e",
-      "ticker": "PLTR",
+      "id": "10df9c8bad29",
+      "ticker": "MSFT",
       "event_type": "Executive Statement",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 45,
       "tier": "Medium",
-      "headline": "Palantir Technologies Stock (PLTR) Soars on Friday Following CEO Alex Karp’s Sovereign AI Comments",
-      "what_happened": "Palantir Technologies Stock (PLTR) Soars on Friday Following CEO Alex Karp’s Sovereign AI Comments.",
+      "headline": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "what_happened": "Microsoft CEO warns AI risks tipping the scales in favor of hackers.",
       "key_numbers": [],
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
-      "published_at": "2026-12-18T15:34:47Z",
-      "first_seen_at": "2026-12-18T16:04:05Z",
-      "is_new": false,
+      "published_at": "2026-12-21T02:35:06Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
       ],
       "sources": [
         {
-          "title": "Palantir Technologies Stock (PLTR) Soars on Friday Following CEO Alex Karp’s Sovereign AI Comments - TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQekk0RE1uRlVnOTExRlZWanl5cWJuYjlUc1ZUNzlnNVduOWFNSmJBVUpuT2VfcWZ4YTFSVG4yUk5jVzBWb045OFJTRnJ4UEljbVlTZDlOa3dFODkwc1E4dHhKQmJXMEhGY1d0LW5FX29LRm5CbWlJWXdwbXpzUjZkenJuUmN5WEpIT1dYcG5URk5zelR4WGFkU0VpM0JRMkZLdWQ3T0hWTGJwbHlZbkNLckRlQi1UTUNoVXNrMWFFUDdsbWc?oc=5",
-          "publisher": "TipRanks",
+          "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers - Cryptonews.net",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Bd29hM0ltUGVYZWZSVkJIenZBYkdaeFJlUTFnaWN1c2pwU252Y1NBbjNDSUFYYzAtX1JSOXJ6UWZfaXRfc19tZ2NoY3kzWF94d0NXQzl2a1NQUQ?oc=5",
+          "publisher": "Cryptonews.net",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-18T15:34:47Z",
+          "published_at": "2026-12-21T02:35:06Z",
           "form": null,
           "accession": null
         }
       ]
     },
     {
-      "id": "e2c748d40aca",
-      "ticker": "SHOP",
-      "event_type": "Other",
+      "id": "bf5965ca3e64",
+      "ticker": "NET",
+      "event_type": "Executive Statement",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Cloudflare CFO Says Its Network Will Have Post-Quantum Encryption by March 2027. AI Is Accelerating the Race Against the Clock. - 24/7 Wall St",
+      "what_happened": "Cloudflare tore up its 2029 encryption plan after a federal warning about AI-assisted math research. Its CEO expects two years of disruption, and the financial payoff is far less direct than investors might assume",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-20T17:13:00Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Cloudflare CFO Says Its Network Will Have Post-Quantum Encryption by March 2027. AI Is Accelerating the Race Against the Clock. - 24/7 Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNk9hMzhaLWQzRTNVaXZ1OG5JZkkzR2ZFTjR4eWRHSDZGTUpleGFtTXljX25NcENHQ0FpLTlWeDdCWWdPTzZhZzludUtqczUzU2xKY05rLVFmZWVhbEM1QzNkQWxfbkpVQTRFTkYwS3hzOWdJMzB5Z1NSZ1hubTQ3WE9OVGlXNHJZUWVnbkk2eXJwV0JidFA0b3ZJTV8teTR4Q2dWVGNIMTFlU2RMeTNBVk43amdKc212TV9KejVxcmtUNUpIdjRORWJqMEJNMUxXdEU0QVd4ajRtNDRyeTk3cE5WZEhnSnBld0dhaEt2LWU3ZzNNdEU5U2l5SmotUQ?oc=5",
+          "publisher": "24/7 Wall St.",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T17:13:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cloudflare CFO Says Its Network Will Have Post-Quantum Encryption by March 2027. AI Is Accelerating the Race Against the Clock",
+          "url": "https://247wallst.com/investing/2026/12/20/cloudflare-cfo-says-its-network-will-have-post-quantum-encryption-by-march-2027-ai-is-accelerating-the-race-against-the-clock/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-20T17:13:12Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "ef13a1f5af75",
+      "ticker": "PLTR",
+      "event_type": "Executive Statement",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 45,
       "tier": "Medium",
-      "headline": "LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment",
-      "what_happened": "LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment.",
+      "headline": "Palantir CEO has a blunt message for AI copycats",
+      "what_happened": "Alex Karp says rivals selling Palantir’s sovereign AI pitch don’t understand what they’re copying",
       "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
-      "published_at": "2026-12-18T14:15:00Z",
-      "first_seen_at": "2026-12-18T17:57:38Z",
-      "is_new": false,
+      "published_at": "2026-12-20T17:03:00Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
-        "base other 30",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure"
+        "base executive_statement 45"
       ],
       "sources": [
         {
-          "title": "LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment - Business Wire",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWXZnN1Q2Rzl3SDE3MW5pZkZGdmxtTXhtUW1ka0duZHJHUUhYSmNlUHZZYlNqVFotZkV4dFkyR2pUMUZ6dE1QcWEzZURNNU55NFBZQlUyTzUxelpXdkFhX19SY0xQaGk1b0JiaDJRT0k2bXB2ZXZManpFRV9IVGpmdmxpdVk3aUtUVXdvUGFWNjFGUGwwZkdvZDIxbHVldGpIdVRsYUREVUlKQXh5OHNBYS12Rnc5NmcwbTVnMVFzT0kxOE9nRjZUeXB3TWlkNDRHcDFpZ1ZSMnJsQ28?oc=5",
-          "publisher": "Business Wire",
+          "title": "Palantir CEO has a blunt message for AI copycats",
+          "url": "https://www.thestreet.com/investing/stocks/palantir-ceo-has-a-blunt-message-for-ai-copycats?.tsrc=rss",
+          "publisher": "Yahoo Finance",
           "role": "primary",
-          "kind": "press_release",
-          "published_at": "2026-12-18T14:15:00Z",
+          "kind": "news",
+          "published_at": "2026-12-20T17:03:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "d3ffc2156e29",
+      "ticker": "PLTR",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI",
+      "what_happened": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-20T15:30:40Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI - Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPakJ5S2ZnUjVkVExZREZhdTZnMEZfZV9pS2ZNZUpqMHZlR3BqQWdFRmF2ellPLW5hVG1yZ0huNHVoSDQ5aXVkQmJJcVJrZkFXcGNkeFZ6ZFdIOU5xTy1tVDZtSWdOT3NHRmItQWRGMkhVeWd6SFhVQTY0Y3didVRycl96YktfMWhOOVUtem52Q2k?oc=5",
+          "publisher": "Coinpaper",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T15:30:40Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI - CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOUZpMDJWa1pYa1Q5eERoY3FFZ0d5UzUzV01acjdGRzR2azVKdVBaU3ZLVDBBNWxXUFlMNUR2Qm5CUU56X0RuSG14aXIxWDlKSWlIdTZ3X3lUMXlRUkVkZ1FEV1I5T09jTmxpdWRFR0lYZUpJcDltUHZpLXBKU2RoanRxT0dEeG1QSkhNamkxbE5ic1VLbVg2ek9FdTFtZw?oc=5",
+          "publisher": "CryptoRank",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T00:43:17Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "5a4bf912ff35",
+      "ticker": "PLTR",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Palantir CEO Alex Karp reveals his hiring strategy, says he looks for ‘unusually jagged’ talent often fired elsewhere | Trending",
+      "what_happened": "Palantir CEO Alex Karp reveals his hiring strategy, says he looks for ‘unusually jagged’ talent often fired elsewhere | Trending.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-20T12:05:46Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Palantir CEO Alex Karp reveals his hiring strategy, says he looks for ‘unusually jagged’ talent often fired elsewhere | Trending - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPcjZpalpYdnc4amg1YUFJOUFRUlFzOWZ6WTNyN1ZTbWpvaG52VDY3aktOOEVDZFhiMWV3NVlVaTdITEpKR19UTmV1RzdEY3hUN3ItaGdadHA1OUMxWmZEQW52R2pZU3lIbXJLS3NaQlNSTzZhcUcyejJ6QjRmYU54WFl2OUFVaWJXb3ItOC1WZ1VhZE9RZHljRUNLeV9ZWlpHckRma0lGcElGR20wdXBPT3Z3RnFwUWtYRFk4OXM1UUN3R3BIVWN4Z3EyZF9JTWRGbnpCcjhUYmtBVHlHU3Z6ZkNTWjJnWkNlVFFhMDRFckFBUlNHMy14bzF0TEtEWTA1dmJxaGJn0gGLAkFVX3lxTE9vbEF3a1ViUTRLOWZsZ0VCZjZDRVd6TjhfSjIySFdYWVZGYmt6UTJQYWNxTzZzdmxwTHRTbWVEeXZsdFg1R1ZLenQ4RnZyNW9MVUJmeUpWUWN5SndVWjFSSUdCakxuY3ZLVmtTbjlWQnpqM1lmMEhocXRTellNNGJ5VlB1RDIzWkF2bC1ia1lkU09ONGNWVV9Lam9fZU9mSTRVNkF5bHNPZzRoTUNVY1lfaUQ1NkFrU1hBbXJaOXpOTGhnVjJDTkw2eEZmaU5uaDhnVWRrMm1JZkJONlZoRkNyOW9ZZUNtM1hfY1M1V1RwOWlnd0pybUk0M2F5RHRLMmxPemFoZkJ0VDc3cw?oc=5",
+          "publisher": "Hindustan Times",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T12:05:46Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "6cadd1609012",
+      "ticker": "AVGO",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
+      "what_happened": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T09:21:17Z",
+      "first_seen_at": "2026-12-18T11:34:54Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZUxIbEo3aVc1Q3lTazd6UWJmRWJxV1VFWmkxXzk4UXJ1WnRBRWVFQU1HX2JEMzlzN05FaFFjajY0S0s2b2R4eDFxV01pbngxVWhxQjdhWWlyLTBKVnNvX1VzRklNQVFaYWhURkJyQVZSa29RWnVjQjJJdy0zaG5JSmxCNGc4R2lEQkFyNkN3N0xWSE1ZcFdWeUtITkhreHd2VXVONGNuRXdSeFZmLUEySnFWa2R3OGtBWnZBdUVMemYxbmpXZndmRmNWM1ZIVDAzLWN1bnVJdENpLTZjV2pLMHZqZjFDTFAwRFE?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T09:21:17Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "134881025ac9",
+      "ticker": "AVGO",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "SpaceX Is Developing Its Own AI Chip in Partnership with Broadcom — Reuters",
+      "what_happened": "SpaceX Is Developing Its Own AI Chip in Partnership with Broadcom — Reuters.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-16T21:13:18Z",
+      "first_seen_at": "2026-12-18T22:17:38Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "SpaceX Is Developing Its Own AI Chip in Partnership with Broadcom — Reuters - Oninvest",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTm03REZRYURid0RZRVhBcU5IY0NUY0dNVlZBX1psUHhmdXkwZlhoci0xd3FVa051aGdlY05hY2o2SHBnc1BuUEJlV3U5Mk0zdDROMGdZeHlSQkI4TV9WNEQzMnBWNUNFQ2NITHMyN3J1N2hVTHUzS0FnUVRzRF9LcUg1b3RxV056b2Y4UXVwT0JUbDRXYXdyRFRGQ0ZNNlI5S09UNWZlZUg?oc=5",
+          "publisher": "Oninvest",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-16T21:13:18Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "baaf722d2e44",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR)",
+      "what_happened": "Zeta Global recently announced an expanded partnership with Palantir Technologies that integrates Tealium’s first-party customer data into Foundry and supports planned post-training AI capabilities, while preserving data and model sovereignty for eligible enterprise clients. The collaboration shifts Palantir’s AI story further toward real-time, first-party data infrastructure.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-16T20:10:04Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR) - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjNrQlYxQ0ZSNlE1U0RybEFSZjBJc3EzLVBwR2lUUDZ2R1Nqa3RVVzZlNmlLWl9TUEd2NDVQTXRseUdRaHB5MmVNejV1cFZfbXJETHpsU280MWs2YzZfYXZPLUszUWRYelJPTHFsekRhSDlYdVVPQW04bUMtNUhlSF9KM0sxa0VNaTFlVnJiZjJmZWl5cW1SR3pWeWtuXzJ6MlBj?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-16T20:10:04Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/data-partnership-expansion-could-big-201004736.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-16T20:10:04Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "874a3c206abc",
+      "ticker": "PLTR",
+      "event_type": "Executive Change",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Palantir CEO Alex Karp hires ‘unusually jagged’ talent that often gets fired elsewhere",
+      "what_happened": "Palantir CEO Alex Karp hires ‘unusually jagged’ talent that often gets fired elsewhere.",
+      "key_numbers": [],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-16T15:54:00Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base exec_change_c_suite 80",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir CEO Alex Karp hires ‘unusually jagged’ talent that often gets fired elsewhere - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNWwxWTFubEdrek9ldHZuWkZyN1plaG9pOHV5SmRGLWFOSFZMamlOaXF3U3hvVkFVY0ZYYjBBa21CVXZlTUlHaVdiNnpJbGpuVDJzRTV3czF1YTJ0NWdJYmRMcnR0Y29fRmRJZl9odWQwaGh0eHY5Um9JOGsxUTNTY0dYNlctTHV0cXFzaTB4TEFkMFBSUTQ1WVQwWXFEQ3l1YnlMWktUYXNrNEItNnJiYi1SbTY0RHlyTGs3ZzlLd3YzY3V4WTJCcXdMMFRBZw?oc=5",
+          "publisher": "Fortune",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-16T15:54:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "05ffdad0f991",
+      "ticker": "IONQ",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "IonQ Deepens Partnership With Honeywell on Quantum Navigation",
+      "what_happened": "IONQ's Honeywell MOU builds on flight tests and aims to move quantum navigation toward real-world aircraft testing",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-16T12:21:00Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "IonQ Deepens Partnership With Honeywell on Quantum Navigation - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNExPX01feGxlV2ROcGxqQ0pEZ1ZKWEV1Q0s0aExMN3B2eG5HZ0V0cDhPY3J5Q0F1QTE3bTN0LWtydy1pRWJ6TDlHXzB5bTlLUkJCZjdNVkx3elFJajJrOFkxMWdES3JwWUN4OEtYZnFxUGh0Yk1haTNuU0J6MUFmMGhfbElGWGVLc1UyeFQ0TzU3Mm41d2J6MXVSLU5BRjhWRzA5eFlnSEI3UQ?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-16T12:21:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "IonQ Deepens Partnership With Honeywell on Quantum Navigation",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ionq-deepens-partnership-honeywell-quantum-122100583.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-16T12:21:00Z",
           "form": null,
           "accession": null
         }
@@ -1463,21 +2019,55 @@
       ]
     },
     {
-      "id": "1d08945c5fac",
-      "ticker": "NVDA",
+      "id": "c3fc995aa718",
+      "ticker": "AVGO",
       "event_type": "Executive Statement",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 35,
       "tier": "Low",
-      "headline": "Nvidia CEO Jensen Huang told lawmakers he had sex with additional foreign women, sources say",
-      "what_happened": "Nvidia CEO Jensen Huang told lawmakers he had sex with additional foreign women, sources say.",
+      "headline": "Broadcom CEO sends a strong warning to Nvidia investors",
+      "what_happened": "Broadcom’s latest results tell one story. Its CEO’s comments add another",
       "key_numbers": [],
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
-      "published_at": "2026-12-16T16:50:48Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
+      "published_at": "2026-12-20T02:03:00Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Broadcom CEO sends a strong warning to Nvidia investors",
+          "url": "https://www.thestreet.com/investing/stocks/broadcom-ceo-sends-a-strong-warning-to-nvidia-investors?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T02:03:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "b0504316fc49",
+      "ticker": "NET",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Cloudflare CEO Sees 2 Years of AI Cyber Disruption",
+      "what_happened": "Cloudflare CEO Sees 2 Years of AI Cyber Disruption.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-20T00:18:14Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
       "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45",
@@ -1485,22 +2075,194 @@
       ],
       "sources": [
         {
-          "title": "Nvidia CEO Jensen Huang told lawmakers he had sex with additional foreign women, sources say - ABC7 Chicago",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZFhsUEcwMk4xejFwUk9XdjN5dHBEbWxOdHBpTkM3bEhodlFqZ3dkdVNGVmNFeXdoUDVJc3J0ekJoZVc1NHBjUEUxRXZ5TnplMUlFQldYVjh1dC02Qnd4eTh1Mnh6S2NlVjlabTB2a291RHNaSEJHbUpXWHZHbWliRWhSZmtST3A5dzFoNnRqWXFtZlR5M2V5MnRRUkFfMDhHQm9CMG13dmh5WDBlMjRCMzdxZGxJSV9aYzZJNkppS0RZT03SAcgBQVVfeXFMTUowb1BqTjVRQVhlMTUxUWJDTHgtdl84M1p4UjdNRU9vUDg1TEdnUmduOE91cXNLelJodG5fVlc5bTBkTVRIakQtZHNUUF9VSzVKTTQzLVJZa1RrUVJ3c1dLR25qWmh4ZFNRX3QwaDE1SFo1V0ZlNGJqMXdlVFRWRGY5dzBMNkowZjVjbUxtNGFoMlpxeDU4TVNWMTJLVHNfT0syTU1DZG4wOFZsUzlBejYtbWZIejRTUXJESG9vdXR4LVI1S3M3YUc?oc=5",
-          "publisher": "ABC7 Chicago",
+          "title": "Cloudflare CEO Sees 2 Years of AI Cyber Disruption - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZEdsUVA2QzRHb19BOTBVZnFzMUw0QTdQZTRnSUlUWWNnd0lPdWEwMUN0TWM4eUxWUXh1MWw2aENLRnUtcHVhR3NiaktraG80VXdCNGVkUXN5Y25LR1F1a2w0Q0ZLTTE4TGo1SmpjTU9jcklGMXk5c0M4MVQyR0ozZXA4ZlYxNWhKRnYwWFFySnM3U1U?oc=5",
+          "publisher": "shattered.io",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-16T16:50:48Z",
+          "published_at": "2026-12-20T00:18:14Z",
           "form": null,
           "accession": null
         },
         {
-          "title": "Nvidia CEO Jensen Huang told lawmakers he had sex with additional foreign women, sources say - ABC7 Bay Area",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS0R3V3JMTVpkMjFTRVQwOGFDM0Q2d1NvdWJQcmxMTUU0dWh2czZfX3RhTjctdlVCVUd3ZlBBRV9GSERhV1FWVm5JcTY1alMwNldJM1RSSUJmZDZpc3pzMWpmanFac0V1bXpUenhpT2FoeF9IYkphN2NOOVl0a0NIRHRzaWRwUGJVRWhad2FxdTdJamJJOWVua2VmTlR3S1d4X3BYdUt4VnRTSzM0NUtuRzVLcl8zal9Gc0QyU0xZZ9IBxAFBVV95cUxPVDF5cDFDeUZrbG9aUGNvS1F6akNjSi14TURrNDRNaXQtUWJtNUpJZVpnSVJfS3MzYWdHTXQ5Q3BmU0RDY2E0aHJLaVNkb3Q3TmxIOUw3UXVvTk1Oa0ZCYXlNcE1MckhGMm5LZ2tyeGlZd2dyeXVvbzQwSjI4Ni1vZWU1MkNlX3dxMFAtdzk3TnJvSFduSnN4ZW5YcFNjYzRmV3N4VWw5Tm9GcFQ1Z3VPUzA5YU1FaDA2VTRSTE9QUG9pTUF0?oc=5",
-          "publisher": "ABC7 Bay Area",
+          "title": "Cloudflare CEO warns of AI-driven cyber threats - SC Media",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUmZNeTY4UU9XQjBfZzFRcl9rM0FaN3l0U0xUc3llTFNOSGZKYnc0ZXZwaC1wZG5YejAwRklnTlZEX0pabGpwUUhSRWYtMEdoZEFBbG9VQ1FlUXVXQS0wUXM0X1ZXSUVORklqX1VpdWdkREc4dE1HTGs1VkNFdllDV3JXcw?oc=5",
+          "publisher": "SC Media",
           "role": "secondary",
           "kind": "news",
-          "published_at": "2026-12-16T16:55:40Z",
+          "published_at": "2026-12-21T02:40:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "0de5c738cc86",
+      "ticker": "NET",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "'We find these flaws, and we fix them; the internet and software is getting much, much safer': Cloudflare CEO says AI will make being online safer — but expect some bumps in the road",
+      "what_happened": "'We find these flaws, and we fix them; the internet and software is getting much, much safer': Cloudflare CEO says AI will make being online safer — but expect some bumps in the road.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-19T18:05:00Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "'We find these flaws, and we fix them; the internet and software is getting much, much safer': Cloudflare CEO says AI will make being online safer — but expect some bumps in the road - TechRadar",
+          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQZTJ2UGY2TkszNnEwbTJ0WUdVZi16d2dKdUl4MWRDaHY4UHprVDRMQmpfWXlsT2hDTzJhazdkY05lUFN5a29uaGxFRjNTX0xLUlNnY0JwVVA1dEg5SzdhWFg0Ml93MVRqUWh1VjFVUFJ5ZVY4WDFnMU5XMUFnWWUxLURFR19wTVBVUXVtWmkyUlBOcWZLM0poeG41TV9YdDYyQndTR09pUG9DaEc1cFJYUVgxdERFbkp2eXAwSm96anZpbUw0cEZwSWVBYm4tWlN1RHFYMkhjdzl1UndGYV9kVVZ4VjhyX0stN3ZLQy0wSjB0TERkaDVUTDdmZnVDU1l6LVFKMG9jZkxjQktxRFUwZnVRMHA3Y0Jrd0FIU2REX1FvMW9Dd3JjZ2F4WVBVdmZYWDd5dU9SeEw?oc=5",
+          "publisher": "TechRadar",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-19T18:05:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "45c1280bc91a",
+      "ticker": "PLTR",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Palantir CEO Alex Karp says that he can tell within two minutes if someone can be part of the 'popular' P",
+      "what_happened": "Palantir CEO Alex Karp says that he can tell within two minutes if someone can be part of the 'popular' P.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-19T05:49:00Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir CEO Alex Karp says that he can tell within two minutes if someone can be part of the 'popular' P - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxQM1UzQ2ZNZkFVUWdKNW5ubEVaWGtUSUF1eFZVTXlxeTdmWXlhT1E3RHVta2RzMGh0TVFfdDBwaWlXNnRvckZ6S0dsU3g5QXlvV0lLVzdWUmNrblhwWlBqQjhTUkNQZ2pZZlNEaDFqQlhsUjAwWUhDQk1ING45ZTA3UEhHQTZkZTVuRXY1YkxXMWRHWEtzZWFSQldJcjBWTHoxY0ZRQ1ZYaWNCSnJ0RXRxbWJqczkwTEYxRFhBR0VieDloQkpjeTJ3SWNtMEZvOFVCMk1wMjMtblpPVDZVSTVMZnIyclVBQXBnZzN4QkdkTUZZaUZBbzRYbnh0NDZrUTdGUUNXd0hUSmxLQjA4U2szMHczQ3VpWjVGUzE0akZjQkRHdVFKLXFyQ1ZuM09YZmRUM3FwTHBMeHVpZGdncTNZOE9ZXzNWY21ibDZVOTMwbWhualRjTWlfUmJaT0NTblhwal9YLUlSMlBhNmx2a3ZTNG1oaEphYzh6RFNmSG02ek5jM053WXE3THQ0cGZ1MnlSQ2dOSlU1X1V6NXhuTGQ5Yy1NdHhtQ1VPYnY3RVpXNHR0RWPSAbgDQVVfeXFMT1hfWXlGcXU1aVMxUnp0X1ktcDh0NmZwbkxnM2NIZTlxOHFITEo5MmVEaEppTjNnS2tZOVF0UXMxWnB3ZEJ2MHNpR2Zxa2w5RGZETE45VDVqc3U3WlJTaERUOXpRLVRUTk0tTG9sMTk5TjRNczNaZDJpdXIyZlN0RHl1cnh2bnBnSGNfYVp5Z0F0SDZIcVVlMUZrWWpGVHdpU1gzV1N4c05kT2xjZ1JGU2hrMS1vMFhYYU1tNGJxVDZwQXd4TVozdXhwNUtOR2hUMVRSM3BPZXlEVWo0b2FiS0FDTE5vMmRiajljQUMxUklXTUl4UVpLVGJJOG5QdFZXMFVlZ3NoUVJoQ05iYmZVdHVTTlZoQTFnZkZCcVZYNElZYnFZTm0zZjVMQW95d1QxaTFPUUljQjc2UGgza29GUVBUYU90VFBpeUtrSjNCdmtiaS1RVjBIXzhtUnQ2REVpcy1Wb1BtbHFiaXN4S2VMeVA0YkxoRU5nczRsNVQwMW5FbWpESkhRT1p4S2I0YUdJN1ZKNlBUcEpGRnhySGtBSWJSbzJjdS1JcGs0ZFN0SGZTSUJNQTJvQ0o?oc=5",
+          "publisher": "The Times of India",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-19T05:49:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "d62f72a7fa2c",
+      "ticker": "IONQ",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "The future of defense will be the future of offense, IonQ CEO says",
+      "what_happened": "The future of defense will be the future of offense, IonQ CEO says.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-19T01:22:38Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "The future of defense will be the future of offense, IonQ CEO says - Fox Business",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzY1RneTY4dDUzQk14bVV1dE5DRVd1UTlTMWkyeVBFMkVISDNObGN4S01PWXRDUS1QaHhVTXVWWXU2VGxKV2FpdWF4Sks2aTBUZGFsRHdvSERXOXM?oc=5",
+          "publisher": "Fox Business",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-19T01:22:38Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "30673faddf1e",
+      "ticker": "PLTR",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Palantir Technologies Stock (PLTR) Soars on Friday Following CEO Alex Karp’s Sovereign AI Comments",
+      "what_happened": "Palantir Technologies Stock (PLTR) Soars on Friday Following CEO Alex Karp’s Sovereign AI Comments.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T15:34:47Z",
+      "first_seen_at": "2026-12-18T16:04:05Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir Technologies Stock (PLTR) Soars on Friday Following CEO Alex Karp’s Sovereign AI Comments - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQekk0RE1uRlVnOTExRlZWanl5cWJuYjlUc1ZUNzlnNVduOWFNSmJBVUpuT2VfcWZ4YTFSVG4yUk5jVzBWb045OFJTRnJ4UEljbVlTZDlOa3dFODkwc1E4dHhKQmJXMEhGY1d0LW5FX29LRm5CbWlJWXdwbXpzUjZkenJuUmN5WEpIT1dYcG5URk5zelR4WGFkU0VpM0JRMkZLdWQ3T0hWTGJwbHlZbkNLckRlQi1UTUNoVXNrMWFFUDdsbWc?oc=5",
+          "publisher": "TipRanks",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T15:34:47Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "e2c748d40aca",
+      "ticker": "SHOP",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment",
+      "what_happened": "LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T14:15:00Z",
+      "first_seen_at": "2026-12-18T17:57:38Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "LTC Reaches $1 Billion in SHOP Acquisitions for 2026 with a $48 Million Investment - Business Wire",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWXZnN1Q2Rzl3SDE3MW5pZkZGdmxtTXhtUW1ka0duZHJHUUhYSmNlUHZZYlNqVFotZkV4dFkyR2pUMUZ6dE1QcWEzZURNNU55NFBZQlUyTzUxelpXdkFhX19SY0xQaGk1b0JiaDJRT0k2bXB2ZXZManpFRV9IVGpmdmxpdVk3aUtUVXdvUGFWNjFGUGwwZkdvZDIxbHVldGpIdVRsYUREVUlKQXh5OHNBYS12Rnc5NmcwbTVnMVFzT0kxOE9nRjZUeXB3TWlkNDRHcDFpZ1ZSMnJsQ28?oc=5",
+          "publisher": "Business Wire",
+          "role": "primary",
+          "kind": "press_release",
+          "published_at": "2026-12-18T14:15:00Z",
           "form": null,
           "accession": null
         }
@@ -1598,305 +2360,44 @@
       ]
     },
     {
-      "id": "f0f60ab902e5",
-      "ticker": "AVGO",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Broadcom CEO Hock Tan Agreed to Higher Rates to Seal Anthropic’s $63 Billion Deal",
-      "what_happened": "Broadcom CEO Hock Tan Agreed to Higher Rates to Seal Anthropic’s $63 Billion Deal.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T19:14:31Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Broadcom CEO Hock Tan Agreed to Higher Rates to Seal Anthropic’s $63 Billion Deal - Observer",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16cmowNHF4OGFHRlk4VlhLVFhGZVVNblo3Tk80c1MzdXVjNHhIa1lvUHE0LWFwN0dGbmZ2WmJCSDN5MEF5TFdSZGdDTlJDTE9YUlFOaFh3a1JLejlPYmwzTEdheHhqak01NmdjUGtvNVpVMXJ6dE5UeQ?oc=5",
-          "publisher": "Observer",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T19:14:31Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "283b598e2487",
+      "id": "1d08945c5fac",
       "ticker": "NVDA",
-      "event_type": "Other",
+      "event_type": "Executive Statement",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 25,
       "tier": "Low",
-      "headline": "Watch Jensen Safe as Nvidia CEO After Lutnick Testimony: Ives",
-      "what_happened": "Watch Jensen Safe as Nvidia CEO After Lutnick Testimony: Ives.",
+      "headline": "Nvidia CEO Jensen Huang told lawmakers he had sex with additional foreign women, sources say",
+      "what_happened": "Nvidia CEO Jensen Huang told lawmakers he had sex with additional foreign women, sources say.",
       "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
-      "published_at": "2026-12-17T14:51:34Z",
+      "published_at": "2026-12-16T16:50:48Z",
       "first_seen_at": "2026-12-18T00:48:51Z",
       "is_new": false,
-      "cluster_size": 8,
+      "cluster_size": 2,
       "score_breakdown": [
-        "base other 30",
-        "+5 corroborated by 3+ distinct publishers",
-        "-10 older than 24 hours"
+        "base executive_statement 45",
+        "-20 older than 72 hours"
       ],
       "sources": [
         {
-          "title": "Watch Jensen Safe as Nvidia CEO After Lutnick Testimony: Ives - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMmpGc2FGdkMtUHJJRldJX2t3cWJxd3d5Unp6OXR3UTB6aVp6UjFRai1jMEduYzJYS014cEdOOUpTd0tTQkhIR2JCc1RpMVhuemlNS1VTcm4xLUswVERqTmx4c3lBMnRMTFMzUUdqbV9DckVMSklBa3B6dHNlNmREcTQ0eXZmM3BGcFNDN3QtcGNsWmQwTTI4SmF5dkJLOWtEUDBydmZLOGFUYWxZcmc?oc=5",
-          "publisher": "Bloomberg",
+          "title": "Nvidia CEO Jensen Huang told lawmakers he had sex with additional foreign women, sources say - ABC7 Chicago",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZFhsUEcwMk4xejFwUk9XdjN5dHBEbWxOdHBpTkM3bEhodlFqZ3dkdVNGVmNFeXdoUDVJc3J0ekJoZVc1NHBjUEUxRXZ5TnplMUlFQldYVjh1dC02Qnd4eTh1Mnh6S2NlVjlabTB2a291RHNaSEJHbUpXWHZHbWliRWhSZmtST3A5dzFoNnRqWXFtZlR5M2V5MnRRUkFfMDhHQm9CMG13dmh5WDBlMjRCMzdxZGxJSV9aYzZJNkppS0RZT03SAcgBQVVfeXFMTUowb1BqTjVRQVhlMTUxUWJDTHgtdl84M1p4UjdNRU9vUDg1TEdnUmduOE91cXNLelJodG5fVlc5bTBkTVRIakQtZHNUUF9VSzVKTTQzLVJZa1RrUVJ3c1dLR25qWmh4ZFNRX3QwaDE1SFo1V0ZlNGJqMXdlVFRWRGY5dzBMNkowZjVjbUxtNGFoMlpxeDU4TVNWMTJLVHNfT0syTU1DZG4wOFZsUzlBejYtbWZIejRTUXJESG9vdXR4LVI1S3M3YUc?oc=5",
+          "publisher": "ABC7 Chicago",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-18T00:00:00Z",
+          "published_at": "2026-12-16T16:50:48Z",
           "form": null,
           "accession": null
         },
         {
-          "title": "Lutnick expects woman in Nvidia CEO's affair scandal to be indicted 'very soon' - Washington Times",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUTVVdnU5WWU1ak9qcGpiNFhVNEpWQWhWc0lsekt2WjJGWlhkaXZvdzMtVEszN0RSbFFVcFRkdEpCZlJDSVVlR1ZtamdhVjd3X2FUUzNSZHFLakxyNHhmRmJvdVNESmIwbXR1aWFMQ0tNNnJsYXVBQll2WTc4dFUtUnh4S3o0bzlMTExiNmFSZUZXWHBqMEJXaA?oc=5",
-          "publisher": "Washington Times",
+          "title": "Nvidia CEO Jensen Huang told lawmakers he had sex with additional foreign women, sources say - ABC7 Bay Area",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS0R3V3JMTVpkMjFTRVQwOGFDM0Q2d1NvdWJQcmxMTUU0dWh2czZfX3RhTjctdlVCVUd3ZlBBRV9GSERhV1FWVm5JcTY1alMwNldJM1RSSUJmZDZpc3pzMWpmanFac0V1bXpUenhpT2FoeF9IYkphN2NOOVl0a0NIRHRzaWRwUGJVRWhad2FxdTdJamJJOWVua2VmTlR3S1d4X3BYdUt4VnRTSzM0NUtuRzVLcl8zal9Gc0QyU0xZZ9IBxAFBVV95cUxPVDF5cDFDeUZrbG9aUGNvS1F6akNjSi14TURrNDRNaXQtUWJtNUpJZVpnSVJfS3MzYWdHTXQ5Q3BmU0RDY2E0aHJLaVNkb3Q3TmxIOUw3UXVvTk1Oa0ZCYXlNcE1MckhGMm5LZ2tyeGlZd2dyeXVvbzQwSjI4Ni1vZWU1MkNlX3dxMFAtdzk3TnJvSFduSnN4ZW5YcFNjYzRmV3N4VWw5Tm9GcFQ1Z3VPUzA5YU1FaDA2VTRSTE9QUG9pTUF0?oc=5",
+          "publisher": "ABC7 Bay Area",
           "role": "secondary",
           "kind": "news",
-          "published_at": "2026-12-17T14:51:34Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Lutnick: Alice Huang, who had affair with Nvidia CEO Jensen Huang, will be indicted - The Hill",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPODVLN2paaHNsbUllU3VsbWJTY2tnOEs3cVlwMmY5ekZFd2lmUXJZb3VwVTZQQUwyMWNKcTZaRWxpS3RYVlZfLUlIZE1FRUE2N2NjYlNid0Y5dzNIYVJoeXlSOTcyYmd5TGUxR0x3RnRTNUxPcG1ycGFYNktrX0NLY3pUTmRjZmFfQTh0S0paSHJYb0sxVFHSAZsBQVVfeXFMT25aNWU1aWZpZnlrSHV2Y3JNRTE0ODJmUTNweW00cFFrWk5tSzZFVERKN1NVZDFoQzUzaEVRMlAwQmRHdHBmMGd5VVhZU1ZaTVNfbG1lQXJBZzZCZThvMW96S0R2OXdKQjNnaXhUbmppeksxUDdjT2Zhc2FMMW9nS1VpRDJSdlY2alZVUENBbnBQQnNPVUVQc2FfNm8?oc=5",
-          "publisher": "The Hill",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-17T15:28:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "US to Indict Chinese Woman Nvidia CEO Had an Affair With 'Soon,' Lutnick Says - PCMag",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXZCS3RfOU9BeWdFYVA0b1JlSWtBZnVHSU93c2JqNDljOFY3SXczeXg4cVNqb0lOQ09kWFFHbUhpMXpGUzh2b09ZVjVSR3ZfTUZyRWJ0UzFSOF9BQ2ZTZU5SeWNLQy1fZ1l2LXdudEtuUUQzdTZzWFVIeUFfWjNsaFg0ZGdPc293MzM2MDgzRXFqOWwtR1lqVzdQaDh3bkRjdHpr?oc=5",
-          "publisher": "PCMag",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-17T16:42:01Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang - TechCrunch",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHJCNWZtRFdnblhmS1JqRm96bVdwMmxSY2R3SVV1UFdnVWNJNVdSamNQSmxpRUs5N0tycllLWHk5VGtQN0E3UkNwT2V2c0l1QmQwZW9EOHdOUjRfZVRHZzBBMjNMM2dkTlpxZDExYXhGcmFNYW9sMTRpUlQ4NnRyXzZCLXdYWm9sSXF1RkJ4TQ?oc=5",
-          "publisher": "TechCrunch",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-17T20:52:29Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Watch Huang Safety as Nvidia CEO Holds, For Now, Says Ives - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX0NlSl9mVmVNWXJSSnZrTGoyV2pwSzVwNFFkcTJxZ3VRRmFQLS1SOFNpd18wMHF3ejNtU1BXM3NSUFMtUXlkOVMxMlFnc1dpWGo5Q2hXdUFXUFZhTDJjOENEVWdUMzhrRjNPTWlVMG8zcUVxU19yTkthWWstdGdvdGJoaExGT0JCOHYwN1A1QWZpYzBiM3B5Wll4NGxMTTFUZGJEb2VCZ1A?oc=5",
-          "publisher": "Bloomberg.com",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-18T00:00:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Huang Safety as Nvidia CEO Holds, For Now, Says Ives",
-          "url": "https://finance.yahoo.com/video/huang-safety-nvidia-ceo-holds-160825590.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-18T16:08:25Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Nvidia’s Board Talked With Trump Administration Before Reinstating Jensen Huang as CEO",
-          "url": "https://firstformoney.com/nvidias-board-talked-with-trump-administration-before-reinstating-jensen-huang-as-ceo/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-18T20:58:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "5ca98f4a4e61",
-      "ticker": "MSFT",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Classic Outlook gets a lifeline, Microsoft will let you use it until 2035",
-      "what_happened": "Classic Outlook isn’t dead yet. Microsoft extends support to 2035.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T13:28:02Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 4,
-      "score_breakdown": [
-        "base other 30",
-        "+5 corroborated by 3+ distinct publishers",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Classic Outlook gets a lifeline, Microsoft will let you use it until 2035 - India Today",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSVpUYzNET3dpZXVzSGxsVGZ4MnhSdkdqLUthb09ZVWhhTVpxT3RJbE5WRWRMM0ZkU0pfZ292bDNuc285N2I2blhuWlFtZ0lTNmFYWG5qaVpIOFhQeXB6WU1qUlFQS1VSYXNnN0VQU1AxRlBmZnpSTGJNV0xoYkxhNllocUtGdXBIVnkwY0JUSmpKLXVhQ0lxeUhmemxPeHhidEE1RHR2N1ZEa1haY05kRHc3bXZtZmxwOUNuTGtuSHN2YWZqLTNuTVVkT2FZNjRySEpnbktOT0FGckc4UnVXSmVQd9IB6AFBVV95cUxQNFFUNHR0NUd2eE5JMU0tUlNJQVBLeHZwSWxBNl9SQTBBSjl3U3lpS3BmUVNBU1RkZGc1UGFzY0lpRkR3cDdlN1VpaXNHQVVDdUZfTUFjV3g4cjhIQTlVbW5RYktnV2VacHpreFYyVnJJZ0tGbFgwS2lDejNUcFdfU3RyaWJ6a1J0UW1pNzNCS3BmVjdZRUJ1R3lRSC1hVWlTWWtYM0EwYnVMRUoyRXFycWtlQ0x2ZDBPbXRUYVh2cTJjSTVpOXp4TUxyeUZZWmVxX1hoMFJ2bS0xXzdKVzZ3T1VkVE1OTHdE?oc=5",
-          "publisher": "India Today",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T13:28:02Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Good news Outlook Classic fans — Microsoft extends support to 2035, adds button to launch new version without closing the other - TechRadar",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU3V0OGx4V2VEMnptQm15dmZfQzNkbkxZYVByVWVVdG9zaW5BY2JmUC1xY3VzRzRMaGNYMzN4NllkenFnZjl0cVRkT1I4bi1iTkt5dWRYNGdSdVVLUC1qaExMMng3djZpTnZNSDlxa0lfM29fOTk3QzF5U29WZVZYTFd0bkRmVm5Pa2VRWU1aSXd4M2pJcF82Z3o3cE1PNi1KNlZTbWRTNG1YWDNFRmQ3S2txZ2lIblI2TlZKc0dLT2FLa20tVWVkT0RoelFpVEFwaTdLdzczOEhaby00amVNcTU5Y25PUU5wZHc?oc=5",
-          "publisher": "TechRadar",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-17T14:05:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft Extends Support for Classic Outlook Until 2035 - Mezha",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYU4zRVJTbWxDT0xJRzB3TG9hdHd3OE5hUzBNaExtT3VrMk1ZN3QxVUEtX2EtbV94RDJYdVgzYmQtRUZOZW1iRVhWQWVQY20yLTJHOUotZmkwTmZwV0JTemdweGRRcjU2cjJVR2stMEI4OGpFUU1laTgybXBsRE9Qb0xnMWdtdEl4dXfSAY8BQVVfeXFMTUI2VGZ2bi01M3Y3emJmX1d3X1BYZWlkcHU1R3FaX3lLaFVETjN6VGptSWJqenBhWDNUMlZGMUFaVWFnMi05UWxDd1Z6dV83bWJLTEU1WWNkaGJxUmJ1VnJXZUt1VU1KUlZKVkwzd3Z3NEZhWFdNb3VDVG5qd3VFUG1wc3FLV1dnZEt1ZnhZWGs?oc=5",
-          "publisher": "Mezha",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-17T14:55:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Classic Outlook isn’t dead yet. Microsoft extends support to 2035 - PCWorld",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNektVX2xXX1Y3dVpBOUxjMDlWdG1sQnJnblFHV09Zd2tDZ1kzWUVXUUxDTWk2OWhXeHNtcmhYdlRlM2RaWkVkSExHVXlnaW10cHltZUFwRXdXeDRWNG1VckhwSUF1YVJLNXZiQVV1azBGaEl6UjktSjZ3Rng3WFlhemZOb1ZOYnd3S3pNeENleDJyRU1IQjVuSU9obWJGa184dnNuRFBJTzVLNzktR3VydA?oc=5",
-          "publisher": "PCWorld",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-17T18:43:57Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "adc818646bff",
-      "ticker": "MSFT",
-      "event_type": "Other",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Microsoft 365 Hit By Another Outage, Users Report Repeated Login Failures",
-      "what_happened": "Microsoft 365 outage: Users hit by Outlook, Teams sign-in errors, company issues update.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T10:25:30Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 4,
-      "score_breakdown": [
-        "base other 30",
-        "+5 corroborated by 3+ distinct publishers",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft 365 Hit By Another Outage, Users Report Repeated Login Failures - Outlook India",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQemlSY3hrRWJITS1qLXM0MnFsT0hET2RIYVZ2b1Q0SkExOVBxdFE5eTAxcnBremU5MWdfQzdKT0VlaEFmbjhKLTZveXhydFl0TngzYW53UENTSDZ5cHFSVlpvRktJemJESkpGSURNSWhaRHZsLV84ODdZTVZ4TzNhSVdUX0dwTHJXZXVGMUdhUTlTVk9RVE16RElvNnQwT0J1Sm5KRDRkR2NmcDhpNEVGLTdpSHNzUdIBwwFBVV95cUxNRGJWcHJRM3dJSlhBbjVjREd1VjRUcFRaM0k0aGVtVkZjLWJJWEJtRTVwU01UNGhGaFdUYnJBYzZDVGdXc1lGTnBEcWRTRHRfZHk1czlVMHVMUC1nMWtDYnVoNUFteGdWYUtqbktQNGw4a3BKQWRSbTlUaHlVSlZTTXA0djJsejhOeXBjUldBNkN3c3M3X1VlR1Nhd1V6emdBS2RidDNjNkZNUmRhQkVZMVNnLUstN09ONFNLXzNoWk00Y28?oc=5",
-          "publisher": "Outlook India",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T10:25:30Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Outlook, Teams, Other Microsoft 365 Apps Face Sign-In Issues - NDTV",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd1B0WnIzVkRiQmJhdDJORzBBc3BiTTQ0Q2E3ZEVRYktUUGZBamlCVjZCNDBxZlNRcmZBMWU4SjhlbE1NMXQ0MEhwREl6aXRzTmNpXzZrTmRUWW1RWEp4ZVZRZFBOdmpFcWlENnVvUHhHUUY3aTFLWUdTUEFQRXlZZ1pENjA5YjlzaEhJTFNyMFlEa1JXUjVHVl95bVpRVWZnYUpuNHo2ajZrM0l0bjFpc0V2TjRFNDjSAb8BQVVfeXFMTXFjNnZ2NkV1eXlMbHZRc0JRN0tsMEhHbkI5XzQxV3I0cVBQQ1pBVTlfcGtoTG5QZnotQUVUcVhpSnFUNGtGNDIzcW10QzNFT0Z5Si05OE1GblNtdWxMcTNxMTRHUEF6MW1YZ0lLcGhPT09rbGd1TTdLU1dMSWNMTTVPWVNkVjZ3RjI1cWhBLUFzcHpNQThsUjZ6NlhxVVRlXzYxUldzeHp6QzJPcE1uZjY0Ykt3RjFvSzFyVDF4YXc?oc=5",
-          "publisher": "NDTV",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-17T11:06:41Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft 365 Outage Disrupts Sign-Ins To Outlook, Teams And Other Apps - News18",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcGdCUkd2V25KdDBKY2M4UklETTJZV3lZT2s1R3NHR3o3QTNmaXNPNUlkNm9BV0JaQ1lfUHdyR2c1RnpUX1hEUktWd3NpSkl3cTMxY3hsZnNZQllJZXZRSnpudHplS3RHTzJiU05jVDBTMmxubjA4T0puOFZyQllHQWdVY2Jfd2p5ajJRRHViUHFRdEpJWFVFQXNxSnUyTm1Ed1JBX25lTlBJcUI5d2NvYWRGMUhPdXpjb3BF0gHAAUFVX3lxTE1IazFGWkZDRlNJa2EyQzVYSkJabTZzV1Z0LXNsZV96ZFRTQWZpSlQ2X0NGS1JCRmY5OXg4MWRIMDZYODBKeGZQQmxMYWhHdEZnbk9WOG9mLWtCNzNabU52ZGpRb3gycHVwOWYyVlM5a0RsOTFLemU2TFhSYU5HSUxFdTN6Mkd1Qm9DZWU4YXgwTnJ2QUdUaUQwUWVBa0FELVF6Y3RiZEhkWU5SNi1SdVpkREZjNGY4WlV4ZXNka1RkaA?oc=5",
-          "publisher": "News18",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-17T11:34:24Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft 365 outage: Users hit by Outlook, Teams sign-in errors, company issues update - Storyboard18",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTGFXMkdPVUNNYjZiem1uSkdqX19iM1F0VF8xcTJaV1pOOGFlTk9RS1JUa1k1M2RIUmRROFJFN1BUdWRHTjZmNGNKSnI0TktZTFRhX1ZaUnFLeGFPdHU3c3lBWlVTY2xRR2J6NmJ3VENJdWFEZ0VkYmFLSVBCb1JJN1VjTTdhT19zVUN5UFFNRC1wdFhaQWwtYTRDVHdSM1lYZ0ZWMGllYzg1dVJQc0ZYc2EyV1czZVFialFCeGI0bHo1TkhYZ0h2U0liWWXSAdIBQVVfeXFMTkxvTUxMZmwxM21jdFpZdURaZ0UxOVpFZzZwOUNCZHNIS0duQ1ZCazZ4TE13Um16Q3VMRWdMcjlZRkxCbElSakNCdUhMTGk2dWh4OUlkV0hnQWZlTGx1dmtTb1FTWGkzZ1l4QnpjamdyOUlpQzktYW5jT3hWMDFENEpzb0E1MmM4TlhkamNZNFlqSERyNFo3RUQwQ3ZFcTFERGxCcnZqQ3RxUnRkVi01VXF5VzR1Z2U5MU11dnNvY0VQTGdCMDVRbThZS2xBNFJ4dkJ3?oc=5",
-          "publisher": "Storyboard18",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-17T12:59:46Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "6f1061fd2c7d",
-      "ticker": "AVGO",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Anthropic Stock Outlook as $1.78T Market Cap Surpasses Meta and Broadcom",
-      "what_happened": "Anthropic Stock Outlook as $1.78T Market Cap Surpasses Meta and Broadcom.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T04:17:20Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Anthropic Stock Outlook as $1.78T Market Cap Surpasses Meta and Broadcom - CoinGape",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeVZLbEtsTGdRMnZnTlNta1JWU3ZDYU45U0xXcThCT2JqRHMxbml1MGEwR3hOVGhiTnBhWU1sMkhjcENwQVhNNjVfSDZxNWdnS0JjRDdWdWhGS1ozYUhobU56d1g4b1RfTmk3YmMxYTBTR2lDaHhpdGtyb3lXZ25IRnVNT3FMcWptWFdBWWtKRldEMDVxSXpKRUxTQ0JzS3k3VzFz?oc=5",
-          "publisher": "CoinGape",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T04:17:20Z",
+          "published_at": "2026-12-16T16:55:40Z",
           "form": null,
           "accession": null
         }
@@ -2049,496 +2550,305 @@
       ]
     },
     {
-      "id": "33fe764e9739",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 20,
-      "tier": "Low",
-      "headline": "House Democrat Accuses DOJ and FBI of 'Brazen Coverup' to Protect Nvidia CEO Jensen Huang",
-      "what_happened": "House Democrat Accuses DOJ and FBI of 'Brazen Coverup' to Protect Nvidia CEO Jensen Huang.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T23:12:02Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "House Democrat Accuses DOJ and FBI of 'Brazen Coverup' to Protect Nvidia CEO Jensen Huang - International Business Times",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TV2xwbV9Ub1Y1RnZLUmQwSGFQQlhnekJMS3RMaUhkTFN0cjFWU1RVY1dnWjlLMm5FYTdTaHlCT0tuOExyNVZOU1gzUHZoR0xlWGRzM0hiUF9nWUxyUlRGNEwzT2JoaTJFZkc4Q3FldWp4OEJjTzdKNmtSdkdpUQ?oc=5",
-          "publisher": "International Business Times",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T23:12:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "c66124422902",
-      "ticker": "NET",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 20,
-      "tier": "Low",
-      "headline": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
-      "what_happened": "CPU demand looks set to soar",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T22:44:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base other 30",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPelRnZFpORWdycFQ3QmdaMEtiTVRlSm1VVnY0SkNuczE5ckdreHgyczRIQ21uMFVBQ2NHNUVyWVRTUldTaVM3TExrSGFKMFpFQVg0VHBuQWpQcFRZZ2tNQ2ZNbGx2bmVtdVlwT2NmWkJUcGtJRFBfVmhUZ0J1N2xNdXRRUTl0Rjc0bnh3VW9MRk9pM1NQeHhBTEZMcS1UREdqcm92SXpjU3I?oc=5",
-          "publisher": "Nasdaq",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T22:44:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
-          "url": "https://www.fool.com/investing/2026/12/17/cloudflare-just-delivered-great-news-for-intel-amd-and-arm/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-17T22:44:01Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "7110895b3a37",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Negative",
-      "watch": true,
-      "materiality": 20,
-      "tier": "Low",
-      "headline": "Lutnick open to DOJ investigation of Nvidia CEO",
-      "what_happened": "Lutnick open to DOJ investigation of Nvidia CEO.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T19:26:46Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Lutnick open to DOJ investigation of Nvidia CEO - NewsNation",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMlVHRmlCMHRkME5VNk1FS1Q2UGNnbHhINGhKRzd5LXp2WFNQM1E5UDZrNFQwQ0JGMmFybktsZXAzQndnd21QdXVKQ056OV9JY1RaUFdWajNtbnZvRTFYX3RPbkJCX3JUdkNkMFpsaHJBOHRQSmJtckw1dktDcDEtZ1pR0gGHAUFVX3lxTE53LVc1Q0prUF94Z3hlVUNyV1E3ajhSdExYRnZhT2p6XzRRMlgyN3oyRElIYmtOQjRCeE9OZndFZ0RwY0pQZmVwSHNha1dxSzMyaWVLWjZwT3pQMjV5R1QwYloweTQwU0h1T2Y0YXROcG9DUm9yakhEMDhsY1NmSVo1Z0pNWXJWNA?oc=5",
-          "publisher": "NewsNation",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T19:26:46Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "f90c2c48f0c3",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 20,
-      "tier": "Low",
-      "headline": "Nvidia CEO Jensen Huang Admits to More Affairs, Including With Foreign Nationals. Still Nothing Has Dented the Real Value of NVDA’s Stock.",
-      "what_happened": "Nvidia CEO Jensen Huang Admits to More Affairs, Including With Foreign Nationals. Still Nothing Has Dented the Real Value of NVDA’s Stock.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T18:50:03Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia CEO Jensen Huang Admits to More Affairs, Including With Foreign Nationals. Still Nothing Has Dented the Real Value of NVDA’s Stock. - Barchart.com",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPUEpqcVVsRDRIRTJWTldFb0w0U2NJel9YQXowN0g4YTdLSTFVUDNlT0dJT2lnTXFuRndNcGxDUVVBTFp4MWxOcXZhTDRHWEhmMmVyU1llU3Zma3Y3Z0FzcHIxTWo5R2k3ZnVpUkg4MF9CTnhVWWN5NHBCbmY0M1NhT3o1WGduYVhCOVRRRWlnRGhvVFJWTWRDVzJNX2hMMGtZeFlSWGJYUmVaQlYxVW4yaXotMHZUczdRMHBDRnVFYlJYalphdzcxUlhTd2pGa2lJZHNJSlUtQ3JRR0VxOHZVXzgtWXY5MTlLX0pvSktISkxsYVJhRWJBbFRZVDJEWmZfUkRxa3YxNi1pdw?oc=5",
-          "publisher": "Barchart.com",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T18:50:03Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "ef09fbc9db8f",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 20,
-      "tier": "Low",
-      "headline": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case",
-      "what_happened": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T17:11:26Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVWRfaG1iZzZjaXIxc0lSdEhyYXRVT1VTQjhKdEQycDRUMGU1RmZGMWxUV0pETlczVDhEQlFSTlBpY2JoZEpsampLRFBWR2VzTDg4Y3lmUTJRVjBkanhHNkthdkpjMUFrbEd0SFdCNUk3dWhPS3loZU5QSm5ET1d2a2NnSU5iTUp5QmExd2cxR05rQ1cyTlZqVXF0OVpGY0xUVXdoWWtOWUI0VlZVSHo3cG81RUc3ZVNhM21TNFdmOEN3bnRsbXQw?oc=5",
-          "publisher": "Reuters",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T17:11:26Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "f639f8232ba5",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 20,
-      "tier": "Low",
-      "headline": "US commerce secretary says Alice Huang, Nvidia CEO’s mistress, will be charged ‘very soon’",
-      "what_happened": "US commerce secretary says Alice Huang, Nvidia CEO’s mistress, will be charged ‘very soon’.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T16:40:33Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "US commerce secretary says Alice Huang, Nvidia CEO’s mistress, will be charged ‘very soon’ - EL PAÍS English",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQWVLUEdxTXhLR3BLckIxY3FaMnAteHV6ckZOSE5Ua1RqM0hyOUdwdmF1R2doUnJjOE1jcVQwNVkxZEk1U0tsMGVJQ1dTX3FIQWFON3FBakY1ZXJPa3p0OVFEYmdRa1otZXlscW1mcGZ4N25aVjVPQ2o5eWVHX1lyVS1ib2RXX0pGZFM0TkJqVDZ4QlU3TnlNSVVTYng3Sjh6RlZvY1F0ZUtxN19pRXQzQ3FwV2lXNDJCWk82QnlxaGV6bzRHZjM4S3Y4ZkdrZ09DbUlF0gHnAUFVX3lxTE9xVGxIdW04ejZCMS10eF9nMG5oemtwejhPLU1CZms0YV8ySkdrQWxvMlVTejMtTDNKWDc3NzF5SmVMZ0sxVjlodFppNFZzNjluamZ4VzhNMm50UmM1REkwdUZLWUlsbDI1dXRQZHI3ZWZDY0paOXdJWGJ0Q3ItOHR3emg0enVacm5nTm1KVWo1YlJPWWdqVXNaLWpVUkdRTDRUN216by13aUtZXzROTFJBVmZlNzVsdTZ5VzJ3NF9pTUkzdlRwbHgzUnFLOW1ZX083OThTMU16S1B4YlFRSWNJc1Z4Q3d3OA?oc=5",
-          "publisher": "EL PAÍS English",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T16:40:33Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "8b29293c93d7",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 20,
-      "tier": "Low",
-      "headline": "Lutnick says Nvidia CEO hated export control licensing",
-      "what_happened": "Lutnick says Nvidia CEO hated export control licensing.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T16:13:08Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Lutnick says Nvidia CEO hated export control licensing - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85RFdpR3pfeXBsVkdRV1h2c3FNZmx6dWVDTDkxY0twN0FyWDktN0hfbk1JRlBWdUl4dDdwazlJS1FocUwxeDRPTUZMQkNEU3FTaUgwYURpTUd4cXNDY2VvcGZtVUszN00?oc=5",
-          "publisher": "Reuters",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T16:13:08Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "a7dc99629caf",
-      "ticker": "MSFT",
-      "event_type": "Other",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 20,
-      "tier": "Low",
-      "headline": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
-      "what_happened": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T16:10:16Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Is Outlook down? Microsoft reports Outlook outage, email errors. - Mashable",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
-          "publisher": "Mashable",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T16:10:16Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "1ca77c59c5e1",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 20,
-      "tier": "Low",
-      "headline": "New York probes Nvidia board over CEO’s affairs, suspected chip smuggling to China",
-      "what_happened": "US lawmaker demands briefing over alleged failure to investigate Nvidia CEO, chip smuggling to China.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T12:57:59Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base other 30",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "New York probes Nvidia board over CEO’s affairs, suspected chip smuggling to China - Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQalJlanJKZS1XOGxyVEFZVWpPbFlBMjVSTkFWaVNiMVIyVnI3bGFESWhlNTAxMTNGWmpXbm1VTS1ZZHVNZWhGbGtJZGUwQkdaWkRUTVcyZTE3R0RvbjlWNmtYV0ZwX1d5dHExRHlkTEdYYkNMenhYc2xHSFUwNGdBcm1hZU5kUnpESXNva215ZWEzZTJaMWFhek90c0VlMFhfVE9pNVFzS2RWTUFiQUhKWlhXbXZiR09aMDc3NUpLRGw?oc=5",
-          "publisher": "Anadolu Ajansı",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T12:57:59Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "US lawmaker demands briefing over alleged failure to investigate Nvidia CEO, chip smuggling to China - Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd21KUEFaZUZ5MFJGT0V2NE9VX3M5cVZWUVAzN3FwTzk2ZGM1U2hNM0l1bGhJM0FWXzNZT0RoTGdMdjN1MUtDRlhTSzlRekdiMWZoc3c4eWZzTDc3WktIQmt3U1gybW5TcThVSGMwbURvbUJFdGxLN3IxUVFhZy1PQ1ZaNFAwNnM4b1hNcnNDY1BpbGwyUWFpYXItN0MtNFJNMU5qWk5sZ3Y1V1UxVUpLUmJOMDY3eFl6OEp4MENQY2xsWmw1N2hMU0h0bWFMaU82UzRZcXJ6Nlk?oc=5",
-          "publisher": "Anadolu Ajansı",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-17T15:50:46Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "aed18ce1f3b0",
-      "ticker": "CRWD",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 20,
-      "tier": "Low",
-      "headline": "Software stock outlook for 2027: analysts bet on Snowflake, CrowdStrike and others",
-      "what_happened": "Software stock outlook for 2027: analysts bet on Snowflake, CrowdStrike and others.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T11:55:55Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Software stock outlook for 2027: analysts bet on Snowflake, CrowdStrike and others - Invezz",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZDVoVUJIY3I0OFlxR2laNkE2M09XVFYtRlBmS2l4eU5JYmE5dWd1OElEeXpZU0NtYVo0ZmduR1NJWUhIZU9uUWdZSUNKckM4Z3NtNUQ3SmJTd2c2aUNHdEUwek9HeTN6UURENDR2N2dQcHJ5WGJ0TzIxbHpoa1FZZ09SX1VINDNPQVU2Zlp0MnAyQXEtRE5POTVwWDRmclU2Y0lEZ3RfaXlKaE5kMFYxNUhycmNjR1k?oc=5",
-          "publisher": "Invezz",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T11:55:55Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "2d405737c7ae",
+      "id": "f0f60ab902e5",
       "ticker": "AVGO",
       "event_type": "Other",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 20,
+      "materiality": 15,
       "tier": "Low",
-      "headline": "Broadcom Earnings Review: Strong AI Chip Growth Drives 2027 Guidance Higher",
-      "what_happened": "Broadcom Earnings Review: Strong AI Chip Growth Drives 2027 Guidance Higher.",
+      "headline": "Broadcom CEO Hock Tan Agreed to Higher Rates to Seal Anthropic’s $63 Billion Deal",
+      "what_happened": "Broadcom CEO Hock Tan Agreed to Higher Rates to Seal Anthropic’s $63 Billion Deal.",
       "key_numbers": [],
       "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
       "summary_method": "extractive",
-      "published_at": "2026-12-17T11:00:00Z",
+      "published_at": "2026-12-17T19:14:31Z",
       "first_seen_at": "2026-12-18T00:48:51Z",
       "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base other 30",
-        "-10 older than 24 hours"
+        "+5 contains a quantified figure",
+        "-20 older than 72 hours"
       ],
       "sources": [
         {
-          "title": "Broadcom Earnings Review: Strong AI Chip Growth Drives 2027 Guidance Higher - Morningstar",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcF9pV20yYUJ0cExQRjhGVm5VaFN0WmtlQzJiRkYwbGRwekRvZmJCOFRJX05EdHhFZkZ6N00zLWZuMnhWTTZEaXFaTjJROTlqNE9CNm1XTnB2S3c4bUNxel9IVFRnZUJTaEczLUVCOUpRSlRRMnZqd1hqOHJYLWN6SGM5a1VJd21TUld2VEVIbm5jdHltVnhwaGYxcTkybFBfNlhIU2RjMEdjYUlUMlE?oc=5",
-          "publisher": "Morningstar",
+          "title": "Broadcom CEO Hock Tan Agreed to Higher Rates to Seal Anthropic’s $63 Billion Deal - Observer",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16cmowNHF4OGFHRlk4VlhLVFhGZVVNblo3Tk80c1MzdXVjNHhIa1lvUHE0LWFwN0dGbmZ2WmJCSDN5MEF5TFdSZGdDTlJDTE9YUlFOaFh3a1JLejlPYmwzTEdheHhqak01NmdjUGtvNVpVMXJ6dE5UeQ?oc=5",
+          "publisher": "Observer",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-17T11:00:00Z",
+          "published_at": "2026-12-17T19:14:31Z",
           "form": null,
           "accession": null
         }
       ]
     },
     {
-      "id": "614b10027c13",
-      "ticker": "IBM",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 20,
-      "tier": "Low",
-      "headline": "IBM Forecasts Five Major Changes for Companies in 2027",
-      "what_happened": "IBM Forecasts Five Major Changes for Companies in 2027.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T04:46:47Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "IBM Forecasts Five Major Changes for Companies in 2027 - 조선일보",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbGJ6V1lSYmVPeDViNl9jUHpiUEpuNW0xZHU0c3IzQ3RGVnBxR3h5UWlFMVd5V2hHZzBzMHRNcDg5TmRVODhHZHBMdUk2c3FDSnB3bGhkdzg5UnhWb1FrRk1sb3lVbVlZVHdab1Vqd1I3R3ZzLW1pYWJOSVBGLVFrMWhLMDktMlFE?oc=5",
-          "publisher": "조선일보",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T04:46:47Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "eb4c5e7acb99",
-      "ticker": "PLTR",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 20,
-      "tier": "Low",
-      "headline": "Alex Karp, Palantir CEO and outspoken critic of Europe, builds a luxury villa in Liechtenstein",
-      "what_happened": "Alex Karp, Palantir CEO and outspoken critic of Europe, builds a luxury villa in Liechtenstein.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T02:21:45Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Alex Karp, Palantir CEO and outspoken critic of Europe, builds a luxury villa in Liechtenstein - Le Monde.fr",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPd3lIMDV6XzNKaFZNYVh6Q210VHE5WEQ3N0NjaGdHNnVPVUpVbEk4MjFqTGJCblhNTXpfS1lZT2RyVTNkdVM0ckNVUXJkeUx2UG4tVExUXzZMTGpudUFCblpoRF9sYi1uV2RVcy1DbWlDZi1OSkpucHBNLWN3djRTb2x1WVVmVEd2RDFGWjFRMDAwTmNlM3BWZTY5c3dVbURwdHRsZ1UyOUFZaUZjbnlpRjRDdU9kYXkwUUw2SVZYMnphWW5DY3R0UlZORlhzdzhSYWNzWmtxcDBYSi1SZkw0QnFEOXE2ekhtREVRSG9fSzVRX0U?oc=5",
-          "publisher": "Le Monde.fr",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T02:21:45Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "1273a4ba8925",
+      "id": "283b598e2487",
       "ticker": "NVDA",
       "event_type": "Other",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 20,
+      "materiality": 15,
       "tier": "Low",
-      "headline": "Nvidia CEO’s relationships with foreign women spark security concerns",
-      "what_happened": "Nvidia CEO’s relationships with foreign women spark security concerns.",
+      "headline": "Watch Jensen Safe as Nvidia CEO After Lutnick Testimony: Ives",
+      "what_happened": "Watch Jensen Safe as Nvidia CEO After Lutnick Testimony: Ives.",
       "key_numbers": [],
       "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
       "summary_method": "extractive",
-      "published_at": "2026-12-17T01:13:10Z",
+      "published_at": "2026-12-17T14:51:34Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 8,
+      "score_breakdown": [
+        "base other 30",
+        "+5 corroborated by 3+ distinct publishers",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Watch Jensen Safe as Nvidia CEO After Lutnick Testimony: Ives - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMmpGc2FGdkMtUHJJRldJX2t3cWJxd3d5Unp6OXR3UTB6aVp6UjFRai1jMEduYzJYS014cEdOOUpTd0tTQkhIR2JCc1RpMVhuemlNS1VTcm4xLUswVERqTmx4c3lBMnRMTFMzUUdqbV9DckVMSklBa3B6dHNlNmREcTQ0eXZmM3BGcFNDN3QtcGNsWmQwTTI4SmF5dkJLOWtEUDBydmZLOGFUYWxZcmc?oc=5",
+          "publisher": "Bloomberg",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T00:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Lutnick expects woman in Nvidia CEO's affair scandal to be indicted 'very soon' - Washington Times",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUTVVdnU5WWU1ak9qcGpiNFhVNEpWQWhWc0lsekt2WjJGWlhkaXZvdzMtVEszN0RSbFFVcFRkdEpCZlJDSVVlR1ZtamdhVjd3X2FUUzNSZHFLakxyNHhmRmJvdVNESmIwbXR1aWFMQ0tNNnJsYXVBQll2WTc4dFUtUnh4S3o0bzlMTExiNmFSZUZXWHBqMEJXaA?oc=5",
+          "publisher": "Washington Times",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T14:51:34Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Lutnick: Alice Huang, who had affair with Nvidia CEO Jensen Huang, will be indicted - The Hill",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPODVLN2paaHNsbUllU3VsbWJTY2tnOEs3cVlwMmY5ekZFd2lmUXJZb3VwVTZQQUwyMWNKcTZaRWxpS3RYVlZfLUlIZE1FRUE2N2NjYlNid0Y5dzNIYVJoeXlSOTcyYmd5TGUxR0x3RnRTNUxPcG1ycGFYNktrX0NLY3pUTmRjZmFfQTh0S0paSHJYb0sxVFHSAZsBQVVfeXFMT25aNWU1aWZpZnlrSHV2Y3JNRTE0ODJmUTNweW00cFFrWk5tSzZFVERKN1NVZDFoQzUzaEVRMlAwQmRHdHBmMGd5VVhZU1ZaTVNfbG1lQXJBZzZCZThvMW96S0R2OXdKQjNnaXhUbmppeksxUDdjT2Zhc2FMMW9nS1VpRDJSdlY2alZVUENBbnBQQnNPVUVQc2FfNm8?oc=5",
+          "publisher": "The Hill",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T15:28:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "US to Indict Chinese Woman Nvidia CEO Had an Affair With 'Soon,' Lutnick Says - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXZCS3RfOU9BeWdFYVA0b1JlSWtBZnVHSU93c2JqNDljOFY3SXczeXg4cVNqb0lOQ09kWFFHbUhpMXpGUzh2b09ZVjVSR3ZfTUZyRWJ0UzFSOF9BQ2ZTZU5SeWNLQy1fZ1l2LXdudEtuUUQzdTZzWFVIeUFfWjNsaFg0ZGdPc293MzM2MDgzRXFqOWwtR1lqVzdQaDh3bkRjdHpr?oc=5",
+          "publisher": "PCMag",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T16:42:01Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang - TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHJCNWZtRFdnblhmS1JqRm96bVdwMmxSY2R3SVV1UFdnVWNJNVdSamNQSmxpRUs5N0tycllLWHk5VGtQN0E3UkNwT2V2c0l1QmQwZW9EOHdOUjRfZVRHZzBBMjNMM2dkTlpxZDExYXhGcmFNYW9sMTRpUlQ4NnRyXzZCLXdYWm9sSXF1RkJ4TQ?oc=5",
+          "publisher": "TechCrunch",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T20:52:29Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Watch Huang Safety as Nvidia CEO Holds, For Now, Says Ives - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX0NlSl9mVmVNWXJSSnZrTGoyV2pwSzVwNFFkcTJxZ3VRRmFQLS1SOFNpd18wMHF3ejNtU1BXM3NSUFMtUXlkOVMxMlFnc1dpWGo5Q2hXdUFXUFZhTDJjOENEVWdUMzhrRjNPTWlVMG8zcUVxU19yTkthWWstdGdvdGJoaExGT0JCOHYwN1A1QWZpYzBiM3B5Wll4NGxMTTFUZGJEb2VCZ1A?oc=5",
+          "publisher": "Bloomberg.com",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-18T00:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Huang Safety as Nvidia CEO Holds, For Now, Says Ives",
+          "url": "https://finance.yahoo.com/video/huang-safety-nvidia-ceo-holds-160825590.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-18T16:08:25Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia’s Board Talked With Trump Administration Before Reinstating Jensen Huang as CEO",
+          "url": "https://firstformoney.com/nvidias-board-talked-with-trump-administration-before-reinstating-jensen-huang-as-ceo/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-18T20:58:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "5ca98f4a4e61",
+      "ticker": "MSFT",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 15,
+      "tier": "Low",
+      "headline": "Classic Outlook gets a lifeline, Microsoft will let you use it until 2035",
+      "what_happened": "Classic Outlook isn’t dead yet. Microsoft extends support to 2035.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T13:28:02Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 4,
+      "score_breakdown": [
+        "base other 30",
+        "+5 corroborated by 3+ distinct publishers",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Classic Outlook gets a lifeline, Microsoft will let you use it until 2035 - India Today",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSVpUYzNET3dpZXVzSGxsVGZ4MnhSdkdqLUthb09ZVWhhTVpxT3RJbE5WRWRMM0ZkU0pfZ292bDNuc285N2I2blhuWlFtZ0lTNmFYWG5qaVpIOFhQeXB6WU1qUlFQS1VSYXNnN0VQU1AxRlBmZnpSTGJNV0xoYkxhNllocUtGdXBIVnkwY0JUSmpKLXVhQ0lxeUhmemxPeHhidEE1RHR2N1ZEa1haY05kRHc3bXZtZmxwOUNuTGtuSHN2YWZqLTNuTVVkT2FZNjRySEpnbktOT0FGckc4UnVXSmVQd9IB6AFBVV95cUxQNFFUNHR0NUd2eE5JMU0tUlNJQVBLeHZwSWxBNl9SQTBBSjl3U3lpS3BmUVNBU1RkZGc1UGFzY0lpRkR3cDdlN1VpaXNHQVVDdUZfTUFjV3g4cjhIQTlVbW5RYktnV2VacHpreFYyVnJJZ0tGbFgwS2lDejNUcFdfU3RyaWJ6a1J0UW1pNzNCS3BmVjdZRUJ1R3lRSC1hVWlTWWtYM0EwYnVMRUoyRXFycWtlQ0x2ZDBPbXRUYVh2cTJjSTVpOXp4TUxyeUZZWmVxX1hoMFJ2bS0xXzdKVzZ3T1VkVE1OTHdE?oc=5",
+          "publisher": "India Today",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T13:28:02Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Good news Outlook Classic fans — Microsoft extends support to 2035, adds button to launch new version without closing the other - TechRadar",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU3V0OGx4V2VEMnptQm15dmZfQzNkbkxZYVByVWVVdG9zaW5BY2JmUC1xY3VzRzRMaGNYMzN4NllkenFnZjl0cVRkT1I4bi1iTkt5dWRYNGdSdVVLUC1qaExMMng3djZpTnZNSDlxa0lfM29fOTk3QzF5U29WZVZYTFd0bkRmVm5Pa2VRWU1aSXd4M2pJcF82Z3o3cE1PNi1KNlZTbWRTNG1YWDNFRmQ3S2txZ2lIblI2TlZKc0dLT2FLa20tVWVkT0RoelFpVEFwaTdLdzczOEhaby00amVNcTU5Y25PUU5wZHc?oc=5",
+          "publisher": "TechRadar",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T14:05:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft Extends Support for Classic Outlook Until 2035 - Mezha",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYU4zRVJTbWxDT0xJRzB3TG9hdHd3OE5hUzBNaExtT3VrMk1ZN3QxVUEtX2EtbV94RDJYdVgzYmQtRUZOZW1iRVhWQWVQY20yLTJHOUotZmkwTmZwV0JTemdweGRRcjU2cjJVR2stMEI4OGpFUU1laTgybXBsRE9Qb0xnMWdtdEl4dXfSAY8BQVVfeXFMTUI2VGZ2bi01M3Y3emJmX1d3X1BYZWlkcHU1R3FaX3lLaFVETjN6VGptSWJqenBhWDNUMlZGMUFaVWFnMi05UWxDd1Z6dV83bWJLTEU1WWNkaGJxUmJ1VnJXZUt1VU1KUlZKVkwzd3Z3NEZhWFdNb3VDVG5qd3VFUG1wc3FLV1dnZEt1ZnhZWGs?oc=5",
+          "publisher": "Mezha",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T14:55:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Classic Outlook isn’t dead yet. Microsoft extends support to 2035 - PCWorld",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNektVX2xXX1Y3dVpBOUxjMDlWdG1sQnJnblFHV09Zd2tDZ1kzWUVXUUxDTWk2OWhXeHNtcmhYdlRlM2RaWkVkSExHVXlnaW10cHltZUFwRXdXeDRWNG1VckhwSUF1YVJLNXZiQVV1azBGaEl6UjktSjZ3Rng3WFlhemZOb1ZOYnd3S3pNeENleDJyRU1IQjVuSU9obWJGa184dnNuRFBJTzVLNzktR3VydA?oc=5",
+          "publisher": "PCWorld",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T18:43:57Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "adc818646bff",
+      "ticker": "MSFT",
+      "event_type": "Other",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 15,
+      "tier": "Low",
+      "headline": "Microsoft 365 Hit By Another Outage, Users Report Repeated Login Failures",
+      "what_happened": "Microsoft 365 outage: Users hit by Outlook, Teams sign-in errors, company issues update.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T10:25:30Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 4,
+      "score_breakdown": [
+        "base other 30",
+        "+5 corroborated by 3+ distinct publishers",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft 365 Hit By Another Outage, Users Report Repeated Login Failures - Outlook India",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQemlSY3hrRWJITS1qLXM0MnFsT0hET2RIYVZ2b1Q0SkExOVBxdFE5eTAxcnBremU5MWdfQzdKT0VlaEFmbjhKLTZveXhydFl0TngzYW53UENTSDZ5cHFSVlpvRktJemJESkpGSURNSWhaRHZsLV84ODdZTVZ4TzNhSVdUX0dwTHJXZXVGMUdhUTlTVk9RVE16RElvNnQwT0J1Sm5KRDRkR2NmcDhpNEVGLTdpSHNzUdIBwwFBVV95cUxNRGJWcHJRM3dJSlhBbjVjREd1VjRUcFRaM0k0aGVtVkZjLWJJWEJtRTVwU01UNGhGaFdUYnJBYzZDVGdXc1lGTnBEcWRTRHRfZHk1czlVMHVMUC1nMWtDYnVoNUFteGdWYUtqbktQNGw4a3BKQWRSbTlUaHlVSlZTTXA0djJsejhOeXBjUldBNkN3c3M3X1VlR1Nhd1V6emdBS2RidDNjNkZNUmRhQkVZMVNnLUstN09ONFNLXzNoWk00Y28?oc=5",
+          "publisher": "Outlook India",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T10:25:30Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Outlook, Teams, Other Microsoft 365 Apps Face Sign-In Issues - NDTV",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd1B0WnIzVkRiQmJhdDJORzBBc3BiTTQ0Q2E3ZEVRYktUUGZBamlCVjZCNDBxZlNRcmZBMWU4SjhlbE1NMXQ0MEhwREl6aXRzTmNpXzZrTmRUWW1RWEp4ZVZRZFBOdmpFcWlENnVvUHhHUUY3aTFLWUdTUEFQRXlZZ1pENjA5YjlzaEhJTFNyMFlEa1JXUjVHVl95bVpRVWZnYUpuNHo2ajZrM0l0bjFpc0V2TjRFNDjSAb8BQVVfeXFMTXFjNnZ2NkV1eXlMbHZRc0JRN0tsMEhHbkI5XzQxV3I0cVBQQ1pBVTlfcGtoTG5QZnotQUVUcVhpSnFUNGtGNDIzcW10QzNFT0Z5Si05OE1GblNtdWxMcTNxMTRHUEF6MW1YZ0lLcGhPT09rbGd1TTdLU1dMSWNMTTVPWVNkVjZ3RjI1cWhBLUFzcHpNQThsUjZ6NlhxVVRlXzYxUldzeHp6QzJPcE1uZjY0Ykt3RjFvSzFyVDF4YXc?oc=5",
+          "publisher": "NDTV",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T11:06:41Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft 365 Outage Disrupts Sign-Ins To Outlook, Teams And Other Apps - News18",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcGdCUkd2V25KdDBKY2M4UklETTJZV3lZT2s1R3NHR3o3QTNmaXNPNUlkNm9BV0JaQ1lfUHdyR2c1RnpUX1hEUktWd3NpSkl3cTMxY3hsZnNZQllJZXZRSnpudHplS3RHTzJiU05jVDBTMmxubjA4T0puOFZyQllHQWdVY2Jfd2p5ajJRRHViUHFRdEpJWFVFQXNxSnUyTm1Ed1JBX25lTlBJcUI5d2NvYWRGMUhPdXpjb3BF0gHAAUFVX3lxTE1IazFGWkZDRlNJa2EyQzVYSkJabTZzV1Z0LXNsZV96ZFRTQWZpSlQ2X0NGS1JCRmY5OXg4MWRIMDZYODBKeGZQQmxMYWhHdEZnbk9WOG9mLWtCNzNabU52ZGpRb3gycHVwOWYyVlM5a0RsOTFLemU2TFhSYU5HSUxFdTN6Mkd1Qm9DZWU4YXgwTnJ2QUdUaUQwUWVBa0FELVF6Y3RiZEhkWU5SNi1SdVpkREZjNGY4WlV4ZXNka1RkaA?oc=5",
+          "publisher": "News18",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T11:34:24Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft 365 outage: Users hit by Outlook, Teams sign-in errors, company issues update - Storyboard18",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTGFXMkdPVUNNYjZiem1uSkdqX19iM1F0VF8xcTJaV1pOOGFlTk9RS1JUa1k1M2RIUmRROFJFN1BUdWRHTjZmNGNKSnI0TktZTFRhX1ZaUnFLeGFPdHU3c3lBWlVTY2xRR2J6NmJ3VENJdWFEZ0VkYmFLSVBCb1JJN1VjTTdhT19zVUN5UFFNRC1wdFhaQWwtYTRDVHdSM1lYZ0ZWMGllYzg1dVJQc0ZYc2EyV1czZVFialFCeGI0bHo1TkhYZ0h2U0liWWXSAdIBQVVfeXFMTkxvTUxMZmwxM21jdFpZdURaZ0UxOVpFZzZwOUNCZHNIS0duQ1ZCazZ4TE13Um16Q3VMRWdMcjlZRkxCbElSakNCdUhMTGk2dWh4OUlkV0hnQWZlTGx1dmtTb1FTWGkzZ1l4QnpjamdyOUlpQzktYW5jT3hWMDFENEpzb0E1MmM4TlhkamNZNFlqSERyNFo3RUQwQ3ZFcTFERGxCcnZqQ3RxUnRkVi01VXF5VzR1Z2U5MU11dnNvY0VQTGdCMDVRbThZS2xBNFJ4dkJ3?oc=5",
+          "publisher": "Storyboard18",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T12:59:46Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "6f1061fd2c7d",
+      "ticker": "AVGO",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 15,
+      "tier": "Low",
+      "headline": "Anthropic Stock Outlook as $1.78T Market Cap Surpasses Meta and Broadcom",
+      "what_happened": "Anthropic Stock Outlook as $1.78T Market Cap Surpasses Meta and Broadcom.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T04:17:20Z",
       "first_seen_at": "2026-12-18T00:48:51Z",
       "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base other 30",
-        "-10 older than 24 hours"
+        "+5 contains a quantified figure",
+        "-20 older than 72 hours"
       ],
       "sources": [
         {
-          "title": "Nvidia CEO’s relationships with foreign women spark security concerns - CNN",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSmFUbWpJTURoNHNjd1EyWHhPLTZLVVFmeWFMZFJXZjJFcGpWR0tXOWVCZUEwdXdoY0JFb05hZ0NNWlFieXJGLUVBeFd1NWFrMVFYMVE3TlpWbkJPclowZ0QzNDNYb1pXRjBMYkw5UXRaYTFrS3FuX1dGOGIwQTNJRUg0U3B6NHBrZm4wcXJJWQ?oc=5",
-          "publisher": "CNN",
+          "title": "Anthropic Stock Outlook as $1.78T Market Cap Surpasses Meta and Broadcom - CoinGape",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeVZLbEtsTGdRMnZnTlNta1JWU3ZDYU45U0xXcThCT2JqRHMxbml1MGEwR3hOVGhiTnBhWU1sMkhjcENwQVhNNjVfSDZxNWdnS0JjRDdWdWhGS1ozYUhobU56d1g4b1RfTmk3YmMxYTBTR2lDaHhpdGtyb3lXZ25IRnVNT3FMcWptWFdBWWtKRldEMDVxSXpKRUxTQ0JzS3k3VzFz?oc=5",
+          "publisher": "CoinGape",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-17T01:13:10Z",
+          "published_at": "2026-12-17T04:17:20Z",
           "form": null,
           "accession": null
         }
@@ -2574,6 +2884,502 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T15:00:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "33fe764e9739",
+      "ticker": "NVDA",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 10,
+      "tier": "Low",
+      "headline": "House Democrat Accuses DOJ and FBI of 'Brazen Coverup' to Protect Nvidia CEO Jensen Huang",
+      "what_happened": "House Democrat Accuses DOJ and FBI of 'Brazen Coverup' to Protect Nvidia CEO Jensen Huang.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T23:12:02Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "House Democrat Accuses DOJ and FBI of 'Brazen Coverup' to Protect Nvidia CEO Jensen Huang - International Business Times",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TV2xwbV9Ub1Y1RnZLUmQwSGFQQlhnekJMS3RMaUhkTFN0cjFWU1RVY1dnWjlLMm5FYTdTaHlCT0tuOExyNVZOU1gzUHZoR0xlWGRzM0hiUF9nWUxyUlRGNEwzT2JoaTJFZkc4Q3FldWp4OEJjTzdKNmtSdkdpUQ?oc=5",
+          "publisher": "International Business Times",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T23:12:02Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "c66124422902",
+      "ticker": "NET",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 10,
+      "tier": "Low",
+      "headline": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
+      "what_happened": "CPU demand looks set to soar",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T22:44:00Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base other 30",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPelRnZFpORWdycFQ3QmdaMEtiTVRlSm1VVnY0SkNuczE5ckdreHgyczRIQ21uMFVBQ2NHNUVyWVRTUldTaVM3TExrSGFKMFpFQVg0VHBuQWpQcFRZZ2tNQ2ZNbGx2bmVtdVlwT2NmWkJUcGtJRFBfVmhUZ0J1N2xNdXRRUTl0Rjc0bnh3VW9MRk9pM1NQeHhBTEZMcS1UREdqcm92SXpjU3I?oc=5",
+          "publisher": "Nasdaq",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T22:44:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm",
+          "url": "https://www.fool.com/investing/2026/12/17/cloudflare-just-delivered-great-news-for-intel-amd-and-arm/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T22:44:01Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "7110895b3a37",
+      "ticker": "NVDA",
+      "event_type": "Other",
+      "sentiment": "Negative",
+      "watch": true,
+      "materiality": 10,
+      "tier": "Low",
+      "headline": "Lutnick open to DOJ investigation of Nvidia CEO",
+      "what_happened": "Lutnick open to DOJ investigation of Nvidia CEO.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T19:26:46Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Lutnick open to DOJ investigation of Nvidia CEO - NewsNation",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMlVHRmlCMHRkME5VNk1FS1Q2UGNnbHhINGhKRzd5LXp2WFNQM1E5UDZrNFQwQ0JGMmFybktsZXAzQndnd21QdXVKQ056OV9JY1RaUFdWajNtbnZvRTFYX3RPbkJCX3JUdkNkMFpsaHJBOHRQSmJtckw1dktDcDEtZ1pR0gGHAUFVX3lxTE53LVc1Q0prUF94Z3hlVUNyV1E3ajhSdExYRnZhT2p6XzRRMlgyN3oyRElIYmtOQjRCeE9OZndFZ0RwY0pQZmVwSHNha1dxSzMyaWVLWjZwT3pQMjV5R1QwYloweTQwU0h1T2Y0YXROcG9DUm9yakhEMDhsY1NmSVo1Z0pNWXJWNA?oc=5",
+          "publisher": "NewsNation",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T19:26:46Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "f90c2c48f0c3",
+      "ticker": "NVDA",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 10,
+      "tier": "Low",
+      "headline": "Nvidia CEO Jensen Huang Admits to More Affairs, Including With Foreign Nationals. Still Nothing Has Dented the Real Value of NVDA’s Stock.",
+      "what_happened": "Nvidia CEO Jensen Huang Admits to More Affairs, Including With Foreign Nationals. Still Nothing Has Dented the Real Value of NVDA’s Stock.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T18:50:03Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Jensen Huang Admits to More Affairs, Including With Foreign Nationals. Still Nothing Has Dented the Real Value of NVDA’s Stock. - Barchart.com",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPUEpqcVVsRDRIRTJWTldFb0w0U2NJel9YQXowN0g4YTdLSTFVUDNlT0dJT2lnTXFuRndNcGxDUVVBTFp4MWxOcXZhTDRHWEhmMmVyU1llU3Zma3Y3Z0FzcHIxTWo5R2k3ZnVpUkg4MF9CTnhVWWN5NHBCbmY0M1NhT3o1WGduYVhCOVRRRWlnRGhvVFJWTWRDVzJNX2hMMGtZeFlSWGJYUmVaQlYxVW4yaXotMHZUczdRMHBDRnVFYlJYalphdzcxUlhTd2pGa2lJZHNJSlUtQ3JRR0VxOHZVXzgtWXY5MTlLX0pvSktISkxsYVJhRWJBbFRZVDJEWmZfUkRxa3YxNi1pdw?oc=5",
+          "publisher": "Barchart.com",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T18:50:03Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "ef09fbc9db8f",
+      "ticker": "NVDA",
+      "event_type": "Other",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 10,
+      "tier": "Low",
+      "headline": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case",
+      "what_happened": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T17:11:26Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVWRfaG1iZzZjaXIxc0lSdEhyYXRVT1VTQjhKdEQycDRUMGU1RmZGMWxUV0pETlczVDhEQlFSTlBpY2JoZEpsampLRFBWR2VzTDg4Y3lmUTJRVjBkanhHNkthdkpjMUFrbEd0SFdCNUk3dWhPS3loZU5QSm5ET1d2a2NnSU5iTUp5QmExd2cxR05rQ1cyTlZqVXF0OVpGY0xUVXdoWWtOWUI0VlZVSHo3cG81RUc3ZVNhM21TNFdmOEN3bnRsbXQw?oc=5",
+          "publisher": "Reuters",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T17:11:26Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "f639f8232ba5",
+      "ticker": "NVDA",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 10,
+      "tier": "Low",
+      "headline": "US commerce secretary says Alice Huang, Nvidia CEO’s mistress, will be charged ‘very soon’",
+      "what_happened": "US commerce secretary says Alice Huang, Nvidia CEO’s mistress, will be charged ‘very soon’.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T16:40:33Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "US commerce secretary says Alice Huang, Nvidia CEO’s mistress, will be charged ‘very soon’ - EL PAÍS English",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQWVLUEdxTXhLR3BLckIxY3FaMnAteHV6ckZOSE5Ua1RqM0hyOUdwdmF1R2doUnJjOE1jcVQwNVkxZEk1U0tsMGVJQ1dTX3FIQWFON3FBakY1ZXJPa3p0OVFEYmdRa1otZXlscW1mcGZ4N25aVjVPQ2o5eWVHX1lyVS1ib2RXX0pGZFM0TkJqVDZ4QlU3TnlNSVVTYng3Sjh6RlZvY1F0ZUtxN19pRXQzQ3FwV2lXNDJCWk82QnlxaGV6bzRHZjM4S3Y4ZkdrZ09DbUlF0gHnAUFVX3lxTE9xVGxIdW04ejZCMS10eF9nMG5oemtwejhPLU1CZms0YV8ySkdrQWxvMlVTejMtTDNKWDc3NzF5SmVMZ0sxVjlodFppNFZzNjluamZ4VzhNMm50UmM1REkwdUZLWUlsbDI1dXRQZHI3ZWZDY0paOXdJWGJ0Q3ItOHR3emg0enVacm5nTm1KVWo1YlJPWWdqVXNaLWpVUkdRTDRUN216by13aUtZXzROTFJBVmZlNzVsdTZ5VzJ3NF9pTUkzdlRwbHgzUnFLOW1ZX083OThTMU16S1B4YlFRSWNJc1Z4Q3d3OA?oc=5",
+          "publisher": "EL PAÍS English",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T16:40:33Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "8b29293c93d7",
+      "ticker": "NVDA",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 10,
+      "tier": "Low",
+      "headline": "Lutnick says Nvidia CEO hated export control licensing",
+      "what_happened": "Lutnick says Nvidia CEO hated export control licensing.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T16:13:08Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Lutnick says Nvidia CEO hated export control licensing - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85RFdpR3pfeXBsVkdRV1h2c3FNZmx6dWVDTDkxY0twN0FyWDktN0hfbk1JRlBWdUl4dDdwazlJS1FocUwxeDRPTUZMQkNEU3FTaUgwYURpTUd4cXNDY2VvcGZtVUszN00?oc=5",
+          "publisher": "Reuters",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T16:13:08Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "a7dc99629caf",
+      "ticker": "MSFT",
+      "event_type": "Other",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 10,
+      "tier": "Low",
+      "headline": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
+      "what_happened": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T16:10:16Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Is Outlook down? Microsoft reports Outlook outage, email errors. - Mashable",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
+          "publisher": "Mashable",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T16:10:16Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "1ca77c59c5e1",
+      "ticker": "NVDA",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 10,
+      "tier": "Low",
+      "headline": "New York probes Nvidia board over CEO’s affairs, suspected chip smuggling to China",
+      "what_happened": "US lawmaker demands briefing over alleged failure to investigate Nvidia CEO, chip smuggling to China.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T12:57:59Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base other 30",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "New York probes Nvidia board over CEO’s affairs, suspected chip smuggling to China - Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQalJlanJKZS1XOGxyVEFZVWpPbFlBMjVSTkFWaVNiMVIyVnI3bGFESWhlNTAxMTNGWmpXbm1VTS1ZZHVNZWhGbGtJZGUwQkdaWkRUTVcyZTE3R0RvbjlWNmtYV0ZwX1d5dHExRHlkTEdYYkNMenhYc2xHSFUwNGdBcm1hZU5kUnpESXNva215ZWEzZTJaMWFhek90c0VlMFhfVE9pNVFzS2RWTUFiQUhKWlhXbXZiR09aMDc3NUpLRGw?oc=5",
+          "publisher": "Anadolu Ajansı",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T12:57:59Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "US lawmaker demands briefing over alleged failure to investigate Nvidia CEO, chip smuggling to China - Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd21KUEFaZUZ5MFJGT0V2NE9VX3M5cVZWUVAzN3FwTzk2ZGM1U2hNM0l1bGhJM0FWXzNZT0RoTGdMdjN1MUtDRlhTSzlRekdiMWZoc3c4eWZzTDc3WktIQmt3U1gybW5TcThVSGMwbURvbUJFdGxLN3IxUVFhZy1PQ1ZaNFAwNnM4b1hNcnNDY1BpbGwyUWFpYXItN0MtNFJNMU5qWk5sZ3Y1V1UxVUpLUmJOMDY3eFl6OEp4MENQY2xsWmw1N2hMU0h0bWFMaU82UzRZcXJ6Nlk?oc=5",
+          "publisher": "Anadolu Ajansı",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T15:50:46Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "aed18ce1f3b0",
+      "ticker": "CRWD",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 10,
+      "tier": "Low",
+      "headline": "Software stock outlook for 2027: analysts bet on Snowflake, CrowdStrike and others",
+      "what_happened": "Software stock outlook for 2027: analysts bet on Snowflake, CrowdStrike and others.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T11:55:55Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Software stock outlook for 2027: analysts bet on Snowflake, CrowdStrike and others - Invezz",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZDVoVUJIY3I0OFlxR2laNkE2M09XVFYtRlBmS2l4eU5JYmE5dWd1OElEeXpZU0NtYVo0ZmduR1NJWUhIZU9uUWdZSUNKckM4Z3NtNUQ3SmJTd2c2aUNHdEUwek9HeTN6UURENDR2N2dQcHJ5WGJ0TzIxbHpoa1FZZ09SX1VINDNPQVU2Zlp0MnAyQXEtRE5POTVwWDRmclU2Y0lEZ3RfaXlKaE5kMFYxNUhycmNjR1k?oc=5",
+          "publisher": "Invezz",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T11:55:55Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "2d405737c7ae",
+      "ticker": "AVGO",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 10,
+      "tier": "Low",
+      "headline": "Broadcom Earnings Review: Strong AI Chip Growth Drives 2027 Guidance Higher",
+      "what_happened": "Broadcom Earnings Review: Strong AI Chip Growth Drives 2027 Guidance Higher.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T11:00:00Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Broadcom Earnings Review: Strong AI Chip Growth Drives 2027 Guidance Higher - Morningstar",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcF9pV20yYUJ0cExQRjhGVm5VaFN0WmtlQzJiRkYwbGRwekRvZmJCOFRJX05EdHhFZkZ6N00zLWZuMnhWTTZEaXFaTjJROTlqNE9CNm1XTnB2S3c4bUNxel9IVFRnZUJTaEczLUVCOUpRSlRRMnZqd1hqOHJYLWN6SGM5a1VJd21TUld2VEVIbm5jdHltVnhwaGYxcTkybFBfNlhIU2RjMEdjYUlUMlE?oc=5",
+          "publisher": "Morningstar",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T11:00:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "614b10027c13",
+      "ticker": "IBM",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 10,
+      "tier": "Low",
+      "headline": "IBM Forecasts Five Major Changes for Companies in 2027",
+      "what_happened": "IBM Forecasts Five Major Changes for Companies in 2027.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T04:46:47Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "IBM Forecasts Five Major Changes for Companies in 2027 - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbGJ6V1lSYmVPeDViNl9jUHpiUEpuNW0xZHU0c3IzQ3RGVnBxR3h5UWlFMVd5V2hHZzBzMHRNcDg5TmRVODhHZHBMdUk2c3FDSnB3bGhkdzg5UnhWb1FrRk1sb3lVbVlZVHdab1Vqd1I3R3ZzLW1pYWJOSVBGLVFrMWhLMDktMlFE?oc=5",
+          "publisher": "조선일보",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T04:46:47Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "eb4c5e7acb99",
+      "ticker": "PLTR",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 10,
+      "tier": "Low",
+      "headline": "Alex Karp, Palantir CEO and outspoken critic of Europe, builds a luxury villa in Liechtenstein",
+      "what_happened": "Alex Karp, Palantir CEO and outspoken critic of Europe, builds a luxury villa in Liechtenstein.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T02:21:45Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Alex Karp, Palantir CEO and outspoken critic of Europe, builds a luxury villa in Liechtenstein - Le Monde.fr",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPd3lIMDV6XzNKaFZNYVh6Q210VHE5WEQ3N0NjaGdHNnVPVUpVbEk4MjFqTGJCblhNTXpfS1lZT2RyVTNkdVM0ckNVUXJkeUx2UG4tVExUXzZMTGpudUFCblpoRF9sYi1uV2RVcy1DbWlDZi1OSkpucHBNLWN3djRTb2x1WVVmVEd2RDFGWjFRMDAwTmNlM3BWZTY5c3dVbURwdHRsZ1UyOUFZaUZjbnlpRjRDdU9kYXkwUUw2SVZYMnphWW5DY3R0UlZORlhzdzhSYWNzWmtxcDBYSi1SZkw0QnFEOXE2ekhtREVRSG9fSzVRX0U?oc=5",
+          "publisher": "Le Monde.fr",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T02:21:45Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "1273a4ba8925",
+      "ticker": "NVDA",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 10,
+      "tier": "Low",
+      "headline": "Nvidia CEO’s relationships with foreign women spark security concerns",
+      "what_happened": "Nvidia CEO’s relationships with foreign women spark security concerns.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T01:13:10Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO’s relationships with foreign women spark security concerns - CNN",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSmFUbWpJTURoNHNjd1EyWHhPLTZLVVFmeWFMZFJXZjJFcGpWR0tXOWVCZUEwdXdoY0JFb05hZ0NNWlFieXJGLUVBeFd1NWFrMVFYMVE3TlpWbkJPclowZ0QzNDNYb1pXRjBMYkw5UXRaYTFrS3FuX1dGOGIwQTNJRUg0U3B6NHBrZm4wcXJJWQ?oc=5",
+          "publisher": "CNN",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-17T01:13:10Z",
           "form": null,
           "accession": null
         }
