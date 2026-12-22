@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T15:25:37Z",
+  "generated_at": "2026-12-22T16:27:41Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-21T21:00:00Z",
-    "end": "2026-12-22T15:25:37Z"
+    "end": "2026-12-22T16:27:41Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 119,
+      "items_fetched": 117,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 268,
+      "items_fetched": 276,
       "errors": []
     },
     {
@@ -703,7 +703,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-22T15:25:37Z",
+      "first_seen_at": "2026-12-22T16:27:41Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1070,7 +1070,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-22T15:25:37Z",
+      "first_seen_at": "2026-12-22T16:27:41Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1629,6 +1629,40 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-21T19:19:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "777a063c899d",
+      "ticker": "CRWD",
+      "event_type": "Other",
+      "sentiment": "Negative",
+      "watch": true,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price",
+      "what_happened": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T15:00:00Z",
+      "first_seen_at": "2026-12-22T16:27:41Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "+10 primary source (SEC filing or company release)"
+      ],
+      "sources": [
+        {
+          "title": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price - PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPVTFiUkgySzNtVEQ1SllBQng4emtVN2dzSlJsMHFyZGpnZS1xSVFlZ0Vobnl3NTNUdXRnaVhSTUduQWswcWZwNWtrOVAzdUdmaElReUZRMXkwV2pnNm5WOUQtR2VJcVcyNHVFQzl3X0taYU1GUWlxYVdOSUQxbGJyamFsSndWUXpMbklod01aUmY1Y0RLZldZdzRXcW0yVkMzVXVjRjM1RWFZOTZ2cUNXTldyaXRDNTk5YmUxbFE4SWp2Yi1KbWVpRjQ2VFEtYlFpNkFYTExoWnVGam9Tc3dzeWtBVFJycVhfVEh6WTduRVFjYXV1eko2S2xqQ0QtTUowMlR3YmVEc1NOUVJxbDIwYW9tWElMZEY0QmdKelBPSFo3UnJKTFFSMUg3dVc1YWszX3lB?oc=5",
+          "publisher": "PR Newswire",
+          "role": "primary",
+          "kind": "press_release",
+          "published_at": "2026-12-22T15:00:00Z",
           "form": null,
           "accession": null
         }
