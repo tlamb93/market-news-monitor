@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T12:22:08Z",
+  "generated_at": "2026-12-22T13:32:07Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-21T21:00:00Z",
-    "end": "2026-12-22T12:22:08Z"
+    "end": "2026-12-22T13:32:07Z"
   },
   "source_health": [
     {
@@ -656,6 +656,40 @@
       ]
     },
     {
+      "id": "e9876248954d",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Aptiv Expands NVIDIA Collaboration with Global Channel Program and Broader Commercial Linux Support for Jetson",
+      "what_happened": "SCHAFFHAUSEN, Switzerland, December 22, 2026--Aptiv PLC (NYSE: APTV), a global industrial technology company, today announced expanded collaboration with NVIDIA for commercial Yocto Project-based Linux to accelerate physical AI deployment at scale. This strategic collaboration enables customers to benefit from new Wind River Linux board support packages (BSPs) for NVIDIA Jetson Thor and Jetson Orin platforms, and…",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T13:00:00Z",
+      "first_seen_at": "2026-12-22T13:32:07Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Aptiv Expands NVIDIA Collaboration with Global Channel Program and Broader Commercial Linux Support for Jetson",
+          "url": "https://finance.yahoo.com/technology/ai/articles/aptiv-expands-nvidia-collaboration-global-130000082.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T13:00:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "863d64e88dc0",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
@@ -846,75 +880,6 @@
       ]
     },
     {
-      "id": "16e6a870c191",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
-      "what_happened": "The contract is part of approximately $67 million in aggregate contract value Exascale has signed since its Nasdaq listing in August 2026 The two companies also plan to validate SUNON’s cooling solutions for AI data centers HOUSTON, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Exascale Labs Holdings Inc. (Nasdaq: XLAB) (“Exascale”), a next-generation AI infrastructure provider operating a software-defined GPU compute platform…",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T13:30:00Z",
-      "first_seen_at": "2026-12-21T13:48:10Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
-          "url": "https://finance.yahoo.com/technology/ai/articles/exascale-sunon-establish-partner-owned-133000225.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T13:30:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "8d321f64c963",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand",
-      "what_happened": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T13:10:47Z",
-      "first_seen_at": "2026-12-21T13:48:10Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaGtaakpocnlxdWFjeFdNSUdCYWRudTFoaXFTWjFkU2FCem5EdU83cWpieXdqY0ZqWnFBUlp2WGJwTWk2SVR5TXRRaU1CU0ZPMEFxTk5fVnQ3dzFWT1RNUXFneTlLWmp3LVJ6b0tFbkZRSG9jR092NEg0OE11Q3FCRHpCVndxa243dWJkdlJXN2dWWnB6d193Qjlkcm9zbzdpZHhta3lDSTJSVHk0ajdxMjd1bllGSHNNUVNEbGRiUGFHUUdINWVpNS1xNU0yeHNXOUhDbW90VQ?oc=5",
-          "publisher": "Benzinga",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T13:10:47Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "c125eb2658b1",
       "ticker": "AVGO",
       "event_type": "SEC Filing",
@@ -987,6 +952,77 @@
       ]
     },
     {
+      "id": "16e6a870c191",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
+      "what_happened": "The contract is part of approximately $67 million in aggregate contract value Exascale has signed since its Nasdaq listing in August 2026 The two companies also plan to validate SUNON’s cooling solutions for AI data centers HOUSTON, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Exascale Labs Holdings Inc. (Nasdaq: XLAB) (“Exascale”), a next-generation AI infrastructure provider operating a software-defined GPU compute platform…",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T13:30:00Z",
+      "first_seen_at": "2026-12-21T13:48:10Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
+          "url": "https://finance.yahoo.com/technology/ai/articles/exascale-sunon-establish-partner-owned-133000225.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T13:30:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "8d321f64c963",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand",
+      "what_happened": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T13:10:47Z",
+      "first_seen_at": "2026-12-21T13:48:10Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaGtaakpocnlxdWFjeFdNSUdCYWRudTFoaXFTWjFkU2FCem5EdU83cWpieXdqY0ZqWnFBUlp2WGJwTWk2SVR5TXRRaU1CU0ZPMEFxTk5fVnQ3dzFWT1RNUXFneTlLWmp3LVJ6b0tFbkZRSG9jR092NEg0OE11Q3FCRHpCVndxa243dWJkdlJXN2dWWnB6d193Qjlkcm9zbzdpZHhta3lDSTJSVHk0ajdxMjd1bllGSHNNUVNEbGRiUGFHUUdINWVpNS1xNU0yeHNXOUhDbW90VQ?oc=5",
+          "publisher": "Benzinga",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T13:10:47Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "4251ac75ea98",
       "ticker": "IONQ",
       "event_type": "M&A / Contract",
@@ -1000,7 +1036,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-22T12:22:08Z",
+      "first_seen_at": "2026-12-22T13:32:07Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1537,7 +1573,7 @@
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:51:12Z",
       "is_new": false,
-      "cluster_size": 40,
+      "cluster_size": 41,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
@@ -1921,6 +1957,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T22:39:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft's CEO warns that artificial intelligence could impose a “permanent tax” on companies to defend against cyberattacks - Informat.ro",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT2haZmtra1hHdlU5QzNZNWRqdnM5YzBDS05leF9ibW1wMXF2UndBcFBoMTNTdFl3QVd4ZXBKckRrRXItLTlIOWlqTmprdjh0SnNEcElPT1VHX1VwOUpmSDFLbzU2OUhsb25hX3M1R3lSTGZpV09MVHZvWENGNjc4c2RfWnYxczRobnp4YXR6M3p6RllUdUNaYmh3?oc=5",
+          "publisher": "Informat.ro",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T06:21:53Z",
           "form": null,
           "accession": null
         },
