@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T16:27:41Z",
+  "generated_at": "2026-12-22T17:24:46Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-21T21:00:00Z",
-    "end": "2026-12-22T16:27:41Z"
+    "end": "2026-12-22T17:24:46Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 24,
+      "items_fetched": 23,
       "errors": []
     },
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 117,
+      "items_fetched": 118,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 276,
+      "items_fetched": 283,
       "errors": []
     },
     {
@@ -703,7 +703,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-22T16:27:41Z",
+      "first_seen_at": "2026-12-22T17:24:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -870,50 +870,6 @@
       ]
     },
     {
-      "id": "a11282357768",
-      "ticker": "SHOP",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens",
-      "what_happened": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T17:16:17Z",
-      "first_seen_at": "2026-12-21T18:03:43Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ2FQWnN3NjE2Tl9GLV9DLWptME1zSGFXY21IZ0pOYk0wcWFuWURHTVI0ajg1MG9wekRsZWdCQ2c2dGpBbk1mTUFLQjFwdU1FWHBrdnphSFJyOVhIRzFmcTdlaVJ0NGw5Tnh0YTFNQmVDWXJKTjMzckRLR0JXRmlKTUtJaWJQV3hYX0x3U0hjMW9Dc2hCb3c2WmZsZXJMQjNGLVBMN3ZMNzdtdG5BZmoyZ2dkRUxjUFlQSkl6OEk3cDhPREVtVDZTSy1CVUZjdjZsN01Xc0x3?oc=5",
-          "publisher": "The Motley Fool",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T17:16:17Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS1BScEF6TU1SWnZld0pkdTVmVjV0cm1neUhJSThHclhRQkQwc3NvbUE3ODN6ZjVaUVYxSEVhQnVjeTYwR2lBcnI5SWlKdXItcnhuWGMtVkIwMGdvc0ppTGNGaWwxNnZFcldEWDFzeVdqNERuMExsVGctTXVhTVlGbzJPWmNiVFFTMWZhNFR6QWh2OTN6NGdRTmRIY09paUg4TXVUWWxfX3dsTGY3LThUVXp0Y2dNS01UYkE?oc=5",
-          "publisher": "Nasdaq",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T17:36:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "c125eb2658b1",
       "ticker": "AVGO",
       "event_type": "SEC Filing",
@@ -982,6 +938,85 @@
           "published_at": "2026-12-10T02:05:42Z",
           "form": "8-K",
           "accession": "0001769628-26-000490"
+        }
+      ]
+    },
+    {
+      "id": "3316301e38bb",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Jensen Huang Texted Lutnick: “$40 Billion of Sales Gone” Over Licenses. China Is Now Upside for Nvidia, Not Risk",
+      "what_happened": "Key TakeawaysCommerce Secretary Howard Lutnick told senators on Dec. 17 that Nvidia CEO Jensen Huang texted him to say the H200 export licenses cost Nvidia $40 billion of sales",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T16:36:54Z",
+      "first_seen_at": "2026-12-22T17:24:46Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 contains a quantified figure"
+      ],
+      "sources": [
+        {
+          "title": "Jensen Huang Texted Lutnick: “$40 Billion of Sales Gone” Over Licenses. China Is Now Upside for Nvidia, Not Risk",
+          "url": "https://www.tikr.com/blog/jensen-huang-texted-lutnick-40-billion-of-sales-gone-over-licenses-china-is-now-upside-for-nvidia-not-risk?ref=yahoofinance&tlnk=yf-261222-vpgrf536&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T16:36:54Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "a11282357768",
+      "ticker": "SHOP",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens",
+      "what_happened": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T17:16:17Z",
+      "first_seen_at": "2026-12-21T18:03:43Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ2FQWnN3NjE2Tl9GLV9DLWptME1zSGFXY21IZ0pOYk0wcWFuWURHTVI0ajg1MG9wekRsZWdCQ2c2dGpBbk1mTUFLQjFwdU1FWHBrdnphSFJyOVhIRzFmcTdlaVJ0NGw5Tnh0YTFNQmVDWXJKTjMzckRLR0JXRmlKTUtJaWJQV3hYX0x3U0hjMW9Dc2hCb3c2WmZsZXJMQjNGLVBMN3ZMNzdtdG5BZmoyZ2dkRUxjUFlQSkl6OEk3cDhPREVtVDZTSy1CVUZjdjZsN01Xc0x3?oc=5",
+          "publisher": "The Motley Fool",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T17:16:17Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS1BScEF6TU1SWnZld0pkdTVmVjV0cm1neUhJSThHclhRQkQwc3NvbUE3ODN6ZjVaUVYxSEVhQnVjeTYwR2lBcnI5SWlKdXItcnhuWGMtVkIwMGdvc0ppTGNGaWwxNnZFcldEWDFzeVdqNERuMExsVGctTXVhTVlGbzJPWmNiVFFTMWZhNFR6QWh2OTN6NGdRTmRIY09paUg4TXVUWWxfX3dsTGY3LThUVXp0Y2dNS01UYkE?oc=5",
+          "publisher": "Nasdaq",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T17:36:00Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -1070,7 +1105,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-22T16:27:41Z",
+      "first_seen_at": "2026-12-22T17:24:46Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1684,7 +1719,7 @@
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:51:12Z",
       "is_new": false,
-      "cluster_size": 43,
+      "cluster_size": 44,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
@@ -1718,6 +1753,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-20T22:57:18Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities - A News",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQTZyRHBCUi11TVQ3SF9aNUF5aXJjTDE0UmxsemV2YWxlcjVHR0dYOHpQZlBqRDR2QmRpT3B2T0dDczZ4UF9ENkNXanlhbVhNVnhqODByb29UZkl0cDdUUHlpNHhqaU05NXcyMXVnMmMya0FremU2SkpzakwwNG1BdDdQRFNqN2xJemNub0F4SjNZMTBWTGR0UGY4eEc2dDZnaWFfTzVWWTJSUlpDYUI3WXFOY3A2clNqYUp4SdIBwgFBVV95cUxOVkNjZ2luWEQ5RTdPdlRjMEhhb1ZrdFFCOEdUSkw0QzBEcmNTMDdqTXlwLXp6SmdCdk9UbGVMazBSU1gtMjU4dGRoUDNvUkFleENJRVJwT3JZZFcxWGtDVEo2U0t6enRDanhsVHdNQTBSRjl5S0pSVU1iTUtYWXZHZGVnVmFnM2FZTlV5U294Q3h1cjdURjktQURPLXB5aVVjRW0xbW9yZXF6S1YwbE9iT3lqcVk0Tjdic1ozVDkwRjdEZw?oc=5",
+          "publisher": "A News",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-20T23:00:59Z",
           "form": null,
           "accession": null
         },
