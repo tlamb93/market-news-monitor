@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T17:24:46Z",
+  "generated_at": "2026-12-22T18:18:41Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-21T21:00:00Z",
-    "end": "2026-12-22T17:24:46Z"
+    "end": "2026-12-22T18:18:41Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 118,
+      "items_fetched": 111,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 283,
+      "items_fetched": 288,
       "errors": []
     },
     {
@@ -656,6 +656,75 @@
       ]
     },
     {
+      "id": "e47e822ac4d3",
+      "ticker": "NVDA",
+      "event_type": "Guidance",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
+      "what_happened": "Investing.com -- S&P Global Ratings lowered its long-term issuer credit rating on NVIDIA Corp. to ’AA-’ from ’AA’ on Tuesday, citing concerns about the company’s management and governance framework. The short-term issuer credit rating and commercial paper rating remain at ’A-1+’",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T17:45:53Z",
+      "first_seen_at": "2026-12-22T18:18:41Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T17:45:53Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "89bc9f8b5c32",
+      "ticker": "NBIS",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Nebius Wins $778M Israeli Government AI Computing Contract: Report",
+      "what_happened": "Nebius Wins $778M Israeli Government AI Computing Contract: Report.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T17:36:08Z",
+      "first_seen_at": "2026-12-22T18:18:41Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Nebius Wins $778M Israeli Government AI Computing Contract: Report - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWjdwdFk0YmE0b1ZxMlBlYmNqOHdIV1VRMDRCd2tKbGZJTHMzSHNwMkF6aG1MNkg5TnZNVXVCRXA2NWxSWlpmaHpxSzVydFotS0g3UXRoX25UNDdQR2gyWHNEN3Z4TkoyZWFJcFlTU1pXVUxYUTBPbzZnVk9mODI0OVJYWlozMXF3aVhVWXMyM0lkWnBfOGhpZFZNT0JIcWRORXRFaDV0UEtTYUdhWVkwTWR0WEh0V1R6NzZXWmQtVTBRdGM?oc=5",
+          "publisher": "Benzinga",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T17:36:08Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "e9876248954d",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -703,7 +772,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-22T17:24:46Z",
+      "first_seen_at": "2026-12-22T18:18:41Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -836,40 +905,6 @@
       ]
     },
     {
-      "id": "bda4b25e61c5",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Palo Alto Networks to Acquire Clutch Security",
-      "what_happened": "Palo Alto Networks to Acquire Clutch Security.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T17:31:52Z",
-      "first_seen_at": "2026-12-22T11:33:23Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks to Acquire Clutch Security - Security Today",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMGZmUnc1THlScFFrVkYyVk5FRGZhR0ZNRnRGSWh2TWJRa1JpekZ2UWR1WVkxQm1yQ3pMMG1Hb09Ma1VKRXlrX2o4b3dfY2psZmtSNjN4U2dRN3lWeEZVbVFYQXlCRWxuUHdid3Y4WGFJVHNjVlhPQ0NuYldtd19reHN2d0w2SkFEU0JESmZYNGloYlVoZHhjQkFPX0Q?oc=5",
-          "publisher": "Security Today",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T17:31:52Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "c125eb2658b1",
       "ticker": "AVGO",
       "event_type": "SEC Filing",
@@ -942,34 +977,35 @@
       ]
     },
     {
-      "id": "3316301e38bb",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
+      "id": "bda4b25e61c5",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 50,
       "tier": "Medium",
-      "headline": "Jensen Huang Texted Lutnick: “$40 Billion of Sales Gone” Over Licenses. China Is Now Upside for Nvidia, Not Risk",
-      "what_happened": "Key TakeawaysCommerce Secretary Howard Lutnick told senators on Dec. 17 that Nvidia CEO Jensen Huang texted him to say the H200 export licenses cost Nvidia $40 billion of sales",
+      "headline": "Palo Alto Networks to Acquire Clutch Security",
+      "what_happened": "Palo Alto Networks to Acquire Clutch Security.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-22T16:36:54Z",
-      "first_seen_at": "2026-12-22T17:24:46Z",
+      "published_at": "2026-12-21T17:31:52Z",
+      "first_seen_at": "2026-12-22T11:33:23Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
-        "base executive_statement 45",
-        "+5 contains a quantified figure"
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "Jensen Huang Texted Lutnick: “$40 Billion of Sales Gone” Over Licenses. China Is Now Upside for Nvidia, Not Risk",
-          "url": "https://www.tikr.com/blog/jensen-huang-texted-lutnick-40-billion-of-sales-gone-over-licenses-china-is-now-upside-for-nvidia-not-risk?ref=yahoofinance&tlnk=yf-261222-vpgrf536&.tsrc=rss",
-          "publisher": "Yahoo Finance",
+          "title": "Palo Alto Networks to Acquire Clutch Security - Security Today",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMGZmUnc1THlScFFrVkYyVk5FRGZhR0ZNRnRGSWh2TWJRa1JpekZ2UWR1WVkxQm1yQ3pMMG1Hb09Ma1VKRXlrX2o4b3dfY2psZmtSNjN4U2dRN3lWeEZVbVFYQXlCRWxuUHdid3Y4WGFJVHNjVlhPQ0NuYldtd19reHN2d0w2SkFEU0JESmZYNGloYlVoZHhjQkFPX0Q?oc=5",
+          "publisher": "Security Today",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-22T16:36:54Z",
+          "published_at": "2026-12-21T17:31:52Z",
           "form": null,
           "accession": null
         }
@@ -1105,7 +1141,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-22T17:24:46Z",
+      "first_seen_at": "2026-12-22T18:18:41Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1514,6 +1550,72 @@
           "published_at": "2026-12-09T02:08:35Z",
           "form": "10-Q",
           "accession": "0001734722-26-000058"
+        }
+      ]
+    },
+    {
+      "id": "2d66cac92d8d",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
+      "what_happened": "Nvidia CEO Jensen Huang says the company's new business for regional neoclouds could become one of the biggest recurring models in the world",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T17:52:34Z",
+      "first_seen_at": "2026-12-22T18:18:41Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-were-going-to-build-one-of-the-largest-recurring-revenue-businesses-in-the-world-175234871.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T17:52:34Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "f1c267b91ff8",
+      "ticker": "QBTS",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "D-Wave CEO warns quantum computers could break today's encryption in just 5 to 7 years",
+      "what_happened": "A big breakthrough could be coming soon on the quantum computing front",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T17:37:39Z",
+      "first_seen_at": "2026-12-22T18:18:41Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "D-Wave CEO warns quantum computers could break today's encryption in just 5 to 7 years",
+          "url": "https://finance.yahoo.com/technology/article/d-wave-ceo-warns-quantum-computers-could-break-todays-encryption-in-just-5-to-7-years-173739673.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T17:37:39Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -2971,40 +3073,6 @@
       ]
     },
     {
-      "id": "0de5c738cc86",
-      "ticker": "NET",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "'We find these flaws, and we fix them; the internet and software is getting much, much safer': Cloudflare CEO says AI will make being online safer — but expect some bumps in the road",
-      "what_happened": "'We find these flaws, and we fix them; the internet and software is getting much, much safer': Cloudflare CEO says AI will make being online safer — but expect some bumps in the road.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-19T18:05:00Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "'We find these flaws, and we fix them; the internet and software is getting much, much safer': Cloudflare CEO says AI will make being online safer — but expect some bumps in the road - TechRadar",
-          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQZTJ2UGY2TkszNnEwbTJ0WUdVZi16d2dKdUl4MWRDaHY4UHprVDRMQmpfWXlsT2hDTzJhazdkY05lUFN5a29uaGxFRjNTX0xLUlNnY0JwVVA1dEg5SzdhWFg0Ml93MVRqUWh1VjFVUFJ5ZVY4WDFnMU5XMUFnWWUxLURFR19wTVBVUXVtWmkyUlBOcWZLM0poeG41TV9YdDYyQndTR09pUG9DaEc1cFJYUVgxdERFbkp2eXAwSm96anZpbUw0cEZwSWVBYm4tWlN1RHFYMkhjdzl1UndGYV9kVVZ4VjhyX0stN3ZLQy0wSjB0TERkaDVUTDdmZnVDU1l6LVFKMG9jZkxjQktxRFUwZnVRMHA3Y0Jrd0FIU2REX1FvMW9Dd3JjZ2F4WVBVdmZYWDd5dU9SeEw?oc=5",
-          "publisher": "TechRadar",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-19T18:05:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "28dd9880c2d1",
       "ticker": "RGTI",
       "event_type": "Other",
@@ -3123,6 +3191,40 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "0de5c738cc86",
+      "ticker": "NET",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "'We find these flaws, and we fix them; the internet and software is getting much, much safer': Cloudflare CEO says AI will make being online safer — but expect some bumps in the road",
+      "what_happened": "'We find these flaws, and we fix them; the internet and software is getting much, much safer': Cloudflare CEO says AI will make being online safer — but expect some bumps in the road.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-19T18:05:00Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "'We find these flaws, and we fix them; the internet and software is getting much, much safer': Cloudflare CEO says AI will make being online safer — but expect some bumps in the road - TechRadar",
+          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQZTJ2UGY2TkszNnEwbTJ0WUdVZi16d2dKdUl4MWRDaHY4UHprVDRMQmpfWXlsT2hDTzJhazdkY05lUFN5a29uaGxFRjNTX0xLUlNnY0JwVVA1dEg5SzdhWFg0Ml93MVRqUWh1VjFVUFJ5ZVY4WDFnMU5XMUFnWWUxLURFR19wTVBVUXVtWmkyUlBOcWZLM0poeG41TV9YdDYyQndTR09pUG9DaEc1cFJYUVgxdERFbkp2eXAwSm96anZpbUw0cEZwSWVBYm4tWlN1RHFYMkhjdzl1UndGYV9kVVZ4VjhyX0stN3ZLQy0wSjB0TERkaDVUTDdmZnVDU1l6LVFKMG9jZkxjQktxRFUwZnVRMHA3Y0Jrd0FIU2REX1FvMW9Dd3JjZ2F4WVBVdmZYWDd5dU9SeEw?oc=5",
+          "publisher": "TechRadar",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-19T18:05:00Z",
           "form": null,
           "accession": null
         }
