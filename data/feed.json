@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T23:58:49Z",
+  "generated_at": "2026-12-22T00:53:52Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-21T21:00:00Z",
-    "end": "2026-12-21T23:58:49Z"
+    "end": "2026-12-22T00:53:52Z"
   },
   "source_health": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 106,
+      "items_fetched": 104,
       "errors": []
     },
     {
@@ -803,7 +803,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-21T23:58:49Z",
+      "first_seen_at": "2026-12-22T00:53:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1444,7 +1444,7 @@
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:51:12Z",
       "is_new": false,
-      "cluster_size": 35,
+      "cluster_size": 36,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
@@ -1735,6 +1735,16 @@
           "title": "Microsoft’s CEO Says AI Could Make Cybersecurity More Expensive Forever - Gadget Review",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHNWalplelY0bFhmUDJwS2tRdFRESDlRLUdfVmlTMzZFN2ZEOUZRZE9NQnc4WXJQNDRCNFo2SUFTS1pBWGlWdTRCSE5BWko1dzNxZEJxWEdNeFhzZ01rVl9EQ0J2WGFPRGhfeU9RMm1hR3ZrTVFpSS01a3hOXzlFbURGNjFVVVpoamM1Y0k3MzR6cHpIa3hZaXJhS2tMdUd4?oc=5",
           "publisher": "Gadget Review",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T18:06:47Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft’s CEO Says AI Could Make Cybersecurity More Expensive Forever - Yahoo Tech",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYU9SaDlYbzZYUnRBWnE3Slk0djJrSnktVlpoS1d1d0tlT2xrVHJGSEM1eGI2Wkc4UXZxSUNBdnFWMDZNaGx4QVItMzJna0pNa0JqdWFfOUpiZldtUjNncTIyU3hhbU9EWXIzNkVGbkpYN0xGSHJ3QmQ1RF9Ya0xQVkFkdWRNRXRSZW00SEJGWTVYQQ?oc=5",
+          "publisher": "Yahoo Tech",
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T18:06:47Z",
