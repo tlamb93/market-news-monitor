@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T00:53:52Z",
+  "generated_at": "2026-12-22T11:33:23Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-21T21:00:00Z",
-    "end": "2026-12-22T00:53:52Z"
+    "end": "2026-12-22T11:33:23Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 23,
+      "items_fetched": 24,
       "errors": []
     },
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 104,
+      "items_fetched": 107,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 246,
+      "items_fetched": 254,
       "errors": []
     },
     {
@@ -317,6 +317,43 @@
           "published_at": "2026-12-08T17:01:25Z",
           "form": "8-K",
           "accession": "0001907982-26-000194"
+        }
+      ]
+    },
+    {
+      "id": "c9f08a6ad978",
+      "ticker": "IONQ",
+      "event_type": "SEC Filing",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 75,
+      "tier": "High",
+      "headline": "IonQ files 8-K: Item 3.02 Unregistered Sales of Equity Securities",
+      "what_happened": "On December 22, 2026, IonQ, Inc. (the “Company”) filed with the Securities and Exchange Commission (the “SEC”) a prospectus supplement to the prospectus included in the Company’s Registration Statement on Form S-3ASR filed with the SEC on February 26, 2025 (File No. 333-285279) (the “Registration Statement”), covering the resale by the selling stockholder of an aggregate of 3,450,179 shares of Company common stock,…",
+      "key_numbers": [
+        "The issuance of shares of common stock of the Company, par value $0.0001 per share, in connection with the transaction was made in reliance on the private offering exemption of Section 4(a)(2) of the Securities Act of…"
+      ],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T11:33:23Z",
+      "first_seen_at": "2026-12-22T11:33:23Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base offering 60",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 3.02 Unregistered Sales of Equity Securities",
+          "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/ionq-20261222.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-22T11:33:23Z",
+          "form": "8-K",
+          "accession": "0001193125-26-506080"
         }
       ]
     },
@@ -619,6 +656,50 @@
       ]
     },
     {
+      "id": "863d64e88dc0",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
+      "what_happened": "Cognizant (Nasdaq: CTSH) today announced the inclusion of Palo Alto Networks Prisma AIRS into Cognizant® Secure AI Services, extending protection for clients' AI systems across build-time, runtime, governance and compliance",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T05:00:00Z",
+      "first_seen_at": "2026-12-22T11:33:23Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
+          "url": "https://finance.yahoo.com/technology/ai/articles/cognizant-expands-palo-alto-networks-050000472.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T05:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cognizant expands Palo Alto Networks partnership to address AI security risks - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa09Pc1FQdm54ZjZENVVRMmUzcXQ5QUo2aWNRRUc1WlE5VzJSc1IwVEFxQlh5UURyQkxOa1NzMVhTME54YXhBeGMyUU90Wlp6QXg0RGRULTc5ZTViMExBV3o2Y0s4RnpILXE3TS01cC11Y2ktd3Z4Q3pia1RzM2FncjFrbnVrQmppSDZvXzAtYjlqVlN2QURYcndydXphQmJpY1RnWTV3aDRPa0xDbnNHOVEyLXFZSDVFaFY0ZmNRMkVKcktta3p5U2FWVmZtdDlYUjBtUjI2UQ?oc=5",
+          "publisher": "TradingView",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T07:18:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "24d39ff1a0a6",
       "ticker": "PANW",
       "event_type": "Guidance",
@@ -687,6 +768,40 @@
       ]
     },
     {
+      "id": "bda4b25e61c5",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Palo Alto Networks to Acquire Clutch Security",
+      "what_happened": "Palo Alto Networks to Acquire Clutch Security.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T17:31:52Z",
+      "first_seen_at": "2026-12-22T11:33:23Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks to Acquire Clutch Security - Security Today",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMGZmUnc1THlScFFrVkYyVk5FRGZhR0ZNRnRGSWh2TWJRa1JpekZ2UWR1WVkxQm1yQ3pMMG1Hb09Ma1VKRXlrX2o4b3dfY2psZmtSNjN4U2dRN3lWeEZVbVFYQXlCRWxuUHdid3Y4WGFJVHNjVlhPQ0NuYldtd19reHN2d0w2SkFEU0JESmZYNGloYlVoZHhjQkFPX0Q?oc=5",
+          "publisher": "Security Today",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T17:31:52Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "a11282357768",
       "ticker": "SHOP",
       "event_type": "M&A / Contract",
@@ -702,7 +817,7 @@
       "published_at": "2026-12-21T17:16:17Z",
       "first_seen_at": "2026-12-21T18:03:43Z",
       "is_new": false,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base major_contract 70",
         "capped at 60 (no primary source or tier-1 outlet)"
@@ -715,6 +830,16 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-21T17:16:17Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS1BScEF6TU1SWnZld0pkdTVmVjV0cm1neUhJSThHclhRQkQwc3NvbUE3ODN6ZjVaUVYxSEVhQnVjeTYwR2lBcnI5SWlKdXItcnhuWGMtVkIwMGdvc0ppTGNGaWwxNnZFcldEWDFzeVdqNERuMExsVGctTXVhTVlGbzJPWmNiVFFTMWZhNFR6QWh2OTN6NGdRTmRIY09paUg4TXVUWWxfX3dsTGY3LThUVXp0Y2dNS01UYkE?oc=5",
+          "publisher": "Nasdaq",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T17:36:00Z",
           "form": null,
           "accession": null
         }
@@ -803,7 +928,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-22T00:53:52Z",
+      "first_seen_at": "2026-12-22T11:33:23Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -818,178 +943,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-21T11:41:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "026940df80d3",
-      "ticker": "NVDA",
-      "event_type": "Executive Change",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Nvidia reinstates Jensen Huang as CEO 11 days after resignation amid scandals",
-      "what_happened": "Nvidia reinstates Jensen Huang as CEO 11 days after resignation amid scandals.",
-      "key_numbers": [],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T11:09:23Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base exec_change_c_suite 80",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia reinstates Jensen Huang as CEO 11 days after resignation amid scandals - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZWJHQnFRTnVFS1lmU2NQS0I5VmJWMDAyOE1lalpZTWRqZFVFUno3a0xZYURvVW1lYjJ4b0h0VUlhb3A3eE1TRFg1TEwtNDhaN3BHUTdBa0Q4TjlPaVpXcjI5TXcxSXFYVlExLW4wcExxXzJMaFk3WDFZSjRON1hmNm54dEhCR3RkTmFGVEtDaUVReEZ2ZWZTdnVhbUlOQkE3MXd4Y2dyR3Q?oc=5",
-          "publisher": "Crypto Briefing",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T11:09:23Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "0a7508de81d2",
-      "ticker": "PANW",
-      "event_type": "Guidance",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Weekly Recap: Palo Alto Networks raises guidance and proposes Applied Compute deal",
-      "what_happened": "Weekly Recap: Palo Alto Networks raises guidance and proposes Applied Compute deal.",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T11:00:00Z",
-      "first_seen_at": "2026-12-21T18:03:43Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Weekly Recap: Palo Alto Networks raises guidance and proposes Applied Compute deal - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZkpuTGUtSWpLZ1llT3Ixb3ZqVmQ1QmpXNzc5M3BLSmxwazY2TVpWMDNCMGxibEE0LWUtbmpRMnhoY1AwSkpsZ1hWUWlIUFJWWnVka2RQWjVVN2FxdVR5VzlKNFFrbGVDMlVid3lZeUhNVnJqYkZJZGxscFZ4MF9LWFRTUUE0c0dYcU54emsxeU9LMVoxOHNDLWZLQUo5VU9Hc2JVNEg5SUV3ZEFhSlN5NzdiUWlUd0RnaG1iUE9yd09teEpYX054YTA0dFpaY1Z0MUVSNUVXMndpdnM?oc=5",
-          "publisher": "TradingView",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T11:00:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "4cfc7ce02621",
-      "ticker": "IBM",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "IBM Wins $488M FAA ATLAS Legacy IT Modernization Contract",
-      "what_happened": "IBM Wins $488M FAA ATLAS Legacy IT Modernization Contract.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T10:33:45Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "IBM Wins $488M FAA ATLAS Legacy IT Modernization Contract - GovCon Wire",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ1E1TEJfTDh5UkNOOEV3dUZXZjRnUmk0R2N4WDRadFhDV015UUJWUUFEMk1GdGhXb0Y1NXpSNF9KcDd1ZTFTWDUtTE00eDFtQUllMWRsMTE2NGh1UmZnYXUzMGRjSUdrSDVaaGlFdnpWSVlMeklxYVBkWS04bzY4aEtyUU1jNlVpa25BeFBUUQ?oc=5",
-          "publisher": "GovCon Wire",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T10:33:45Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "fd5083369305",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Israel's Sheba Medical Center announces partnership with Nvidia, days after chip giant said that it would",
-      "what_happened": "Israel's Sheba Medical Center announces partnership with Nvidia, days after chip giant said that it would.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T08:28:00Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Israel's Sheba Medical Center announces partnership with Nvidia, days after chip giant said that it would - The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQZVI5WV9IZlg0Wmp2U3d0TlN3Y3RvMExNZ0tZUjByUDZOSjcxYThjT3B4VTkxMGpoVEU5Y2FTcnUwQVF4SHFkZnNjVUlGeTl5NVI5TllkQm4yUDdrMlBNV0FScUFsMUQ2ZzJKWnZ4UlAwWHRvdTZKeDl4Y3dIR2VqREhnVjR0TXB4NE44RW1uczhWVE9qd2U5SVVWMjA1dTI1RGNoY2t1LXFQZ2RMd2VUMkx0ZER2dnRHMFItTlRZbHppemY1UUl5OGE3TEoteVJLcktqY1l4Q0NWY0xIdTdRWVZSM0Vna3BRM01VOUs0V3hQWi1tbUhsbVhSTzdER3VsNDhKdkZyLWlCbC1SZ2o0aDVlLVRrM3o0Q2c0QlVmUDhCMERkcF9iaXV0eHlPS1ZBbEJFOWtBUk1pUEduLWF1V2l4VnFNeV92TGxVZXFUZU1MbDdjMDhmWVJzaENkbnFnV2xOdG9sVnR2ZkxhZHJ1clJlRnkzYnlCc1ROUHpaSXZ6SEpINFZTR29EWVkyV0JNckZ5T2hfZ2lXcVBBUWVTenBqMW93RWw4ZGppXzAzZFViQ1VZOElfbFl5TGtwVmI4VnpfUGZCaGJwTkR2cWFqOGpZUnhFMDMzZTRtWng3QdIB5ANBVV95cUxORHMzOERvNVhMc0Q5TkhmZnhuR0NnVTdNTWdwMHBVUXI4bTY2MnN1cHlDUmtxY1k2bjZLSnprUWZXWTZFNFh0N1Q3OW4yVTdNaVZIbEFoa1dkR2Q3TUQ2cTBWVGlleG00YThSWGJUYzBaS3FMekY3VjQxM2YweUxpbW9DODNpeVNFTWlsNjVfeF92Z2tRb3k1LV9rbEZETVFwdy1JUjVnbTh0Y19VNDVsbk0zUjZPd21fZkpwYkUyck9VMXhVTGdKMFhLWS1LSXZKU19TY0ktUF9QRlNORTRtT0pudkpzT3BLeHpSbkxLeWZSMDhvaHlKamJjZ0hmbkRZMGlmblBqdFN0Uk43dFFzT3R3ME5BWEFsWHdKZ1dzTGlCR0owbGN4SU54VUJiSDZQTF9keFZDMDd1Ty1PWFk3ZUVkYnNxLWhFdlQtU0dtNy1tNFUyVUFsQ2hjX2lic2dUd1B2UGRXeVRsT0wybEhrMkJTOU1vSWF4TllFLWlIcklva1hZajk0ajY4azRvc3licy1SakxtXzBfd0praE04QjNpTzBoVXNmcGpfZnRKODRWZWdwSGVNZVZBOHotWHlSQXRHa3gzbG1yTHZTYUU1T3lMa0hLeDJ5VmYyOUVGeFdaUms5?oc=5",
-          "publisher": "The Times of India",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T08:28:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "38147337f7fc",
-      "ticker": "AVGO",
-      "event_type": "Earnings",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Nvidia, Broadcom, Microsoft and Micron Will Deliver “Half of the Expected 16% Growth” in S&P Earnings, Talkington Says",
-      "what_happened": "Key TakeawaysBryn Talkington said on CNBC’s Halftime Report that Nvidia, Broadcom, Microsoft and Micron will supply 8 of the 16 points of S&P 500 earnings growth expected next year. She said Micron alone adds 2",
-      "key_numbers": [],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T06:28:10Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base earnings 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia, Broadcom, Microsoft and Micron Will Deliver “Half of the Expected 16% Growth” in S&P Earnings, Talkington Says",
-          "url": "https://www.tikr.com/blog/nvidia-broadcom-microsoft-and-micron-will-deliver-half-of-the-expected-16-growth-in-sp-earnings-talkington-says?ref=yahoofinance&tlnk=yf-261221-58358943&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T06:28:10Z",
           "form": null,
           "accession": null
         }
@@ -1068,6 +1021,183 @@
       ]
     },
     {
+      "id": "026940df80d3",
+      "ticker": "NVDA",
+      "event_type": "Executive Change",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Nvidia reinstates Jensen Huang as CEO 11 days after resignation amid scandals",
+      "what_happened": "Nvidia reinstates Jensen Huang as CEO 11 days after resignation amid scandals.",
+      "key_numbers": [],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T11:09:23Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base exec_change_c_suite 80",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia reinstates Jensen Huang as CEO 11 days after resignation amid scandals - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZWJHQnFRTnVFS1lmU2NQS0I5VmJWMDAyOE1lalpZTWRqZFVFUno3a0xZYURvVW1lYjJ4b0h0VUlhb3A3eE1TRFg1TEwtNDhaN3BHUTdBa0Q4TjlPaVpXcjI5TXcxSXFYVlExLW4wcExxXzJMaFk3WDFZSjRON1hmNm54dEhCR3RkTmFGVEtDaUVReEZ2ZWZTdnVhbUlOQkE3MXd4Y2dyR3Q?oc=5",
+          "publisher": "Crypto Briefing",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T11:09:23Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "0a7508de81d2",
+      "ticker": "PANW",
+      "event_type": "Guidance",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Weekly Recap: Palo Alto Networks raises guidance and proposes Applied Compute deal",
+      "what_happened": "Weekly Recap: Palo Alto Networks raises guidance and proposes Applied Compute deal.",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T11:00:00Z",
+      "first_seen_at": "2026-12-21T18:03:43Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Weekly Recap: Palo Alto Networks raises guidance and proposes Applied Compute deal - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZkpuTGUtSWpLZ1llT3Ixb3ZqVmQ1QmpXNzc5M3BLSmxwazY2TVpWMDNCMGxibEE0LWUtbmpRMnhoY1AwSkpsZ1hWUWlIUFJWWnVka2RQWjVVN2FxdVR5VzlKNFFrbGVDMlVid3lZeUhNVnJqYkZJZGxscFZ4MF9LWFRTUUE0c0dYcU54emsxeU9LMVoxOHNDLWZLQUo5VU9Hc2JVNEg5SUV3ZEFhSlN5NzdiUWlUd0RnaG1iUE9yd09teEpYX054YTA0dFpaY1Z0MUVSNUVXMndpdnM?oc=5",
+          "publisher": "TradingView",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T11:00:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "4cfc7ce02621",
+      "ticker": "IBM",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "IBM Wins $488M FAA ATLAS Legacy IT Modernization Contract",
+      "what_happened": "IBM Wins $488M FAA ATLAS Legacy IT Modernization Contract.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T10:33:45Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "IBM Wins $488M FAA ATLAS Legacy IT Modernization Contract - GovCon Wire",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ1E1TEJfTDh5UkNOOEV3dUZXZjRnUmk0R2N4WDRadFhDV015UUJWUUFEMk1GdGhXb0Y1NXpSNF9KcDd1ZTFTWDUtTE00eDFtQUllMWRsMTE2NGh1UmZnYXUzMGRjSUdrSDVaaGlFdnpWSVlMeklxYVBkWS04bzY4aEtyUU1jNlVpa25BeFBUUQ?oc=5",
+          "publisher": "GovCon Wire",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T10:33:45Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "fd5083369305",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Israel's Sheba Medical Center announces partnership with Nvidia, days after chip giant said that it would",
+      "what_happened": "Israel's Sheba Medical Center announces partnership with Nvidia, days after chip giant said that it would.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T08:28:00Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Israel's Sheba Medical Center announces partnership with Nvidia, days after chip giant said that it would - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQZVI5WV9IZlg0Wmp2U3d0TlN3Y3RvMExNZ0tZUjByUDZOSjcxYThjT3B4VTkxMGpoVEU5Y2FTcnUwQVF4SHFkZnNjVUlGeTl5NVI5TllkQm4yUDdrMlBNV0FScUFsMUQ2ZzJKWnZ4UlAwWHRvdTZKeDl4Y3dIR2VqREhnVjR0TXB4NE44RW1uczhWVE9qd2U5SVVWMjA1dTI1RGNoY2t1LXFQZ2RMd2VUMkx0ZER2dnRHMFItTlRZbHppemY1UUl5OGE3TEoteVJLcktqY1l4Q0NWY0xIdTdRWVZSM0Vna3BRM01VOUs0V3hQWi1tbUhsbVhSTzdER3VsNDhKdkZyLWlCbC1SZ2o0aDVlLVRrM3o0Q2c0QlVmUDhCMERkcF9iaXV0eHlPS1ZBbEJFOWtBUk1pUEduLWF1V2l4VnFNeV92TGxVZXFUZU1MbDdjMDhmWVJzaENkbnFnV2xOdG9sVnR2ZkxhZHJ1clJlRnkzYnlCc1ROUHpaSXZ6SEpINFZTR29EWVkyV0JNckZ5T2hfZ2lXcVBBUWVTenBqMW93RWw4ZGppXzAzZFViQ1VZOElfbFl5TGtwVmI4VnpfUGZCaGJwTkR2cWFqOGpZUnhFMDMzZTRtWng3QdIB5ANBVV95cUxORHMzOERvNVhMc0Q5TkhmZnhuR0NnVTdNTWdwMHBVUXI4bTY2MnN1cHlDUmtxY1k2bjZLSnprUWZXWTZFNFh0N1Q3OW4yVTdNaVZIbEFoa1dkR2Q3TUQ2cTBWVGlleG00YThSWGJUYzBaS3FMekY3VjQxM2YweUxpbW9DODNpeVNFTWlsNjVfeF92Z2tRb3k1LV9rbEZETVFwdy1JUjVnbTh0Y19VNDVsbk0zUjZPd21fZkpwYkUyck9VMXhVTGdKMFhLWS1LSXZKU19TY0ktUF9QRlNORTRtT0pudkpzT3BLeHpSbkxLeWZSMDhvaHlKamJjZ0hmbkRZMGlmblBqdFN0Uk43dFFzT3R3ME5BWEFsWHdKZ1dzTGlCR0owbGN4SU54VUJiSDZQTF9keFZDMDd1Ty1PWFk3ZUVkYnNxLWhFdlQtU0dtNy1tNFUyVUFsQ2hjX2lic2dUd1B2UGRXeVRsT0wybEhrMkJTOU1vSWF4TllFLWlIcklva1hZajk0ajY4azRvc3licy1SakxtXzBfd0praE04QjNpTzBoVXNmcGpfZnRKODRWZWdwSGVNZVZBOHotWHlSQXRHa3gzbG1yTHZTYUU1T3lMa0hLeDJ5VmYyOUVGeFdaUms5?oc=5",
+          "publisher": "The Times of India",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T08:28:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "38147337f7fc",
+      "ticker": "AVGO",
+      "event_type": "Earnings",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Nvidia, Broadcom, Microsoft and Micron Will Deliver “Half of the Expected 16% Growth” in S&P Earnings, Talkington Says",
+      "what_happened": "Key TakeawaysBryn Talkington said on CNBC’s Halftime Report that Nvidia, Broadcom, Microsoft and Micron will supply 8 of the 16 points of S&P 500 earnings growth expected next year. She said Micron alone adds 2",
+      "key_numbers": [],
+      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T06:28:10Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base earnings 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia, Broadcom, Microsoft and Micron Will Deliver “Half of the Expected 16% Growth” in S&P Earnings, Talkington Says",
+          "url": "https://www.tikr.com/blog/nvidia-broadcom-microsoft-and-micron-will-deliver-half-of-the-expected-16-growth-in-sp-earnings-talkington-says?ref=yahoofinance&tlnk=yf-261221-58358943&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T06:28:10Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "f5d9b1e953f8",
       "ticker": "NET",
       "event_type": "M&A / Contract",
@@ -1134,77 +1264,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-20T03:22:16Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "87e07c31dc82",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Palantir Technologies (PLTR) Alumni Built AI Firm Acquired To Scale Federal Projects",
-      "what_happened": "Palantir Technologies (NasdaqGS:PLTR) alumni founded Foxtrot Professional Services, which has been acquired by Washington Harbour Partners. The deal centers on Foxtrot's AI engineering services used in commercial and federal projects built by former Palantir engineers.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-19T05:12:23Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palantir Technologies (PLTR) Alumni Built AI Firm Acquired To Scale Federal Projects",
-          "url": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-alumni-built-051223070.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-19T05:12:23Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "d60975389f02",
-      "ticker": "MSFT",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer",
-      "what_happened": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-19T01:12:01Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer - KOB 4",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdktzQjRMQVQyR0J3WF9sS0FuVnJDZFBBQzR2RG5nUjloV3gtME41VFQtbkNWdzZ6b0IzeWlaLXIzdEc3VlFaRVQyUW5qdGIxMXRzM0VxdXptTVhxUzRrQ0k2eF9kS05JRWhtemQwYWl1NTRHZlg5MThrdjdEbURYS1pOVlR3Z2NfOUZiRUd5ZG1wQnM3Q2RHYUVZT0c0QU0?oc=5",
-          "publisher": "KOB 4",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-19T01:12:01Z",
           "form": null,
           "accession": null
         }
@@ -1353,6 +1412,39 @@
       ]
     },
     {
+      "id": "53703a34b755",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Nvidia CEO Jensen Huang says ‘practically free’ AI models crucial to fighting cyber threats | Hindustan Times",
+      "what_happened": "Nvidia CEO Jensen Huang says ‘practically free’ AI models crucial to fighting cyber threats | Hindustan Times.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T11:01:40Z",
+      "first_seen_at": "2026-12-22T11:33:23Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Jensen Huang says ‘practically free’ AI models crucial to fighting cyber threats | Hindustan Times - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNakR4b2trbzg1eTBwM0hqT2lIQ3A5cGJucS1ncF8xcnA3OVRzbXgtOG1SUVpXVmMyVjA2QXRIMlh1VDRnVkx0OEhQa2pOQ3hkckxTNU9vczc0cER2cE9zSU5MQ0tVWnAtbUd4MEJWcDE2aDlRXzQ1T3Y2MmJ6OE04TmRyZEktaFFNeGE5REVLMHd2N1l6QjZyNmxCZXVfRE9kQjEySU1mLXU0azJteFJHRlV6V1Y3SnBzOHVRaTZkMFhzeXFYMEtzU3dUYy1nOXNoRjY5TFRzdG1yekdZUl9icUVnWDBBUXJWX3dKT3Z3ZzljUdIB9wFBVV95cUxPbGZDNDgxT2pyd1VXdzI3MmE2Z1djbHBCWDE5dXlzWEhrYUNBT3lFY0pmRW5aS2ZZenc3WFJEcWl1N3lWN0pwZUQyTzJZV1Jfdkk1bHVTV21DeDJUZU10SVRTRlNFbzhLNkkyUEJBeFh4OHRDUzhZSEF6aU9CbVktMXdrV1QxX1o4dUZkbGxNQ1FWd3B1SHJSQktZZEhBeWhWNzkxZmZJdEo1NEd2TXhrN04xVDhIRGNHTzNWaXhwR09ieVpfSzEzZmhQTkxpS1RnZkpUempYNVVYSUt5QTExbUlkbGY0U21fZFFsdTg0S3JKdi1tR29B?oc=5",
+          "publisher": "Hindustan Times",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T11:01:40Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "808d31223fa6",
       "ticker": "NVDA",
       "event_type": "Executive Statement",
@@ -1444,7 +1536,7 @@
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:51:12Z",
       "is_new": false,
-      "cluster_size": 36,
+      "cluster_size": 40,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
@@ -1772,6 +1864,26 @@
           "accession": null
         },
         {
+          "title": "Microsoft CEO Satya Nadella warns costs of defending against AI hackers could impose ‘permanent tax on the world’ - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTGpaOTVZRWRETU5LTnNzNDVzNmlURUp1czQ1TTVRUHAtRmhERFNHQlIxZGlsdC1xNEVDUUhYSVJPaFljeW5hSGFSbzhMZ2JIVFI0QmJlWDZzcEdKLUlxUjJoSXFKbDFBeUhHRFZOMzhYeFBXVjRpUkpFMjJOTHowZHFfTmF3SkY2ZEtYUC05YjNsVHVqN3h5THU5aV9uUQ?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T18:38:41Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO warns AI is ‘finding vulnerabilities everywhere’ - Deltaplex News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaWxTUUtJcUZfT1luUFkyaUpmaDdCNUdTbUpZSTNiMU9FNUtIazFlZkZfVzZXcmRBd21uT2VKT3FreFhpbjFiSFVZOFUwWTlISkxlWnUzZ0l1TVY4dWRncVI3RE0tWXNDM1FVazhFeDNqQmxDWS1rdGVEaW9IR1JpVUpSVkVJYXZUMEs0c25EaDY5WXJFbzVQLXFYb1hLc3VmaHRVcTVxTGs?oc=5",
+          "publisher": "Deltaplex News",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T19:32:55Z",
+          "form": null,
+          "accession": null
+        },
+        {
           "title": "Microsoft CEO Satya Nadella Warns AI Cyberattacks Could Impose a ‘Permanent Tax’ on Businesses - Android Headlines",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVUhZdGRJVkJPaHF5MTBJRDZoN1lkNkxaeXkxSGpVREFiT29tZy1abnRJTExKdERGLWxaLTdlb0ZzN2ozRXhwanVNbVQ2OFdaaWVNRFlpRXNTekNDV19aZEZhb01xNnBnWTdkb1NSR0w3RjZPT3BLTzdPaFR6R1ltTElUa1otNUhZdElqSXRvMzJRTTFLa2RubWxyOA?oc=5",
           "publisher": "Android Headlines",
@@ -1808,6 +1920,97 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T22:39:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO says frontier AI models and cyberattacks are creating a 'permanent tax' that needs to be addressed - TweakTown",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONDNQcXQ3bENxWENvc0xQSUNZOUhWb1ZqNkJpMmpjTXRXWGh2OFB3N2xYeGlIc0VZLXYzU3paalBJcHpiZHBoZ3hCNjk0cUtfUVI2N0M5M2E4UV9EQUQ4MkRyMkNndUFKY1htTEs0dXliUEtxVHFvR1hWTkJ4NFlYam5rek5ha0dtSHZ4N2pHMXI0bENFLWFQS1hnNGFMempndS1sdXZqUUVpdVRyNlVuc0lBbkl3NmdOQU0yQ3lqT045bFBFN3dOVXhTSm50RGJKVjFvWF9ndzVRWWlyWEZHaVRsa19uZDJnUmFGRV8tMGE?oc=5",
+          "publisher": "TweakTown",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T07:03:10Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO warns AI is lowering barriers to cyberattacks - CGTN",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcWc3SmtBNlJySHk4ODhtYU1QeDlVUGszS1pVbXc5bDhlbGhGUWFSZVp0TllXTDFldmJSNjhGVE00NENEX2REYXU2M3c2MlNJX1pRRmkwRGZaUHp1Tk5NSkJGa0o3LWhaZmNvdnFmdVdFVG9WN3l4ZTNJbGUwYnctV2dzaVZCMU5ERjlLRW0xU05tcEZRWWRHNkpTbHJjdEFHcGRBUHJ4Qk84OUpkTHlxc2xKWlZKb1k?oc=5",
+          "publisher": "CGTN",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T10:16:16Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "87e07c31dc82",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Palantir Technologies (PLTR) Alumni Built AI Firm Acquired To Scale Federal Projects",
+      "what_happened": "Palantir Technologies (NasdaqGS:PLTR) alumni founded Foxtrot Professional Services, which has been acquired by Washington Harbour Partners. The deal centers on Foxtrot's AI engineering services used in commercial and federal projects built by former Palantir engineers.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-19T05:12:23Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir Technologies (PLTR) Alumni Built AI Firm Acquired To Scale Federal Projects",
+          "url": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-alumni-built-051223070.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-19T05:12:23Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "d60975389f02",
+      "ticker": "MSFT",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer",
+      "what_happened": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-19T01:12:01Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer - KOB 4",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdktzQjRMQVQyR0J3WF9sS0FuVnJDZFBBQzR2RG5nUjloV3gtME41VFQtbkNWdzZ6b0IzeWlaLXIzdEc3VlFaRVQyUW5qdGIxMXRzM0VxdXptTVhxUzRrQ0k2eF9kS05JRWhtemQwYWl1NTRHZlg5MThrdjdEbURYS1pOVlR3Z2NfOUZiRUd5ZG1wQnM3Q2RHYUVZT0c0QU0?oc=5",
+          "publisher": "KOB 4",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-19T01:12:01Z",
           "form": null,
           "accession": null
         }
@@ -2579,74 +2782,6 @@
       ]
     },
     {
-      "id": "45c1280bc91a",
-      "ticker": "PLTR",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Palantir CEO Alex Karp says that he can tell within two minutes if someone can be part of the 'popular' P",
-      "what_happened": "Palantir CEO Alex Karp says that he can tell within two minutes if someone can be part of the 'popular' P.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-19T05:49:00Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palantir CEO Alex Karp says that he can tell within two minutes if someone can be part of the 'popular' P - The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxQM1UzQ2ZNZkFVUWdKNW5ubEVaWGtUSUF1eFZVTXlxeTdmWXlhT1E3RHVta2RzMGh0TVFfdDBwaWlXNnRvckZ6S0dsU3g5QXlvV0lLVzdWUmNrblhwWlBqQjhTUkNQZ2pZZlNEaDFqQlhsUjAwWUhDQk1ING45ZTA3UEhHQTZkZTVuRXY1YkxXMWRHWEtzZWFSQldJcjBWTHoxY0ZRQ1ZYaWNCSnJ0RXRxbWJqczkwTEYxRFhBR0VieDloQkpjeTJ3SWNtMEZvOFVCMk1wMjMtblpPVDZVSTVMZnIyclVBQXBnZzN4QkdkTUZZaUZBbzRYbnh0NDZrUTdGUUNXd0hUSmxLQjA4U2szMHczQ3VpWjVGUzE0akZjQkRHdVFKLXFyQ1ZuM09YZmRUM3FwTHBMeHVpZGdncTNZOE9ZXzNWY21ibDZVOTMwbWhualRjTWlfUmJaT0NTblhwal9YLUlSMlBhNmx2a3ZTNG1oaEphYzh6RFNmSG02ek5jM053WXE3THQ0cGZ1MnlSQ2dOSlU1X1V6NXhuTGQ5Yy1NdHhtQ1VPYnY3RVpXNHR0RWPSAbgDQVVfeXFMT1hfWXlGcXU1aVMxUnp0X1ktcDh0NmZwbkxnM2NIZTlxOHFITEo5MmVEaEppTjNnS2tZOVF0UXMxWnB3ZEJ2MHNpR2Zxa2w5RGZETE45VDVqc3U3WlJTaERUOXpRLVRUTk0tTG9sMTk5TjRNczNaZDJpdXIyZlN0RHl1cnh2bnBnSGNfYVp5Z0F0SDZIcVVlMUZrWWpGVHdpU1gzV1N4c05kT2xjZ1JGU2hrMS1vMFhYYU1tNGJxVDZwQXd4TVozdXhwNUtOR2hUMVRSM3BPZXlEVWo0b2FiS0FDTE5vMmRiajljQUMxUklXTUl4UVpLVGJJOG5QdFZXMFVlZ3NoUVJoQ05iYmZVdHVTTlZoQTFnZkZCcVZYNElZYnFZTm0zZjVMQW95d1QxaTFPUUljQjc2UGgza29GUVBUYU90VFBpeUtrSjNCdmtiaS1RVjBIXzhtUnQ2REVpcy1Wb1BtbHFiaXN4S2VMeVA0YkxoRU5nczRsNVQwMW5FbWpESkhRT1p4S2I0YUdJN1ZKNlBUcEpGRnhySGtBSWJSbzJjdS1JcGs0ZFN0SGZTSUJNQTJvQ0o?oc=5",
-          "publisher": "The Times of India",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-19T05:49:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "d62f72a7fa2c",
-      "ticker": "IONQ",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "The future of defense will be the future of offense, IonQ CEO says",
-      "what_happened": "The future of defense will be the future of offense, IonQ CEO says.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-19T01:22:38Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "The future of defense will be the future of offense, IonQ CEO says - Fox Business",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzY1RneTY4dDUzQk14bVV1dE5DRVd1UTlTMWkyeVBFMkVISDNObGN4S01PWXRDUS1QaHhVTXVWWXU2VGxKV2FpdWF4Sks2aTBUZGFsRHdvSERXOXM?oc=5",
-          "publisher": "Fox Business",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-19T01:22:38Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "28dd9880c2d1",
       "ticker": "RGTI",
       "event_type": "Other",
@@ -2732,6 +2867,74 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "45c1280bc91a",
+      "ticker": "PLTR",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Palantir CEO Alex Karp says that he can tell within two minutes if someone can be part of the 'popular' P",
+      "what_happened": "Palantir CEO Alex Karp says that he can tell within two minutes if someone can be part of the 'popular' P.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-19T05:49:00Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir CEO Alex Karp says that he can tell within two minutes if someone can be part of the 'popular' P - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxQM1UzQ2ZNZkFVUWdKNW5ubEVaWGtUSUF1eFZVTXlxeTdmWXlhT1E3RHVta2RzMGh0TVFfdDBwaWlXNnRvckZ6S0dsU3g5QXlvV0lLVzdWUmNrblhwWlBqQjhTUkNQZ2pZZlNEaDFqQlhsUjAwWUhDQk1ING45ZTA3UEhHQTZkZTVuRXY1YkxXMWRHWEtzZWFSQldJcjBWTHoxY0ZRQ1ZYaWNCSnJ0RXRxbWJqczkwTEYxRFhBR0VieDloQkpjeTJ3SWNtMEZvOFVCMk1wMjMtblpPVDZVSTVMZnIyclVBQXBnZzN4QkdkTUZZaUZBbzRYbnh0NDZrUTdGUUNXd0hUSmxLQjA4U2szMHczQ3VpWjVGUzE0akZjQkRHdVFKLXFyQ1ZuM09YZmRUM3FwTHBMeHVpZGdncTNZOE9ZXzNWY21ibDZVOTMwbWhualRjTWlfUmJaT0NTblhwal9YLUlSMlBhNmx2a3ZTNG1oaEphYzh6RFNmSG02ek5jM053WXE3THQ0cGZ1MnlSQ2dOSlU1X1V6NXhuTGQ5Yy1NdHhtQ1VPYnY3RVpXNHR0RWPSAbgDQVVfeXFMT1hfWXlGcXU1aVMxUnp0X1ktcDh0NmZwbkxnM2NIZTlxOHFITEo5MmVEaEppTjNnS2tZOVF0UXMxWnB3ZEJ2MHNpR2Zxa2w5RGZETE45VDVqc3U3WlJTaERUOXpRLVRUTk0tTG9sMTk5TjRNczNaZDJpdXIyZlN0RHl1cnh2bnBnSGNfYVp5Z0F0SDZIcVVlMUZrWWpGVHdpU1gzV1N4c05kT2xjZ1JGU2hrMS1vMFhYYU1tNGJxVDZwQXd4TVozdXhwNUtOR2hUMVRSM3BPZXlEVWo0b2FiS0FDTE5vMmRiajljQUMxUklXTUl4UVpLVGJJOG5QdFZXMFVlZ3NoUVJoQ05iYmZVdHVTTlZoQTFnZkZCcVZYNElZYnFZTm0zZjVMQW95d1QxaTFPUUljQjc2UGgza29GUVBUYU90VFBpeUtrSjNCdmtiaS1RVjBIXzhtUnQ2REVpcy1Wb1BtbHFiaXN4S2VMeVA0YkxoRU5nczRsNVQwMW5FbWpESkhRT1p4S2I0YUdJN1ZKNlBUcEpGRnhySGtBSWJSbzJjdS1JcGs0ZFN0SGZTSUJNQTJvQ0o?oc=5",
+          "publisher": "The Times of India",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-19T05:49:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "d62f72a7fa2c",
+      "ticker": "IONQ",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "The future of defense will be the future of offense, IonQ CEO says",
+      "what_happened": "The future of defense will be the future of offense, IonQ CEO says.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-19T01:22:38Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "The future of defense will be the future of offense, IonQ CEO says - Fox Business",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzY1RneTY4dDUzQk14bVV1dE5DRVd1UTlTMWkyeVBFMkVISDNObGN4S01PWXRDUS1QaHhVTXVWWXU2VGxKV2FpdWF4Sks2aTBUZGFsRHdvSERXOXM?oc=5",
+          "publisher": "Fox Business",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-19T01:22:38Z",
           "form": null,
           "accession": null
         }
