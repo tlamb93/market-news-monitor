@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T21:04:55Z",
+  "generated_at": "2026-12-22T21:43:36Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-22T21:00:00Z",
-    "end": "2026-12-22T21:04:55Z"
+    "end": "2026-12-22T21:43:36Z"
   },
   "source_health": [
     {
@@ -15,29 +15,9 @@
     },
     {
       "source": "google_news",
-      "status": "failed",
-      "items_fetched": 0,
-      "errors": [
-        "http 503: ANET",
-        "http 503: CRWD",
-        "http 503: ZS",
-        "http 503: PANW",
-        "http 503: NET",
-        "http 503: NVDA",
-        "http 503: AVGO",
-        "http 503: VRT",
-        "http 503: CRWV",
-        "http 503: IREN",
-        "http 503: NBIS",
-        "http 503: MSFT",
-        "http 503: PLTR",
-        "http 503: SHOP",
-        "http 503: PATH",
-        "http 503: IONQ",
-        "http 503: QBTS",
-        "http 503: RGTI",
-        "http 503: IBM"
-      ]
+      "status": "ok",
+      "items_fetched": 121,
+      "errors": []
     },
     {
       "source": "yahoo_finance",
@@ -679,19 +659,19 @@
       "id": "fc854af885c3",
       "ticker": "CRWD",
       "event_type": "M&A / Contract",
-      "sentiment": "Positive",
+      "sentiment": "Neutral",
       "watch": false,
       "materiality": 60,
       "tier": "Medium",
       "headline": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
-      "what_happened": "Investing.com -- CrowdStrike agreed to buy Zscaler in an all-stock deal valued at $43.9B. Each Zscaler share converts into 1.135 CrowdStrike shares, and closing is expected in the second half of 2027.",
+      "what_happened": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks.",
       "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-22T20:51:03Z",
+      "published_at": "2026-12-22T20:26:51Z",
       "first_seen_at": "2026-12-22T21:04:55Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base ma_definitive 85",
         "+5 contains a quantified figure",
@@ -700,10 +680,20 @@
       ],
       "sources": [
         {
+          "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZ0NiSWk2MExlZEJseUZ3dEs1YmJxMHdCVWRTNWwxOG5iUE56NXJlalNBX2NrX3hUbXNjb1cyaUxhRVNtak00Zlk4Z3Y4M1FhbUVBdlY3d0tvNFhlZEQ5TTREOEtmQndWNHhBMk1zcmRMNTZJOENUTXhIV2l2cDRfSlJwbjJDZVlWTEJmZ1lhaWUzWk9ZSEJtbnU1Mm1kZC11WGc0MWVvNnBNQ0tuRndfTFlfWDVDeTNPSUdZOGYwelNiR19tYnM4dDJDNkpzRzVFVjhXSXMyajM?oc=5",
+          "publisher": "Investing.com",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T20:26:51Z",
+          "form": null,
+          "accession": null
+        },
+        {
           "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
           "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html?.tsrc=rss",
           "publisher": "Yahoo Finance",
-          "role": "primary",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-22T20:51:03Z",
           "form": null,
@@ -828,7 +818,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-22T21:04:55Z",
+      "first_seen_at": "2026-12-22T21:43:36Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -862,7 +852,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-22T21:04:55Z",
+      "first_seen_at": "2026-12-22T21:43:36Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1231,7 +1221,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-22T21:04:55Z",
+      "first_seen_at": "2026-12-22T21:43:36Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1644,6 +1634,39 @@
       ]
     },
     {
+      "id": "05d0f0a16844",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
+      "what_happened": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T20:41:56Z",
+      "first_seen_at": "2026-12-22T21:43:36Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says - The Standard (HK)",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUjFqalQ4SWt6RDVEeWZobVlfWkxFSnZBVWEycjFCcENMaTByM2lDUlpPT3pnbzNITmJxVnhaOUJUbVNpcWVIajcteGc3Uk9Jbi1BSzFLN2RhVi1JS0hHQUp0Rk01eHVfN21xSlJiR21yR3EzVUdtVnlxQ1JEQnJHcG1QdlZicVlKT19lUDFwRk1SbktIOWYydWhnLTZEdzJ1RXRBQzFnSVJHakxRNmdSODZ5SnJFVXlLaFFjeVNFSUdVamM?oc=5",
+          "publisher": "The Standard (HK)",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T20:41:56Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "2d66cac92d8d",
       "ticker": "NVDA",
       "event_type": "Executive Statement",
@@ -1845,7 +1868,7 @@
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:51:12Z",
       "is_new": false,
-      "cluster_size": 44,
+      "cluster_size": 45,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
@@ -2289,6 +2312,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-22T12:27:55Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Video Microsoft CEO warns AI is 'finding vulnerabilities everywhere' - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE94cjhSbFRET19JNG9LMFQyOE42N1B6bFNBNGV1MElvcDNmdVFKQVVrTThuV1ZLZ2M3QTlRYmJxR0FPazF5Mm0tbU5aWjY?oc=5",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T16:55:53Z",
           "form": null,
           "accession": null
         }
