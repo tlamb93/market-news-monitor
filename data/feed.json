@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T18:18:41Z",
+  "generated_at": "2026-12-22T19:22:00Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-21T21:00:00Z",
-    "end": "2026-12-22T18:18:41Z"
+    "end": "2026-12-22T19:22:00Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 111,
+      "items_fetched": 114,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 288,
+      "items_fetched": 292,
       "errors": []
     },
     {
@@ -759,6 +759,40 @@
       ]
     },
     {
+      "id": "f089f2a86d97",
+      "ticker": "ZS",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Zscaler Stock: Powerful Catalysts That Could Drive Growth in 2027",
+      "what_happened": "Explosive cybersecurity demand, growing quantum computing threats, strong earnings growth and CrowdStrike’s proposed acquisition are putting Zscaler stock in the spotlight",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T12:46:57Z",
+      "first_seen_at": "2026-12-22T19:22:00Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Zscaler Stock: Powerful Catalysts That Could Drive Growth in 2027",
+          "url": "https://www.barchart.com/story/news/9393094/zscaler-stock-powerful-catalysts-that-could-drive-growth-in-2027?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T12:46:57Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "a34175ba1aab",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
@@ -772,7 +806,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-22T18:18:41Z",
+      "first_seen_at": "2026-12-22T19:22:00Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1141,7 +1175,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-22T18:18:41Z",
+      "first_seen_at": "2026-12-22T19:22:00Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1678,7 +1712,7 @@
       "published_at": "2026-12-22T11:01:40Z",
       "first_seen_at": "2026-12-22T11:33:23Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45"
       ],
@@ -1690,6 +1724,16 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-22T11:01:40Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOHRKckFwZ1haeVh5YjVQUU8xelBnUGFuSzRPeG9FMVhpVVUtZXZZTmExOVJSRmhQNnNPdWswWlBvMWtvQ3FDZFYyc1Zpd1pKT0JWak1FTmdpZXR0SUU3V2dOX0l4T2NreHo1eGF6bGtjeWZqX05lOGFUcVBCYUk4NUw3aGJHZkJuMUpPREhPblVxQkZfQ29hTExsMlhNcTFNSlhVUjI2bFZFYnRmaUpFMGZXTkdEUm9KRUw4YjhWdWZzQ2xGUnFRaEZZLTJmLV9jZGhRbmhwdGVPakRRMTIxR3hQSDR6bmQyLVHSAe8BQVVfeXFMTWtrdDhzeW9XZWQ3TXY5dHo5aXVFaUdRTnV3RXdaMGtjVkg4X05KbHFsQ3JQd05SSG1YcnN3MzdlbG5VTjNuQ0hkU2pDcmxXS3E0cTZtWE5CLUdsZ0t4SW8xbTJyWDJmSjAyOWk3SmE3UkhaUzJGb3dMcVBTdjB1OEhZX29HT2c2S2N2QlpDbGxYdG45a1VBY0ptOGZkaEIyMXY2SVBWYTNueDNlWExJTXlnS1ZLN1ZpTnRMX3liYWhObThBbWV4WGRsZGt6dlF0UDVFTTRCWU1ySzFaUHRtZ3dnRzQycjJsNlM0bTZkVDg?oc=5",
+          "publisher": "Hindustan Times",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T18:14:58Z",
           "form": null,
           "accession": null
         }
@@ -1733,39 +1777,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T20:06:18Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "da2b62a5d5db",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust",
-      "what_happened": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T19:19:00Z",
-      "first_seen_at": "2026-12-21T19:49:32Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust - Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVW5idXFxS3l1SDVpXzZnMFZOU1Q5Vm9BSTd2d3V4Ty1GLUhhc201dC1zNzkyc3pzYURYb2Q1SkpOR2IxUzBLLXBGN1JtOG04ajV6QWV3OGRuWHVVSzdjRjR1SDcxNV9vbWRrb3RsRXdjZjlWczFnaGp0SjVkb3ZwYklOWElmNDRhamFxekxhcGc?oc=5",
-          "publisher": "Business Insider",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T19:19:00Z",
           "form": null,
           "accession": null
         }
@@ -2833,6 +2844,40 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T11:59:34Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "da2b62a5d5db",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust",
+      "what_happened": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T19:19:00Z",
+      "first_seen_at": "2026-12-21T19:49:32Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVW5idXFxS3l1SDVpXzZnMFZOU1Q5Vm9BSTd2d3V4Ty1GLUhhc201dC1zNzkyc3pzYURYb2Q1SkpOR2IxUzBLLXBGN1JtOG04ajV6QWV3OGRuWHVVSzdjRjR1SDcxNV9vbWRrb3RsRXdjZjlWczFnaGp0SjVkb3ZwYklOWElmNDRhamFxekxhcGc?oc=5",
+          "publisher": "Business Insider",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T19:19:00Z",
           "form": null,
           "accession": null
         }
