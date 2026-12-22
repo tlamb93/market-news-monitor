@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T20:13:38Z",
+  "generated_at": "2026-12-22T21:04:55Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
-    "start": "2026-12-21T21:00:00Z",
-    "end": "2026-12-22T20:13:38Z"
+    "start": "2026-12-22T21:00:00Z",
+    "end": "2026-12-22T21:04:55Z"
   },
   "source_health": [
     {
@@ -15,14 +15,34 @@
     },
     {
       "source": "google_news",
-      "status": "ok",
-      "items_fetched": 116,
-      "errors": []
+      "status": "failed",
+      "items_fetched": 0,
+      "errors": [
+        "http 503: ANET",
+        "http 503: CRWD",
+        "http 503: ZS",
+        "http 503: PANW",
+        "http 503: NET",
+        "http 503: NVDA",
+        "http 503: AVGO",
+        "http 503: VRT",
+        "http 503: CRWV",
+        "http 503: IREN",
+        "http 503: NBIS",
+        "http 503: MSFT",
+        "http 503: PLTR",
+        "http 503: SHOP",
+        "http 503: PATH",
+        "http 503: IONQ",
+        "http 503: QBTS",
+        "http 503: RGTI",
+        "http 503: IBM"
+      ]
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 299,
+      "items_fetched": 300,
       "errors": []
     },
     {
@@ -337,7 +357,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:33:23Z",
       "first_seen_at": "2026-12-22T11:33:23Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base offering 60",
@@ -656,6 +676,42 @@
       ]
     },
     {
+      "id": "fc854af885c3",
+      "ticker": "CRWD",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
+      "what_happened": "Investing.com -- CrowdStrike agreed to buy Zscaler in an all-stock deal valued at $43.9B. Each Zscaler share converts into 1.135 CrowdStrike shares, and closing is expected in the second half of 2027.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T20:51:03Z",
+      "first_seen_at": "2026-12-22T21:04:55Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T20:51:03Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "e47e822ac4d3",
       "ticker": "NVDA",
       "event_type": "Guidance",
@@ -670,7 +726,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-22T17:45:53Z",
       "first_seen_at": "2026-12-22T18:18:41Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base guidance 90",
@@ -704,7 +760,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-22T17:36:08Z",
       "first_seen_at": "2026-12-22T18:18:41Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -739,7 +795,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-22T13:00:00Z",
       "first_seen_at": "2026-12-22T13:32:07Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -772,7 +828,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-22T20:13:38Z",
+      "first_seen_at": "2026-12-22T21:04:55Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -806,7 +862,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-22T20:13:38Z",
+      "first_seen_at": "2026-12-22T21:04:55Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -841,7 +897,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-22T05:00:00Z",
       "first_seen_at": "2026-12-22T11:33:23Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base major_contract 70",
@@ -885,7 +941,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-21T23:08:00Z",
       "first_seen_at": "2026-12-21T23:21:53Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base guidance 90",
@@ -919,7 +975,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-21T22:59:54Z",
       "first_seen_at": "2026-12-21T23:21:53Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -1025,7 +1081,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-21T17:31:52Z",
       "first_seen_at": "2026-12-22T11:33:23Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -1175,7 +1231,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-22T20:13:38Z",
+      "first_seen_at": "2026-12-22T21:04:55Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1602,7 +1658,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-22T17:52:34Z",
       "first_seen_at": "2026-12-22T18:18:41Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1635,7 +1691,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-22T17:37:39Z",
       "first_seen_at": "2026-12-22T18:18:41Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1668,7 +1724,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-22T14:22:27Z",
       "first_seen_at": "2026-12-22T14:27:31Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1711,7 +1767,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-22T11:01:40Z",
       "first_seen_at": "2026-12-22T11:33:23Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1754,7 +1810,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-22T15:00:00Z",
       "first_seen_at": "2026-12-22T16:27:41Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base other 30",
@@ -3169,7 +3225,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-22T15:05:53Z",
       "first_seen_at": "2026-12-22T15:25:37Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base other 30"
