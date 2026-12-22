@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T13:32:07Z",
+  "generated_at": "2026-12-22T14:27:31Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-21T21:00:00Z",
-    "end": "2026-12-22T13:32:07Z"
+    "end": "2026-12-22T14:27:31Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 107,
+      "items_fetched": 109,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 257,
+      "items_fetched": 267,
       "errors": []
     },
     {
@@ -690,6 +690,40 @@
       ]
     },
     {
+      "id": "a34175ba1aab",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Cognizant Turns Palo Alto Networks’ Prisma AIRS Into a Playbook for Securing AI Agents",
+      "what_happened": "Cognizant Technology Solutions Corporation (NASDAQ:CTSH) is expanding its collaboration with Palo Alto Networks, Inc. (NASDAQ:PANW) to help businesses secure artificial intelligence systems against threats throughout their development and deployment. The expanded partnership brings Palo Alto Networks’ Prisma AIRS platform into Cognizant’s Secure AI Services, extending security coverage across AI development, live…",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T12:27:22Z",
+      "first_seen_at": "2026-12-22T14:27:31Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Cognizant Turns Palo Alto Networks’ Prisma AIRS Into a Playbook for Securing AI Agents",
+          "url": "https://finance.yahoo.com/technology/ai/articles/cognizant-turns-palo-alto-networks-122722951.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T12:27:22Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "863d64e88dc0",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
@@ -1036,7 +1070,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-22T13:32:07Z",
+      "first_seen_at": "2026-12-22T14:27:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1449,6 +1483,39 @@
       ]
     },
     {
+      "id": "b38bf7caab94",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access",
+      "what_happened": "In a year-end message to employees, Huang argued that AI accessibility and safety can coexist as OpenAI and Anthropic impose new limits",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T14:22:27Z",
+      "first_seen_at": "2026-12-22T14:27:31Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access",
+          "url": "https://www.ibtimes.com/jensen-huang-defends-open-ai-access-3811162?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T14:22:27Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "53703a34b755",
       "ticker": "NVDA",
       "event_type": "Executive Statement",
@@ -1573,7 +1640,7 @@
       "published_at": "2026-12-20T16:38:16Z",
       "first_seen_at": "2026-12-21T11:51:12Z",
       "is_new": false,
-      "cluster_size": 41,
+      "cluster_size": 42,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
@@ -1987,6 +2054,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-22T10:16:16Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO warns AI could drive up the price of staying safe - Help Net Security",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORzVUTkstVkhLckxVbFlYSF9Eako1N21HSUR4bnIzSE1GMEgzdDZfX1BLamxWOFBRSkM1V2stY1phZkNWeVJuMlpEaHBvRDJ4SzIweUtUWloycFJQRkkzTl9iN3JndlBkUjJBa3lRajVCTGpOYzBQNU5JNS05c0NSRzlRRE93OXhXbmlNRTdnUGc3U0d3X0tiUjJwckFDbGNOVXc?oc=5",
+          "publisher": "Help Net Security",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T12:27:55Z",
           "form": null,
           "accession": null
         }
