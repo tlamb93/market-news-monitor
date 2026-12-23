@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T23:56:12Z",
+  "generated_at": "2026-12-23T00:54:38Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-22T21:00:00Z",
-    "end": "2026-12-22T23:56:12Z"
+    "end": "2026-12-23T00:54:38Z"
   },
   "source_health": [
     {
@@ -22,7 +22,7 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 303,
+      "items_fetched": 307,
       "errors": []
     },
     {
@@ -818,7 +818,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-22T23:56:12Z",
+      "first_seen_at": "2026-12-23T00:54:38Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -852,7 +852,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-22T23:56:12Z",
+      "first_seen_at": "2026-12-23T00:54:38Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1223,7 +1223,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-22T23:56:12Z",
+      "first_seen_at": "2026-12-23T00:54:38Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1648,19 +1648,29 @@
       "key_numbers": [],
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
-      "published_at": "2026-12-22T20:41:56Z",
+      "published_at": "2026-12-22T19:34:03Z",
       "first_seen_at": "2026-12-22T21:43:36Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45"
       ],
       "sources": [
         {
+          "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says - New Hampshire Union Leader",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObmFqUHBOWXhhVEJ2WmhiS3kwLVh0M2FlRTM2b1FMUUYtSzVLVktJejJoSzl1SXpIYlN0Y3FLM19VXzkxMF90V2dkcmt2TGhDc1p3cWVTU0xsSlBRZzJuY3ljRnRvVmY5SHM2NGpueU5kbFNjT3MxU0hpZlRPMmI1cnR2TjdEUUp4UTNJaW1udXlaYUtPekJpM0xlaWpoVmlNVFdydnBnaWJtdHJCRWZ0XzNyYkIzejR0ZFNHY0VlVGdtXzAtV0dHb2RXRFUwaTNfSVZN?oc=5",
+          "publisher": "New Hampshire Union Leader",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T19:34:03Z",
+          "form": null,
+          "accession": null
+        },
+        {
           "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says - The Standard (HK)",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUjFqalQ4SWt6RDVEeWZobVlfWkxFSnZBVWEycjFCcENMaTByM2lDUlpPT3pnbzNITmJxVnhaOUJUbVNpcWVIajcteGc3Uk9Jbi1BSzFLN2RhVi1JS0hHQUp0Rk01eHVfN21xSlJiR21yR3EzVUdtVnlxQ1JEQnJHcG1QdlZicVlKT19lUDFwRk1SbktIOWYydWhnLTZEdzJ1RXRBQzFnSVJHakxRNmdSODZ5SnJFVXlLaFFjeVNFSUdVamM?oc=5",
           "publisher": "The Standard (HK)",
-          "role": "primary",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-22T20:41:56Z",
           "form": null,
@@ -3166,50 +3176,6 @@
       ]
     },
     {
-      "id": "b0504316fc49",
-      "ticker": "NET",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Cloudflare CEO Sees 2 Years of AI Cyber Disruption",
-      "what_happened": "Cloudflare CEO Sees 2 Years of AI Cyber Disruption.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-20T00:18:14Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Cloudflare CEO Sees 2 Years of AI Cyber Disruption - shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZEdsUVA2QzRHb19BOTBVZnFzMUw0QTdQZTRnSUlUWWNnd0lPdWEwMUN0TWM4eUxWUXh1MWw2aENLRnUtcHVhR3NiaktraG80VXdCNGVkUXN5Y25LR1F1a2w0Q0ZLTTE4TGo1SmpjTU9jcklGMXk5c0M4MVQyR0ozZXA4ZlYxNWhKRnYwWFFySnM3U1U?oc=5",
-          "publisher": "shattered.io",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-20T00:18:14Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Cloudflare CEO warns of AI-driven cyber threats - SC Media",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUmZNeTY4UU9XQjBfZzFRcl9rM0FaN3l0U0xUc3llTFNOSGZKYnc0ZXZwaC1wZG5YejAwRklnTlZEX0pabGpwUUhSRWYtMEdoZEFBbG9VQ1FlUXVXQS0wUXM0X1ZXSUVORklqX1VpdWdkREc4dE1HTGs1VkNFdllDV3JXcw?oc=5",
-          "publisher": "SC Media",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T02:40:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "28dd9880c2d1",
       "ticker": "RGTI",
       "event_type": "Other",
@@ -3328,6 +3294,50 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "b0504316fc49",
+      "ticker": "NET",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Cloudflare CEO Sees 2 Years of AI Cyber Disruption",
+      "what_happened": "Cloudflare CEO Sees 2 Years of AI Cyber Disruption.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-20T00:18:14Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cloudflare CEO Sees 2 Years of AI Cyber Disruption - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZEdsUVA2QzRHb19BOTBVZnFzMUw0QTdQZTRnSUlUWWNnd0lPdWEwMUN0TWM4eUxWUXh1MWw2aENLRnUtcHVhR3NiaktraG80VXdCNGVkUXN5Y25LR1F1a2w0Q0ZLTTE4TGo1SmpjTU9jcklGMXk5c0M4MVQyR0ozZXA4ZlYxNWhKRnYwWFFySnM3U1U?oc=5",
+          "publisher": "shattered.io",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T00:18:14Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cloudflare CEO warns of AI-driven cyber threats - SC Media",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUmZNeTY4UU9XQjBfZzFRcl9rM0FaN3l0U0xUc3llTFNOSGZKYnc0ZXZwaC1wZG5YejAwRklnTlZEX0pabGpwUUhSRWYtMEdoZEFBbG9VQ1FlUXVXQS0wUXM0X1ZXSUVORklqX1VpdWdkREc4dE1HTGs1VkNFdllDV3JXcw?oc=5",
+          "publisher": "SC Media",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T02:40:00Z",
           "form": null,
           "accession": null
         }
