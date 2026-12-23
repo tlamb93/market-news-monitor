@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T14:37:53Z",
+  "generated_at": "2026-12-23T15:34:02Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-22T21:00:00Z",
-    "end": "2026-12-23T14:37:53Z"
+    "end": "2026-12-23T15:34:02Z"
   },
   "source_health": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 111,
+      "items_fetched": 114,
       "errors": []
     },
     {
@@ -45,7 +45,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 95,
+      "materiality": 100,
       "tier": "Critical",
       "headline": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
       "what_happened": "Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced its intent to acquire Terra Security, a pioneer in agentic offensive security, to unite AI-powered offense and defense in one platform. Terra's agent swarms attack like real adversaries, chaining exploits across surfaces and exploiting business context at machine speed, safely in production.",
@@ -55,10 +55,11 @@
       "published_at": "2026-12-23T14:00:00Z",
       "first_seen_at": "2026-12-23T14:37:53Z",
       "is_new": true,
-      "cluster_size": 2,
+      "cluster_size": 6,
       "score_breakdown": [
         "base ma_definitive 85",
-        "+10 primary source (SEC filing or company release)"
+        "+10 primary source (SEC filing or company release)",
+        "+5 corroborated by 3+ distinct publishers"
       ],
       "sources": [
         {
@@ -72,12 +73,52 @@
           "accession": null
         },
         {
+          "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders - Palo Alto Networks",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOXYwV3RRdlVQb2x0RTNGX2RNUFlhNmJzeWdsVVVxa3Y5MmFqYkhBMmh2aG9TX2QzTkFsR0pXUE16V2ZBOG1rOVdST3EyaE1fLUo2MmNkR056bElPOEdGVHFMRWQydjlicThLR1BYVGR1ejJWQnhlRm1HeTcyR25uSkdSZ3FtOUZ0aGM2c0FKMnhiUE1na3c0c21xaTBjYjU2N0p1eXJHVTdJSHIzd2hzV0w3Yy1VeXczdEZtNE5XRXRNUXY2OGlFX1M0SkpPSXB0RW92ZlI2RTJIOVUxZTM0?oc=5",
+          "publisher": "Palo Alto Networks",
+          "role": "secondary",
+          "kind": "press_release",
+          "published_at": "2026-12-23T15:06:18Z",
+          "form": null,
+          "accession": null
+        },
+        {
           "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
           "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-terra-140000671.html?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-23T14:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to acquire Terra Security (PANW) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTG5QOU5aanBFUWRlSF9sVGJNOS0wc2JhbWx2NmNPZ0poQ0JER1NxZVRVU0l3ZXZPbV91azZpbFFxaS1nTldvcjNoQ1hHbjFvNm1oZEsxNnpkLUpiU3A5X1ZTdndNZW41MU9pWjZYWUtmeUNQSHZkVDhuMUlMQmtyX3YzZWlzbWNzeEE?oc=5",
+          "publisher": "Seeking Alpha",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T14:05:25Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Terra Security as AI-Powered Cyberattacks Accelerate - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmF4MEk5U0xBQXlJMUItUGczWWRfaVVWTlB4UW5oOENtVnBHLUtLSWJmcDFKNWhmOWJSOXYyWko3QW5ERW43ZjFKeW4zbVRHelhLb0dLOEVOeFNsdEpQaTRLRU4zTkxQdURGNkdfYnJfM0FjTFZVVDg2Q3lyODMxV21qRzBJWVNDM2J4a0FJamJNRXFpM196Nk9wY0dLQVVMYTZtNTJFVHNLdGZkRUM3cWd3?oc=5",
+          "publisher": "TipRanks",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T14:48:18Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks To Acquire Terra Security To Unite AI-powered Offense, Defense In One Platform - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0RMdEozX1dLclNBcnhOcWt5NDkwY2h2dWNaVUxJRXRvZDhybTF4QmVWQjVVd0NKR2E3X0xlSm1yMUl2bEtlamZfbGw0bENaVXNLQjJMSTV5RTRQME5wTmtIaGZNRXNQb01pZHc4VFlsSTJkRWRnODU5OFFyYXNzS0FIT1gtM2VsVTJQVzItSnRSVnhRMTFNZS1ybW9Sc2VqeEZULVBYMXVLSnlCdU4ySmJUeUdDQWk3Z1Y0?oc=5",
+          "publisher": "Nasdaq",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T15:03:00Z",
           "form": null,
           "accession": null
         }
@@ -971,7 +1012,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-23T14:37:53Z",
+      "first_seen_at": "2026-12-23T15:34:02Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1006,7 +1047,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-23T14:37:53Z",
+      "first_seen_at": "2026-12-23T15:34:02Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1307,7 +1348,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-23T14:37:53Z",
+      "first_seen_at": "2026-12-23T15:34:02Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2006,40 +2047,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-23T06:02:23Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "777a063c899d",
-      "ticker": "CRWD",
-      "event_type": "Other",
-      "sentiment": "Negative",
-      "watch": true,
-      "materiality": 40,
-      "tier": "Low",
-      "headline": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price",
-      "what_happened": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T15:00:00Z",
-      "first_seen_at": "2026-12-22T16:27:41Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "+10 primary source (SEC filing or company release)"
-      ],
-      "sources": [
-        {
-          "title": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price - PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPVTFiUkgySzNtVEQ1SllBQng4emtVN2dzSlJsMHFyZGpnZS1xSVFlZ0Vobnl3NTNUdXRnaVhSTUduQWswcWZwNWtrOVAzdUdmaElReUZRMXkwV2pnNm5WOUQtR2VJcVcyNHVFQzl3X0taYU1GUWlxYVdOSUQxbGJyamFsSndWUXpMbklod01aUmY1Y0RLZldZdzRXcW0yVkMzVXVjRjM1RWFZOTZ2cUNXTldyaXRDNTk5YmUxbFE4SWp2Yi1KbWVpRjQ2VFEtYlFpNkFYTExoWnVGam9Tc3dzeWtBVFJycVhfVEh6WTduRVFjYXV1eko2S2xqQ0QtTUowMlR3YmVEc1NOUVJxbDIwYW9tWElMZEY0QmdKelBPSFo3UnJKTFFSMUg3dVc1YWszX3lB?oc=5",
-          "publisher": "PR Newswire",
-          "role": "primary",
-          "kind": "press_release",
-          "published_at": "2026-12-22T15:00:00Z",
           "form": null,
           "accession": null
         }
@@ -3334,50 +3341,6 @@
       ]
     },
     {
-      "id": "d3ffc2156e29",
-      "ticker": "PLTR",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI",
-      "what_happened": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-20T15:30:40Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI - Coinpaper",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPakJ5S2ZnUjVkVExZREZhdTZnMEZfZV9pS2ZNZUpqMHZlR3BqQWdFRmF2ellPLW5hVG1yZ0huNHVoSDQ5aXVkQmJJcVJrZkFXcGNkeFZ6ZFdIOU5xTy1tVDZtSWdOT3NHRmItQWRGMkhVeWd6SFhVQTY0Y3didVRycl96YktfMWhOOVUtem52Q2k?oc=5",
-          "publisher": "Coinpaper",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-20T15:30:40Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI - CryptoRank",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOUZpMDJWa1pYa1Q5eERoY3FFZ0d5UzUzV01acjdGRzR2azVKdVBaU3ZLVDBBNWxXUFlMNUR2Qm5CUU56X0RuSG14aXIxWDlKSWlIdTZ3X3lUMXlRUkVkZ1FEV1I5T09jTmxpdWRFR0lYZUpJcDltUHZpLXBKU2RoanRxT0dEeG1QSkhNamkxbE5ic1VLbVg2ek9FdTFtZw?oc=5",
-          "publisher": "CryptoRank",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T00:43:17Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "28dd9880c2d1",
       "ticker": "RGTI",
       "event_type": "Other",
@@ -3414,33 +3377,35 @@
       ]
     },
     {
-      "id": "3b06d02349cc",
-      "ticker": "NVDA",
+      "id": "777a063c899d",
+      "ticker": "CRWD",
       "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
+      "sentiment": "Negative",
+      "watch": true,
       "materiality": 30,
       "tier": "Low",
-      "headline": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
-      "what_happened": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks.",
+      "headline": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price",
+      "what_happened": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price.",
       "key_numbers": [],
       "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
       "summary_method": "extractive",
-      "published_at": "2026-12-22T15:05:53Z",
-      "first_seen_at": "2026-12-22T15:25:37Z",
+      "published_at": "2026-12-22T15:00:00Z",
+      "first_seen_at": "2026-12-22T16:27:41Z",
       "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
-        "base other 30"
+        "base other 30",
+        "+10 primary source (SEC filing or company release)",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJvWXBGU2lrdERMakdPdVBmUlpKZ1F6UnRjSmtUNnF2dm1xMS1rdnNwcm5QNVdyQ2Uta0VfN2JYUU5TdFVETGZ2c1lUOWs3dDlRRWxrSGtscGItcURaeFNaVGJTRVpLcms2R20ydFVReFFwOVBzRjlaSEQ2eUlnN3VCYTdSaFFLX1ZSUHp6RlJ6eDFwUjV1TXF2dmVQZVZIVG4yZFY0NDM2NVNxWUQ5VFkwdzZUbVdUYlkyNEZB?oc=5",
-          "publisher": "Reuters",
+          "title": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price - PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPVTFiUkgySzNtVEQ1SllBQng4emtVN2dzSlJsMHFyZGpnZS1xSVFlZ0Vobnl3NTNUdXRnaVhSTUduQWswcWZwNWtrOVAzdUdmaElReUZRMXkwV2pnNm5WOUQtR2VJcVcyNHVFQzl3X0taYU1GUWlxYVdOSUQxbGJyamFsSndWUXpMbklod01aUmY1Y0RLZldZdzRXcW0yVkMzVXVjRjM1RWFZOTZ2cUNXTldyaXRDNTk5YmUxbFE4SWp2Yi1KbWVpRjQ2VFEtYlFpNkFYTExoWnVGam9Tc3dzeWtBVFJycVhfVEh6WTduRVFjYXV1eko2S2xqQ0QtTUowMlR3YmVEc1NOUVJxbDIwYW9tWElMZEY0QmdKelBPSFo3UnJKTFFSMUg3dVc1YWszX3lB?oc=5",
+          "publisher": "PR Newswire",
           "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T15:05:53Z",
+          "kind": "press_release",
+          "published_at": "2026-12-22T15:00:00Z",
           "form": null,
           "accession": null
         }
@@ -3496,6 +3461,50 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "d3ffc2156e29",
+      "ticker": "PLTR",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI",
+      "what_happened": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-20T15:30:40Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI - Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPakJ5S2ZnUjVkVExZREZhdTZnMEZfZV9pS2ZNZUpqMHZlR3BqQWdFRmF2ellPLW5hVG1yZ0huNHVoSDQ5aXVkQmJJcVJrZkFXcGNkeFZ6ZFdIOU5xTy1tVDZtSWdOT3NHRmItQWRGMkhVeWd6SFhVQTY0Y3didVRycl96YktfMWhOOVUtem52Q2k?oc=5",
+          "publisher": "Coinpaper",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T15:30:40Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palantir CEO Alex Karp Warns Europe Is Falling Behind in AI - CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOUZpMDJWa1pYa1Q5eERoY3FFZ0d5UzUzV01acjdGRzR2azVKdVBaU3ZLVDBBNWxXUFlMNUR2Qm5CUU56X0RuSG14aXIxWDlKSWlIdTZ3X3lUMXlRUkVkZ1FEV1I5T09jTmxpdWRFR0lYZUpJcDltUHZpLXBKU2RoanRxT0dEeG1QSkhNamkxbE5ic1VLbVg2ek9FdTFtZw?oc=5",
+          "publisher": "CryptoRank",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T00:43:17Z",
           "form": null,
           "accession": null
         }
@@ -3970,6 +3979,40 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T04:25:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "3b06d02349cc",
+      "ticker": "NVDA",
+      "event_type": "Other",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 20,
+      "tier": "Low",
+      "headline": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
+      "what_happened": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks.",
+      "key_numbers": [],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T15:05:53Z",
+      "first_seen_at": "2026-12-22T15:25:37Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base other 30",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJvWXBGU2lrdERMakdPdVBmUlpKZ1F6UnRjSmtUNnF2dm1xMS1rdnNwcm5QNVdyQ2Uta0VfN2JYUU5TdFVETGZ2c1lUOWs3dDlRRWxrSGtscGItcURaeFNaVGJTRVpLcms2R20ydFVReFFwOVBzRjlaSEQ2eUlnN3VCYTdSaFFLX1ZSUHp6RlJ6eDFwUjV1TXF2dmVQZVZIVG4yZFY0NDM2NVNxWUQ5VFkwdzZUbVdUYlkyNEZB?oc=5",
+          "publisher": "Reuters",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T15:05:53Z",
           "form": null,
           "accession": null
         }
