@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T15:34:02Z",
+  "generated_at": "2026-12-23T16:28:30Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-22T21:00:00Z",
-    "end": "2026-12-23T15:34:02Z"
+    "end": "2026-12-23T16:28:30Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 114,
+      "items_fetched": 115,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 332,
+      "items_fetched": 337,
       "errors": []
     },
     {
@@ -45,21 +45,22 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 100,
+      "materiality": 90,
       "tier": "Critical",
       "headline": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
       "what_happened": "Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced its intent to acquire Terra Security, a pioneer in agentic offensive security, to unite AI-powered offense and defense in one platform. Terra's agent swarms attack like real adversaries, chaining exploits across surfaces and exploiting business context at machine speed, safely in production.",
       "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-23T14:00:00Z",
-      "first_seen_at": "2026-12-23T14:37:53Z",
-      "is_new": true,
-      "cluster_size": 6,
+      "published_at": "2026-12-21T17:31:52Z",
+      "first_seen_at": "2026-12-22T11:33:23Z",
+      "is_new": false,
+      "cluster_size": 10,
       "score_breakdown": [
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
-        "+5 corroborated by 3+ distinct publishers"
+        "+5 corroborated by 3+ distinct publishers",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
@@ -79,6 +80,16 @@
           "role": "secondary",
           "kind": "press_release",
           "published_at": "2026-12-23T15:06:18Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Clutch Security - Security Today",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMGZmUnc1THlScFFrVkYyVk5FRGZhR0ZNRnRGSWh2TWJRa1JpekZ2UWR1WVkxQm1yQ3pMMG1Hb09Ma1VKRXlrX2o4b3dfY2psZmtSNjN4U2dRN3lWeEZVbVFYQXlCRWxuUHdid3Y4WGFJVHNjVlhPQ0NuYldtd19reHN2d0w2SkFEU0JESmZYNGloYlVoZHhjQkFPX0Q?oc=5",
+          "publisher": "Security Today",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T17:31:52Z",
           "form": null,
           "accession": null
         },
@@ -103,6 +114,16 @@
           "accession": null
         },
         {
+          "title": "Palo Alto Networks to Acquire Agentic Offensive Security Provider Terra Security - citybiz",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVm45ekJyMXRtS2NJRE9MandfWW8zdlJhY1E4Z2IzaDB1Y0FSNFNqb1kxbzBkUUhwTHE2dDQydTYxQVZweVlKWHdOakFRTXlBUFhVTkVfMHZWclhpbW50TUhPa0RXamg1cTZIbWhXU21hcTV5X1JRQ2ptTXZ2TjNxWFlrejBlLWo1ZE1IbXdCazNVcHF5NGtpUnhoam95R1A4NDB1VkhkSmJyNEIxVlYxUE9wcnpqVmx1WXZZ?oc=5",
+          "publisher": "citybiz",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T14:32:25Z",
+          "form": null,
+          "accession": null
+        },
+        {
           "title": "Palo Alto Networks to Acquire Terra Security as AI-Powered Cyberattacks Accelerate - TipRanks",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmF4MEk5U0xBQXlJMUItUGczWWRfaVVWTlB4UW5oOENtVnBHLUtLSWJmcDFKNWhmOWJSOXYyWko3QW5ERW43ZjFKeW4zbVRHelhLb0dLOEVOeFNsdEpQaTRLRU4zTkxQdURGNkdfYnJfM0FjTFZVVDg2Q3lyODMxV21qRzBJWVNDM2J4a0FJamJNRXFpM196Nk9wY0dLQVVMYTZtNTJFVHNLdGZkRUM3cWd3?oc=5",
           "publisher": "TipRanks",
@@ -119,6 +140,26 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-23T15:03:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks To Acquire Terra Security To Strengthen AI Cybersecurity Push As AI Attacks Accelerate",
+          "url": "https://stocktwits.com/news-articles/markets/equity/palo-alto-networks-to-acquire-terra-security-to-strengthen-ai-cybersecurity-push-as-ai-attacks-accelerate/cNdKqiURaeA?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T15:40:31Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to buy Terra Security as AI cyber threats accelerate",
+          "url": "https://www.proactiveinvestors.com/companies/news/1104048/palo-alto-networks-to-buy-terra-security-as-ai-cyber-threats-accelerate-1104048.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T15:58:00Z",
           "form": null,
           "accession": null
         }
@@ -1012,7 +1053,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-23T15:34:02Z",
+      "first_seen_at": "2026-12-23T16:28:30Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1028,41 +1069,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-22T12:46:57Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "a34175ba1aab",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Cognizant Turns Palo Alto Networks’ Prisma AIRS Into a Playbook for Securing AI Agents",
-      "what_happened": "Cognizant Technology Solutions Corporation (NASDAQ:CTSH) is expanding its collaboration with Palo Alto Networks, Inc. (NASDAQ:PANW) to help businesses secure artificial intelligence systems against threats throughout their development and deployment. The expanded partnership brings Palo Alto Networks’ Prisma AIRS platform into Cognizant’s Secure AI Services, extending security coverage across AI development, live…",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-23T15:34:02Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Cognizant Turns Palo Alto Networks’ Prisma AIRS Into a Playbook for Securing AI Agents",
-          "url": "https://finance.yahoo.com/technology/ai/articles/cognizant-turns-palo-alto-networks-122722951.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T12:27:22Z",
           "form": null,
           "accession": null
         }
@@ -1178,41 +1184,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-21T22:59:54Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "bda4b25e61c5",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Palo Alto Networks to Acquire Clutch Security",
-      "what_happened": "Palo Alto Networks to Acquire Clutch Security.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T17:31:52Z",
-      "first_seen_at": "2026-12-22T11:33:23Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks to Acquire Clutch Security - Security Today",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMGZmUnc1THlScFFrVkYyVk5FRGZhR0ZNRnRGSWh2TWJRa1JpekZ2UWR1WVkxQm1yQ3pMMG1Hb09Ma1VKRXlrX2o4b3dfY2psZmtSNjN4U2dRN3lWeEZVbVFYQXlCRWxuUHdid3Y4WGFJVHNjVlhPQ0NuYldtd19reHN2d0w2SkFEU0JESmZYNGloYlVoZHhjQkFPX0Q?oc=5",
-          "publisher": "Security Today",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T17:31:52Z",
           "form": null,
           "accession": null
         }
@@ -1348,7 +1319,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-23T15:34:02Z",
+      "first_seen_at": "2026-12-23T16:28:30Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
