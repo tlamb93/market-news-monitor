@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T13:40:45Z",
+  "generated_at": "2026-12-23T14:37:53Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-22T21:00:00Z",
-    "end": "2026-12-23T13:40:45Z"
+    "end": "2026-12-23T14:37:53Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 108,
+      "items_fetched": 111,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 321,
+      "items_fetched": 332,
       "errors": []
     },
     {
@@ -39,6 +39,50 @@
     }
   ],
   "items": [
+    {
+      "id": "458a9484574a",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 95,
+      "tier": "Critical",
+      "headline": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
+      "what_happened": "Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced its intent to acquire Terra Security, a pioneer in agentic offensive security, to unite AI-powered offense and defense in one platform. Terra's agent swarms attack like real adversaries, chaining exploits across surfaces and exploiting business context at machine speed, safely in production.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T14:00:00Z",
+      "first_seen_at": "2026-12-23T14:37:53Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+10 primary source (SEC filing or company release)"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders - PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeUNySzNlOGVudHJvU0hhLU0ybTE2ZUNoZk1mam5CN2ZQRm9sNjNWMGFUWDRMdklheFJ0RldnUnRfVm8tY2wtTDZTcnZHN0hhWEVVU1RSd0lid2ZDY3FPaEVkNmxPS3JIbTdpOGl0Z0s5YVRjdndnazVLZ1BPRjR1OF9GM3c0Zzg4WFhwYTVLWWE2RVJfbDlxZThoTjhRNmdoOXBTNGpkTEtNbGxRRmVwX1RMM1dzYzNDQWNZdEVIaUlWVDJtd2NtcnplUVRqOUJZU1ptM1RsN0J1Q0FrSEltaHlFRQ?oc=5",
+          "publisher": "PR Newswire",
+          "role": "primary",
+          "kind": "press_release",
+          "published_at": "2026-12-23T14:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
+          "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-terra-140000671.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T14:00:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
     {
       "id": "2a5b610bddb3",
       "ticker": "PANW",
@@ -927,7 +971,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-23T13:40:45Z",
+      "first_seen_at": "2026-12-23T14:37:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -962,7 +1006,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-23T13:40:45Z",
+      "first_seen_at": "2026-12-23T14:37:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1263,7 +1307,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-23T13:40:45Z",
+      "first_seen_at": "2026-12-23T14:37:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1641,6 +1685,39 @@
       ]
     },
     {
+      "id": "059d9de78227",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Token Prices Are “Going to Go Way Up,” Says IBM’s CEO. That Would Rescue Microsoft and Amazon’s AI Payback",
+      "what_happened": "Key TakeawaysIBM CEO Arvind Krishna said token prices are “going to go way up” to justify the industry’s capital spending. Higher token prices would help Microsoft, Amazon and Alphabet earn back their data-center spending, mostly because the AI labs that rent their capacity could then afford to pay",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T13:39:57Z",
+      "first_seen_at": "2026-12-23T14:37:53Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Token Prices Are “Going to Go Way Up,” Says IBM’s CEO. That Would Rescue Microsoft and Amazon’s AI Payback",
+          "url": "https://www.tikr.com/blog/token-prices-are-going-to-go-way-up-says-ibms-ceo-that-would-rescue-microsoft-and-amazons-ai-payback?ref=yahoofinance&tlnk=yf-261223-4j9498m7&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T13:39:57Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "76abb06200fd",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
@@ -1853,49 +1930,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-22T17:37:39Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "b38bf7caab94",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access",
-      "what_happened": "In a year-end message to employees, Huang argued that AI accessibility and safety can coexist as OpenAI and Anthropic impose new limits",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T14:22:27Z",
-      "first_seen_at": "2026-12-22T14:27:31Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access",
-          "url": "https://www.ibtimes.com/jensen-huang-defends-open-ai-access-3811162?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T14:22:27Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access. - International Business Times",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JMXZkOG9FMEFGRjA2RTRXd0RQTWhFQWVTd0JPNWE5Y2RFWUJ2U1FwRWRvdUpLMnYtbGZrOUtSeERDcmtPSVhlYWh3Y1FyRm5QLTUzUWJEZldydWF6TjZaVVJpeTV5b1g0Si1GSzN0VHV4M2lMSlE?oc=5",
-          "publisher": "International Business Times",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T14:22:27Z",
           "form": null,
           "accession": null
         }
@@ -3084,6 +3118,50 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-15T11:59:34Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "b38bf7caab94",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access",
+      "what_happened": "In a year-end message to employees, Huang argued that AI accessibility and safety can coexist as OpenAI and Anthropic impose new limits",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T14:22:27Z",
+      "first_seen_at": "2026-12-22T14:27:31Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access",
+          "url": "https://www.ibtimes.com/jensen-huang-defends-open-ai-access-3811162?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T14:22:27Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access. - International Business Times",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JMXZkOG9FMEFGRjA2RTRXd0RQTWhFQWVTd0JPNWE5Y2RFWUJ2U1FwRWRvdUpLMnYtbGZrOUtSeERDcmtPSVhlYWh3Y1FyRm5QLTUzUWJEZldydWF6TjZaVVJpeTV5b1g0Si1GSzN0VHV4M2lMSlE?oc=5",
+          "publisher": "International Business Times",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T14:22:27Z",
           "form": null,
           "accession": null
         }
