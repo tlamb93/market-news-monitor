@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T20:15:38Z",
+  "generated_at": "2026-12-23T21:01:38Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
-    "start": "2026-12-22T21:00:00Z",
-    "end": "2026-12-23T20:15:38Z"
+    "start": "2026-12-23T21:00:00Z",
+    "end": "2026-12-23T21:01:38Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 110,
+      "items_fetched": 112,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 344,
+      "items_fetched": 345,
       "errors": []
     },
     {
@@ -55,7 +55,7 @@
       "published_at": "2026-12-21T17:31:52Z",
       "first_seen_at": "2026-12-22T11:33:23Z",
       "is_new": false,
-      "cluster_size": 11,
+      "cluster_size": 12,
       "score_breakdown": [
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
@@ -110,6 +110,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-23T14:05:25Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Terra Security - marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZWR3UDNEaVd0cEtQcy1lcDNrTUdPd0d6X0E2bm5vY21SY1U1X0J3WVdITkFlV2RqTzZVOGZRNW5VTE1sQ21uOVBPMVk1aFVZMEJIeHkzNTRkQzdUaWdoZ1lWNTMyUk1DVEc5bWtpTU55N1dLTk9LNjdtbUg3cjJsbk52OS1SZ0w1LXVTeDlSSGRiLUlKNnl6ZGFIRG0xZw?oc=5",
+          "publisher": "marketscreener.com",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T14:25:26Z",
           "form": null,
           "accession": null
         },
@@ -793,8 +803,43 @@
       ]
     },
     {
-      "id": "7fece06fc131",
-      "ticker": "NVDA",
+      "id": "9697ede2e7a4",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
+      "what_happened": "Cathie Wood’s ARK Invest bought 944,962 shares of Archer Aviation (ACHR) on Tuesday, according to its daily trade disclosures. The purchase was worth about $2.7 million, based on the stock’s December 22 closing price of $2.89.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T20:42:42Z",
+      "first_seen_at": "2026-12-23T21:01:38Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-buys-archer-204242437.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T20:42:42Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "66efa6e4f277",
+      "ticker": "AVGO",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
@@ -806,7 +851,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-23T20:15:38Z",
+      "first_seen_at": "2026-12-23T21:01:38Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -841,10 +886,11 @@
       "summary_method": "extractive",
       "published_at": "2026-12-23T18:12:10Z",
       "first_seen_at": "2026-12-23T19:23:40Z",
-      "is_new": true,
-      "cluster_size": 2,
+      "is_new": false,
+      "cluster_size": 4,
       "score_breakdown": [
         "base ma_definitive 85",
+        "+5 corroborated by 3+ distinct publishers",
         "capped at 60 (no primary source or tier-1 outlet)"
       ],
       "sources": [
@@ -867,6 +913,26 @@
           "published_at": "2026-12-23T18:12:10Z",
           "form": null,
           "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Terra Security to Boost AI-Powered Penetration Testing - Security Boulevard",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUnpsWU9mWllNT1E3cncwV2p3Nl9JN0tLWXd4VTd4SVVDNjZ2UU44clJhY1BJYXV5NE43eGZLOU1ES0UxSGNCTkV3YjZjU1NjQl9xTm13UlJLSEdrVzhaZWQtZjFsQlcwQnFwQWVwLV84ODB5dDhqMFFJYXkyNTlkVVNncERib2NpZnFGSy1PM1NxVEVCUm9QSnB6Sm1mOGIzeVUxUXBHUjJ4aWk3c1lINGFKc1dnZnRzYXU5OGp0cmM?oc=5",
+          "publisher": "Security Boulevard",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T19:15:07Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Terra Security - grafa.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY01KYVA5NFVsM2hDSmhiN3pqQTh1eWVSV1c4TXRSUWNIVDdoengtSTFzYS10cHg0WXIwdHZjSnA5U09tVTJqMGZpNV9Hd01nNjlHY0g0dzZSOGtNV2hlWG8tcWVIMVVkWGlVV25SNWlibGlSajY1RVFJRmNzRVU4dGItV3IyWDZkLUF3cldwbDhMbU5oQjVMSnJlYmc?oc=5",
+          "publisher": "grafa.com",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T19:20:00Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -885,7 +951,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-23T12:18:48Z",
       "first_seen_at": "2026-12-23T13:40:45Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base guidance 90",
@@ -900,52 +966,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-23T12:18:48Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "fc854af885c3",
-      "ticker": "CRWD",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
-      "what_happened": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T20:26:51Z",
-      "first_seen_at": "2026-12-22T21:04:55Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZ0NiSWk2MExlZEJseUZ3dEs1YmJxMHdCVWRTNWwxOG5iUE56NXJlalNBX2NrX3hUbXNjb1cyaUxhRVNtak00Zlk4Z3Y4M1FhbUVBdlY3d0tvNFhlZEQ5TTREOEtmQndWNHhBMk1zcmRMNTZJOENUTXhIV2l2cDRfSlJwbjJDZVlWTEJmZ1lhaWUzWk9ZSEJtbnU1Mm1kZC11WGc0MWVvNnBNQ0tuRndfTFlfWDVDeTNPSUdZOGYwelNiR19tYnM4dDJDNkpzRzVFVjhXSXMyajM?oc=5",
-          "publisher": "Investing.com",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T20:26:51Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T20:51:03Z",
           "form": null,
           "accession": null
         }
@@ -1020,6 +1040,53 @@
           "published_at": "2026-12-10T02:05:42Z",
           "form": "8-K",
           "accession": "0001769628-26-000490"
+        }
+      ]
+    },
+    {
+      "id": "fc854af885c3",
+      "ticker": "CRWD",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
+      "what_happened": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T20:26:51Z",
+      "first_seen_at": "2026-12-22T21:04:55Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZ0NiSWk2MExlZEJseUZ3dEs1YmJxMHdCVWRTNWwxOG5iUE56NXJlalNBX2NrX3hUbXNjb1cyaUxhRVNtak00Zlk4Z3Y4M1FhbUVBdlY3d0tvNFhlZEQ5TTREOEtmQndWNHhBMk1zcmRMNTZJOENUTXhIV2l2cDRfSlJwbjJDZVlWTEJmZ1lhaWUzWk9ZSEJtbnU1Mm1kZC11WGc0MWVvNnBNQ0tuRndfTFlfWDVDeTNPSUdZOGYwelNiR19tYnM4dDJDNkpzRzVFVjhXSXMyajM?oc=5",
+          "publisher": "Investing.com",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T20:26:51Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T20:51:03Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -1143,7 +1210,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-23T20:15:38Z",
+      "first_seen_at": "2026-12-23T21:01:38Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1573,43 +1640,6 @@
       ]
     },
     {
-      "id": "f5d9b1e953f8",
-      "ticker": "NET",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "A $8.6 Billion Reason to Buy Cloudflare Stock Now",
-      "what_happened": "Cloudflare's landmark AI agreement could generate a major new source of compute revenue as demand for CPU capacity expands alongside AI agents",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-20T20:30:03Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "A $8.6 Billion Reason to Buy Cloudflare Stock Now",
-          "url": "https://www.barchart.com/story/news/9372761/a-8-6-billion-reason-to-buy-cloudflare-stock-now?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-20T20:30:03Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "5e95bd967257",
       "ticker": "PANW",
       "event_type": "Executive Change",
@@ -1766,7 +1796,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-23T13:39:57Z",
       "first_seen_at": "2026-12-23T14:37:53Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1799,7 +1829,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-23T12:30:00Z",
       "first_seen_at": "2026-12-23T13:40:45Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1842,7 +1872,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-23T11:17:00Z",
       "first_seen_at": "2026-12-23T11:36:04Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1875,7 +1905,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-23T07:21:00Z",
       "first_seen_at": "2026-12-23T11:36:04Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1964,6 +1994,43 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-23T06:02:23Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "f5d9b1e953f8",
+      "ticker": "NET",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "A $8.6 Billion Reason to Buy Cloudflare Stock Now",
+      "what_happened": "Cloudflare's landmark AI agreement could generate a major new source of compute revenue as demand for CPU capacity expands alongside AI agents",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-20T20:30:03Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "A $8.6 Billion Reason to Buy Cloudflare Stock Now",
+          "url": "https://www.barchart.com/story/news/9372761/a-8-6-billion-reason-to-buy-cloudflare-stock-now?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T20:30:03Z",
           "form": null,
           "accession": null
         }
@@ -2587,7 +2654,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-22T19:34:03Z",
       "first_seen_at": "2026-12-22T21:43:36Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45",
@@ -2797,7 +2864,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-21T15:51:00Z",
       "first_seen_at": "2026-12-23T11:36:04Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45",
