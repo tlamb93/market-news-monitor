@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T22:25:59Z",
+  "generated_at": "2026-12-23T23:16:43Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-23T21:00:00Z",
-    "end": "2026-12-23T22:25:59Z"
+    "end": "2026-12-23T23:16:43Z"
   },
   "source_health": [
     {
@@ -15,14 +15,16 @@
     },
     {
       "source": "google_news",
-      "status": "ok",
-      "items_fetched": 116,
-      "errors": []
+      "status": "partial",
+      "items_fetched": 117,
+      "errors": [
+        "http 429: VRT"
+      ]
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 345,
+      "items_fetched": 343,
       "errors": []
     },
     {
@@ -55,7 +57,7 @@
       "published_at": "2026-12-21T17:31:52Z",
       "first_seen_at": "2026-12-22T11:33:23Z",
       "is_new": false,
-      "cluster_size": 12,
+      "cluster_size": 13,
       "score_breakdown": [
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
@@ -180,6 +182,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-23T15:58:34Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to buy offensive AI security startup Terra Security - CyberScoop",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMkRtNEtCT3FnQmxQUEU2WWlHY2JmaVhteXlYMkpZUW0wY0F0cVN4cVZhQmxmVHZwRzlBZjZ5NVdKMUNYWjZpc2NsamZoNktJTENHZ0pDNVlRNnBLMVM1NlBzWmIzTHdhVmUzZ0JxdlVWdEpFMENfbDN3R3RyV2F4Rk9PRlhxOER1elBBa2JTYzBzM2s?oc=5",
+          "publisher": "CyberScoop",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T16:57:08Z",
           "form": null,
           "accession": null
         }
@@ -841,6 +853,41 @@
       ]
     },
     {
+      "id": "c84d9fa5d02e",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal",
+      "what_happened": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T22:25:00Z",
+      "first_seen_at": "2026-12-23T23:16:43Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal - Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMkozQXJJc1JYNHBoNGEtWWcyNW9fM2QxdDFZbEx6UUZqMUNITGRaMlNWTFVZbUs4Ymc5eS1Jc09iekJkam5aTGlyZUp2RHhxVDY4ZkZ4NFJQZkV4N2ZLZ3FzbXIzQUphc1BFcjVPb3JsMF85TUMtMGJndHNJZzByb0hOcXRIM09BcTdVd3RCYm52QmtsUzZJMzc1NXhEZzhUdXpjeTZZcFVDYU1aNkU4V19IUnY3Vmo3aGRsczZXVmphMHR3aGpneXNqSy1UeWp3R3BiWUFoWGp6RmhsWVhHazVUOVI5TWZyUUk2VDI4V29NZHNGbldFMjZkc2Z2OVFhTGE1eFUyUFdCMm1XcWNvaThIOA?oc=5",
+          "publisher": "Haaretz",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T22:25:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "9697ede2e7a4",
       "ticker": "PLTR",
       "event_type": "M&A / Contract",
@@ -889,7 +936,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T19:03:02Z",
-      "first_seen_at": "2026-12-23T22:25:59Z",
+      "first_seen_at": "2026-12-23T23:16:43Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1248,7 +1295,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-23T22:25:59Z",
+      "first_seen_at": "2026-12-23T23:16:43Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
