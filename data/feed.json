@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T11:36:04Z",
+  "generated_at": "2026-12-23T12:22:44Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-22T21:00:00Z",
-    "end": "2026-12-23T11:36:04Z"
+    "end": "2026-12-23T12:22:44Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 109,
+      "items_fetched": 107,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 317,
+      "items_fetched": 319,
       "errors": []
     },
     {
@@ -819,7 +819,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-23T11:36:04Z",
+      "first_seen_at": "2026-12-23T12:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -853,7 +853,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:27:22Z",
-      "first_seen_at": "2026-12-23T11:36:04Z",
+      "first_seen_at": "2026-12-23T12:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1225,7 +1225,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-21T11:41:00Z",
-      "first_seen_at": "2026-12-23T11:36:04Z",
+      "first_seen_at": "2026-12-23T12:22:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1836,7 +1836,7 @@
       "published_at": "2026-12-21T19:19:00Z",
       "first_seen_at": "2026-12-21T19:49:32Z",
       "is_new": false,
-      "cluster_size": 3,
+      "cluster_size": 5,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
@@ -1851,6 +1851,26 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-21T19:19:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlA5XzZscDM4eGIxa1lRZXBJbWplcTdLVWh6QTQwS3AtdEJSNV9iZE1CTnpxajM1clNuTGJJRnUxMFJ6NmNrdlBfSTFrRjZlYWJNTzVzVTdtdmxqeEdxWVNPSGd1OWw1QUtYdzNkejJhM2JNX2NmZUVxN2RLeFRIWGhDUFBtZnNtQVJpVTNQVXl5MWhXcVUyYTUtNUNUbUxScFZRcl8zTmtHRV83ZTh0Tm43VndSdXA0bXhTTlZ3LU15Vkg3ZWVneVJMa0lrU2E1NkFNT2o1OFZubXBBQmI2NDloOFlSQQ?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T20:06:18Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T20:06:18Z",
           "form": null,
           "accession": null
         },
@@ -3043,50 +3063,6 @@
       ]
     },
     {
-      "id": "808d31223fa6",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
-      "what_happened": "Nvidia CEO Jensen Huang sent a letter to employees ahead of the holidays, acknowledging his mistakes and saying he's 'all in' on the company",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T20:06:18Z",
-      "first_seen_at": "2026-12-21T20:27:47Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlA5XzZscDM4eGIxa1lRZXBJbWplcTdLVWh6QTQwS3AtdEJSNV9iZE1CTnpxajM1clNuTGJJRnUxMFJ6NmNrdlBfSTFrRjZlYWJNTzVzVTdtdmxqeEdxWVNPSGd1OWw1QUtYdzNkejJhM2JNX2NmZUVxN2RLeFRIWGhDUFBtZnNtQVJpVTNQVXl5MWhXcVUyYTUtNUNUbUxScFZRcl8zTmtHRV83ZTh0Tm43VndSdXA0bXhTTlZ3LU15Vkg3ZWVneVJMa0lrU2E1NkFNT2o1OFZubXBBQmI2NDloOFlSQQ?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T20:06:18Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T20:06:18Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "e78b3a8cb715",
       "ticker": "PLTR",
       "event_type": "Executive Statement",
@@ -3243,40 +3219,6 @@
       ]
     },
     {
-      "id": "5a4bf912ff35",
-      "ticker": "PLTR",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Palantir CEO Alex Karp reveals his hiring strategy, says he looks for ‘unusually jagged’ talent often fired elsewhere | Trending",
-      "what_happened": "Palantir CEO Alex Karp reveals his hiring strategy, says he looks for ‘unusually jagged’ talent often fired elsewhere | Trending.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-20T12:05:46Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palantir CEO Alex Karp reveals his hiring strategy, says he looks for ‘unusually jagged’ talent often fired elsewhere | Trending - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPcjZpalpYdnc4amg1YUFJOUFRUlFzOWZ6WTNyN1ZTbWpvaG52VDY3aktOOEVDZFhiMWV3NVlVaTdITEpKR19UTmV1RzdEY3hUN3ItaGdadHA1OUMxWmZEQW52R2pZU3lIbXJLS3NaQlNSTzZhcUcyejJ6QjRmYU54WFl2OUFVaWJXb3ItOC1WZ1VhZE9RZHljRUNLeV9ZWlpHckRma0lGcElGR20wdXBPT3Z3RnFwUWtYRFk4OXM1UUN3R3BIVWN4Z3EyZF9JTWRGbnpCcjhUYmtBVHlHU3Z6ZkNTWjJnWkNlVFFhMDRFckFBUlNHMy14bzF0TEtEWTA1dmJxaGJn0gGLAkFVX3lxTE9vbEF3a1ViUTRLOWZsZ0VCZjZDRVd6TjhfSjIySFdYWVZGYmt6UTJQYWNxTzZzdmxwTHRTbWVEeXZsdFg1R1ZLenQ4RnZyNW9MVUJmeUpWUWN5SndVWjFSSUdCakxuY3ZLVmtTbjlWQnpqM1lmMEhocXRTellNNGJ5VlB1RDIzWkF2bC1ia1lkU09ONGNWVV9Lam9fZU9mSTRVNkF5bHNPZzRoTUNVY1lfaUQ1NkFrU1hBbXJaOXpOTGhnVjJDTkw2eEZmaU5uaDhnVWRrMm1JZkJONlZoRkNyOW9ZZUNtM1hfY1M1V1RwOWlnd0pybUk0M2F5RHRLMmxPemFoZkJ0VDc3cw?oc=5",
-          "publisher": "Hindustan Times",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-20T12:05:46Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "28dd9880c2d1",
       "ticker": "RGTI",
       "event_type": "Other",
@@ -3395,6 +3337,40 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "5a4bf912ff35",
+      "ticker": "PLTR",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Palantir CEO Alex Karp reveals his hiring strategy, says he looks for ‘unusually jagged’ talent often fired elsewhere | Trending",
+      "what_happened": "Palantir CEO Alex Karp reveals his hiring strategy, says he looks for ‘unusually jagged’ talent often fired elsewhere | Trending.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-20T12:05:46Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir CEO Alex Karp reveals his hiring strategy, says he looks for ‘unusually jagged’ talent often fired elsewhere | Trending - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPcjZpalpYdnc4amg1YUFJOUFRUlFzOWZ6WTNyN1ZTbWpvaG52VDY3aktOOEVDZFhiMWV3NVlVaTdITEpKR19UTmV1RzdEY3hUN3ItaGdadHA1OUMxWmZEQW52R2pZU3lIbXJLS3NaQlNSTzZhcUcyejJ6QjRmYU54WFl2OUFVaWJXb3ItOC1WZ1VhZE9RZHljRUNLeV9ZWlpHckRma0lGcElGR20wdXBPT3Z3RnFwUWtYRFk4OXM1UUN3R3BIVWN4Z3EyZF9JTWRGbnpCcjhUYmtBVHlHU3Z6ZkNTWjJnWkNlVFFhMDRFckFBUlNHMy14bzF0TEtEWTA1dmJxaGJn0gGLAkFVX3lxTE9vbEF3a1ViUTRLOWZsZ0VCZjZDRVd6TjhfSjIySFdYWVZGYmt6UTJQYWNxTzZzdmxwTHRTbWVEeXZsdFg1R1ZLenQ4RnZyNW9MVUJmeUpWUWN5SndVWjFSSUdCakxuY3ZLVmtTbjlWQnpqM1lmMEhocXRTellNNGJ5VlB1RDIzWkF2bC1ia1lkU09ONGNWVV9Lam9fZU9mSTRVNkF5bHNPZzRoTUNVY1lfaUQ1NkFrU1hBbXJaOXpOTGhnVjJDTkw2eEZmaU5uaDhnVWRrMm1JZkJONlZoRkNyOW9ZZUNtM1hfY1M1V1RwOWlnd0pybUk0M2F5RHRLMmxPemFoZkJ0VDc3cw?oc=5",
+          "publisher": "Hindustan Times",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T12:05:46Z",
           "form": null,
           "accession": null
         }
