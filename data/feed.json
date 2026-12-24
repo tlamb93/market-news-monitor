@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:34:41Z",
+  "generated_at": "2026-12-24T15:27:52Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-23T21:00:00Z",
-    "end": "2026-12-24T14:34:41Z"
+    "end": "2026-12-24T15:27:52Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 121,
+      "items_fetched": 115,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 345,
+      "items_fetched": 344,
       "errors": []
     },
     {
@@ -861,8 +861,43 @@
       ]
     },
     {
-      "id": "ff9684801eb2",
-      "ticker": "NVDA",
+      "id": "a95df591eef1",
+      "ticker": "AVGO",
+      "event_type": "Guidance",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400",
+      "what_happened": "Broadcom's CEO cashed out just after raising his own AI forecast, and three other executives sold the same evening. Before you read anything into the timing, check what he kept and what the market already knew",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-24T14:37:50Z",
+      "first_seen_at": "2026-12-24T15:27:52Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400",
+          "url": "https://247wallst.com/investing/2026/12/24/broadcom-ceo-hock-tan-sells-17-million-of-avgo-stock-near-400/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T14:37:50Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "2a0dbbccb5fb",
+      "ticker": "CRWV",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": true,
@@ -874,7 +909,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-24T14:34:41Z",
+      "first_seen_at": "2026-12-24T15:27:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -910,7 +945,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-24T14:34:41Z",
+      "first_seen_at": "2026-12-24T15:27:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1382,7 +1417,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-24T14:34:41Z",
+      "first_seen_at": "2026-12-24T15:27:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
