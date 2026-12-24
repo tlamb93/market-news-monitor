@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T19:47:35Z",
+  "generated_at": "2026-12-24T20:25:58Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-24T19:47:35Z"
+    "end": "2026-12-24T20:25:58Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 110,
+      "items_fetched": 109,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 339,
+      "items_fetched": 336,
       "errors": []
     },
     {
@@ -979,7 +979,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-24T19:47:35Z",
+      "first_seen_at": "2026-12-24T20:25:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1015,7 +1015,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-24T19:47:35Z",
+      "first_seen_at": "2026-12-24T20:25:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1498,7 +1498,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-24T19:47:35Z",
+      "first_seen_at": "2026-12-24T20:25:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
