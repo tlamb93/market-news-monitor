@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T15:27:52Z",
+  "generated_at": "2026-12-24T16:24:40Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-23T21:00:00Z",
-    "end": "2026-12-24T15:27:52Z"
+    "end": "2026-12-24T16:24:40Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 115,
+      "items_fetched": 114,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 344,
+      "items_fetched": 342,
       "errors": []
     },
     {
@@ -909,7 +909,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-24T15:27:52Z",
+      "first_seen_at": "2026-12-24T16:24:40Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -945,7 +945,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-24T15:27:52Z",
+      "first_seen_at": "2026-12-24T16:24:40Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1417,7 +1417,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-24T15:27:52Z",
+      "first_seen_at": "2026-12-24T16:24:40Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -3104,40 +3104,6 @@
       ]
     },
     {
-      "id": "e78b3a8cb715",
-      "ticker": "PLTR",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Palantir CEO Alex Karp says whoever invented social dinners 'should be imprisoned for life'",
-      "what_happened": "Palantir CEO Alex Karp says whoever invented social dinners 'should be imprisoned for life'.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T15:51:00Z",
-      "first_seen_at": "2026-12-23T11:36:04Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palantir CEO Alex Karp says whoever invented social dinners 'should be imprisoned for life' - Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTVlEYUl1OU1kNFhfTE5HTFctNzAyUjB3YUV4Wnh1UXlYOWhoSlZ2YW1uTkN4OGtFR3d0SW9BdkZhaTBtQmxpOFBBbl9SRkItQk0zTUZBR25VRkN3X3ZJM2xENUJKMld3RXBrc2oxc1pkUnZjNjhSOHM4ZEQ3Y2dxenlYdzY4dFBNRE1TWg?oc=5",
-          "publisher": "Business Insider",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T15:51:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "28dd9880c2d1",
       "ticker": "RGTI",
       "event_type": "Other",
@@ -3743,6 +3709,40 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "e78b3a8cb715",
+      "ticker": "PLTR",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Palantir CEO Alex Karp says whoever invented social dinners 'should be imprisoned for life'",
+      "what_happened": "Palantir CEO Alex Karp says whoever invented social dinners 'should be imprisoned for life'.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T15:51:00Z",
+      "first_seen_at": "2026-12-23T11:36:04Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir CEO Alex Karp says whoever invented social dinners 'should be imprisoned for life' - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTVlEYUl1OU1kNFhfTE5HTFctNzAyUjB3YUV4Wnh1UXlYOWhoSlZ2YW1uTkN4OGtFR3d0SW9BdkZhaTBtQmxpOFBBbl9SRkItQk0zTUZBR25VRkN3X3ZJM2xENUJKMld3RXBrc2oxc1pkUnZjNjhSOHM4ZEQ3Y2dxenlYdzY4dFBNRE1TWg?oc=5",
+          "publisher": "Business Insider",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T15:51:00Z",
           "form": null,
           "accession": null
         }
