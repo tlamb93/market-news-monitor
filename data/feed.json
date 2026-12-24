@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T21:15:08Z",
+  "generated_at": "2026-12-24T21:58:01Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-24T21:15:08Z"
+    "end": "2026-12-24T21:58:01Z"
   },
   "source_health": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 108,
+      "items_fetched": 105,
       "errors": []
     },
     {
@@ -713,44 +713,6 @@
       ]
     },
     {
-      "id": "8b149223af8f",
-      "ticker": "CRWD",
-      "event_type": "Executive Change",
-      "sentiment": "Negative",
-      "watch": true,
-      "materiality": 70,
-      "tier": "High",
-      "headline": "CrowdStrike files 8-K: Item 5.02 Departure/Appointment of Certain Officers",
-      "what_happened": "On December 21, 2026, the Compensation Committee of the Board of Directors (the “ Committee ”) of CrowdStrike Holdings, Inc. (the “ Company ”) approved an amendment (the “ Amendment ”) to the CrowdStrike, Inc. Deferred Compensation Plan, as previously amended and restated as of January 1, 2024 (the “ DCP ” and together with the Amendment, the “ Amended DCP ”). The Amended DCP is a non-qualified deferred…",
-      "key_numbers": [
-        "Participants in the Amended DCP, who are members of a select group of management or highly compensated employees and are employed in the United States (unless otherwise determined by the administrator of the Amended…",
-        "Participants who defer Equity Awards will have the opportunity to elect during specified open window periods that up to 50% of the value of the deferred Equity Award will be deemed to be invested in a notional account…"
-      ],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-23T21:43:30Z",
-      "first_seen_at": "2026-12-23T21:43:30Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base officer_director_change 55",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 5.02 Departure/Appointment of Certain Officers",
-          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/tm2632608d1_8k.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-23T21:43:30Z",
-          "form": "8-K",
-          "accession": "0001104659-26-140602"
-        }
-      ]
-    },
-    {
       "id": "c9f08a6ad978",
       "ticker": "IONQ",
       "event_type": "SEC Filing",
@@ -979,7 +941,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-24T21:15:08Z",
+      "first_seen_at": "2026-12-24T21:58:01Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1015,7 +977,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-24T21:15:08Z",
+      "first_seen_at": "2026-12-24T21:58:01Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1068,6 +1030,45 @@
           "published_at": "2026-12-23T22:25:00Z",
           "form": null,
           "accession": null
+        }
+      ]
+    },
+    {
+      "id": "8b149223af8f",
+      "ticker": "CRWD",
+      "event_type": "Executive Change",
+      "sentiment": "Negative",
+      "watch": true,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "CrowdStrike files 8-K: Item 5.02 Departure/Appointment of Certain Officers",
+      "what_happened": "On December 21, 2026, the Compensation Committee of the Board of Directors (the “ Committee ”) of CrowdStrike Holdings, Inc. (the “ Company ”) approved an amendment (the “ Amendment ”) to the CrowdStrike, Inc. Deferred Compensation Plan, as previously amended and restated as of January 1, 2024 (the “ DCP ” and together with the Amendment, the “ Amended DCP ”). The Amended DCP is a non-qualified deferred…",
+      "key_numbers": [
+        "Participants in the Amended DCP, who are members of a select group of management or highly compensated employees and are employed in the United States (unless otherwise determined by the administrator of the Amended…",
+        "Participants who defer Equity Awards will have the opportunity to elect during specified open window periods that up to 50% of the value of the deferred Equity Award will be deemed to be invested in a notional account…"
+      ],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T21:43:30Z",
+      "first_seen_at": "2026-12-23T21:43:30Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base officer_director_change 55",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 5.02 Departure/Appointment of Certain Officers",
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/tm2632608d1_8k.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-23T21:43:30Z",
+          "form": "8-K",
+          "accession": "0001104659-26-140602"
         }
       ]
     },
@@ -1499,7 +1500,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-24T21:15:08Z",
+      "first_seen_at": "2026-12-24T21:58:01Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
