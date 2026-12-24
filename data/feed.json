@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T17:21:23Z",
+  "generated_at": "2026-12-24T18:05:03Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
-    "start": "2026-12-23T21:00:00Z",
-    "end": "2026-12-24T17:21:23Z"
+    "start": "2026-12-24T18:00:00Z",
+    "end": "2026-12-24T18:05:03Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 116,
+      "items_fetched": 114,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 340,
+      "items_fetched": 344,
       "errors": []
     },
     {
@@ -39,172 +39,6 @@
     }
   ],
   "items": [
-    {
-      "id": "458a9484574a",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 90,
-      "tier": "Critical",
-      "headline": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
-      "what_happened": "Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced its intent to acquire Terra Security, a pioneer in agentic offensive security, to unite AI-powered offense and defense in one platform. Terra's agent swarms attack like real adversaries, chaining exploits across surfaces and exploiting business context at machine speed, safely in production.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T17:31:52Z",
-      "first_seen_at": "2026-12-22T11:33:23Z",
-      "is_new": false,
-      "cluster_size": 14,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+10 primary source (SEC filing or company release)",
-        "+5 corroborated by 3+ distinct publishers",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders - PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeUNySzNlOGVudHJvU0hhLU0ybTE2ZUNoZk1mam5CN2ZQRm9sNjNWMGFUWDRMdklheFJ0RldnUnRfVm8tY2wtTDZTcnZHN0hhWEVVU1RSd0lid2ZDY3FPaEVkNmxPS3JIbTdpOGl0Z0s5YVRjdndnazVLZ1BPRjR1OF9GM3c0Zzg4WFhwYTVLWWE2RVJfbDlxZThoTjhRNmdoOXBTNGpkTEtNbGxRRmVwX1RMM1dzYzNDQWNZdEVIaUlWVDJtd2NtcnplUVRqOUJZU1ptM1RsN0J1Q0FrSEltaHlFRQ?oc=5",
-          "publisher": "PR Newswire",
-          "role": "primary",
-          "kind": "press_release",
-          "published_at": "2026-12-23T14:00:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders - Palo Alto Networks",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOXYwV3RRdlVQb2x0RTNGX2RNUFlhNmJzeWdsVVVxa3Y5MmFqYkhBMmh2aG9TX2QzTkFsR0pXUE16V2ZBOG1rOVdST3EyaE1fLUo2MmNkR056bElPOEdGVHFMRWQydjlicThLR1BYVGR1ejJWQnhlRm1HeTcyR25uSkdSZ3FtOUZ0aGM2c0FKMnhiUE1na3c0c21xaTBjYjU2N0p1eXJHVTdJSHIzd2hzV0w3Yy1VeXczdEZtNE5XRXRNUXY2OGlFX1M0SkpPSXB0RW92ZlI2RTJIOVUxZTM0?oc=5",
-          "publisher": "Palo Alto Networks",
-          "role": "secondary",
-          "kind": "press_release",
-          "published_at": "2026-12-23T15:06:18Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks to Acquire Clutch Security - Security Today",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMGZmUnc1THlScFFrVkYyVk5FRGZhR0ZNRnRGSWh2TWJRa1JpekZ2UWR1WVkxQm1yQ3pMMG1Hb09Ma1VKRXlrX2o4b3dfY2psZmtSNjN4U2dRN3lWeEZVbVFYQXlCRWxuUHdid3Y4WGFJVHNjVlhPQ0NuYldtd19reHN2d0w2SkFEU0JESmZYNGloYlVoZHhjQkFPX0Q?oc=5",
-          "publisher": "Security Today",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T17:31:52Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
-          "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-terra-140000671.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-23T14:00:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks to acquire Terra Security (PANW) - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTG5QOU5aanBFUWRlSF9sVGJNOS0wc2JhbWx2NmNPZ0poQ0JER1NxZVRVU0l3ZXZPbV91azZpbFFxaS1nTldvcjNoQ1hHbjFvNm1oZEsxNnpkLUpiU3A5X1ZTdndNZW41MU9pWjZYWUtmeUNQSHZkVDhuMUlMQmtyX3YzZWlzbWNzeEE?oc=5",
-          "publisher": "Seeking Alpha",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-23T14:05:25Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks to Acquire Terra Security - marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZWR3UDNEaVd0cEtQcy1lcDNrTUdPd0d6X0E2bm5vY21SY1U1X0J3WVdITkFlV2RqTzZVOGZRNW5VTE1sQ21uOVBPMVk1aFVZMEJIeHkzNTRkQzdUaWdoZ1lWNTMyUk1DVEc5bWtpTU55N1dLTk9LNjdtbUg3cjJsbk52OS1SZ0w1LXVTeDlSSGRiLUlKNnl6ZGFIRG0xZw?oc=5",
-          "publisher": "marketscreener.com",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-23T14:25:26Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks to Acquire Agentic Offensive Security Provider Terra Security - citybiz",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVm45ekJyMXRtS2NJRE9MandfWW8zdlJhY1E4Z2IzaDB1Y0FSNFNqb1kxbzBkUUhwTHE2dDQydTYxQVZweVlKWHdOakFRTXlBUFhVTkVfMHZWclhpbW50TUhPa0RXamg1cTZIbWhXU21hcTV5X1JRQ2ptTXZ2TjNxWFlrejBlLWo1ZE1IbXdCazNVcHF5NGtpUnhoam95R1A4NDB1VkhkSmJyNEIxVlYxUE9wcnpqVmx1WXZZ?oc=5",
-          "publisher": "citybiz",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-23T14:32:25Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks to Acquire Terra Security as AI-Powered Cyberattacks Accelerate - TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmF4MEk5U0xBQXlJMUItUGczWWRfaVVWTlB4UW5oOENtVnBHLUtLSWJmcDFKNWhmOWJSOXYyWko3QW5ERW43ZjFKeW4zbVRHelhLb0dLOEVOeFNsdEpQaTRLRU4zTkxQdURGNkdfYnJfM0FjTFZVVDg2Q3lyODMxV21qRzBJWVNDM2J4a0FJamJNRXFpM196Nk9wY0dLQVVMYTZtNTJFVHNLdGZkRUM3cWd3?oc=5",
-          "publisher": "TipRanks",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-23T14:48:18Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks To Acquire Terra Security To Unite AI-powered Offense, Defense In One Platform - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0RMdEozX1dLclNBcnhOcWt5NDkwY2h2dWNaVUxJRXRvZDhybTF4QmVWQjVVd0NKR2E3X0xlSm1yMUl2bEtlamZfbGw0bENaVXNLQjJMSTV5RTRQME5wTmtIaGZNRXNQb01pZHc4VFlsSTJkRWRnODU5OFFyYXNzS0FIT1gtM2VsVTJQVzItSnRSVnhRMTFNZS1ybW9Sc2VqeEZULVBYMXVLSnlCdU4ySmJUeUdDQWk3Z1Y0?oc=5",
-          "publisher": "Nasdaq",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-23T15:03:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks To Acquire Terra Security To Strengthen AI Cybersecurity Push As AI Attacks Accelerate - Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWnVtQlRobkEzUFU4Sk1EOHhxek9EN1FHQ0VfcjQ1Z2kzRnVhLWtvVDc1dWxxVmR3UWxma1lTVFpRRHRVdV9OY1hNYXNKYXI4MHRzczBpZnFFWFRvNi1BQ0NPcFVlcWpqS0pYbHgzY2pqR0xUSkdqSmFEbnhfbUI3dkJGdDJ2aVpSQl9VdEE5TXVhWDRGREJnVWFlTl9TSHpCR3JWT3dvZnBINFJ6ajk0emxCSnRTV01xeXhEZHpIQnBxcjFGRUFOMkU2ZlloUEI1N05fRmQxUDNEWGZLLVhXNXpLNFBCRkl6ZEJQamJVRi1pam5JekJWeE16TFp6Zw?oc=5",
-          "publisher": "Stocktwits",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-23T15:40:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks To Acquire Terra Security To Strengthen AI Cybersecurity Push As AI Attacks Accelerate",
-          "url": "https://stocktwits.com/news-articles/markets/equity/palo-alto-networks-to-acquire-terra-security-to-strengthen-ai-cybersecurity-push-as-ai-attacks-accelerate/cNdKqiURaeA?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-23T15:40:31Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks to buy Terra Security as AI cyber threats accelerate",
-          "url": "https://www.proactiveinvestors.com/companies/news/1104048/palo-alto-networks-to-buy-terra-security-as-ai-cyber-threats-accelerate-1104048.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-23T15:58:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks To Acquire Terra Security To Add Agentic Offensive Security - Pulse 2.0",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUzJiSEhZVGZ6OGhOaHhOQ3JBSHFFM0Y2MUEtVGRhd1dkMGItQkNpbU5wdVJBUDl2el9WdlducDYxdjI4N0cyZWJRdS04VVFFZDVZWEh3TzBxUGJDaUdkY0ZTOURfMy02U2tjMTFYSVdwTTZncHpVYllOZTc5WFNVU2diaDNlX2VSMGgxZTdhcDJ1MUtzZklxN2UxQzNKUWs?oc=5",
-          "publisher": "Pulse 2.0",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-23T15:58:34Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks to buy offensive AI security startup Terra Security - CyberScoop",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMkRtNEtCT3FnQmxQUEU2WWlHY2JmaVhteXlYMkpZUW0wY0F0cVN4cVZhQmxmVHZwRzlBZjZ5NVdKMUNYWjZpc2NsamZoNktJTENHZ0pDNVlRNnBLMVM1NlBzWmIzTHdhVmUzZ0JxdlVWdEpFMENfbDN3R3RyV2F4Rk9PRlhxOER1elBBa2JTYzBzM2s?oc=5",
-          "publisher": "CyberScoop",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-23T16:57:08Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
     {
       "id": "2a5b610bddb3",
       "ticker": "PANW",
@@ -381,6 +215,172 @@
           "published_at": "2026-12-04T02:13:11Z",
           "form": "8-K",
           "accession": "0001734722-26-000053"
+        }
+      ]
+    },
+    {
+      "id": "458a9484574a",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 80,
+      "tier": "High",
+      "headline": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
+      "what_happened": "Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced its intent to acquire Terra Security, a pioneer in agentic offensive security, to unite AI-powered offense and defense in one platform. Terra's agent swarms attack like real adversaries, chaining exploits across surfaces and exploiting business context at machine speed, safely in production.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T17:31:52Z",
+      "first_seen_at": "2026-12-22T11:33:23Z",
+      "is_new": false,
+      "cluster_size": 14,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+10 primary source (SEC filing or company release)",
+        "+5 corroborated by 3+ distinct publishers",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders - PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeUNySzNlOGVudHJvU0hhLU0ybTE2ZUNoZk1mam5CN2ZQRm9sNjNWMGFUWDRMdklheFJ0RldnUnRfVm8tY2wtTDZTcnZHN0hhWEVVU1RSd0lid2ZDY3FPaEVkNmxPS3JIbTdpOGl0Z0s5YVRjdndnazVLZ1BPRjR1OF9GM3c0Zzg4WFhwYTVLWWE2RVJfbDlxZThoTjhRNmdoOXBTNGpkTEtNbGxRRmVwX1RMM1dzYzNDQWNZdEVIaUlWVDJtd2NtcnplUVRqOUJZU1ptM1RsN0J1Q0FrSEltaHlFRQ?oc=5",
+          "publisher": "PR Newswire",
+          "role": "primary",
+          "kind": "press_release",
+          "published_at": "2026-12-23T14:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders - Palo Alto Networks",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOXYwV3RRdlVQb2x0RTNGX2RNUFlhNmJzeWdsVVVxa3Y5MmFqYkhBMmh2aG9TX2QzTkFsR0pXUE16V2ZBOG1rOVdST3EyaE1fLUo2MmNkR056bElPOEdGVHFMRWQydjlicThLR1BYVGR1ejJWQnhlRm1HeTcyR25uSkdSZ3FtOUZ0aGM2c0FKMnhiUE1na3c0c21xaTBjYjU2N0p1eXJHVTdJSHIzd2hzV0w3Yy1VeXczdEZtNE5XRXRNUXY2OGlFX1M0SkpPSXB0RW92ZlI2RTJIOVUxZTM0?oc=5",
+          "publisher": "Palo Alto Networks",
+          "role": "secondary",
+          "kind": "press_release",
+          "published_at": "2026-12-23T15:06:18Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Clutch Security - Security Today",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMGZmUnc1THlScFFrVkYyVk5FRGZhR0ZNRnRGSWh2TWJRa1JpekZ2UWR1WVkxQm1yQ3pMMG1Hb09Ma1VKRXlrX2o4b3dfY2psZmtSNjN4U2dRN3lWeEZVbVFYQXlCRWxuUHdid3Y4WGFJVHNjVlhPQ0NuYldtd19reHN2d0w2SkFEU0JESmZYNGloYlVoZHhjQkFPX0Q?oc=5",
+          "publisher": "Security Today",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-21T17:31:52Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
+          "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-terra-140000671.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T14:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to acquire Terra Security (PANW) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTG5QOU5aanBFUWRlSF9sVGJNOS0wc2JhbWx2NmNPZ0poQ0JER1NxZVRVU0l3ZXZPbV91azZpbFFxaS1nTldvcjNoQ1hHbjFvNm1oZEsxNnpkLUpiU3A5X1ZTdndNZW41MU9pWjZYWUtmeUNQSHZkVDhuMUlMQmtyX3YzZWlzbWNzeEE?oc=5",
+          "publisher": "Seeking Alpha",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T14:05:25Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Terra Security - marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZWR3UDNEaVd0cEtQcy1lcDNrTUdPd0d6X0E2bm5vY21SY1U1X0J3WVdITkFlV2RqTzZVOGZRNW5VTE1sQ21uOVBPMVk1aFVZMEJIeHkzNTRkQzdUaWdoZ1lWNTMyUk1DVEc5bWtpTU55N1dLTk9LNjdtbUg3cjJsbk52OS1SZ0w1LXVTeDlSSGRiLUlKNnl6ZGFIRG0xZw?oc=5",
+          "publisher": "marketscreener.com",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T14:25:26Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Agentic Offensive Security Provider Terra Security - citybiz",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVm45ekJyMXRtS2NJRE9MandfWW8zdlJhY1E4Z2IzaDB1Y0FSNFNqb1kxbzBkUUhwTHE2dDQydTYxQVZweVlKWHdOakFRTXlBUFhVTkVfMHZWclhpbW50TUhPa0RXamg1cTZIbWhXU21hcTV5X1JRQ2ptTXZ2TjNxWFlrejBlLWo1ZE1IbXdCazNVcHF5NGtpUnhoam95R1A4NDB1VkhkSmJyNEIxVlYxUE9wcnpqVmx1WXZZ?oc=5",
+          "publisher": "citybiz",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T14:32:25Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Terra Security as AI-Powered Cyberattacks Accelerate - TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmF4MEk5U0xBQXlJMUItUGczWWRfaVVWTlB4UW5oOENtVnBHLUtLSWJmcDFKNWhmOWJSOXYyWko3QW5ERW43ZjFKeW4zbVRHelhLb0dLOEVOeFNsdEpQaTRLRU4zTkxQdURGNkdfYnJfM0FjTFZVVDg2Q3lyODMxV21qRzBJWVNDM2J4a0FJamJNRXFpM196Nk9wY0dLQVVMYTZtNTJFVHNLdGZkRUM3cWd3?oc=5",
+          "publisher": "TipRanks",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T14:48:18Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks To Acquire Terra Security To Unite AI-powered Offense, Defense In One Platform - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0RMdEozX1dLclNBcnhOcWt5NDkwY2h2dWNaVUxJRXRvZDhybTF4QmVWQjVVd0NKR2E3X0xlSm1yMUl2bEtlamZfbGw0bENaVXNLQjJMSTV5RTRQME5wTmtIaGZNRXNQb01pZHc4VFlsSTJkRWRnODU5OFFyYXNzS0FIT1gtM2VsVTJQVzItSnRSVnhRMTFNZS1ybW9Sc2VqeEZULVBYMXVLSnlCdU4ySmJUeUdDQWk3Z1Y0?oc=5",
+          "publisher": "Nasdaq",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T15:03:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks To Acquire Terra Security To Strengthen AI Cybersecurity Push As AI Attacks Accelerate - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWnVtQlRobkEzUFU4Sk1EOHhxek9EN1FHQ0VfcjQ1Z2kzRnVhLWtvVDc1dWxxVmR3UWxma1lTVFpRRHRVdV9OY1hNYXNKYXI4MHRzczBpZnFFWFRvNi1BQ0NPcFVlcWpqS0pYbHgzY2pqR0xUSkdqSmFEbnhfbUI3dkJGdDJ2aVpSQl9VdEE5TXVhWDRGREJnVWFlTl9TSHpCR3JWT3dvZnBINFJ6ajk0emxCSnRTV01xeXhEZHpIQnBxcjFGRUFOMkU2ZlloUEI1N05fRmQxUDNEWGZLLVhXNXpLNFBCRkl6ZEJQamJVRi1pam5JekJWeE16TFp6Zw?oc=5",
+          "publisher": "Stocktwits",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T15:40:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks To Acquire Terra Security To Strengthen AI Cybersecurity Push As AI Attacks Accelerate",
+          "url": "https://stocktwits.com/news-articles/markets/equity/palo-alto-networks-to-acquire-terra-security-to-strengthen-ai-cybersecurity-push-as-ai-attacks-accelerate/cNdKqiURaeA?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T15:40:31Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to buy Terra Security as AI cyber threats accelerate",
+          "url": "https://www.proactiveinvestors.com/companies/news/1104048/palo-alto-networks-to-buy-terra-security-as-ai-cyber-threats-accelerate-1104048.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T15:58:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks To Acquire Terra Security To Add Agentic Offensive Security - Pulse 2.0",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUzJiSEhZVGZ6OGhOaHhOQ3JBSHFFM0Y2MUEtVGRhd1dkMGItQkNpbU5wdVJBUDl2el9WdlducDYxdjI4N0cyZWJRdS04VVFFZDVZWEh3TzBxUGJDaUdkY0ZTOURfMy02U2tjMTFYSVdwTTZncHpVYllOZTc5WFNVU2diaDNlX2VSMGgxZTdhcDJ1MUtzZklxN2UxQzNKUWs?oc=5",
+          "publisher": "Pulse 2.0",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T15:58:34Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to buy offensive AI security startup Terra Security - CyberScoop",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMkRtNEtCT3FnQmxQUEU2WWlHY2JmaVhteXlYMkpZUW0wY0F0cVN4cVZhQmxmVHZwRzlBZjZ5NVdKMUNYWjZpc2NsamZoNktJTENHZ0pDNVlRNnBLMVM1NlBzWmIzTHdhVmUzZ0JxdlVWdEpFMENfbDN3R3RyV2F4Rk9PRlhxOER1elBBa2JTYzBzM2s?oc=5",
+          "publisher": "CyberScoop",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T16:57:08Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -730,7 +730,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-23T21:43:30Z",
       "first_seen_at": "2026-12-23T21:43:30Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base officer_director_change 55",
@@ -861,6 +861,41 @@
       ]
     },
     {
+      "id": "2ddf7c36aa8f",
+      "ticker": "AVGO",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Michael Burry Buys Broadcom Stock, Calling It a 'Natural Winner' in AI",
+      "what_happened": "Broadcom edged 0.07% lower Thursday, a day after the investor disclosed common shares and long-dated call options",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-24T17:37:00Z",
+      "first_seen_at": "2026-12-24T18:05:03Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Michael Burry Buys Broadcom Stock, Calling It a 'Natural Winner' in AI",
+          "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-buys-broadcom-stock-173700473.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T17:37:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "a54523cdc280",
       "ticker": "NVDA",
       "event_type": "Guidance",
@@ -875,7 +910,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-24T16:20:00Z",
       "first_seen_at": "2026-12-24T17:21:23Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base guidance 90",
@@ -910,7 +945,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-24T14:37:50Z",
       "first_seen_at": "2026-12-24T15:27:52Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base guidance 90",
@@ -944,7 +979,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-24T17:21:23Z",
+      "first_seen_at": "2026-12-24T18:05:03Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -980,7 +1015,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-24T17:21:23Z",
+      "first_seen_at": "2026-12-24T18:05:03Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1016,7 +1051,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-23T22:25:00Z",
       "first_seen_at": "2026-12-23T23:16:43Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -1051,7 +1086,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-23T20:42:42Z",
       "first_seen_at": "2026-12-23T21:01:38Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -1452,7 +1487,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-24T17:21:23Z",
+      "first_seen_at": "2026-12-24T18:05:03Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1745,7 +1780,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:32:53Z",
       "first_seen_at": "2026-12-24T13:44:55Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45"
