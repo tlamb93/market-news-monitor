@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T18:05:03Z",
+  "generated_at": "2026-12-24T18:54:58Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-24T18:05:03Z"
+    "end": "2026-12-24T18:54:58Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 114,
+      "items_fetched": 111,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 344,
+      "items_fetched": 341,
       "errors": []
     },
     {
@@ -979,7 +979,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-24T18:05:03Z",
+      "first_seen_at": "2026-12-24T18:54:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1015,7 +1015,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-24T18:05:03Z",
+      "first_seen_at": "2026-12-24T18:54:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1107,12 +1107,84 @@
       ]
     },
     {
+      "id": "c125eb2658b1",
+      "ticker": "AVGO",
+      "event_type": "SEC Filing",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Broadcom files 10-K: 10-K",
+      "what_happened": "Broadcom files 10-K: 10-K.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T02:55:54Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "+10 restatement/material weakness/going concern",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "10-K: 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T02:55:54Z",
+          "form": "10-K",
+          "accession": "0001730168-26-000094"
+        }
+      ]
+    },
+    {
+      "id": "51ad50f996fb",
+      "ticker": "CRWV",
+      "event_type": "SEC Filing",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 55,
+      "tier": "Medium",
+      "headline": "CoreWeave files 8-K: Item 8.01 Other Events",
+      "what_happened": "CoreWeave files 8-K: Item 8.01 Other Events.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-10T02:05:42Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base offering 60",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 8.01 Other Events",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-10T02:05:42Z",
+          "form": "8-K",
+          "accession": "0001769628-26-000490"
+        }
+      ]
+    },
+    {
       "id": "1e2771783ab1",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 60,
+      "materiality": 50,
       "tier": "Medium",
       "headline": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
       "what_happened": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them",
@@ -1122,12 +1194,13 @@
       "published_at": "2026-12-23T18:12:10Z",
       "first_seen_at": "2026-12-23T19:23:40Z",
       "is_new": false,
-      "cluster_size": 8,
+      "cluster_size": 9,
       "score_breakdown": [
         "base ma_definitive 85",
         "+5 corroborated by 3+ distinct publishers",
         "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
@@ -1209,78 +1282,16 @@
           "published_at": "2026-12-24T10:45:47Z",
           "form": null,
           "accession": null
-        }
-      ]
-    },
-    {
-      "id": "c125eb2658b1",
-      "ticker": "AVGO",
-      "event_type": "SEC Filing",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Broadcom files 10-K: 10-K",
-      "what_happened": "Broadcom files 10-K: 10-K.",
-      "key_numbers": [],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T02:55:54Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base periodic_report 60",
-        "+10 primary source (SEC filing or company release)",
-        "+10 restatement/material weakness/going concern",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
+        },
         {
-          "title": "10-K: 10-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-17T02:55:54Z",
-          "form": "10-K",
-          "accession": "0001730168-26-000094"
-        }
-      ]
-    },
-    {
-      "id": "51ad50f996fb",
-      "ticker": "CRWV",
-      "event_type": "SEC Filing",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 55,
-      "tier": "Medium",
-      "headline": "CoreWeave files 8-K: Item 8.01 Other Events",
-      "what_happened": "CoreWeave files 8-K: Item 8.01 Other Events.",
-      "key_numbers": [],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-10T02:05:42Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base offering 60",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 8.01 Other Events",
-          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-10T02:05:42Z",
-          "form": "8-K",
-          "accession": "0001769628-26-000490"
+          "title": "Palo Alto Networks to acquire Terra Security to strengthen agentic offensive security capabilities - varindia",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYy1RLU5uSzJha3BON3d1WG9UUUNXbUsybVVFV2VJbnB4RjF5Wk82RTZUZnA5Vm9EMnh2SnlNY2dhWk1nYmloRExQb0QwakI3bnp1Yno0WFZScWJvTDUydHhiUm1XWnlsOGptS19mdlZjRjl1TG9OdldnbjlrcENxTUZCOGp6TGc5VTVMYjl6NEtwM3Fvd19ranFfNDAtdTlMVWp6aG9WVXY2WlVqY1daWjlxNENNSnNRVGYyaXVtV3RGVE5ISUNz?oc=5",
+          "publisher": "varindia",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-24T12:41:07Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -1487,7 +1498,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-24T18:05:03Z",
+      "first_seen_at": "2026-12-24T18:54:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
