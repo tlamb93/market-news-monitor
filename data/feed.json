@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T20:25:58Z",
+  "generated_at": "2026-12-24T21:15:08Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-24T20:25:58Z"
+    "end": "2026-12-24T21:15:08Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 109,
+      "items_fetched": 108,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 336,
+      "items_fetched": 337,
       "errors": []
     },
     {
@@ -979,7 +979,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-24T20:25:58Z",
+      "first_seen_at": "2026-12-24T21:15:08Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1015,7 +1015,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-24T20:25:58Z",
+      "first_seen_at": "2026-12-24T21:15:08Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1066,41 +1066,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-23T22:25:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "9697ede2e7a4",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
-      "what_happened": "Cathie Wood’s ARK Invest bought 944,962 shares of Archer Aviation (ACHR) on Tuesday, according to its daily trade disclosures. The purchase was worth about $2.7 million, based on the stock’s December 22 closing price of $2.89.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-23T20:42:42Z",
-      "first_seen_at": "2026-12-23T21:01:38Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-buys-archer-204242437.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-23T20:42:42Z",
           "form": null,
           "accession": null
         }
@@ -1175,6 +1140,42 @@
           "published_at": "2026-12-10T02:05:42Z",
           "form": "8-K",
           "accession": "0001769628-26-000490"
+        }
+      ]
+    },
+    {
+      "id": "9697ede2e7a4",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
+      "what_happened": "Cathie Wood’s ARK Invest bought 944,962 shares of Archer Aviation (ACHR) on Tuesday, according to its daily trade disclosures. The purchase was worth about $2.7 million, based on the stock’s December 22 closing price of $2.89.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T20:42:42Z",
+      "first_seen_at": "2026-12-23T21:01:38Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-buys-archer-204242437.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T20:42:42Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -1498,7 +1499,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-24T20:25:58Z",
+      "first_seen_at": "2026-12-24T21:15:08Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
