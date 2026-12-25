@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T23:12:39Z",
+  "generated_at": "2026-12-25T23:53:44Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T23:12:39Z"
+    "end": "2026-12-25T23:53:44Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 73,
+      "items_fetched": 74,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 295,
+      "items_fetched": 284,
       "errors": []
     },
     {
@@ -485,7 +485,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T18:20:32Z",
-      "first_seen_at": "2026-12-25T23:12:39Z",
+      "first_seen_at": "2026-12-25T23:53:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -555,7 +555,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-25T23:12:39Z",
+      "first_seen_at": "2026-12-25T23:53:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -855,7 +855,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T23:12:39Z",
+      "first_seen_at": "2026-12-25T23:53:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -892,7 +892,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T23:12:39Z",
+      "first_seen_at": "2026-12-25T23:53:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2148,7 +2148,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T07:26:43Z",
-      "first_seen_at": "2026-12-25T23:12:39Z",
+      "first_seen_at": "2026-12-25T23:53:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2183,7 +2183,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T03:48:58Z",
-      "first_seen_at": "2026-12-25T23:12:39Z",
+      "first_seen_at": "2026-12-25T23:53:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2618,7 +2618,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T15:40:42Z",
-      "first_seen_at": "2026-12-25T23:12:39Z",
+      "first_seen_at": "2026-12-25T23:53:44Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
