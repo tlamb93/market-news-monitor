@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T00:53:56Z",
+  "generated_at": "2026-12-25T11:27:33Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T00:53:56Z"
+    "end": "2026-12-25T11:27:33Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 103,
+      "items_fetched": 92,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 336,
+      "items_fetched": 328,
       "errors": []
     },
     {
@@ -823,6 +823,40 @@
       ]
     },
     {
+      "id": "fb0de2d1d4d4",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
+      "what_happened": "Palantir Technologies (NasdaqGS:PLTR) expanded its collaboration with Zeta Global and Tealium to focus on customer-specific AI models. The trio will combine Palantir Foundry with Tealium's real-time customer data tools and Zeta's proprietary intelligence for tailored model training.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-25T07:08:37Z",
+      "first_seen_at": "2026-12-25T11:27:33Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
+          "url": "https://finance.yahoo.com/technology/ai/articles/palantir-pltr-backs-customer-specific-070837429.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-25T07:08:37Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "c00f3ea6cbaa",
       "ticker": "PLTR",
       "event_type": "M&A / Contract",
@@ -975,7 +1009,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T00:53:56Z",
+      "first_seen_at": "2026-12-25T11:27:33Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -992,41 +1026,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-24T13:00:47Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "6abae4cd2188",
-      "ticker": "ZS",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "What Zscaler (ZS) Holders Bought Into",
-      "what_happened": "Zscaler spent 2026 talking about AI security with concrete launches like its Agentic SOC platform that ties together telemetry and specialist AI agents to hunt threats at machine speed. For Zscaler shareholders, the return from the start of the year was 30.2%, including dividends.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T00:53:56Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "What Zscaler (ZS) Holders Bought Into",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/zscaler-zs-holders-bought-091206368.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T09:12:06Z",
           "form": null,
           "accession": null
         }
@@ -1144,6 +1143,42 @@
       ]
     },
     {
+      "id": "6abae4cd2188",
+      "ticker": "ZS",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "What Zscaler (ZS) Holders Bought Into",
+      "what_happened": "Zscaler spent 2026 talking about AI security with concrete launches like its Agentic SOC platform that ties together telemetry and specialist AI agents to hunt threats at machine speed. For Zscaler shareholders, the return from the start of the year was 30.2%, including dividends.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-24T09:12:06Z",
+      "first_seen_at": "2026-12-25T11:27:33Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "What Zscaler (ZS) Holders Bought Into",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zscaler-zs-holders-bought-091206368.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T09:12:06Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "c84d9fa5d02e",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
@@ -1231,7 +1266,7 @@
       "published_at": "2026-12-23T18:12:10Z",
       "first_seen_at": "2026-12-23T19:23:40Z",
       "is_new": false,
-      "cluster_size": 9,
+      "cluster_size": 10,
       "score_breakdown": [
         "base ma_definitive 85",
         "+5 corroborated by 3+ distinct publishers",
@@ -1327,6 +1362,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-24T12:41:07Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire AI Pentesting Startup Terra Security - Wowtale",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XNkhId2N4R240TDFOcU42bFN0cmlEYjQ3R0VLVHpkQy1GNW9LMVJ2MjBNMjdZRHBWWFdhb0lOQ0J5NnFWSTFoN2daSVloR1h4cnVF?oc=5",
+          "publisher": "Wowtale",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-24T20:08:52Z",
           "form": null,
           "accession": null
         }
@@ -1535,7 +1580,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-22T12:46:57Z",
-      "first_seen_at": "2026-12-25T00:53:56Z",
+      "first_seen_at": "2026-12-25T11:27:33Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1551,51 +1596,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-22T12:46:57Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "863d64e88dc0",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
-      "what_happened": "Cognizant (Nasdaq: CTSH) today announced the inclusion of Palo Alto Networks Prisma AIRS into Cognizant® Secure AI Services, extending protection for clients' AI systems across build-time, runtime, governance and compliance",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T05:00:00Z",
-      "first_seen_at": "2026-12-22T11:33:23Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
-          "url": "https://finance.yahoo.com/technology/ai/articles/cognizant-expands-palo-alto-networks-050000472.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T05:00:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Cognizant expands Palo Alto Networks partnership to address AI security risks - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa09Pc1FQdm54ZjZENVVRMmUzcXQ5QUo2aWNRRUc1WlE5VzJSc1IwVEFxQlh5UURyQkxOa1NzMVhTME54YXhBeGMyUU90Wlp6QXg0RGRULTc5ZTViMExBV3o2Y0s4RnpILXE3TS01cC11Y2ktd3Z4Q3pia1RzM2FncjFrbnVrQmppSDZvXzAtYjlqVlN2QURYcndydXphQmJpY1RnWTV3aDRPa0xDbnNHOVEyLXFZSDVFaFY0ZmNRMkVKcktta3p5U2FWVmZtdDlYUjBtUjI2UQ?oc=5",
-          "publisher": "TradingView",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T07:18:00Z",
           "form": null,
           "accession": null
         }
@@ -1781,6 +1781,51 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-24T13:32:53Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "863d64e88dc0",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
+      "what_happened": "Cognizant (Nasdaq: CTSH) today announced the inclusion of Palo Alto Networks Prisma AIRS into Cognizant® Secure AI Services, extending protection for clients' AI systems across build-time, runtime, governance and compliance",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T05:00:00Z",
+      "first_seen_at": "2026-12-22T11:33:23Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
+          "url": "https://finance.yahoo.com/technology/ai/articles/cognizant-expands-palo-alto-networks-050000472.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T05:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cognizant expands Palo Alto Networks partnership to address AI security risks - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa09Pc1FQdm54ZjZENVVRMmUzcXQ5QUo2aWNRRUc1WlE5VzJSc1IwVEFxQlh5UURyQkxOa1NzMVhTME54YXhBeGMyUU90Wlp6QXg0RGRULTc5ZTViMExBV3o2Y0s4RnpILXE3TS01cC11Y2ktd3Z4Q3pia1RzM2FncjFrbnVrQmppSDZvXzAtYjlqVlN2QURYcndydXphQmJpY1RnWTV3aDRPa0xDbnNHOVEyLXFZSDVFaFY0ZmNRMkVKcktta3p5U2FWVmZtdDlYUjBtUjI2UQ?oc=5",
+          "publisher": "TradingView",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T07:18:00Z",
           "form": null,
           "accession": null
         }
@@ -3092,60 +3137,6 @@
       ]
     },
     {
-      "id": "53703a34b755",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Nvidia CEO Jensen Huang says ‘practically free’ AI models crucial to fighting cyber threats | Hindustan Times",
-      "what_happened": "Nvidia CEO Jensen Huang says ‘practically free’ AI models crucial to fighting cyber threats | Hindustan Times.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T11:01:40Z",
-      "first_seen_at": "2026-12-22T11:33:23Z",
-      "is_new": false,
-      "cluster_size": 3,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia CEO Jensen Huang says ‘practically free’ AI models crucial to fighting cyber threats | Hindustan Times - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNakR4b2trbzg1eTBwM0hqT2lIQ3A5cGJucS1ncF8xcnA3OVRzbXgtOG1SUVpXVmMyVjA2QXRIMlh1VDRnVkx0OEhQa2pOQ3hkckxTNU9vczc0cER2cE9zSU5MQ0tVWnAtbUd4MEJWcDE2aDlRXzQ1T3Y2MmJ6OE04TmRyZEktaFFNeGE5REVLMHd2N1l6QjZyNmxCZXVfRE9kQjEySU1mLXU0azJteFJHRlV6V1Y3SnBzOHVRaTZkMFhzeXFYMEtzU3dUYy1nOXNoRjY5TFRzdG1yekdZUl9icUVnWDBBUXJWX3dKT3Z3ZzljUdIB9wFBVV95cUxPbGZDNDgxT2pyd1VXdzI3MmE2Z1djbHBCWDE5dXlzWEhrYUNBT3lFY0pmRW5aS2ZZenc3WFJEcWl1N3lWN0pwZUQyTzJZV1Jfdkk1bHVTV21DeDJUZU10SVRTRlNFbzhLNkkyUEJBeFh4OHRDUzhZSEF6aU9CbVktMXdrV1QxX1o4dUZkbGxNQ1FWd3B1SHJSQktZZEhBeWhWNzkxZmZJdEo1NEd2TXhrN04xVDhIRGNHTzNWaXhwR09ieVpfSzEzZmhQTkxpS1RnZkpUempYNVVYSUt5QTExbUlkbGY0U21fZFFsdTg0S3JKdi1tR29B?oc=5",
-          "publisher": "Hindustan Times",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T11:01:40Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOHRKckFwZ1haeVh5YjVQUU8xelBnUGFuSzRPeG9FMVhpVVUtZXZZTmExOVJSRmhQNnNPdWswWlBvMWtvQ3FDZFYyc1Zpd1pKT0JWak1FTmdpZXR0SUU3V2dOX0l4T2NreHo1eGF6bGtjeWZqX05lOGFUcVBCYUk4NUw3aGJHZkJuMUpPREhPblVxQkZfQ29hTExsMlhNcTFNSlhVUjI2bFZFYnRmaUpFMGZXTkdEUm9KRUw4YjhWdWZzQ2xGUnFRaEZZLTJmLV9jZGhRbmhwdGVPakRRMTIxR3hQSDR6bmQyLVHSAe8BQVVfeXFMTWtrdDhzeW9XZWQ3TXY5dHo5aXVFaUdRTnV3RXdaMGtjVkg4X05KbHFsQ3JQd05SSG1YcnN3MzdlbG5VTjNuQ0hkU2pDcmxXS3E0cTZtWE5CLUdsZ0t4SW8xbTJyWDJmSjAyOWk3SmE3UkhaUzJGb3dMcVBTdjB1OEhZX29HT2c2S2N2QlpDbGxYdG45a1VBY0ptOGZkaEIyMXY2SVBWYTNueDNlWExJTXlnS1ZLN1ZpTnRMX3liYWhObThBbWV4WGRsZGt6dlF0UDVFTTRCWU1ySzFaUHRtZ3dnRzQycjJsNlM0bTZkVDg?oc=5",
-          "publisher": "Hindustan Times",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T18:14:58Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Has Nvidia finally drawn up a succession plan? Here's what CEO Huang said - Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUzJQS2hjeUtjVEhNNzhRaFdOVXZPRVhfaE02Z2d4a1kzVzBOeXdRQ2I1UW5Sek4wYThtX0kwTURLZWpiSWhPZVNsZzBnb3lxNDdLa0hwemtmODdrcDZZS1dYSkxLRVdzekVUVWttNi1UVUpoUkJyRmZrUzZ6SHpHMHNKTElJSURkaGdNN2g3QkliaGVkRVgtZl9FMXAtQW9VdGswMVRfZ29QWkNLc05zWmR2T2d3dURHdld6bkdzaHFsYTjSAcgBQVVfeXFMUHBUWXB2Y1hCZ3NDcTFzSHVWZ3BxeFBENHBaMXFZZEI3VkFxTzNMcnNHYngtMWItUkY0MzJrRFBPQlc4STAtVXNsOG5ndlcyb09DYnRobXBXeXVIeUctd0ZNNFdTVVZjanFTYmtNQkhydl9kUzN2YkdsUlJVX2ZEZl9JdVRhZkl4ei1HMzRPUWFmSTFrUk1mUVlSUjdGUklqamJkamFESmZyVzU5OUJpMTNMV1NsY0x5SVZGMzRlaUxJSFlHMl8tQU8?oc=5",
-          "publisher": "Business Standard",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-23T04:44:36Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "da2b62a5d5db",
       "ticker": "NVDA",
       "event_type": "Executive Statement",
@@ -3827,6 +3818,60 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-15T13:57:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "53703a34b755",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Nvidia CEO Jensen Huang says ‘practically free’ AI models crucial to fighting cyber threats | Hindustan Times",
+      "what_happened": "Nvidia CEO Jensen Huang says ‘practically free’ AI models crucial to fighting cyber threats | Hindustan Times.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T11:01:40Z",
+      "first_seen_at": "2026-12-22T11:33:23Z",
+      "is_new": false,
+      "cluster_size": 3,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Jensen Huang says ‘practically free’ AI models crucial to fighting cyber threats | Hindustan Times - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNakR4b2trbzg1eTBwM0hqT2lIQ3A5cGJucS1ncF8xcnA3OVRzbXgtOG1SUVpXVmMyVjA2QXRIMlh1VDRnVkx0OEhQa2pOQ3hkckxTNU9vczc0cER2cE9zSU5MQ0tVWnAtbUd4MEJWcDE2aDlRXzQ1T3Y2MmJ6OE04TmRyZEktaFFNeGE5REVLMHd2N1l6QjZyNmxCZXVfRE9kQjEySU1mLXU0azJteFJHRlV6V1Y3SnBzOHVRaTZkMFhzeXFYMEtzU3dUYy1nOXNoRjY5TFRzdG1yekdZUl9icUVnWDBBUXJWX3dKT3Z3ZzljUdIB9wFBVV95cUxPbGZDNDgxT2pyd1VXdzI3MmE2Z1djbHBCWDE5dXlzWEhrYUNBT3lFY0pmRW5aS2ZZenc3WFJEcWl1N3lWN0pwZUQyTzJZV1Jfdkk1bHVTV21DeDJUZU10SVRTRlNFbzhLNkkyUEJBeFh4OHRDUzhZSEF6aU9CbVktMXdrV1QxX1o4dUZkbGxNQ1FWd3B1SHJSQktZZEhBeWhWNzkxZmZJdEo1NEd2TXhrN04xVDhIRGNHTzNWaXhwR09ieVpfSzEzZmhQTkxpS1RnZkpUempYNVVYSUt5QTExbUlkbGY0U21fZFFsdTg0S3JKdi1tR29B?oc=5",
+          "publisher": "Hindustan Times",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T11:01:40Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOHRKckFwZ1haeVh5YjVQUU8xelBnUGFuSzRPeG9FMVhpVVUtZXZZTmExOVJSRmhQNnNPdWswWlBvMWtvQ3FDZFYyc1Zpd1pKT0JWak1FTmdpZXR0SUU3V2dOX0l4T2NreHo1eGF6bGtjeWZqX05lOGFUcVBCYUk4NUw3aGJHZkJuMUpPREhPblVxQkZfQ29hTExsMlhNcTFNSlhVUjI2bFZFYnRmaUpFMGZXTkdEUm9KRUw4YjhWdWZzQ2xGUnFRaEZZLTJmLV9jZGhRbmhwdGVPakRRMTIxR3hQSDR6bmQyLVHSAe8BQVVfeXFMTWtrdDhzeW9XZWQ3TXY5dHo5aXVFaUdRTnV3RXdaMGtjVkg4X05KbHFsQ3JQd05SSG1YcnN3MzdlbG5VTjNuQ0hkU2pDcmxXS3E0cTZtWE5CLUdsZ0t4SW8xbTJyWDJmSjAyOWk3SmE3UkhaUzJGb3dMcVBTdjB1OEhZX29HT2c2S2N2QlpDbGxYdG45a1VBY0ptOGZkaEIyMXY2SVBWYTNueDNlWExJTXlnS1ZLN1ZpTnRMX3liYWhObThBbWV4WGRsZGt6dlF0UDVFTTRCWU1ySzFaUHRtZ3dnRzQycjJsNlM0bTZkVDg?oc=5",
+          "publisher": "Hindustan Times",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T18:14:58Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Has Nvidia finally drawn up a succession plan? Here's what CEO Huang said - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUzJQS2hjeUtjVEhNNzhRaFdOVXZPRVhfaE02Z2d4a1kzVzBOeXdRQ2I1UW5Sek4wYThtX0kwTURLZWpiSWhPZVNsZzBnb3lxNDdLa0hwemtmODdrcDZZS1dYSkxLRVdzekVUVWttNi1UVUpoUkJyRmZrUzZ6SHpHMHNKTElJSURkaGdNN2g3QkliaGVkRVgtZl9FMXAtQW9VdGswMVRfZ29QWkNLc05zWmR2T2d3dURHdld6bkdzaHFsYTjSAcgBQVVfeXFMUHBUWXB2Y1hCZ3NDcTFzSHVWZ3BxeFBENHBaMXFZZEI3VkFxTzNMcnNHYngtMWItUkY0MzJrRFBPQlc4STAtVXNsOG5ndlcyb09DYnRobXBXeXVIeUctd0ZNNFdTVVZjanFTYmtNQkhydl9kUzN2YkdsUlJVX2ZEZl9JdVRhZkl4ei1HMzRPUWFmSTFrUk1mUVlSUjdGUklqamJkamFESmZyVzU5OUJpMTNMV1NsY0x5SVZGMzRlaUxJSFlHMl8tQU8?oc=5",
+          "publisher": "Business Standard",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-23T04:44:36Z",
           "form": null,
           "accession": null
         }
