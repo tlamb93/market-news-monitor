@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T15:46:36Z",
+  "generated_at": "2026-12-25T16:28:52Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T15:46:36Z"
+    "end": "2026-12-25T16:28:52Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 85,
+      "items_fetched": 84,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 312,
+      "items_fetched": 314,
       "errors": []
     },
     {
@@ -519,7 +519,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-25T15:46:36Z",
+      "first_seen_at": "2026-12-25T16:28:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -568,41 +568,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-24T21:11:17Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "a54523cdc280",
-      "ticker": "NVDA",
-      "event_type": "Guidance",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative",
-      "what_happened": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative.",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-24T16:20:00Z",
-      "first_seen_at": "2026-12-24T17:21:23Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDd2VWszUDk2WkctNjVLMFBtZUVsLWROeTJqQUx1cXA3ZnhGdWtta0FULUkxUjNoU0dYMmFvdEZ4eUVQTUlQcHBqc1MtMU1xRmE4LUJPckk1bUpYTW4zMXl3akc3S0JHN0NMS1QwY2ZmbjI1eDJxcm9HMTRvRGxBY2Z2SU9ySWRTcllWTk5MSGgyTF9zYV9V?oc=5",
-          "publisher": "Fortune",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T16:20:00Z",
           "form": null,
           "accession": null
         }
@@ -804,6 +769,42 @@
       ]
     },
     {
+      "id": "a54523cdc280",
+      "ticker": "NVDA",
+      "event_type": "Guidance",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative",
+      "what_happened": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative.",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-24T16:20:00Z",
+      "first_seen_at": "2026-12-24T17:21:23Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDd2VWszUDk2WkctNjVLMFBtZUVsLWROeTJqQUx1cXA3ZnhGdWtta0FULUkxUjNoU0dYMmFvdEZ4eUVQTUlQcHBqc1MtMU1xRmE4LUJPckk1bUpYTW4zMXl3akc3S0JHN0NMS1QwY2ZmbjI1eDJxcm9HMTRvRGxBY2Z2SU9ySWRTcllWTk5MSGgyTF9zYV9V?oc=5",
+          "publisher": "Fortune",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T16:20:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "2a0dbbccb5fb",
       "ticker": "CRWV",
       "event_type": "M&A / Contract",
@@ -817,7 +818,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T15:46:36Z",
+      "first_seen_at": "2026-12-25T16:28:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -854,7 +855,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T15:46:36Z",
+      "first_seen_at": "2026-12-25T16:28:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1378,6 +1379,40 @@
           "published_at": "2026-12-15T02:04:34Z",
           "form": "8-K",
           "accession": "0001769628-26-000496"
+        }
+      ]
+    },
+    {
+      "id": "d63174d4ec60",
+      "ticker": "NVDA",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
+      "what_happened": "AMD has crushed Nvidia this year, yet the business with faster growth, lower multiples and far more cash sits on the losing side. Stretch the timeline back a few years and the scoreboard flips, which raises a question about which stock holds the real edge",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-25T15:57:38Z",
+      "first_seen_at": "2026-12-25T16:28:52Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base insider_trade 40",
+        "+5 contains a quantified figure"
+      ],
+      "sources": [
+        {
+          "title": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
+          "url": "https://247wallst.com/investing/2026/12/25/10000-in-amd-became-22460-in-2026-the-same-in-nvidia-is-7600/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-25T15:57:38Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -2103,7 +2138,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T07:26:43Z",
-      "first_seen_at": "2026-12-25T15:46:36Z",
+      "first_seen_at": "2026-12-25T16:28:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2138,7 +2173,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T03:48:58Z",
-      "first_seen_at": "2026-12-25T15:46:36Z",
+      "first_seen_at": "2026-12-25T16:28:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2718,7 +2753,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T15:40:42Z",
-      "first_seen_at": "2026-12-25T15:46:36Z",
+      "first_seen_at": "2026-12-25T16:28:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -3438,40 +3473,6 @@
       ]
     },
     {
-      "id": "e78b3a8cb715",
-      "ticker": "PLTR",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Palantir CEO Alex Karp says whoever invented social dinners 'should be imprisoned for life'",
-      "what_happened": "Palantir CEO Alex Karp says whoever invented social dinners 'should be imprisoned for life'.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T15:51:00Z",
-      "first_seen_at": "2026-12-23T11:36:04Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palantir CEO Alex Karp says whoever invented social dinners 'should be imprisoned for life' - Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTVlEYUl1OU1kNFhfTE5HTFctNzAyUjB3YUV4Wnh1UXlYOWhoSlZ2YW1uTkN4OGtFR3d0SW9BdkZhaTBtQmxpOFBBbl9SRkItQk0zTUZBR25VRkN3X3ZJM2xENUJKMld3RXBrc2oxc1pkUnZjNjhSOHM4ZEQ3Y2dxenlYdzY4dFBNRE1TWg?oc=5",
-          "publisher": "Business Insider",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T15:51:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "2d405737c7ae",
       "ticker": "AVGO",
       "event_type": "Guidance",
@@ -3617,41 +3618,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-16T20:10:04Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "874a3c206abc",
-      "ticker": "PLTR",
-      "event_type": "Executive Change",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Palantir CEO Alex Karp hires ‘unusually jagged’ talent that often gets fired elsewhere",
-      "what_happened": "Palantir CEO Alex Karp hires ‘unusually jagged’ talent that often gets fired elsewhere.",
-      "key_numbers": [],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T15:54:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base exec_change_c_suite 80",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "Palantir CEO Alex Karp hires ‘unusually jagged’ talent that often gets fired elsewhere - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNWwxWTFubEdrek9ldHZuWkZyN1plaG9pOHV5SmRGLWFOSFZMamlOaXF3U3hvVkFVY0ZYYjBBa21CVXZlTUlHaVdiNnpJbGpuVDJzRTV3czF1YTJ0NWdJYmRMcnR0Y29fRmRJZl9odWQwaGh0eHY5Um9JOGsxUTNTY0dYNlctTHV0cXFzaTB4TEFkMFBSUTQ1WVQwWXFEQ3l1YnlMWktUYXNrNEItNnJiYi1SbTY0RHlyTGs3ZzlLd3YzY3V4WTJCcXdMMFRBZw?oc=5",
-          "publisher": "Fortune",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T15:54:00Z",
           "form": null,
           "accession": null
         }
