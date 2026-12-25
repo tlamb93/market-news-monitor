@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T18:50:54Z",
+  "generated_at": "2026-12-25T19:36:16Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T18:50:54Z"
+    "end": "2026-12-25T19:36:16Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 75,
+      "items_fetched": 72,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 306,
+      "items_fetched": 299,
       "errors": []
     },
     {
@@ -472,6 +472,42 @@
       ]
     },
     {
+      "id": "95eac57277e7",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order",
+      "what_happened": "SpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027. Dell, which built servers for SpaceX’s Colossus 1 alongside Super Micro, needs a big US buyer more than Nvidia does",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-25T18:20:32Z",
+      "first_seen_at": "2026-12-25T19:36:16Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order",
+          "url": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?ref=yahoofinance&tlnk=yf-261225-wh23xgr5&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-25T18:20:32Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "b01f8bb93473",
       "ticker": "CRWV",
       "event_type": "M&A / Contract",
@@ -519,7 +555,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-25T18:50:54Z",
+      "first_seen_at": "2026-12-25T19:36:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -818,7 +854,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T18:50:54Z",
+      "first_seen_at": "2026-12-25T19:36:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -855,7 +891,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T18:50:54Z",
+      "first_seen_at": "2026-12-25T19:36:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1325,7 +1361,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T15:57:38Z",
-      "first_seen_at": "2026-12-25T18:50:54Z",
+      "first_seen_at": "2026-12-25T19:36:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2182,7 +2218,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T07:26:43Z",
-      "first_seen_at": "2026-12-25T18:50:54Z",
+      "first_seen_at": "2026-12-25T19:36:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2217,7 +2253,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T03:48:58Z",
-      "first_seen_at": "2026-12-25T18:50:54Z",
+      "first_seen_at": "2026-12-25T19:36:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2420,44 +2456,35 @@
       ]
     },
     {
-      "id": "05d0f0a16844",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
+      "id": "6a6affd545ab",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
       "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 35,
+      "watch": false,
+      "materiality": 34,
       "tier": "Low",
-      "headline": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
-      "what_happened": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says.",
+      "headline": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies",
+      "what_happened": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-22T19:34:03Z",
-      "first_seen_at": "2026-12-22T21:43:36Z",
+      "published_at": "2026-12-20T03:22:16Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
       "is_new": false,
-      "cluster_size": 2,
+      "cluster_size": 1,
       "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-26 older than 5 days"
       ],
       "sources": [
         {
-          "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says - New Hampshire Union Leader",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObmFqUHBOWXhhVEJ2WmhiS3kwLVh0M2FlRTM2b1FMUUYtSzVLVktJejJoSzl1SXpIYlN0Y3FLM19VXzkxMF90V2dkcmt2TGhDc1p3cWVTU0xsSlBRZzJuY3ljRnRvVmY5SHM2NGpueU5kbFNjT3MxU0hpZlRPMmI1cnR2TjdEUUp4UTNJaW1udXlaYUtPekJpM0xlaWpoVmlNVFdydnBnaWJtdHJCRWZ0XzNyYkIzejR0ZFNHY0VlVGdtXzAtV0dHb2RXRFUwaTNfSVZN?oc=5",
-          "publisher": "New Hampshire Union Leader",
+          "title": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies - Pressenza - International Press Agency",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQalU0YlMtVWRSeWdyQkFKSWxDTUM1T2FvT2ExaHFqNDBUVDltYjdBTnhhcVNKaGx3ZG5fSC1EMHhMUlVQU0MtaUk0ZExuczJZVS1rZmZKSnFrMVVqZGZobnlKaWlHM1NuSHNZM21ucks2b0tXd195d2M1ZFhISTFkYVdrYmN0eGZXSHJVU1Q1WDVxNWdFTnhNZGtST2ZSQ2djOTFsRlRzOVpIV044aVRuTEgxWE9oUEpfTUh6RUZPV3MtMlFkNmo2TWpvNzNpQ2RNWExHWm4zaHd2dmFpT0lHOENNejZxMGtJQ1VFMg?oc=5",
+          "publisher": "Pressenza - International Press Agency",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-22T19:34:03Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says - The Standard (HK)",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUjFqalQ4SWt6RDVEeWZobVlfWkxFSnZBVWEycjFCcENMaTByM2lDUlpPT3pnbzNITmJxVnhaOUJUbVNpcWVIajcteGc3Uk9Jbi1BSzFLN2RhVi1JS0hHQUp0Rk01eHVfN21xSlJiR21yR3EzVUdtVnlxQ1JEQnJHcG1QdlZicVlKT19lUDFwRk1SbktIOWYydWhnLTZEdzJ1RXRBQzFnSVJHakxRNmdSODZ5SnJFVXlLaFFjeVNFSUdVamM?oc=5",
-          "publisher": "The Standard (HK)",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T20:41:56Z",
+          "published_at": "2026-12-20T03:22:16Z",
           "form": null,
           "accession": null
         }
@@ -2469,7 +2496,7 @@
       "event_type": "Executive Statement",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 35,
+      "materiality": 32,
       "tier": "Low",
       "headline": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust",
       "what_happened": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust.",
@@ -2484,7 +2511,7 @@
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
         "+5 contains a quantified figure",
-        "-20 older than 72 hours"
+        "-23 older than 4 days"
       ],
       "sources": [
         {
@@ -2534,41 +2561,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-23T06:02:23Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "6a6affd545ab",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 34,
-      "tier": "Low",
-      "headline": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies",
-      "what_happened": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-20T03:22:16Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-26 older than 5 days"
-      ],
-      "sources": [
-        {
-          "title": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies - Pressenza - International Press Agency",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQalU0YlMtVWRSeWdyQkFKSWxDTUM1T2FvT2ExaHFqNDBUVDltYjdBTnhhcVNKaGx3ZG5fSC1EMHhMUlVQU0MtaUk0ZExuczJZVS1rZmZKSnFrMVVqZGZobnlKaWlHM1NuSHNZM21ucks2b0tXd195d2M1ZFhISTFkYVdrYmN0eGZXSHJVU1Q1WDVxNWdFTnhNZGtST2ZSQ2djOTFsRlRzOVpIV044aVRuTEgxWE9oUEpfTUh6RUZPV3MtMlFkNmo2TWpvNzNpQ2RNWExHWm4zaHd2dmFpT0lHOENNejZxMGtJQ1VFMg?oc=5",
-          "publisher": "Pressenza - International Press Agency",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-20T03:22:16Z",
           "form": null,
           "accession": null
         }
@@ -2694,7 +2686,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T15:40:42Z",
-      "first_seen_at": "2026-12-25T18:50:54Z",
+      "first_seen_at": "2026-12-25T19:36:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2860,6 +2852,50 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-18T12:02:14Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "05d0f0a16844",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
+      "what_happened": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T19:34:03Z",
+      "first_seen_at": "2026-12-22T21:43:36Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says - New Hampshire Union Leader",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObmFqUHBOWXhhVEJ2WmhiS3kwLVh0M2FlRTM2b1FMUUYtSzVLVktJejJoSzl1SXpIYlN0Y3FLM19VXzkxMF90V2dkcmt2TGhDc1p3cWVTU0xsSlBRZzJuY3ljRnRvVmY5SHM2NGpueU5kbFNjT3MxU0hpZlRPMmI1cnR2TjdEUUp4UTNJaW1udXlaYUtPekJpM0xlaWpoVmlNVFdydnBnaWJtdHJCRWZ0XzNyYkIzejR0ZFNHY0VlVGdtXzAtV0dHb2RXRFUwaTNfSVZN?oc=5",
+          "publisher": "New Hampshire Union Leader",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-22T19:34:03Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says - The Standard (HK)",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUjFqalQ4SWt6RDVEeWZobVlfWkxFSnZBVWEycjFCcENMaTByM2lDUlpPT3pnbzNITmJxVnhaOUJUbVNpcWVIajcteGc3Uk9Jbi1BSzFLN2RhVi1JS0hHQUp0Rk01eHVfN21xSlJiR21yR3EzVUdtVnlxQ1JEQnJHcG1QdlZicVlKT19lUDFwRk1SbktIOWYydWhnLTZEdzJ1RXRBQzFnSVJHakxRNmdSODZ5SnJFVXlLaFFjeVNFSUdVamM?oc=5",
+          "publisher": "The Standard (HK)",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-22T20:41:56Z",
           "form": null,
           "accession": null
         }
