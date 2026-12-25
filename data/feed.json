@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T15:03:02Z",
+  "generated_at": "2026-12-25T15:46:36Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T15:03:02Z"
+    "end": "2026-12-25T15:46:36Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 89,
+      "items_fetched": 85,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 315,
+      "items_fetched": 312,
       "errors": []
     },
     {
@@ -519,7 +519,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-25T15:03:02Z",
+      "first_seen_at": "2026-12-25T15:46:36Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -817,7 +817,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T15:03:02Z",
+      "first_seen_at": "2026-12-25T15:46:36Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -854,7 +854,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T15:03:02Z",
+      "first_seen_at": "2026-12-25T15:46:36Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1378,6 +1378,40 @@
           "published_at": "2026-12-15T02:04:34Z",
           "form": "8-K",
           "accession": "0001769628-26-000496"
+        }
+      ]
+    },
+    {
+      "id": "17ec9bd2a4d5",
+      "ticker": "PLTR",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He’s Up $55 Million",
+      "what_happened": "The paper gain looks like a masterstroke, but the date was not chosen the way it appears. A preset plan, a much bigger sale earlier in the year, and a quiet warning in the contract numbers complicate the story",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-25T14:52:08Z",
+      "first_seen_at": "2026-12-25T15:46:36Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base insider_trade 40",
+        "+5 contains a quantified figure"
+      ],
+      "sources": [
+        {
+          "title": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He’s Up $55 Million",
+          "url": "https://247wallst.com/investing/2026/12/25/peter-thiel-bought-122-million-of-palantir-stock-5-weeks-ago-hes-up-55-million/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-25T14:52:08Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -2069,7 +2103,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T07:26:43Z",
-      "first_seen_at": "2026-12-25T15:03:02Z",
+      "first_seen_at": "2026-12-25T15:46:36Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2104,7 +2138,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T03:48:58Z",
-      "first_seen_at": "2026-12-25T15:03:02Z",
+      "first_seen_at": "2026-12-25T15:46:36Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2671,42 +2705,6 @@
       ]
     },
     {
-      "id": "4ecd6dd34e73",
-      "ticker": "QBTS",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 31,
-      "tier": "Low",
-      "headline": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
-      "what_happened": "D-Wave's bookings are exploding and analysts see more than double the upside, yet the cash pile keeps shrinking and shares keep multiplying. One fourth-quarter delivery could tip the stock toward a very different verdict",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T15:27:33Z",
-      "first_seen_at": "2026-12-18T16:04:05Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-29 older than 6 days"
-      ],
-      "sources": [
-        {
-          "title": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
-          "url": "https://247wallst.com/investing/2026/12/18/hold-d-wave-quantum-near-current-levels-503-4m-in-cash-buys-time-but-55-9m-in-quarterly-opex-bites/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T15:27:33Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "6a236b6902f1",
       "ticker": "IREN",
       "event_type": "Insider Trade",
@@ -2720,7 +2718,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T15:40:42Z",
-      "first_seen_at": "2026-12-25T15:03:02Z",
+      "first_seen_at": "2026-12-25T15:46:36Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2735,6 +2733,42 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-23T15:40:42Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "4ecd6dd34e73",
+      "ticker": "QBTS",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 28,
+      "tier": "Low",
+      "headline": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
+      "what_happened": "D-Wave's bookings are exploding and analysts see more than double the upside, yet the cash pile keeps shrinking and shares keep multiplying. One fourth-quarter delivery could tip the stock toward a very different verdict",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T15:27:33Z",
+      "first_seen_at": "2026-12-18T16:04:05Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-32 older than 7 days"
+      ],
+      "sources": [
+        {
+          "title": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
+          "url": "https://247wallst.com/investing/2026/12/18/hold-d-wave-quantum-near-current-levels-503-4m-in-cash-buys-time-but-55-9m-in-quarterly-opex-bites/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T15:27:33Z",
           "form": null,
           "accession": null
         }
@@ -3618,40 +3652,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-16T15:54:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "3b06d02349cc",
-      "ticker": "NVDA",
-      "event_type": "Other",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 20,
-      "tier": "Low",
-      "headline": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
-      "what_happened": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks.",
-      "key_numbers": [],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T15:05:53Z",
-      "first_seen_at": "2026-12-22T15:25:37Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base other 30",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJvWXBGU2lrdERMakdPdVBmUlpKZ1F6UnRjSmtUNnF2dm1xMS1rdnNwcm5QNVdyQ2Uta0VfN2JYUU5TdFVETGZ2c1lUOWs3dDlRRWxrSGtscGItcURaeFNaVGJTRVpLcms2R20ydFVReFFwOVBzRjlaSEQ2eUlnN3VCYTdSaFFLX1ZSUHp6RlJ6eDFwUjV1TXF2dmVQZVZIVG4yZFY0NDM2NVNxWUQ5VFkwdzZUbVdUYlkyNEZB?oc=5",
-          "publisher": "Reuters",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T15:05:53Z",
           "form": null,
           "accession": null
         }
