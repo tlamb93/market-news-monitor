@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T20:58:17Z",
+  "generated_at": "2026-12-25T21:40:59Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T20:58:17Z"
+    "end": "2026-12-25T21:40:59Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 69,
+      "items_fetched": 74,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 300,
+      "items_fetched": 299,
       "errors": []
     },
     {
@@ -485,7 +485,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T18:20:32Z",
-      "first_seen_at": "2026-12-25T20:58:17Z",
+      "first_seen_at": "2026-12-25T21:40:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -555,7 +555,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-25T20:58:17Z",
+      "first_seen_at": "2026-12-25T21:40:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -570,40 +570,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-25T07:08:37Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "c00f3ea6cbaa",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA)",
-      "what_happened": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA).",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-24T21:11:17Z",
-      "first_seen_at": "2026-12-24T23:26:27Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA) - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd2dlajY4ZG4wNkVPUG1IbDh3VlFscVdCQW1HblV1NGx5OHBFV1JBcVNfamZNVl85Mm1NaEU0OUY0RnZpTmp3MmJSN3ZCNF9td3pueDJhTm9XWmc0Nmp3c3BTb3haTzZFS1F2T09GZ0JMWFpTbXFkVjZPbHFWeW1iX0J4SnlZNkFfT0pGWm5YYV81SUZYU0c3TlJyNXlZTHNobzY2dS1QY2FOZHh3Q0NxTEltTG9RM1NOZHdtc0UwQVN1b1ZQVUhuT0dMMUwxMm9FbkHSAdcBQVVfeXFMUGsxeHlWQ1pHdExMc0Z0eHREc01vak04VEdrZnJsMDN2WWt6MmNEdkdSR3RBcVJzY2tXd3o4c09acENvaXFLaDJQQUNHWkpFWloyNE5YbnI4b1pmTzI1cFZ4aTIwb2pYODc3YXNSX1hhbjdsb0pzMC1GR3B1OHVZM29RUlRoR1N0dTA0MkZFYnJNSHVGZC1PdEk0eXY0VFlTSHVrdG50OFZNVVlsSjluRkJJZllhNGtRZ0plZjVnd1hJWlRVM2NLV3ZJaDFSaFU4a1c2YUMwTjg?oc=5",
-          "publisher": "Simply Wall St",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T21:11:17Z",
           "form": null,
           "accession": null
         }
@@ -805,6 +771,41 @@
       ]
     },
     {
+      "id": "c00f3ea6cbaa",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA)",
+      "what_happened": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA).",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-24T21:11:17Z",
+      "first_seen_at": "2026-12-24T23:26:27Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA) - Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd2dlajY4ZG4wNkVPUG1IbDh3VlFscVdCQW1HblV1NGx5OHBFV1JBcVNfamZNVl85Mm1NaEU0OUY0RnZpTmp3MmJSN3ZCNF9td3pueDJhTm9XWmc0Nmp3c3BTb3haTzZFS1F2T09GZ0JMWFpTbXFkVjZPbHFWeW1iX0J4SnlZNkFfT0pGWm5YYV81SUZYU0c3TlJyNXlZTHNobzY2dS1QY2FOZHh3Q0NxTEltTG9RM1NOZHdtc0UwQVN1b1ZQVUhuT0dMMUwxMm9FbkHSAdcBQVVfeXFMUGsxeHlWQ1pHdExMc0Z0eHREc01vak04VEdrZnJsMDN2WWt6MmNEdkdSR3RBcVJzY2tXd3o4c09acENvaXFLaDJQQUNHWkpFWloyNE5YbnI4b1pmTzI1cFZ4aTIwb2pYODc3YXNSX1hhbjdsb0pzMC1GR3B1OHVZM29RUlRoR1N0dTA0MkZFYnJNSHVGZC1PdEk0eXY0VFlTSHVrdG50OFZNVVlsSjluRkJJZllhNGtRZ0plZjVnd1hJWlRVM2NLV3ZJaDFSaFU4a1c2YUMwTjg?oc=5",
+          "publisher": "Simply Wall St",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T21:11:17Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "a54523cdc280",
       "ticker": "NVDA",
       "event_type": "Guidance",
@@ -854,7 +855,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T20:58:17Z",
+      "first_seen_at": "2026-12-25T21:40:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -891,7 +892,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T20:58:17Z",
+      "first_seen_at": "2026-12-25T21:40:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2147,7 +2148,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T07:26:43Z",
-      "first_seen_at": "2026-12-25T20:58:17Z",
+      "first_seen_at": "2026-12-25T21:40:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2182,7 +2183,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T03:48:58Z",
-      "first_seen_at": "2026-12-25T20:58:17Z",
+      "first_seen_at": "2026-12-25T21:40:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2652,7 +2653,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T15:40:42Z",
-      "first_seen_at": "2026-12-25T20:58:17Z",
+      "first_seen_at": "2026-12-25T21:40:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -3099,41 +3100,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-17T09:21:17Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "134881025ac9",
-      "ticker": "AVGO",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "SpaceX Is Developing Its Own AI Chip in Partnership with Broadcom — Reuters",
-      "what_happened": "SpaceX Is Developing Its Own AI Chip in Partnership with Broadcom — Reuters.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T21:13:18Z",
-      "first_seen_at": "2026-12-18T22:17:38Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "SpaceX Is Developing Its Own AI Chip in Partnership with Broadcom — Reuters - Oninvest",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTm03REZRYURid0RZRVhBcU5IY0NUY0dNVlZBX1psUHhmdXkwZlhoci0xd3FVa051aGdlY05hY2o2SHBnc1BuUEJlV3U5Mk0zdDROMGdZeHlSQkI4TV9WNEQzMnBWNUNFQ2NITHMyN3J1N2hVTHUzS0FnUVRzRF9LcUg1b3RxV056b2Y4UXVwT0JUbDRXYXdyRFRGQ0ZNNlI5S09UNWZlZUg?oc=5",
-          "publisher": "Oninvest",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T21:13:18Z",
           "form": null,
           "accession": null
         }
