@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T19:36:16Z",
+  "generated_at": "2026-12-25T20:16:56Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T19:36:16Z"
+    "end": "2026-12-25T20:16:56Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 72,
+      "items_fetched": 69,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 299,
+      "items_fetched": 302,
       "errors": []
     },
     {
@@ -485,7 +485,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T18:20:32Z",
-      "first_seen_at": "2026-12-25T19:36:16Z",
+      "first_seen_at": "2026-12-25T20:16:56Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -555,7 +555,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-25T19:36:16Z",
+      "first_seen_at": "2026-12-25T20:16:56Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -854,7 +854,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T19:36:16Z",
+      "first_seen_at": "2026-12-25T20:16:56Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -891,7 +891,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T19:36:16Z",
+      "first_seen_at": "2026-12-25T20:16:56Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1361,7 +1361,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T15:57:38Z",
-      "first_seen_at": "2026-12-25T19:36:16Z",
+      "first_seen_at": "2026-12-25T20:16:56Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2218,7 +2218,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T07:26:43Z",
-      "first_seen_at": "2026-12-25T19:36:16Z",
+      "first_seen_at": "2026-12-25T20:16:56Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2253,7 +2253,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T03:48:58Z",
-      "first_seen_at": "2026-12-25T19:36:16Z",
+      "first_seen_at": "2026-12-25T20:16:56Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2686,7 +2686,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T15:40:42Z",
-      "first_seen_at": "2026-12-25T19:36:16Z",
+      "first_seen_at": "2026-12-25T20:16:56Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -3168,51 +3168,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-16T21:13:18Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "baaf722d2e44",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR)",
-      "what_happened": "Zeta Global recently announced an expanded partnership with Palantir Technologies that integrates Tealium’s first-party customer data into Foundry and supports planned post-training AI capabilities, while preserving data and model sovereignty for eligible enterprise clients. The collaboration shifts Palantir’s AI story further toward real-time, first-party data infrastructure.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-16T20:10:04Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR) - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjNrQlYxQ0ZSNlE1U0RybEFSZjBJc3EzLVBwR2lUUDZ2R1Nqa3RVVzZlNmlLWl9TUEd2NDVQTXRseUdRaHB5MmVNejV1cFZfbXJETHpsU280MWs2YzZfYXZPLUszUWRYelJPTHFsekRhSDlYdVVPQW04bUMtNUhlSF9KM0sxa0VNaTFlVnJiZjJmZWl5cW1SR3pWeWtuXzJ6MlBj?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-16T20:10:04Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Data Partnership Expansion Could Be A Big Moment For Palantir (PLTR)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/data-partnership-expansion-could-big-201004736.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-16T20:10:04Z",
           "form": null,
           "accession": null
         }
