@@ -61,7 +61,7 @@ EXIT_OK, EXIT_NO_RESULTS, EXIT_CONFIG = 0, 2, 3
 
 EVENT_TYPES = [
     "Earnings", "Guidance", "SEC Filing", "Investor Event", "M&A / Contract",
-    "Executive Change", "Executive Statement", "Capital Return", "Other",
+    "Executive Change", "Executive Statement", "Capital Return", "Insider Trade", "Other",
 ]
 SENTIMENTS = ("Positive", "Neutral", "Negative")
 TICKER_RE = re.compile(r"^[A-Z][A-Z0-9]{0,5}(?:[.-][A-Z]{1,2})?$")
@@ -105,6 +105,7 @@ SCORE_LABELS = {
     "periodic_report_red_flag": "+{v} restatement/material weakness/going concern",
     "older_than_24h": "{v} older than 24 hours",
     "older_than_72h": "{v} older than 72 hours",
+    "age_decay": "{v} older than {d} days",
 }
 FLAG_MODIFIERS = ("quantified_figure", "large_deal_value", "periodic_report_red_flag")
 
@@ -206,6 +207,14 @@ def strip_html(value: str) -> str:
     text = re.sub(r"\s+", " ", text)
     text = re.sub(r"(\.\s*){2,}", ". ", text)
     return text.strip(" .")
+
+
+# Some feeds glue a section heading onto the first sentence ("Key TakeawaysSpaceX is ...").
+_GLUED_HEADING = re.compile(r"^(?:Key Takeaways|Key Points|Highlights|Summary|Overview|At a Glance)\s*:?\s*(?=[A-Z0-9\"\u201c])")
+
+
+def clean_snippet(text: str) -> str:
+    return _GLUED_HEADING.sub("", text or "").strip()
 
 
 _ABBREV_END = re.compile(r"\b(Inc|Corp|Co|Ltd|Mr|Ms|Dr|No|vs|St|Jr|Sr|U\.S|U\.K|approx)\.$", re.I)
@@ -338,6 +347,7 @@ class Rules:
             self.investor_day = re.compile(pu["investor_day_pattern"], re.I)
             self.investor_day_base = pu["investor_day_base_key"]
             self.event_rules = [(r, re.compile(r["pattern"], re.I)) for r in cls["event_rules"]]
+            self.text_upgrade_chars = int(cls.get("text_upgrade_chars", 3000))
             self.fallback = cls["fallback"]
             sent = cls["sentiment"]
             self.positive = re.compile(sent["positive_pattern"], re.I)
@@ -347,12 +357,16 @@ class Rules:
             sc = cfg["scoring"]
             self.base_scores = {k: int(v) for k, v in sc["base_scores"].items()}
             self.mods = sc["modifiers"]
+            self.decay_per_day = int(self.mods.get("age_decay_per_day_after_72h", 0))
+            self.decay_max = int(self.mods.get("age_decay_max", self.mods["older_than_72h"]))
             self.quantified = re.compile(sc["quantified_figure_pattern"], re.I)
             self.red_flag = re.compile(sc["periodic_report_red_flag_pattern"], re.I)
             self.deal_value = re.compile(sc["deal_value_pattern"], re.I)
             self.large_pct = float(sc["large_deal"]["pct_of_market_cap"])
             self.large_fallback = float(sc["large_deal"]["fallback_min_usd"])
             self.tiers = sc["tiers"]
+            self.medium_min = next((int(t["min"]) for t in self.tiers if t["name"] == "Medium"), 0)
+            self.low_retention_days = float(cfg["digest"].get("low_retention_days", cfg["digest"]["retention_days"]))
             caps = sc.get("caps", {})
             self.cap_news_only = int(caps.get("news_only", 100))
             self.cap_tier1_only = int(caps.get("tier1_news_only", 100))
@@ -512,6 +526,7 @@ class Article:
     watch: bool = False
     sentiment: str = "Neutral"
     rule: str = ""
+    reclassified: bool = False  # a kept item re-run through today's rules
 
     def short_text(self) -> str:
         return f"{self.title} {self.snippet}".strip()
@@ -949,7 +964,7 @@ def fetch_rss(ctx: Context, source: str) -> list[Article]:
                 publisher = (src.get("title") if hasattr(src, "get") else "") or (title.rsplit(" - ", 1)[-1] if " - " in title else "Google News")
             else:
                 publisher = "Yahoo Finance"
-            snippet = strip_html(item.get("summary", ""))
+            snippet = clean_snippet(strip_html(item.get("summary", "")))
             if normalize_title(snippet, publisher, ctx.rules) == normalize_title(title, publisher, ctx.rules) or snippet.endswith(publisher) and len(snippet) < len(title) + len(publisher) + 5:
                 snippet = ""
             kind = detect_kind(publisher, link, strip_publisher_suffix(title, publisher, ctx.rules), ticker, ctx.aliases[ticker], ctx.rules)
@@ -1073,7 +1088,7 @@ def classify(article: Article, rules: Rules) -> None:
         if best[2] == "reg_fd_other" and article.text:
             # 8.01 / 7.01 / 6-K with no specific item mapping: let the text rules upgrade it.
             for rule, rx in rules.event_rules:
-                if rx.search(article.text[:3000]) and rules.base_scores[rule["base_key"]] > best[0]:
+                if rx.search(article.text[: rules.text_upgrade_chars]) and rules.base_scores[rule["base_key"]] > best[0]:
                     best = (rules.base_scores[rule["base_key"]], rule["event_type"], rule["base_key"], bool(rule.get("watch")), None, f"text rule {rule['name']}")
                     break
         _, article.event_type, article.base_key, watch, forced_sentiment, article.rule = best
@@ -1173,7 +1188,7 @@ def parse_breakdown(item: dict, rules: Rules) -> tuple[str | None, set[str]]:
 DEFAULT_BASE_BY_EVENT = {
     "Earnings": "earnings", "Guidance": "guidance", "SEC Filing": "periodic_report", "Investor Event": "conference_presentation",
     "M&A / Contract": "major_contract", "Executive Change": "officer_director_change", "Executive Statement": "executive_statement",
-    "Capital Return": "capital_return_program", "Other": "other",
+    "Capital Return": "capital_return_program", "Insider Trade": "insider_trade", "Other": "other",
 }
 
 
@@ -1211,12 +1226,79 @@ def clusters_from_previous(ctx: Context, prev_feed: dict | None) -> list[Cluster
                 continue
             if survivors[0] is not articles[0] or len(survivors) != len(articles):
                 articles = survivors
+        primaries = [a.published_at for a in articles if a.kind in ("sec_filing", "press_release")]
+        if primaries:
+            # News from well before the company's own announcement is a different story that an older rule let in.
+            anchor = ctx.rules.anchor_rules.get(event_type) or {}
+            too_early = min(primaries) - timedelta(hours=float(anchor.get("hours", ctx.rules.window_hours)))
+            strays = [a for a in articles if a.kind == "news" and a.published_at < too_early]
+            for a in strays:
+                log(logging.INFO, "stray_source_removed", id=item.get("id"), ticker=item["ticker"], title=a.title)
+            articles = [a for a in articles if a not in strays]
+        if all(a.kind == "news" for a in articles):
+            reclassify_news(articles, ctx.rules)
         cluster = Cluster(ticker=item["ticker"], articles=articles, prev=item, prev_flags=flags)
         if cluster.earliest() < retention_cutoff:
             log(logging.INFO, "retention_expired", id=item.get("id"), ticker=item["ticker"])
             continue
         clusters.append(cluster)
     return clusters
+
+
+def reclassify_news(articles: list[Article], rules: Rules) -> None:
+    """Kept news goes through today's rules again, so a rule fix also corrects older stories. No match keeps the old label."""
+    for art in articles:
+        probe = Article(ticker=art.ticker, title=art.title, url=art.url, publisher=art.publisher, kind="news", published_at=art.published_at)
+        classify(probe, rules)
+        if probe.base_key != rules.fallback["base_key"] and (probe.event_type, probe.base_key) != (art.event_type, art.base_key):
+            art.event_type, art.base_key, art.reclassified = probe.event_type, probe.base_key, True
+
+
+def enrich_previous(prev: Article, fresh: Article, rules: Rules) -> None:
+    """A filing kept from an earlier run is fetched again while it is inside the SEC lookback: take its text, then re-run the rules."""
+    if prev.text or not fresh.text:
+        return
+    prev.text, prev.items_8k = fresh.text, fresh.items_8k
+    prev.snippet = prev.snippet or fresh.snippet
+    if prev.kind == "sec_filing":
+        classify(fresh, rules)
+        if (fresh.event_type, fresh.base_key) != (prev.event_type, prev.base_key):
+            prev.event_type, prev.base_key, prev.reclassified = fresh.event_type, fresh.base_key, True
+
+
+def backfill_filing_text(ctx: Context, clusters: list[Cluster]) -> None:
+    """Kept 8-Ks older than the SEC lookback whose card only repeats the headline: fetch their text once more."""
+    cfg = ctx.src_cfg("sec_edgar")
+    user_agent = os.environ.get("SEC_USER_AGENT", "").strip()
+    limit = int(cfg.get("backfill_text_per_run", 0))
+    if not (cfg.get("enabled", True) and cfg.get("fetch_filing_text") and user_agent and limit > 0):
+        return
+    http = Http(user_agent)
+    done = 0
+    for cluster in clusters:
+        if done >= limit:
+            break
+        if not cluster.prev or not headline_only(cluster.prev):
+            continue
+        filing = next((a for a in cluster.articles if a.kind == "sec_filing" and not a.text and a.accession
+                       and (a.form or "") in cfg.get("filing_text_forms", [])), None)
+        cik = ctx.ciks.get(cluster.ticker)
+        if not filing or not cik:
+            continue
+        done += 1
+        fresh = Article(ticker=filing.ticker, title=filing.title, url=filing.url, publisher=filing.publisher, kind="sec_filing",
+                        published_at=filing.published_at, form=filing.form, accession=filing.accession, items_8k=sec_items_from_title(filing.title))
+        try:
+            fresh.text = fetch_filing_text(http, ctx, cik, filing.accession, filing.url.rsplit("/", 1)[-1])
+        except requests.RequestException as exc:
+            log(logging.WARNING, "filing_text_failed", ticker=filing.ticker, accession=filing.accession, error=short_error(exc))
+            continue
+        enrich_previous(filing, fresh, ctx.rules)
+        log(logging.INFO, "filing_text_backfilled", ticker=filing.ticker, accession=filing.accession, chars=len(filing.text))
+
+
+def sec_items_from_title(title: str) -> list[str]:
+    return re.findall(r"\bItem (\d\.\d{2})\b", title or "")
 
 
 def content_match(filing: Article, other: Article, rules: Rules) -> bool:
@@ -1281,20 +1363,23 @@ def find_cluster(article: Article, clusters: list[Cluster], ctx: Context) -> Clu
             return cluster
         if same_story(article, cluster, ctx):
             return cluster
-        if abs(article.published_at - cluster.earliest()) > window:
-            continue
         primary = cluster.ordered(lambda a: source_rank(a, rules))[0]
-        if any(content_match(a, article, rules) or content_match(article, a, rules) for a in cluster.articles):
-            return cluster
-        if not rules.same_group(primary.event_type, article.event_type):
-            continue
+        same_group = rules.same_group(primary.event_type, article.event_type)
         anchor = rules.anchor_rules.get(primary.event_type)
-        if anchor and article.kind != "sec_filing":
+        # The anchor rule measures from the company release itself, not from the cluster's earliest report:
+        # coverage of a deal can start days before the official announcement.
+        if same_group and anchor and article.kind != "sec_filing":
             for other in cluster.articles:
                 if (other.kind in ("sec_filing", "press_release")
                         and abs(article.published_at - other.published_at) <= timedelta(hours=float(anchor["hours"]))
                         and token_overlap(norm, normalize_title(other.title, other.publisher, rules)) >= float(anchor["min_token_overlap"])):
                     return cluster
+        if abs(article.published_at - cluster.earliest()) > window:
+            continue
+        if any(content_match(a, article, rules) or content_match(article, a, rules) for a in cluster.articles):
+            return cluster
+        if not same_group:
+            continue
         for other in cluster.articles:
             ratio = difflib.SequenceMatcher(None, norm, normalize_title(other.title, other.publisher, rules)).ratio()
             if ratio >= rules.similarity:
@@ -1334,9 +1419,12 @@ def build_clusters(ctx: Context, articles: list[Article], prev_clusters: list[Cl
             log(logging.INFO, "merged_previous", ticker=prev.ticker, id=(prev.prev or {}).get("id"), into=(target.prev or {}).get("id"))
         else:
             clusters.append(prev)
-    known = {a.url for c in clusters for a in c.articles}
+    kept = {a.url: a for c in clusters for a in c.articles}
+    known = set(kept)
     for art in sorted(articles, key=lambda a: (source_rank(a, rules), a.published_at)):
         if art.url in known:
+            if art.url in kept:
+                enrich_previous(kept[art.url], art, rules)
             continue
         target = find_cluster(art, clusters, ctx)
         if target:
@@ -1419,7 +1507,13 @@ def score_cluster(cluster: Cluster, lead: Article, ctx: Context) -> tuple[int, l
 
     age_hours = (ctx.now - cluster.earliest()).total_seconds() / 3600
     if age_hours > 72:
-        add("older_than_72h")
+        extra_days = int((age_hours - 72) // 24)
+        if extra_days and rules.decay_per_day:
+            value = max(int(mods["older_than_72h"]) + rules.decay_per_day * extra_days, rules.decay_max)
+            total += value
+            lines.append(SCORE_LABELS["age_decay"].format(v=f"{value:+d}", d=int(age_hours // 24)))
+        else:
+            add("older_than_72h")
     elif age_hours > 24:
         add("older_than_24h")
     clamped = max(0, min(100, total))
@@ -1594,11 +1688,21 @@ def init_gemini(ctx: Context) -> None:
         health.disable("GEMINI_MODEL not set")
 
 
+def headline_only(item: dict) -> bool:
+    """A summary that only repeats the headline: rebuilt as soon as the filing text is available again."""
+    norm = lambda s: re.sub(r"\W+", " ", str(s or "")).strip().lower()
+    return norm(item.get("what_happened")) == norm(item.get("headline"))
+
+
 def summarize(ctx: Context, cluster: Cluster, lead: Article, headline: str) -> dict:
     prev = cluster.prev
     if (prev and prev.get("what_happened") and not looks_like_cover_page(prev["what_happened"])
+            and not (headline_only(prev) and any(a.text for a in cluster.articles))
             and not any(not a.from_prev and a is lead for a in cluster.articles)):
-        return {k: prev.get(k) for k in ("what_happened", "key_numbers", "why_it_matters", "summary_method")}
+        kept = {k: prev.get(k) for k in ("what_happened", "key_numbers", "why_it_matters", "summary_method")}
+        if lead.reclassified and kept["summary_method"] != "gemini":
+            kept["why_it_matters"] = ctx.rules.why_templates.get(lead.event_type, kept["why_it_matters"])
+        return kept
     fallback = extractive_summary(cluster, lead, headline, ctx)
     if not gemini_available(ctx):
         return fallback
@@ -1651,9 +1755,14 @@ def finalize(ctx: Context, clusters: list[Cluster], drops: list[Drop]) -> list[d
     for cluster in clusters:
         ordered = cluster.ordered(lambda a: source_rank(a, rules))
         lead = ordered[0]
-        if cluster.prev and lead.from_prev:
+        if cluster.prev and lead.from_prev and not lead.reclassified:
             lead.event_type = cluster.prev.get("event_type", lead.event_type)
         score, breakdown, _flags = score_cluster(cluster, lead, ctx)
+        age_days = (ctx.now - cluster.earliest()).total_seconds() / 86400
+        if cluster.prev and ((score < rules.medium_min and age_days > rules.low_retention_days)
+                             or (score < rules.min_materiality and age_days > 3)):
+            log(logging.INFO, "retention_low_pruned", id=cluster.prev.get("id"), ticker=cluster.ticker, score=score, age_days=round(age_days, 1))
+            continue
         if not cluster.prev and score < rules.min_materiality:
             for art in cluster.articles:
                 drops.append(Drop("below_min_materiality", art.ticker, art.origin, art.title, f"score {score}"))
@@ -1998,6 +2107,8 @@ def run(args: argparse.Namespace) -> int:
     kept, drops = screen(ctx, raw)
     prev_clusters = clusters_from_previous(ctx, prev_feed)
     clusters = build_clusters(ctx, kept, prev_clusters)
+    if not args.sample:
+        backfill_filing_text(ctx, clusters)
     items = finalize(ctx, clusters, drops)
     for d in drops:
         log(logging.INFO, "dropped", reason=d.reason, ticker=d.ticker, source=d.origin, title=d.title, detail=d.detail)

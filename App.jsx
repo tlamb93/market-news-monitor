@@ -14,7 +14,7 @@ import {
   RefreshCw, Search, Sun, Moon, List, LayoutGrid, X, Plus, Trash2, Download, AlertTriangle, CheckCircle2,
   Circle, Eye, ExternalLink, TrendingUp, TrendingDown, Minus, Activity, Clock, ChevronRight, Pencil, Check,
   Info, Calendar, FileText, Link2, RotateCcw, Copy, XCircle, Loader2, Presentation,
-  BarChart3, Inbox, ChevronDown, SlidersHorizontal, Keyboard, HelpCircle, ArrowUp, Pause,
+  BarChart3, Inbox, ChevronDown, SlidersHorizontal, Keyboard, HelpCircle, ArrowUp, Pause, ArrowUpRight, Sparkles,
 } from "lucide-react";
 
 /* ------------------------------------------------------------------------------------------------
@@ -36,7 +36,7 @@ const TICKER_RE = /^[A-Z][A-Z0-9]{0,5}(?:[.-][A-Z]{1,2})?$/;
 
 const EVENT_TYPES = [
   "Earnings", "Guidance", "SEC Filing", "Investor Event", "M&A / Contract",
-  "Executive Change", "Executive Statement", "Capital Return", "Other",
+  "Executive Change", "Executive Statement", "Capital Return", "Insider Trade", "Other",
 ];
 const SENTIMENTS = ["Positive", "Neutral", "Negative"];
 const TIERS = ["Critical", "High", "Medium", "Low"];
@@ -52,7 +52,6 @@ const STORAGE_KEYS = {
 
 const DEFAULT_PREFS = {
   theme: "light",
-  density: "comfortable",
   view: "digest",
   scope: "window",
   groupByTicker: false,
@@ -1401,6 +1400,7 @@ function normalizeFeed(raw) {
         sources: ordered,
         cluster_size: Number(i.cluster_size) || ordered.length,
         headline: i.headline || (ordered[0] && ordered[0].title) || "(untitled)",
+        what_happened: typeof i.what_happened === "string" ? i.what_happened.replace(GLUED_HEADING, "") : "",
       };
     });
   return {
@@ -1411,6 +1411,11 @@ function normalizeFeed(raw) {
     window: raw.window && typeof raw.window === "object" ? raw.window : {},
   };
 }
+
+// Some feeds glue a section heading onto the first sentence ("Key TakeawaysSpaceX is ...").
+const QUIET_SESSION_MAX = 8; // fewer stories than this since the close counts as a quiet session
+
+const GLUED_HEADING = /^(?:Key Takeaways|Key Points|Highlights|Summary|Overview|At a Glance)\s*:?\s*(?=[A-Z0-9"\u201c])/;
 
 function sortItems(items) {
   return [...items].sort(
@@ -1490,7 +1495,6 @@ function sanitizePrefs(raw) {
   if (!raw || typeof raw !== "object") return null;
   const p = { ...DEFAULT_PREFS };
   if (raw.theme === "light" || raw.theme === "dark") p.theme = raw.theme;
-  if (raw.density === "comfortable" || raw.density === "compact") p.density = raw.density;
   if (raw.view === "digest" || raw.view === "dashboard") p.view = raw.view;
   if (raw.scope === "window" || raw.scope === "all") p.scope = raw.scope;
   p.groupByTicker = Boolean(raw.groupByTicker);
@@ -1755,18 +1759,25 @@ function SkeletonCard({ t }) {
  * News card + sources strip
  * ---------------------------------------------------------------------------------------------- */
 
+const SOURCES_SHOWN = 5;
+
 function SourcesStrip({ sources, t }) {
+  const [showAll, setShowAll] = useState(false);
   if (!sources.length) return null;
+  const hidden = sources.length - SOURCES_SHOWN;
+  const visible = showAll || hidden <= 1 ? sources : sources.slice(0, SOURCES_SHOWN);
   return (
     <div>
       <h4 className={cx("text-xs font-semibold uppercase tracking-wide", t.muted)}>Sources ({sources.length})</h4>
       <ul className="mt-1.5 space-y-2">
-        {sources.map((s, i) => {
+        {visible.map((s, i) => {
           const url = safeUrl(s.url);
           return (
             <li key={`${s.url || ""}-${i}`} className="text-sm leading-snug">
               <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
-                {s.role === "primary" ? <Tag className={t.primaryTag}>Primary</Tag> : null}
+                {s.kind === "sec_filing" || s.kind === "press_release" ? (
+                  <Tag className={t.primaryTag} title="Comes from the company itself (SEC filing or company press release)">Official</Tag>
+                ) : null}
                 <span className="font-semibold">{s.publisher || "Unknown publisher"}</span>
                 <span className={cx("text-xs tabular-nums", t.muted)}>
                   {formatET(s.published_at, "short")}
@@ -1787,6 +1798,16 @@ function SourcesStrip({ sources, t }) {
           );
         })}
       </ul>
+      {hidden > 1 ? (
+        <button
+          type="button"
+          onClick={() => setShowAll((v) => !v)}
+          aria-expanded={showAll}
+          className={cx("mt-2 text-sm font-medium underline underline-offset-2", t.link, t.focus)}
+        >
+          {showAll ? "Show fewer sources" : `Show all ${sources.length} sources`}
+        </button>
+      ) : null}
     </div>
   );
 }
@@ -1879,7 +1900,7 @@ function NewsCard({ item, t, theme, companyName, isRead, isNew, expanded, onTogg
                 <button
                   type="button"
                   onClick={() => onOpenTicker(item.ticker)}
-                  className={cx("inline-flex items-center rounded-md border px-1.5 py-0.5 text-xs font-bold leading-none transition-colors", t.tickerChip, t.focus)}
+                  className={cx("relative inline-flex items-center rounded-md border px-1.5 py-0.5 text-xs font-bold leading-none transition-colors before:absolute before:-inset-2 before:content-['']", t.tickerChip, t.focus)}
                   title={`Open ${item.ticker} details`}
                   aria-label={`${item.ticker}: open ticker details`}
                 >
@@ -1958,6 +1979,11 @@ function NewsCard({ item, t, theme, companyName, isRead, isNew, expanded, onTogg
 
         <div className={cx("mt-3 flex flex-wrap items-center gap-x-2 gap-y-2 text-xs", t.muted)}>
           <span className="tabular-nums">{formatET(item.published_at, "short")}</span>
+          {item.is_new && (parseTime(item.first_seen_at) || 0) - (parseTime(item.published_at) || 0) > 24 * 3600 * 1000 ? (
+            <span title="Published earlier, but the news sources only surfaced it since the last close, so it counts as new.">
+              (picked up {relativeAge(item.first_seen_at, nowMs)})
+            </span>
+          ) : null}
           <span aria-hidden="true">·</span>
           <span>
             {item.cluster_size} {item.cluster_size === 1 ? "source" : "sources"}
@@ -1965,13 +1991,13 @@ function NewsCard({ item, t, theme, companyName, isRead, isNew, expanded, onTogg
           </span>
           <div className="ml-auto flex items-center gap-1">
             {onToggleExpand ? (
-              <Button t={t} variant="ghost" className="px-2 py-1 text-xs" onClick={() => onToggleExpand(item.id)} aria-expanded={expanded} aria-controls={detailsId}>
+              <Button t={t} variant="ghost" className="px-2 py-2 sm:py-1 text-xs" onClick={() => onToggleExpand(item.id)} aria-expanded={expanded} aria-controls={detailsId}>
                 {expanded ? "Hide details" : "Details"}
                 <ChevronDown className={cx("w-4 h-4 transition-transform", expanded ? "rotate-180" : "")} aria-hidden="true" />
               </Button>
             ) : null}
             {onToggleRead ? (
-              <Button t={t} variant="ghost" className="px-2 py-1 text-xs" onClick={() => onToggleRead(item.id)} aria-pressed={isRead} title={isRead ? "Mark unread (m)" : "Mark as read (m)"}>
+              <Button t={t} variant="ghost" className="px-2 py-2 sm:py-1 text-xs" onClick={() => onToggleRead(item.id)} aria-pressed={isRead} title={isRead ? "Mark unread (m)" : "Mark as read (m)"}>
                 {isRead ? <CheckCircle2 className="w-4 h-4" aria-hidden="true" /> : <Check className="w-4 h-4" aria-hidden="true" />}
                 {isRead ? "Read" : "Mark read"}
               </Button>
@@ -2523,19 +2549,20 @@ function WatchlistModal({ watchlist, feedVersion, onSave, onClose, onResetToDefa
                 )}
               </li>
             ))}
-            {Array.from({ length: openSlots }).map((_, k) => (
-              <li key={`slot-${k}`}>
+            {openSlots ? (
+              <li>
                 <button
                   type="button"
                   onClick={() => addTickerRef.current && addTickerRef.current.focus()}
                   className={cx("w-full flex items-center gap-3 rounded-md border border-dashed px-3 py-2 text-sm text-left", t.dashedSlot, t.focus)}
                 >
-                  <span className="w-6 text-xs tabular-nums text-right">{draft.length + k + 1}</span>
                   <Plus className="w-4 h-4" aria-hidden="true" />
-                  <span>Empty slot: add a ticker below</span>
+                  <span>
+                    {openSlots} open {openSlots === 1 ? "slot" : "slots"}: add a ticker below
+                  </span>
                 </button>
               </li>
-            ))}
+            ) : null}
           </ol>
 
           <form noValidate onSubmit={add} className={cx("rounded-md border p-3", t.border, t.surfaceAlt)} aria-labelledby="wl-add-title">
@@ -2725,11 +2752,12 @@ function HealthPopover({ feed, feedSource, storageOk, t, theme, open, setOpen })
         aria-expanded={open}
         aria-controls="health-popover"
         title="Data sources and run details"
-        className={cx("inline-flex items-center gap-1 rounded px-1 -mx-1 font-medium hover:underline underline-offset-2", TONES[theme][meta.tone], t.focus)}
+        className={cx("inline-flex items-center gap-1 rounded px-1 -mx-1 py-1.5 sm:py-0 font-medium whitespace-nowrap hover:underline underline-offset-2", TONES[theme][meta.tone], t.focus)}
       >
         <OverallIcon className="w-3.5 h-3.5" aria-hidden="true" />
         <span className="sr-only">Data health: </span>
-        {label}
+        <span className="sm:hidden">{overall === "ok" ? "Sources OK" : overall === "failed" ? "Source issues" : "Degraded"}</span>
+        <span className="hidden sm:inline">{label}</span>
       </button>
       {open ? (
         <div
@@ -3311,9 +3339,20 @@ export default function App() {
   const drawerEntry = drawerTicker ? watchlist.tickers.find((x) => x.ticker === drawerTicker) : null;
 
   const tabs = [
-    { value: "digest", label: "Morning Digest", short: "Digest", icon: List, count: watchedItems.filter((i) => i.is_new).length },
-    { value: "dashboard", label: "Ticker Dashboard", short: "Tickers", icon: LayoutGrid, count: watchlist.tickers.length },
+    { value: "digest", label: "Morning Digest", short: "Digest", icon: List, newCount: watchedItems.filter((i) => i.is_new).length, noun: "new stories" },
+    {
+      value: "dashboard", label: "Ticker Dashboard", short: "Tickers", icon: LayoutGrid, noun: "tickers with new stories",
+      newCount: new Set(watchedItems.filter((i) => i.is_new).map((i) => i.ticker)).size,
+    },
   ];
+  /* On a quiet session the "since last close" view can hide the week's important stories: point to them. */
+  const quietCatchUp = useMemo(() => {
+    if (prefs.scope !== "window" || filteredItems.length >= QUIET_SESSION_MAX) return [];
+    const cutoff = Date.now() - 7 * 24 * 3600 * 1000;
+    return watchedItems.filter(
+      (i) => !i.is_new && !readMap[i.id] && (i.tier === "Critical" || i.tier === "High" || i.tier === "Medium") && (parseTime(i.published_at) || 0) >= cutoff
+    );
+  }, [prefs.scope, filteredItems.length, watchedItems, readMap]);
   const scopeLabel =
     prefs.scope === "window" && feed && feed.window && feed.window.start ? `since ${formatET(feed.window.start, "short")}` : "in the last 30 days";
   const slotsLeft = MAX_TICKERS - watchlist.tickers.length;
@@ -3334,17 +3373,20 @@ export default function App() {
               <Activity className="w-5 h-5" />
             </span>
             <div className="min-w-0 flex-1">
-              <h1 className="text-base sm:text-lg font-bold tracking-tight leading-tight">{APP_TITLE}</h1>
-              <div className={cx("flex flex-wrap items-center gap-x-2 text-xs tabular-nums", t.muted)}>
-                <span className="inline-flex items-center gap-1">
+              <h1 className="truncate text-base sm:text-lg font-bold tracking-tight leading-tight">{APP_TITLE}</h1>
+              <div className={cx("flex flex-wrap items-center gap-x-3 sm:gap-x-2 text-xs tabular-nums", t.muted)}>
+                <span className="inline-flex items-center gap-1 whitespace-nowrap" title={`Last Updated: ${lastUpdatedLabel}`}>
                   <Clock className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span className="sm:hidden">Last Updated: {feed ? formatET(feed.generated_at, "short") : "—"}</span>
+                  <span className="sm:hidden">
+                    <span className="sr-only">Last Updated: </span>
+                    {feed ? formatET(feed.generated_at, "short") : "—"}
+                  </span>
                   <span className="hidden sm:inline">Last Updated: {lastUpdatedLabel}</span>
                   {feedState.source === "embedded" ? " (sample)" : ""}
                 </span>
-                <span aria-hidden="true">·</span>
+                <span className="hidden sm:inline" aria-hidden="true">·</span>
                 <HealthPopover feed={feed} feedSource={feedState.source} storageOk={storageOk} t={t} theme={theme} open={healthOpen} setOpen={setHealthOpen} />
-                <span aria-hidden="true">·</span>
+                <span className="hidden sm:inline" aria-hidden="true">·</span>
                 <button
                   type="button"
                   onClick={() => setPref("autoRefresh", !prefs.autoRefresh)}
@@ -3354,7 +3396,7 @@ export default function App() {
                       ? `Auto-refresh is on: checks for new stories every ${AUTO_REFRESH_MS / 60000} minutes while this tab is open. Click to pause.`
                       : "Auto-refresh is paused. Click to turn it back on."
                   }
-                  className={cx("inline-flex items-center gap-1 rounded px-1 -mx-1 font-medium hover:underline underline-offset-2", prefs.autoRefresh ? TONES[theme].good : t.muted, t.focus)}
+                  className={cx("inline-flex items-center gap-1 rounded px-1 -mx-1 py-1.5 sm:py-0 font-medium whitespace-nowrap hover:underline underline-offset-2", prefs.autoRefresh ? TONES[theme].good : t.muted, t.focus)}
                 >
                   {prefs.autoRefresh ? (
                     <span className="relative inline-flex h-2 w-2" aria-hidden="true">
@@ -3381,15 +3423,15 @@ export default function App() {
                 disabled={checking || loading}
                 aria-label="Check for Updates"
                 title="Check for updates"
-                className="px-2.5"
+                className="h-10 min-w-[2.5rem] sm:h-auto px-2.5"
               >
                 {checking ? <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" /> : <RefreshCw className="w-4 h-4" aria-hidden="true" />}
                 <span className="hidden lg:inline">Check for Updates</span>
               </Button>
-              <Button t={t} onClick={() => setWatchlistOpen(true)} aria-label={`Manage Watchlist (${watchlist.tickers.length}/${MAX_TICKERS})`} title="Manage watchlist" className="px-2.5">
+              <Button t={t} onClick={() => setWatchlistOpen(true)} aria-label={`Manage Watchlist (${watchlist.tickers.length}/${MAX_TICKERS})`} title="Manage watchlist" className="h-10 min-w-[2.5rem] sm:h-auto px-2.5">
                 <List className="w-4 h-4" aria-hidden="true" />
                 <span className="hidden sm:inline">Watchlist</span>
-                <span className={cx("text-xs tabular-nums", t.muted)}>
+                <span className={cx("hidden sm:inline text-xs tabular-nums", t.muted)}>
                   {watchlist.tickers.length}/{MAX_TICKERS}
                 </span>
               </Button>
@@ -3399,7 +3441,7 @@ export default function App() {
                 rel="noopener noreferrer"
                 title="User guide (opens in a new tab)"
                 aria-label="User guide (opens in a new tab)"
-                className={cx("inline-flex items-center justify-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-sm font-medium transition-colors", t.btn, t.focus)}
+                className={cx("hidden sm:inline-flex items-center justify-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-sm font-medium transition-colors", t.btn, t.focus)}
               >
                 <HelpCircle className="w-4 h-4" aria-hidden="true" />
                 <span className="hidden md:inline">Guide</span>
@@ -3409,7 +3451,7 @@ export default function App() {
                 onClick={() => setPref("theme", theme === "dark" ? "light" : "dark")}
                 aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}
                 title={theme === "dark" ? "Light theme" : "Dark theme"}
-                className="px-2.5"
+                className="h-10 min-w-[2.5rem] sm:h-auto px-2.5"
               >
                 {theme === "dark" ? <Sun className="w-4 h-4" aria-hidden="true" /> : <Moon className="w-4 h-4" aria-hidden="true" />}
               </Button>
@@ -3434,7 +3476,15 @@ export default function App() {
                     <Icon className="w-4 h-4" aria-hidden="true" />
                     <span className="sm:hidden">{tab.short}</span>
                     <span className="hidden sm:inline">{tab.label}</span>
-                    <span className={cx("rounded-full px-1.5 py-0.5 text-xs font-semibold tabular-nums leading-none", active ? t.chipOn : t.chip)}>{tab.count}</span>
+                    {tab.newCount ? (
+                      <span
+                        title={`${tab.newCount} ${tab.noun} since the last close`}
+                        className={cx("rounded-full px-1.5 py-0.5 text-xs font-semibold tabular-nums leading-none", active ? t.chipOn : t.chip)}
+                      >
+                        {tab.newCount}
+                        <span className="sr-only"> {tab.noun} since the last close</span>
+                      </span>
+                    ) : null}
                   </button>
                 );
               })}
@@ -3534,7 +3584,7 @@ export default function App() {
             {/* Summary line + bulk actions */}
             <div className="flex flex-wrap items-end gap-x-4 gap-y-2">
               <div className="min-w-0">
-                <h2 id="digest-title" className="text-xl font-bold tracking-tight">
+                <h2 id="digest-title" className="sr-only sm:not-sr-only text-xl font-bold tracking-tight">
                   Morning Digest
                 </h2>
                 <p className={cx("text-sm tabular-nums", t.muted)}>
@@ -3553,6 +3603,20 @@ export default function App() {
                 </Button>
               </div>
             </div>
+
+            {quietCatchUp.length ? (
+              <div role="note" className={cx("flex flex-wrap items-center gap-x-3 gap-y-2 rounded-xl border px-4 py-3 text-sm", t.surface, t.border)}>
+                <Sparkles className={cx("hidden sm:block w-4 h-4 shrink-0", t.muted)} aria-hidden="true" />
+                <p className="min-w-0 flex-1">
+                  <span className="font-semibold">Quiet session.</span>{" "}
+                  {quietCatchUp.length} important {quietCatchUp.length === 1 ? "story" : "stories"} from the past week came out before the last close.
+                </p>
+                <Button t={t} onClick={() => setPref("scope", "all")} className="px-2.5">
+                  Show them
+                  <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+                </Button>
+              </div>
+            ) : null}
 
             {/* Tier chips double as the tier filter */}
             <div role="group" aria-label="Filter by tier" className="flex flex-wrap gap-2">
@@ -3631,6 +3695,7 @@ export default function App() {
                 </Button>
               ) : null}
             </div>
+
 
             {filteredItems.length === 0 ? (
               <div className={cx("rounded-xl border px-4 py-12 text-center", t.surface, t.border)}>
@@ -3712,7 +3777,7 @@ export default function App() {
           <section aria-labelledby="dash-title" className="space-y-4">
             <div className="flex flex-wrap items-end gap-x-4 gap-y-2">
               <div>
-                <h2 id="dash-title" className="text-xl font-bold tracking-tight">
+                <h2 id="dash-title" className="sr-only sm:not-sr-only text-xl font-bold tracking-tight">
                   Ticker Dashboard
                 </h2>
                 <p className={cx("text-sm tabular-nums", t.muted)}>

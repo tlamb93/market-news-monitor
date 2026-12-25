@@ -43,11 +43,11 @@ The sample feed (`data/feed.json` in the repo at first commit, and the copy embe
 |---|---|---|
 | `id` | string (12 hex chars) | A stable ID. See [Stable IDs](#stable-ids). |
 | `ticker` | string | An uppercase symbol from the watchlist. |
-| `event_type` | enum | `Earnings` \| `Guidance` \| `SEC Filing` \| `Investor Event` \| `M&A / Contract` \| `Executive Change` \| `Executive Statement` \| `Capital Return` \| `Other` |
+| `event_type` | enum | `Earnings` \| `Guidance` \| `SEC Filing` \| `Investor Event` \| `M&A / Contract` \| `Executive Change` \| `Executive Statement` \| `Capital Return` \| `Insider Trade` \| `Other` |
 | `sentiment` | enum | `Positive` \| `Neutral` \| `Negative` |
 | `watch` | boolean | Marks an item as ambiguous or still developing. This flag is separate from sentiment. |
 | `materiality` | integer 0–100 | The score after modifiers and clamping. |
-| `tier` | enum | `Critical` (85–100) \| `High` (65–84) \| `Medium` (45–64) \| `Low` (25–44). It is always consistent with `materiality`. New items need at least `min_materiality` (25) to be admitted. Items already in the feed are kept for the full retention period even if their score decays below 25; they stay `Low`. |
+| `tier` | enum | `Critical` (85–100) \| `High` (65–84) \| `Medium` (45–64) \| `Low` (25–44). It is always consistent with `materiality`. New items need at least `min_materiality` (25) to be admitted. Items already in the feed whose score decays are pruned early (see Retention below); until then they stay `Low`. |
 | `headline` | string | The primary source's title with the publisher suffix stripped. |
 | `what_happened` | string | One or two sentences. |
 | `key_numbers` | string[] | Zero to four bullets. **Every numeric token must appear verbatim in the source text.** The script removes any bullet that fails this check. An empty array means "Not reported", and the UI renders that text. |
@@ -99,9 +99,10 @@ The manual links (Earnings deck, Transcript, Charts) are **not** part of the fee
 - **Digest window `start`:** 4:00 PM ET on the previous NYSE trading day, or 1:00 PM ET on early-close days. Weekends and `config.digest.market_holidays` are skipped. On a Monday, the window starts Friday 4:00 PM ET. The conversion to UTC uses `zoneinfo`, so it is correct on either side of a DST change.
 - **Digest window `end`:** the moment the run starts.
 - **Runs after the close:** a manual run after 4:00 PM ET on a trading day uses *that day's* close as `start`.
-- **Retention:** the feed only keeps items with `published_at` within the last 30 days (`config.digest.retention_days`).
+- **Retention:** the feed only keeps items with `published_at` within the last 30 days (`config.digest.retention_days`). Retained items are removed sooner when their score has decayed: below the Medium tier once older than `config.digest.low_retention_days` (10), and below `min_materiality` once older than 3 days.
 - **Score caps:** a cluster with no primary source (SEC filing or company release) is capped at 80 if a tier-1 outlet reports it, otherwise at 60 (`config.scoring.caps`). This keeps commentary from outranking confirmed events.
-- **Age modifiers** are measured from `published_at` to `generated_at`, and are recomputed on every run. A retained item's score therefore decays over time.
+- **Age modifiers** are measured from `published_at` to `generated_at`, and are recomputed on every run, so a retained item's score decays: −10 after 24 hours, −20 after 72 hours, then `age_decay_per_day_after_72h` (−3) more for each further full day, never beyond `age_decay_max` (−45). The breakdown line then reads e.g. `"-29 older than 6 days"`.
+- **Re-running the rules on kept items:** kept news is reclassified from its headline on every run (a no-match keeps the old label), and a kept SEC filing is reclassified once its text is fetched again. News published before the cluster's first SEC filing or company release by more than the event type's anchor window is removed from that cluster.
 
 ## Stable IDs
 
@@ -129,7 +130,7 @@ Two articles belong to the same cluster when they have the same ticker, event ty
 - they share a press-release URL
 - one is a wire release and the other is an aggregator reprint of it, with title similarity of at least `wire_reprint_similarity` (0.70)
 - **content match:** an 8-K or 6-K whose exhibit text contains at least 80% of a press release's normalized headline words (the filing *is* that release)
-- **anchor rule** (`config.clustering.anchor_rules`): the cluster holds a primary source (SEC filing or company release) and the article has an event type in the same group. The article must be published within the anchor's `hours`, and its normalized title must share at least `min_token_overlap` (Jaccard) with that primary source's title. Different outlets write different headlines for the same earnings release, so title similarity alone would split one event into several cards.
+- **anchor rule** (`config.clustering.anchor_rules`): the cluster holds a primary source (SEC filing or company release) and the article has an event type in the same group. The article must be published within the anchor's `hours`, and its normalized title must share at least `min_token_overlap` (Jaccard) with that primary source's title. Different outlets write different headlines for the same earnings release, so title similarity alone would split one event into several cards. The anchor window is measured from the primary source itself, not from the cluster's earliest article, so coverage still joins when an early report started the cluster days before the announcement.
 
 Two rules apply without the 48 h window and event-type group check:
 - **deal thread** (`config.clustering.deal_thread`): merger documents repeat for weeks (Form 425 communications, S-4, merger proxies, tender offer documents). For one ticker, a filing of a listed form, or a headline that matches `headline_pattern` (for example "Form 425" or "proposed acquisition"), joins the ticker's cluster that already holds one of these forms and is within `days` (30). The deal shows as one card that gains sources over time.

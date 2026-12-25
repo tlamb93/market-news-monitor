@@ -1,0 +1,16 @@
+{
+  "name": "market-news-monitor-build",
+  "private": true,
+  "description": "Builds the deployed site: bundles App.jsx with React and the icons it uses, and compiles only the Tailwind classes it uses. Run by the GitHub workflow; not needed to edit the app.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "lucide-react": "0.562.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "tailwindcss": "3.4.17"
+  }
+}

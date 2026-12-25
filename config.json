@@ -47,7 +47,9 @@
       "2026-12-24",
       "2027-11-26"
     ],
-    "_holiday_note": "NYSE calendar. Verify against nyse.com each December and extend the list."
+    "_holiday_note": "NYSE calendar. Verify against nyse.com each December and extend the list.",
+    "low_retention_days": 10,
+    "_retention_note": "Stories are kept for retention_days (30). Two exceptions: a story that has decayed below the Medium tier is removed once it is older than low_retention_days, and a story whose score has decayed below filters.min_materiality is removed once it is older than 3 days."
   },
   "sources": {
     "sec_edgar": {
@@ -92,7 +94,9 @@
       ],
       "periodic_scan_max_bytes": 3000000,
       "acceptance_time_is_eastern": true,
-      "_acceptance_note": "EDGAR's acceptanceDateTime carries a 'Z' suffix but is Eastern wall-clock time; the script converts it from America/New_York."
+      "_acceptance_note": "EDGAR's acceptanceDateTime carries a 'Z' suffix but is Eastern wall-clock time; the script converts it from America/New_York.",
+      "backfill_text_per_run": 5,
+      "_backfill_note": "Filings kept from earlier runs but older than lookback_days are not fetched again. If such a filing's card only repeats its headline, up to backfill_text_per_run of them per run are fetched once more for a proper summary."
     },
     "google_news": {
       "enabled": true,
@@ -220,6 +224,10 @@
       {
         "name": "company_announcement",
         "pattern": "\\b(announces|unveils|launches|introduces)\\b"
+      },
+      {
+        "name": "insider_trade",
+        "pattern": "\\b(insider (buying|selling|trades?|sales?|purchases?)|form 4|13F|10b5-1)\\b|\\b(buys|bought|buying|sells|sold|selling|dumps?|unloads?|cuts?|trims?|exits?|boosts?|adds? to|raises?|ups)\\b(?! back)[^.;]{0,50}\\b(stock|shares|stake|position|holdings?)\\b"
       }
     ],
     "drop_patterns": [
@@ -401,10 +409,23 @@
         "pattern": "\\b(reports?|announces?|posts?|delivers?)\\b.{0,60}\\b(results|earnings|quarter)\\b|\\b(quarterly|financial) results\\b|\\bQ[1-4]\\b.{0,20}\\b(results|earnings)\\b|\\b(first|second|third|fourth)[- ]quarter\\b.{0,30}\\b(results|earnings|revenue|profit|sales)\\b|\\b(beats?|miss(es)?|tops?)\\b.{0,30}\\bestimates\\b"
       },
       {
+        "name": "offering",
+        "event_type": "SEC Filing",
+        "base_key": "offering",
+        "watch": true,
+        "pattern": "\\b(public offering|pricing of|prices? .{0,30}offering|convertible (senior )?notes|senior notes|at-the-market|private placement|registered direct)\\b"
+      },
+      {
+        "name": "insider_trade",
+        "event_type": "Insider Trade",
+        "base_key": "insider_trade",
+        "pattern": "\\b(insider (buying|selling|trades?|sales?|purchases?)|form 4|13F|10b5-1)\\b|\\b(buys|bought|buying|sells|sold|selling|dumps?|unloads?|cuts?|trims?|exits?|boosts?|adds? to|raises?|ups)\\b(?! back)[^.;]{0,50}\\b(stock|shares|stake|position|holdings?)\\b"
+      },
+      {
         "name": "ma_definitive",
         "event_type": "M&A / Contract",
         "base_key": "ma_definitive",
-        "pattern": "\\b(to acquire|acquisition by|to be acquired|proposed acquisition|form 425|tender offer|acquires|acquired|acquisition of|definitive (merger )?agreement|to merge|merger agreement|completes? (the )?acquisition|agree\\w* to (buy|purchase|acquire)|to buy|buys|divest\\w*|to sell (its|the)|spin[- ]?off)\\b"
+        "pattern": "\\b(to acquire|acquisition by|to be acquired|proposed acquisition|form 425|tender offer|acquires|acquired|acquisition of|definitive (merger )?agreement|to merge|merger agreement|completes? (the )?acquisition|agree\\w* to (buy|purchase|acquire)|to buy(?! back)|buys(?! back)|divest\\w*|to sell (its|the)|spin[- ]?off)\\b"
       },
       {
         "name": "exec_change_c_suite",
@@ -435,20 +456,13 @@
         "name": "capital_return",
         "event_type": "Capital Return",
         "base_key": "capital_return_program",
-        "pattern": "\\b(share repurchase|buyback|repurchase (program|authorization)|authoriz\\w* .{0,30}repurchase|special dividend|initiat\\w* .{0,20}dividend|(rais|increas|cut|suspend)\\w* .{0,20}dividend|dividend (increase|cut|initiation))\\b"
+        "pattern": "\\b(share repurchase|buyback|buys? back|repurchase (program|authorization)|authoriz\\w* .{0,30}repurchase|special dividend|initiat\\w* .{0,20}dividend|(rais|increas|cut|suspend)\\w* .{0,20}dividend|dividend (increase|cut|initiation))\\b"
       },
       {
         "name": "routine_dividend",
         "event_type": "Capital Return",
         "base_key": "routine_dividend",
         "pattern": "\\bdeclares? .{0,30}(quarterly|regular|cash) dividend\\b"
-      },
-      {
-        "name": "offering",
-        "event_type": "SEC Filing",
-        "base_key": "offering",
-        "watch": true,
-        "pattern": "\\b(public offering|pricing of|prices? .{0,30}offering|convertible (senior )?notes|senior notes|at-the-market|private placement|registered direct)\\b"
       },
       {
         "name": "major_contract",
@@ -478,7 +492,10 @@
       "negative_pattern": "\\b(miss(es|ed)?|falls? short|cut\\w* .{0,20}(guidance|outlook|forecast|dividend)|lower\\w* .{0,20}(guidance|outlook|forecast)|withdr[ae]w\\w*|layoffs?|restat\\w+|material weakness|going concern|delist\\w*|investigation|subpoena|lawsuit|class action|recall|breach|outage|dilut\\w*|default|impairment|weaker than expected)\\b",
       "watch_pattern": "\\b(probe|investigation|strategic alternatives|reportedly|in talks|exploring|considering|rumou?r\\w*|people familiar|according to (people|sources)|step(s|ping)? down|departure|transition|interim|offering|convertible|under review)\\b",
       "_rule": "Per article: Positive if only positive matches; Negative if only negative; Neutral if neither or both (watch = true when both). Per cluster: the primary source's sentiment, or if that is Neutral, the coverage's consensus when no source disagrees. watch is also true when watch_pattern matches or a classification rule sets watch."
-    }
+    },
+    "_event_rule_order_note": "Rules are tried in order and the first match wins: distress and results come first, then offerings (a company selling its own shares), then insider and investor trades (someone buying or selling the stock), then deals and contracts.",
+    "text_upgrade_chars": 800,
+    "_text_upgrade_note": "An 8-K filed under a catch-all item (7.01, 8.01) is upgraded by the text rules only when the match is in the first text_upgrade_chars characters, which is where the press release headline and lead paragraph sit. Matches deeper in an investor deck or legal boilerplate do not count."
   },
   "scoring": {
     "base_scores": {
@@ -497,6 +514,7 @@
       "executive_statement": 45,
       "routine_dividend": 40,
       "reg_fd_other": 40,
+      "insider_trade": 40,
       "proxy": 35,
       "other": 30
     },
@@ -508,7 +526,9 @@
       "periodic_report_red_flag": 10,
       "large_deal_value": 5,
       "older_than_24h": -10,
-      "older_than_72h": -20
+      "older_than_72h": -20,
+      "age_decay_per_day_after_72h": -3,
+      "age_decay_max": -45
     },
     "quantified_figure_pattern": "(\\$\\s?\\d[\\d,.]*\\s?(billion|million|thousand|bn|mn|[BMK])?\\b|\\b\\d+(\\.\\d+)?\\s?%|\\bEPS\\b.{0,20}\\d|\\b(revenue|sales)\\b.{0,30}\\d)",
     "periodic_report_red_flag_pattern": "\\b(identified (a|two|several|certain) material weakness(es)?|material weakness(es)? (existed|exists|was identified|were identified)|substantial doubt about (the company's|our|its) ability to continue as a going concern|restatement of (our|the company's|its)? ?previously issued|non-reliance on previously issued)\\b",
@@ -546,7 +566,8 @@
       "_note": "Commentary must not outrank confirmed events. A cluster with no primary source (SEC filing or company release) is capped: at tier1_news_only when a tier-1 outlet (Reuters, AP, Bloomberg, WSJ, FT) reports it, otherwise at news_only.",
       "news_only": 60,
       "tier1_news_only": 80
-    }
+    },
+    "_age_note": "Age: -10 after 24 hours, -20 after 72 hours, then a further -3 for each extra full day, never more than -45 in total. A Critical event falls to High after about 4 days and to Medium after about 10."
   },
   "clustering": {
     "window_hours": 48,
@@ -571,6 +592,9 @@
       ],
       [
         "Capital Return"
+      ],
+      [
+        "Insider Trade"
       ],
       [
         "Other"
@@ -739,6 +763,7 @@
       "Executive Change": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "Executive Statement": "Management commentary may signal demand trends; verify against formal guidance.",
       "Capital Return": "Signals management's view of cash generation and valuation; compare size to market cap and free cash flow.",
+      "Insider Trade": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "Other": "Company-specific development; assess relevance to the investment thesis."
     }
   },

@@ -165,7 +165,7 @@
     <section id="routine">
       <h2><span class="num">2</span>Your 2-minute morning routine</h2>
       <ol class="steps">
-        <li><strong>Open the app</strong> (bookmark it, or add it to your phone's home screen). It shows <strong>Morning Digest</strong>, set to <strong>Since last close</strong>: everything new since 4:00 PM ET on the last trading day.</li>
+        <li><strong>Open the app</strong> (bookmark it, or add it to your phone's home screen). It shows <strong>Morning Digest</strong>, set to <strong>Since last close</strong>: everything new since 4:00 PM ET on the last trading day. On a quiet day, a <strong>Quiet session</strong> note offers the past week's important stories in one click.</li>
         <li><strong>Read the Critical and High stories first.</strong> They're at the top, with a red or orange bar on the left. The headline and two-line summary are usually enough to know if you care.</li>
         <li><strong>Click Details</strong> on anything that matters to see the key numbers, why it matters, and links to every source.</li>
         <li><strong>Mark read</strong> as you go (or press <kbd>m</kbd>). When you're done, click <strong>Mark all read</strong>. Tomorrow, the <strong>New</strong> label will only appear on stories you haven't seen.</li>
@@ -190,13 +190,13 @@
         <li><strong>Check for Updates</strong>: loads the newest data without reloading the page.</li>
         <li><strong>Watchlist 19/25</strong>: opens the watchlist manager. You can follow up to 25 stocks.</li>
         <li><strong>Moon/sun button</strong>: switches between light and dark mode.</li>
-        <li><strong>Morning Digest / Ticker Dashboard</strong>: the two views. The number shows how many stories are new, or how many tickers you follow.</li>
+        <li><strong>Morning Digest / Ticker Dashboard</strong>: the two views. The number on each tab counts what's new since the last close: new stories on the Digest, tickers with new stories on the Dashboard. No number means nothing new.</li>
         <li><strong>Search</strong>: press <kbd>/</kbd> to jump to it. It searches headlines, tickers, company names, publishers and summaries.</li>
       </ul>
 
       <h3>The Morning Digest</h3>
       <figure>
-        <img src="guide/digest.jpg" alt="The digest: a summary line, priority pills with counts, a filter bar, and the first Critical story card." width="1280" height="439" loading="lazy">
+        <img src="guide/digest.jpg" alt="The digest: a summary line, priority pills with counts, a filter bar, and the first Critical story card." width="1280" height="435" loading="lazy">
         <figcaption>The summary line, priority pills, filter bar and the first story.</figcaption>
       </figure>
       <ul>
@@ -204,10 +204,11 @@
         <li><strong>Priority pills</strong> (All, Critical, High, Medium, Low): each shows a count. Click one to show only that tier; click it again to go back to All.</li>
         <li><strong>Filter bar</strong>: time range, event type, sentiment, unread only, and group by ticker. See <a href="#filters">Filters</a>.</li>
         <li><strong>Expand all / Mark all read</strong>: act on everything currently shown.</li>
+        <li><strong>Quiet session</strong>: on a slow day (fewer than 8 stories since the close), a note says how many important stories from the past week came out earlier. <strong>Show them</strong> switches to the 30-day view.</li>
       </ul>
       <figure class="phone-fig">
         <img src="guide/phone.jpg" alt="The app on a phone: compact header, tabs, priority pills and a Filters button." width="390" height="664" loading="lazy">
-        <figcaption>On a phone, the filters fold behind a <strong>Filters</strong> button to save space.</figcaption>
+        <figcaption>On a phone, the filters fold behind a <strong>Filters</strong> button to save space. The Guide link is at the bottom of the page.</figcaption>
       </figure>
     </section>
 
@@ -215,7 +216,7 @@
       <h2><span class="num">4</span>Reading a story</h2>
       <p>Each card is one event. Folded, it shows just enough to decide whether to read on. Click the headline or <strong>Details</strong> to open it.</p>
       <figure>
-        <img src="guide/card-expanded.jpg" alt="An opened story card showing what happened, why it matters, three sources with the press release marked Primary, and the score." width="1104" height="496" loading="lazy">
+        <img src="guide/card-expanded.jpg" alt="An opened story card showing what happened, why it matters, its sources with the company's own release marked Official, and the score." width="1104" height="615" loading="lazy">
         <figcaption>An opened card. The colored bar on the left matches the priority.</figcaption>
       </figure>
       <div class="table-wrap">
@@ -229,7 +230,8 @@
             <tr><td><strong>What happened</strong></td><td>One or two sentences taken from the source text.</td></tr>
             <tr><td><strong>Key numbers</strong></td><td>Figures such as revenue, EPS, guidance or deal value, copied exactly as the source wrote them. Hidden when there are none.</td></tr>
             <tr><td><strong>Why it matters</strong></td><td>A one-line note on why this type of event is relevant to an investor.</td></tr>
-            <tr><td><strong>Sources</strong></td><td>Every filing, release and article in the story, with links. <strong>Primary</strong> marks the most authoritative one (an SEC filing or the company's own release beats a news article).</td></tr>
+            <tr><td><strong>Sources</strong></td><td>Every filing, release and article in the story, with links, most authoritative first. <strong>Official</strong> marks sources from the company itself: an SEC filing or its own press release. Big stories show the first 5; click <strong>Show all</strong> for the rest.</td></tr>
+            <tr><td><strong>"(picked up 2h ago)"</strong></td><td>Shown next to the date when a story was published days ago but the news sources only surfaced it since the last close. It counts as new for you.</td></tr>
           </tbody>
         </table>
       </div>
@@ -264,10 +266,10 @@
             <li>+10 if a 10-K or 10-Q contains a red flag, such as a material weakness or going-concern doubt.</li>
           </ul>
         </li>
-        <li><strong>Subtract for age:</strong> −10 once it's over a day old, −20 once it's over three days old.</li>
+        <li><strong>Subtract for age:</strong> −10 once it's over a day old, −20 once it's over three days old, then a further −3 for every extra day, up to −45 in total. So a Critical event drops to High after about 4 days and to Medium after about 10, and last month's news never outranks this week's.</li>
         <li><strong>Apply the news-only limit.</strong> A story backed only by news articles, with no filing or company release, can't go above <strong>60</strong>, or <strong>80</strong> if Reuters, AP, Bloomberg, the Wall Street Journal or the Financial Times reports it. This keeps commentary from outranking confirmed events.</li>
       </ol>
-      <p>Scores are capped at 100. Stories under 25 are dropped. A story kept from an earlier day can fall below 25 as it ages; it stays in the Low tier until it expires after 30 days.</p>
+      <p>Scores are capped at 100. New stories under 25 are dropped. As stories age they are cleared out: a story whose score has sunk below 25 goes once it's 3 days old, a Low-priority story goes after 10 days, and everything else after 30 days.</p>
     </section>
 
     <section id="labels">
@@ -283,6 +285,7 @@
             <tr><td><strong>Executive Change</strong></td><td>Officers or directors joining or leaving; shareholder vote results.</td></tr>
             <tr><td><strong>Executive Statement</strong></td><td>Interviews and public comments by company leaders.</td></tr>
             <tr><td><strong>Capital Return</strong></td><td>Buybacks and dividends.</td></tr>
+            <tr><td><strong>Insider Trade</strong></td><td>Executives, directors or well-known investors buying or selling the stock (for example "CEO sells $17 million of shares" or "fund cuts its stake").</td></tr>
             <tr><td><strong>Investor Event</strong></td><td>Investor days and conference presentations.</td></tr>
             <tr><td><strong>SEC Filing</strong></td><td>Other filings, such as 10-Q and 10-K reports, offerings and proxies.</td></tr>
             <tr><td><strong>Other</strong></td><td>Relevant company news that doesn't fit the types above.</td></tr>
@@ -411,7 +414,7 @@
         <li><strong>Background tabs don't check.</strong> When you switch back to the tab, the app checks right away if it's been more than 5 minutes.</li>
         <li><strong>Want it now?</strong> Click <strong>Check for Updates</strong> to check immediately, or <a href="#refresh">start a data check yourself</a>.</li>
         <li><strong>Why not instant?</strong> Second-by-second updates would need a paid, always-on server, and the free news feeds themselves lag by minutes. Checking every 15 minutes keeps the app free while catching filings and releases quickly.</li>
-        <li>Stories are kept for <strong>30 days</strong>, then removed. When the same event gets more coverage later, the new sources are added to the existing card rather than creating a new one.</li>
+        <li>Stories are kept for up to <strong>30 days</strong> (less for low-priority ones, see <a href="#scores">Scores</a>). When the same event gets more coverage later, the new sources are added to the existing card rather than creating a new one.</li>
         <li>If checks stop working, a yellow <strong>"Data may be stale"</strong> banner appears. See <a href="#faq">Troubleshooting</a>.</li>
       </ul>
     </section>
@@ -539,7 +542,7 @@
       </details>
       <details class="faq">
         <summary>Some summaries just repeat the headline</summary>
-        <p>Without the optional Gemini key, summaries are quoted directly from the source. When the source has no usable text (some short filings), only the headline is shown. Adding the <a href="#upgrades">Gemini key</a> gives fuller summaries.</p>
+        <p>Without the optional Gemini key, summaries are quoted directly from the source. When the source has no usable text (some short filings), only the headline is shown. For SEC filings the monitor goes back for the filing text on later runs, so these usually fill in within a few checks. Adding the <a href="#upgrades">Gemini key</a> gives fuller summaries.</p>
       </details>
       <details class="faq">
         <summary>Are the times in my time zone?</summary>
@@ -551,7 +554,7 @@
       <h2><span class="num">16</span>Glossary</h2>
       <dl class="glossary">
         <dt>Materiality</dt><dd>How likely a piece of news is to matter to the stock's value. Shown as the 0–100 score.</dd>
-        <dt>Primary source</dt><dd>The most authoritative source for a story: an SEC filing or the company's own press release.</dd>
+        <dt>Official / primary source</dt><dd>A source from the company itself: an SEC filing or its own press release. Stories with one score higher and aren't limited by the news-only cap.</dd>
         <dt>8-K</dt><dd>A "current report" companies file with the SEC within days of a major event. Its numbered items say what happened: 2.02 is results, 5.02 is an executive change, 1.01 is a material agreement, and so on.</dd>
         <dt>10-Q / 10-K</dt><dd>Quarterly and annual financial reports filed with the SEC.</dd>
         <dt>Form 425</dt><dd>Communications about a pending merger or acquisition. They're filed often during a deal, so the monitor keeps them on one card per company.</dd>

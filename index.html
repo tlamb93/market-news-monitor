@@ -4,10 +4,11 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
-  <meta name="description" content="Material corporate news for a watchlist of up to 25 stocks, refreshed before 7:00 AM ET each weekday." />
+  <meta name="description" content="Material corporate news for a watchlist of up to 25 stocks, refreshed through the trading day." />
   <title>Material News Monitor</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231d4ed8'/%3E%3Cpath d='M7 22l6-7 4 4 8-9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
 
+  <!-- build:dev (build/build.mjs replaces everything up to /build:dev with a precompiled app.css and app.js) -->
   <!--
     Pinned CDN dependencies. Bump these deliberately, never to "latest".
     - React 18.3.1: React 19 no longer ships UMD builds, so 18.3.1 is the newest version usable via <script> tags.
@@ -22,6 +23,7 @@
   <script>window.react = window.React;</script>
   <script crossorigin src="https://unpkg.com/lucide-react@0.562.0/dist/umd/lucide-react.min.js"></script>
   <script crossorigin src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js"></script>
+  <!-- /build:dev -->
 
   <style>
     html { -webkit-text-size-adjust: 100%; }
@@ -34,9 +36,13 @@
 <body>
   <div id="root"><div id="boot" role="status">Loading Material News Monitor…</div></div>
 
+  <!-- build:dev -->
   <script>
     /*
-     * Boot loader.
+     * Boot loader (development and Claude Artifact copies only).
+     * The deployed site is built by build/build.mjs: App.jsx is bundled ahead of time, so visitors
+     * download about a quarter as much and nothing is compiled in their browser. This loader is the
+     * fallback that lets index.html run straight from the repo with no build step.
      *
      * Why this loader exists (deviation from "just mount App.jsx"):
      * App.jsx is written as an ES module so it can be pasted into a Claude Artifact unchanged
@@ -154,6 +160,7 @@
       boot();
     })();
   </script>
+  <!-- /build:dev -->
   <noscript>This app needs JavaScript enabled.</noscript>
 </body>
 </html>
