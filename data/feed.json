@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T21:40:59Z",
+  "generated_at": "2026-12-25T22:26:31Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T21:40:59Z"
+    "end": "2026-12-25T22:26:31Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 13,
+      "items_fetched": 11,
       "errors": []
     },
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 74,
+      "items_fetched": 75,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 299,
+      "items_fetched": 279,
       "errors": []
     },
     {
@@ -485,7 +485,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T18:20:32Z",
-      "first_seen_at": "2026-12-25T21:40:59Z",
+      "first_seen_at": "2026-12-25T22:26:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -555,7 +555,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-25T21:40:59Z",
+      "first_seen_at": "2026-12-25T22:26:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -855,7 +855,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T21:40:59Z",
+      "first_seen_at": "2026-12-25T22:26:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -892,7 +892,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T21:40:59Z",
+      "first_seen_at": "2026-12-25T22:26:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2148,7 +2148,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T07:26:43Z",
-      "first_seen_at": "2026-12-25T21:40:59Z",
+      "first_seen_at": "2026-12-25T22:26:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2183,7 +2183,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T03:48:58Z",
-      "first_seen_at": "2026-12-25T21:40:59Z",
+      "first_seen_at": "2026-12-25T22:26:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2605,41 +2605,6 @@
       ]
     },
     {
-      "id": "51596e31a018",
-      "ticker": "CRWD",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 31,
-      "tier": "Low",
-      "headline": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-      "what_happened": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T21:41:58Z",
-      "first_seen_at": "2026-12-18T22:17:38Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-29 older than 6 days"
-      ],
-      "sources": [
-        {
-          "title": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-          "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-stock.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T21:41:58Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "6a236b6902f1",
       "ticker": "IREN",
       "event_type": "Insider Trade",
@@ -2653,7 +2618,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T15:40:42Z",
-      "first_seen_at": "2026-12-25T21:40:59Z",
+      "first_seen_at": "2026-12-25T22:26:31Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2668,6 +2633,41 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-23T15:40:42Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "51596e31a018",
+      "ticker": "CRWD",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 28,
+      "tier": "Low",
+      "headline": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+      "what_happened": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T21:41:58Z",
+      "first_seen_at": "2026-12-18T22:17:38Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-32 older than 7 days"
+      ],
+      "sources": [
+        {
+          "title": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+          "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-stock.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T21:41:58Z",
           "form": null,
           "accession": null
         }
