@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T16:28:52Z",
+  "generated_at": "2026-12-25T17:18:27Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-25T16:28:52Z"
+    "end": "2026-12-25T17:18:27Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 84,
+      "items_fetched": 80,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 314,
+      "items_fetched": 310,
       "errors": []
     },
     {
@@ -519,7 +519,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-25T16:28:52Z",
+      "first_seen_at": "2026-12-25T17:18:27Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -753,7 +753,7 @@
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-45 older than 16 days"
+        "-45 older than 17 days"
       ],
       "sources": [
         {
@@ -818,7 +818,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-25T16:28:52Z",
+      "first_seen_at": "2026-12-25T17:18:27Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -855,7 +855,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-25T16:28:52Z",
+      "first_seen_at": "2026-12-25T17:18:27Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1396,7 +1396,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-25T15:57:38Z",
-      "first_seen_at": "2026-12-25T16:28:52Z",
+      "first_seen_at": "2026-12-25T17:18:27Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1517,6 +1517,39 @@
           "published_at": "2026-12-17T02:55:54Z",
           "form": "10-K",
           "accession": "0001730168-26-000094"
+        }
+      ]
+    },
+    {
+      "id": "b405079fcb6b",
+      "ticker": "CRWD",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Insider trades: Micron, Broadcom, CrowdStrike among notable names (MU)",
+      "what_happened": "Insider trades: Micron, Broadcom, CrowdStrike among notable names (MU).",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-25T16:35:23Z",
+      "first_seen_at": "2026-12-25T17:18:27Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base insider_trade 40"
+      ],
+      "sources": [
+        {
+          "title": "Insider trades: Micron, Broadcom, CrowdStrike among notable names (MU) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMkRSb2N2VGNNcWhCbHdkZ3J6US1DT3JSc3VjUm1wcWZwekZfU0g3cHdjVklEcVFrcERwLWJma3dIci0zZmhxbjNZZG04S3N1bFhGaThHZklvYThzZE5RUDZ5ZVh2dkdjT1ljY3Z0Rl9IZTVJcWxMdE5RcHJfSGI2UjJOclAxUWl3QlpnRENqLVBvZ1ZDNGZSM1ZPOEc4VG16Z1E?oc=5",
+          "publisher": "Seeking Alpha",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-25T16:35:23Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -1676,7 +1709,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 40,
+      "materiality": 37,
       "tier": "Low",
       "headline": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens",
       "what_happened": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens.",
@@ -1690,7 +1723,7 @@
       "score_breakdown": [
         "base major_contract 70",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-20 older than 72 hours"
+        "-23 older than 4 days"
       ],
       "sources": [
         {
@@ -2138,7 +2171,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T07:26:43Z",
-      "first_seen_at": "2026-12-25T16:28:52Z",
+      "first_seen_at": "2026-12-25T17:18:27Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2173,7 +2206,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-24T03:48:58Z",
-      "first_seen_at": "2026-12-25T16:28:52Z",
+      "first_seen_at": "2026-12-25T17:18:27Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2705,41 +2738,6 @@
       ]
     },
     {
-      "id": "96e0ac5de35b",
-      "ticker": "AVGO",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 31,
-      "tier": "Low",
-      "headline": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise",
-      "what_happened": "Musk shot down the report in two words, but analysts had already pointed to a mystery customer inside Broadcom's books. Follow the clues, and the financing pressure behind SpaceX's AI ambitions, to see why the denial may not settle anything",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T16:37:31Z",
-      "first_seen_at": "2026-12-18T18:52:15Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-29 older than 6 days"
-      ],
-      "sources": [
-        {
-          "title": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise",
-          "url": "https://247wallst.com/investing/2026/12/18/elon-musk-says-not-true-on-spacex-ai-chip-deal-with-broadcom-wall-street-has-good-reason-to-think-otherwise/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T16:37:31Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "6a236b6902f1",
       "ticker": "IREN",
       "event_type": "Insider Trade",
@@ -2753,7 +2751,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-23T15:40:42Z",
-      "first_seen_at": "2026-12-25T16:28:52Z",
+      "first_seen_at": "2026-12-25T17:18:27Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2768,6 +2766,41 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-23T15:40:42Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "96e0ac5de35b",
+      "ticker": "AVGO",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 28,
+      "tier": "Low",
+      "headline": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise",
+      "what_happened": "Musk shot down the report in two words, but analysts had already pointed to a mystery customer inside Broadcom's books. Follow the clues, and the financing pressure behind SpaceX's AI ambitions, to see why the denial may not settle anything",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-18T16:37:31Z",
+      "first_seen_at": "2026-12-18T18:52:15Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-32 older than 7 days"
+      ],
+      "sources": [
+        {
+          "title": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise",
+          "url": "https://247wallst.com/investing/2026/12/18/elon-musk-says-not-true-on-spacex-ai-chip-deal-with-broadcom-wall-street-has-good-reason-to-think-otherwise/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-18T16:37:31Z",
           "form": null,
           "accession": null
         }
@@ -2884,491 +2917,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-18T12:02:14Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "3d0108c58294",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 27,
-      "tier": "Low",
-      "headline": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
-      "what_happened": "Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-20T16:38:16Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 46,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "+5 corroborated by 3+ distinct publishers",
-        "-23 older than 4 days"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense - The Decoder",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmtKSXo0TW4wbFd4WTUtb01nbHJISzJkM3lfRl9kM3h6M09Ma0hsN19EM1VzWEtwY29nbmFPLVJQbzBmNlpIQnpjNGFGQTRKcUhXYWdfdzZXcG1XdWh1eUVLVXFPZExNTWlVUTZuY0dVWmFDNjNlR3BpUWFWNDJyX0c0WDZwa2tzdkZuM1Y2X0tsZm1WYTBxT1d0R3BnSTdROGdUazNNb1Q2M2twYkIwMkJPUlp1aTRpeWt6Mg?oc=5",
-          "publisher": "The Decoder",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-20T16:38:16Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities - Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORjh4azJZMHBOalFSRnNpemdFQy05Q2JJU3pKUDB3UG9iQWpsbl9ac25WSTlRejFCRmE2ZE1CeVZzRl9yaHRwbmp0aEF3UkRDYjRIdWZCZ2duVGhseERCR3J0R1pjU3paSFZSNFg0ZkxqZnhLY3BYaFpONmxnR3kzdEl1Zjh0el9aM016cEhhb0hPTTNxQnlWMThIUERiWmljenp0Skg2X1JZajd2MUpla2FZQlBMaUEyLWlXYg?oc=5",
-          "publisher": "Anadolu Ajansı",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-20T21:54:49Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO warns AI puts nation-state cyberattack capabilities in individual hands - TRT World",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PSUhvY1Zwbm9LdUUyWUdiQUEweFNFU0xrbzRnU2pQR2VFQ1l6eWRUWU8tZW95dlYzanh6U3Z1OGVGeHhvSFhhNFV6MDJjS3RBajU4SERoSHE?oc=5",
-          "publisher": "TRT World",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-20T22:57:18Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities - A News",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQTZyRHBCUi11TVQ3SF9aNUF5aXJjTDE0UmxsemV2YWxlcjVHR0dYOHpQZlBqRDR2QmRpT3B2T0dDczZ4UF9ENkNXanlhbVhNVnhqODByb29UZkl0cDdUUHlpNHhqaU05NXcyMXVnMmMya0FremU2SkpzakwwNG1BdDdQRFNqN2xJemNub0F4SjNZMTBWTGR0UGY4eEc2dDZnaWFfTzVWWTJSUlpDYUI3WXFOY3A2clNqYUp4SdIBwgFBVV95cUxOVkNjZ2luWEQ5RTdPdlRjMEhhb1ZrdFFCOEdUSkw0QzBEcmNTMDdqTXlwLXp6SmdCdk9UbGVMazBSU1gtMjU4dGRoUDNvUkFleENJRVJwT3JZZFcxWGtDVEo2U0t6enRDanhsVHdNQTBSRjl5S0pSVU1iTUtYWXZHZGVnVmFnM2FZTlV5U294Q3h1cjdURjktQURPLXB5aVVjRW0xbW9yZXF6S1YwbE9iT3lqcVk0Tjdic1ozVDkwRjdEZw?oc=5",
-          "publisher": "A News",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-20T23:00:59Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Nadella Warns AI Is Lowering the Bar for Cyberattacks, Raising Security Costs - bloomingbit",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EU2JCRzRDY0N1TkVvbF9CekMyanBEbkZ5QlFGT3Q1MkRILVk0bEx3ZVRaQzk1X3E0cGs0QjhWZW95RG9OT2ZoY21KRzQ3aE10Wk9qMw?oc=5",
-          "publisher": "bloomingbit",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T02:24:06Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers - Cryptonews.net",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Bd29hM0ltUGVYZWZSVkJIenZBYkdaeFJlUTFnaWN1c2pwU252Y1NBbjNDSUFYYzAtX1JSOXJ6UWZfaXRfc19tZ2NoY3kzWF94d0NXQzl2a1NQUQ?oc=5",
-          "publisher": "Cryptonews.net",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T02:35:06Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Satya Nadella Warns AI Is Tilting the Cyber Battle Toward Attackers - Yahoo Tech",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU25BYnB6QlhtakhjVXNwSlhEVlhzNWY2NFQ0bEF0ZTBDVWhmRTJWY05CNUtocWhLX1JpbG95V18yZ2wxSG9vTXdsVmo1MXdJcUJsTVRRS05tdE5nMjZVQzVjcTN6UUVqVS0zQ1UyX09FYkxKcVcySFRVR0JINkwxeUFsZTBsdjlGNHRQUmtRM0dKUWczNnV1QjB3?oc=5",
-          "publisher": "Yahoo Tech",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T02:45:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "'New physics of cyber': Microsoft CEO Satya Nadella warns AI is transforming cyber warfare, giving hackers unprecedented power - WION",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOcmpQaXBtNXJJcTZqMDh1MGRBWEstVk9lYW1Gc056QVpkSmNta0lmcS1nd3NWaDA2NkNCbFp3ZERBdjVsY3l6RFpzVHZiTndMSjFjVFdaQ1Z4MHJxbEhJRml4dDZpV2dVTUZERzNDQ3RUVDk3VFg5RjJTczFKWmY3R05LWUNZQWZsek04bDNHQjExa0VtMXFoR1hLQUVWb0RwcVNlcXJXSHZJWVJMWmlyZkZJVHVLZWp3bk14a2tJTDN0UWUzcjQ3d3A2Zl9XVkVHMndVWENqdlM0d2Z6V0FMY1FXOEt2RmN2bG9PLVFIYTVYRkN0UWJYZWpsRERjb1BN0gGGAkFVX3lxTE9FN012cGV6S1RKUjk3ZVktaFM1NmxyMXlsTWQ3OWp1Y3lkVGhKUjladlNTNGI4QV82Z0Z2QWs0YU15SHB6bUl3MnA2YTNFaGNCS1plVEpuaUQ1Y1VVaktnQUFoY3RUNEU0NjNYaEtmMVRMeWdwTUNrQ3R0ZUNMSDJtdjdGa3I0YzZlZnpiZFF3SV9kR2ZwdFg3U0VHMkFmZl85WkhSSHZhd1JDOUdJZzdvT3BEVE9YOVVZQXE4ZEV0NE15ODFSVWJXbU9ZU1ExU2ZsR2EtS1RrMEZ0Y01ab1FnZlN6Umwwc2ZxWkg5VVBKLUVZOG9NMnJ6dERlT08wOUhIMUtwT0E?oc=5",
-          "publisher": "WION",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T04:43:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Nadella warns AI is making cyberattacks easier and urges cheaper defences - PrimeXBT",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZVpLUWZiQW9IYk1qRXlpZzllY09pZ1pJdnZnNE85VktZREV1aWItYVg4SGNRMWo4RHZUV0Y5b1pBSmF3MTVjdnpzZUJ0MVB1WE94MXlKX1NTc0djMlp4UHhJUlU2WDZJNkhvOHM5VnJqX09QbDdQa1ZIa3dVN3labVozYjhtTTBsSkpqNXVkQ2hBVVdUYUJueXU3TUdwa3ZKamRQUDNUem1hbnc?oc=5",
-          "publisher": "PrimeXBT",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T07:02:01Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO warns AI is making cyberattacks easier and cheaper - Latest news from Azerbaijan",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWURyS1hKTnhJVkVpZlZVbGtrdXhuc3U2UkUwTGJqWldCZFVieFBFWmtaMks1U1BIdTFDeDl5WFdpMEN0eU9lT0lQOXU5aXpOOXdXSlpzcGdLNm5IN0dTclFvcXF4RGpHcl9BVEhlNUcteWtKSmEyVm5tYnVtNUx3cnFvZVowVGZEemVhTzd3?oc=5",
-          "publisher": "Latest news from Azerbaijan",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T07:17:38Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft’s CEO warns AI could impose a ‘permanent tax’ on businesses - ITP.net",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQlZfT0ozLTlyZzFiT3JrdFpEdFRUQllhNG1uVjN3UTNaRVllRUNuQmJIOEI2ODFTSXJIYUJrdnJFZDJlcW1RZXJpZF9VN05WVGQ4Q0VRVjBaU0V6MWRZajJRakpaZ09vOHk2cGgxbktNYnMxbnN3eC1WdGxfbU5mNE5HZWQ2Z0ptMjduZGI2cEE4ZTBEcEE?oc=5",
-          "publisher": "ITP.net",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T07:24:07Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO warns AI gives individuals nation-state attack capabilities - Yeni Safak English",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZTh1eWJoV0ZhQ1p2TWwtYVlaWENQbGxlMVB1azJzdTlJNVF4VU5qWDhnak9QV0VIcnJYWnJlTko0N0dQSzU0SDdWX2ZXbEs3ZDBaSHFBdkRTbi1xb294TkRTZWxsMG11djlvdU80RVc2cGhxaDJrZENLOTdKUm5sWnlMNjF1MlR0TFNrWVdnRGN5N3hkTXhMaGFodk03OF9UR2MxdGN1M09yWThmQVlCMEFXal9DQjlw?oc=5",
-          "publisher": "Yeni Safak English",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T08:43:18Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Nadella Warns AI Is Fueling Cyberattacks, Calls For Cheaper Defences - Arise News",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSkhkZTc4NUgwVFhzd281RVAyZkRjNjhEeDFubEQ5eHJkMlplWGVabS1FMHZjSHdQWHl2dURVVlhjRk83dkI4UnVMa1VvZHVJMG5tWFdLQ3ZnQVgwbXRyTGJTUHBQZ2d4QzNaN0RDU1dhS1k1ZjlxTk5FVTVGWGZBZlhCLW1Xc0htVTI5VHhraldXN1Nud25DSmk4T3J5ZHp5N3ZwYXBB?oc=5",
-          "publisher": "Arise News",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T08:46:29Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Warns AI Is Making Cyberattacks Easier, Faster - The Whistler Newspaper",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZzlhNURBU0ZWcnAta3pRLXd5RGY2MEh1SWIxdEZuUzZFMDktb3llXzhVSXZSUFFUeEdoN200bWxjMVBJRDgxbElnOERleEJKUE5CYXVReDU4SEhmVFM4VWNrVmdWSjZrR19RUkRRSDZiT1Nqbkx4cTM0Wm4wdi0tY2VrTHNKaGtmSDlr?oc=5",
-          "publisher": "The Whistler Newspaper",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T09:20:20Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO warns businesses AI savings could be eaten up by rising cybersecurity costs - Storyboard18",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkt1Z0FxMXBRZ2c2aS04ZmhNR3VVb1pna3NIMmRUd0xOT3BnUFd1MUcxNEdPbkpFdDJOakRoWThOTXQ0OERlcTNBd2NqdVNYZFNuVXhMTXZvV29GZnZvYnh4cHhtbnNPOE1YQnhYZGxFZ3pXdWVXUmY1TWhMRm01U3MtMUdrSlRoTVJIcUdkc0RYeXZzX1RBOGhTb3ZJQkFZdlI5NE0zZnBiWjk4RjZv0gG0AUFVX3lxTE5HVkh0TkVuOEhsTjNZajZrQ3Q5a2VMT0JjckpSemlwZy02TlllUEZHYUszNXJXZXZCM2o5UkMwVS1VYUM5TTBidU40b1ZkenZ0VU0xNlI1QzJ4VkpPMTROUzNjWDZFNlJZa3ZiMlAyb2dqaG9RdUFJWDVHMnlXRjZ2RmxGOXhtdGxMV2JjNmpTcmplY1NESS1TY2wwYzdhUXpZQXNXUU1VZjI3OUp6aU44TmhfWg?oc=5",
-          "publisher": "Storyboard18",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T10:01:02Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Warns AI Is Accelerating Cyberattacks and Raising Security Costs - POLITIS - To the point",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSDZnQkRYYzVTUEVRQU5wamdLdW1MYWlkV1dyRXQ1cTM3MmVxS1I2ZjBCT2RrNGw2SWdKLVlNZk4tcUR2VmtaQmY4OGRsNWZNaWx4bnEzdVkyMWRyN3hXMHVTYWF6ekF4RTdIb0xJWHJUNk5CRURYUnk1bzBRSmktQXNwMTdPRUNibzhQRmRkTzd6MkFETkdyXzlXUEF5cWJZOVFjdDBFd2lYcFlxTk83RzdXYVpnQWxYS0JMUXBZZw?oc=5",
-          "publisher": "POLITIS - To the point",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T10:15:09Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Warns of Rising AI-Driven Threats - Root-Nation.com",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOGFzRWtPTjJjSThsNVVYTU5PSVdPQ0h5d1pLVERHeUZLdDlYZFJTS3lyajVBbVJnTG16cEN0TE5BOU94dk5OalhBb1dDQXYzS0tsdTBGWmdWX251V1dxZW1KQzFLb25Da0pjWnVlM2xsS1BMdG9vYkczTG1CdnpFVE1WUWQ3RWhibzh3?oc=5",
-          "publisher": "Root-Nation.com",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T10:39:28Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks - CNBC",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOXI3SzNoanBqdXBSem5vR0Rtb0ZJaHdyOWtIcmZxNmFCV21mWVNEUTFnaFItejBQX1hjOHhVTnFlbWlfODNKWW9Zd29DcUJGd0xWWTZGZS01VkN1N0hCalhUWi1memRsZVlQYVdiUFpCZThENmdweDFBYWZMSjkxTWNGZ0xFenNzd3Z30gGQAUFVX3lxTE9ZNFpqc0d0UVI1YmtpZ3c0V0k0TFQxVGpYNE4yQy1MRDE2YVI2OGF6YWFHeWtKeXp1U3hRaVdZM19LMDEzcE5QdWVLS2RQLWRQRnU1a056Z2xxYkN2Q1U0bmZ4SG9UX2lSX28zMzRaYlFzNjZteUdRNjJxY09KdUNDb0FLY01aZFdNVllBejd0eg?oc=5",
-          "publisher": "CNBC",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T10:55:35Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "AI: Microsoft CEO Satya Nadella Warns of Rising Cybersecurity Costs - WinBuzzer",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeU03TXRwSnNOOURBX2ozOElMTVJtVFBrUDRKVnFwWFlac2JoZEFuVnpnZzRXRWlWNmZDcEYzenVzZmVTQU9MSlZET056Z2JMZ0JmaE9TM3djNERmMUNyQW9qdklBSllmYmRoc0lqb1lmWFRFOWFsY3hTUHktSU1fTjQ5UHdIOHkxWGtfd2QwdjJPY25aS2dmcnpRanJGSlE?oc=5",
-          "publisher": "WinBuzzer",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T11:02:47Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "AI Makes Cyberattacks Easier, Microsoft CEO Nadella Warns as Security Risks Grow - Modern Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWUNhN1puSUo5V2cxeFNPcUNpUXlwT0dQbGZNaVJxR3VWOTl6S00yYWRGQ2NlRzRfVGE2ZnFqYXhvZk1RNFdiWFBVcEVTM1d1WEZIOVRhRGJXams3S1EzOW5BczVFUlAybUU4bC1xY1UyWUpVSmhoY3B3bllWM1BKWmNLMTJHZ01WeTBpYWdRNElXVUVIZVktTHNlbGZHRmV3cFNnbWhQeS04a25FZHRXZmFaQ3JnSnFjQ1E?oc=5",
-          "publisher": "Modern Diplomacy",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T11:10:56Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Warns Anyone Could Launch Nation-State-Level Cyberattacks Using AI Agents - CyberSecurityNews",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JRVl0aXRJT0N6SERPWWo1RzZUeGdoU2lPVG5xSGtCMGpMRTliT1Y5dHFoM3RjZTJ4ZFpKcUpPYXJXdVRvQmRCQjlMNXV4R0tSSTVpVzl1VXV0ZWliN2pwZ19tNlp6cE9jdVVhZmFoLUJPNjZGaXBZ0gF8QVVfeXFMUFYtWWVQRW1FaTVocUJHOTh1OXM4WUp5SXFrVEZkcmhTM1ZXZUN2aWJFVWNYOG5zUVk2Ykh5X3pxZlE3SGptUGZZajcyMXRIUlM4TzFldXJHMkNKOEp4aXlnZDRaTkt5ZS1Xa0tQMEUzbmh4eWNDZUp0d3d4dQ?oc=5",
-          "publisher": "CyberSecurityNews",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T11:43:50Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "'The floor for cyber attacks has fallen': Microsoft CEO Satya Nadella says drastic action is needed to combat AI security threats - IT Pro",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVFk0NDlWQ3pWYzVYOGJ2N25xYUl6eUtQYkc5XzNzMktscWlzYmwtQTVONHdyQkhDeUVodWV0WDZmWGpTcUQ0TWJaal9IVGVkWEdPV3NUeXkxUmpySUktakJETThHNXpPcjNLMHRHb19mX1lRcnZHcThfQ2dPT2h4QmJndWFUd3A3azM4X2VmN2k4RjJjUWNkZnZkUVMwNFlkZTJmRnFQUm8tZjg0MU12OXNKR0RENTBJWEI3S3JQZ0xJVkZzYnJ2aEFBdWRWVDI0MFVMZ1RNZUhJVk9lRXVVSW50NmVETVhHeS1pdUYtLWpmXzh1?oc=5",
-          "publisher": "IT Pro",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T12:41:01Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Warns AI Enables Hackers to Launch Nation-State-Level Cyberattacks - GBHackers News",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hWmhlQmJOeE56MzN4ZHZ5bThzODhIMV96SHVGT2R4R0ZGTlNNOE1tQml2N3h0bDVqSTlBM1piNDBLLTZhV3dNTlNMUzFIMmY4UUx5T3I4QjDSAV5BVV95cUxPR1RvQTBKaWlueXNxSjZ0dTRSN0gwRGo5SURsQkRUQzgyYnZKdzgzalRVbmxiNzRPN3pmSm1YLU1UQlczSkp3SUtSRy1xM3R6S0xKcUFyWGtleUpDaV93?oc=5",
-          "publisher": "GBHackers News",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T13:31:30Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Warns of a 'Permanent Tax' From AI Cyberattacks",
-          "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-warns-permanent-tax-143048456.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T14:30:48Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Warns of a 'Permanent Tax' From AI Cyberattacks - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM0NJNnpaZ1ZsZDRpUS1ESnFYX1Y1dFBJdEc2djFURU9XZjFLMXloWGRKZmt4dzdtRDJYSFdoaEVwVWl6dWNQZWZBaEFnWWQyZVREaFROVGlsVFAtbWlmZmRPbVpSRElsWTM1dENBUkh1RmRiY2NJeUJuMDlpS2EtSnpxYkFnTnpEemw4SFVjUEV1b3BhUlk2ZmdrNk03R0duVHo2RjlqT1EyS3dvTmZMaGw1NjlxREs3NVNZ?oc=5",
-          "publisher": "TradingView",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T14:30:48Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO warns AI could impose a ‘permanent tax’ on businesses defending against cyberattacks - CNBC Africa",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYnNMVy1xSU5HVkoyRmVzeWFDd1VCSWw0ZHhKblFsSzVLQ3RoQzg0Sks0cGFxbDJxQ18yUTdxbHlVTFdpV2REQ2wyd2dTazdVbWt6YS13enFnRGZtSHZoMHVxcmtmVzVWbHBKcmduZFpGUGU4UmZwSmIwN0FPdGY3ZVJqa1dXM3RLbzJqaTg0UUVBemMwYnQzdFZNNVA1WEt5dEc5UElDVHNybFl1Y05pbGVJVGl2b2Z5Z0dTTnZKYzluWG05V2s4?oc=5",
-          "publisher": "CNBC Africa",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T14:51:53Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO warns AI is 'finding vulnerabilities everywhere' - ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUHM0TmE5V25YYVktbmJxU2lhLWFBdHdRaFh6S0taRTBJLVdlWmdSY2Y0R2JINkU5Wk11d3RSRmZEd0ZfbUtJTWstc29TUnFUYlVjV2lUT20yQm9ya2NjaVJ5cVVtdXVhYjlBMXNneWo1aUQzcDgzVTRzSklJQ1RJaThhLXdRODdXSXdlS1RLS1M5VGN5RFRuTUxB0gGfAUFVX3lxTE4wUTk1Ty1JQzlKd28zeFRHUW9tQ0Rvc2UydDNoa1MwdDB6SnZpRlRUVW5XNUhLOXpCckN1TmJEX21kNnZfQkMweERERnRjMXp3QWozeldpWUptUmJMVnVlZ3ZwS3BrdXp6RDI0aWV5UFVkTkFpUXVCZm5oR1N6VVA2RUloUm5XYml6TTVSWFZZczhFbUJvYWF2aVEwWElsaw?oc=5",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T15:31:13Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Satya Nadella Says AI Labs Must Arm Defenders Against Cyberattacks - PYMNTS.com",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVU5ucGkwSHlsZUJXYlR1UWxPV0JYS25RVmR6eTFKa2VVd1YxR3Y3RFYtM1dnb1FENFVZWG9tRjZlWWxNS0hnWElVZ3ZSRlhOb2xHblNsS21OLVZUUWJjeW1IVTdCbVB4ODBBM2RHZWFlLVBsXzVNVWtLckczR1QxLXhsWU44YWx4MGJ5MzNZS1RqSnh0amZKZ3NZZUFVV0ZZN1ZDWHdfSmNibGxNMjFPMHBWcW5xZExiQTdVMDd6emY?oc=5",
-          "publisher": "PYMNTS.com",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T16:12:29Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO warns AI is 'finding vulnerabilities everywhere' - Source ONE News",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNmJmVVFkMnlDeEwxc25OQXMxcVQ4X2ZIRTFwLUx6VUl0M1lsWmYxTzFQb3dPRkxIY1hTSHRhUUItWVVyV0w4cFdqMllfbU12RjVHQjBxN0UyamEwTmlycngyQVdfUk1zYzcyWkZBSHdTVmtWVFlUTnMxSjR1cV80OXJMcTFOcnlhSmJIcWptMEExRlk3TThUSE1CcW5ERkVDMmphaFVEZTAwUTliaXloUnF4MWZqLV9pQUY5dHB0OU5wTHpEa1ZEaHJlNDNld0hhcXdreE81amY4VU5zNHJVeWRGWQ?oc=5",
-          "publisher": "Source ONE News",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T16:30:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO warns AI could impose a ‘permanent tax’ on cybersecurity - Stuff",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXdJdXRTdzhwZks4elBaZVp3WE1qQUV6ZXYwcU1obHc1YlN5YWgtMXlXYWZHLXN1Q0ZlSUR6bVJOTElWZkVTQXVGMkMxS0t2bnhSZFRVaXdpVEs5Sk9KODlObzVQVUZRQW42eUY0RURVQ2NKQ256TThOajJWX2phQVVsaTVYWG4tNnhqMmVSS1BZc3BLTVNXU0dFZG0?oc=5",
-          "publisher": "Stuff",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T16:48:15Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft’s CEO Says AI Could Make Cybersecurity More Expensive Forever - Gadget Review",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHNWalplelY0bFhmUDJwS2tRdFRESDlRLUdfVmlTMzZFN2ZEOUZRZE9NQnc4WXJQNDRCNFo2SUFTS1pBWGlWdTRCSE5BWko1dzNxZEJxWEdNeFhzZ01rVl9EQ0J2WGFPRGhfeU9RMm1hR3ZrTVFpSS01a3hOXzlFbURGNjFVVVpoamM1Y0k3MzR6cHpIa3hZaXJhS2tMdUd4?oc=5",
-          "publisher": "Gadget Review",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T18:06:47Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft’s CEO Says AI Could Make Cybersecurity More Expensive Forever - Yahoo Tech",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYU9SaDlYbzZYUnRBWnE3Slk0djJrSnktVlpoS1d1d0tlT2xrVHJGSEM1eGI2Wkc4UXZxSUNBdnFWMDZNaGx4QVItMzJna0pNa0JqdWFfOUpiZldtUjNncTIyU3hhbU9EWXIzNkVGbkpYN0xGSHJ3QmQ1RF9Ya0xQVkFkdWRNRXRSZW00SEJGWTVYQQ?oc=5",
-          "publisher": "Yahoo Tech",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T18:06:47Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Satya Nadella warns cost of defending against AI hackers could impose 'permanent tax on the world' - New York Post",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZVdrbFFQZlkwRktjOVp2ejlwMUFNMGlncm5DOWRUam9fQ3dLa3lCWUdYS3pSOW5zMkpEU2RxZEJ0OUlQSDU0dHUtYU9GRGdfZFU2eW9DVDdFY1dZWG85bHFlXzBsNk1VdEhVcURhYUxTQzJ1c2dRUDJFRkgtcEdVcTFNVjFEd1d2YV9kQm1qWm5yWjNiLWVUVnhxTUh3MjZ6OEZQYlYzZG5uYTQ1TmN4VG9TRnZJRl9GeFp5bEM1M1JRREEzbUo5dkZBdXNoNDVFS3VOaUtwaEVpaktpZ2pOU1dBeXY?oc=5",
-          "publisher": "New York Post",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T18:38:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Satya Nadella warns costs of defending against AI hackers could impose ‘permanent tax on the world’",
-          "url": "https://nypost.com/2026/12/21/business/microsoft-ceo-satya-nadella-warns-cost-of-defending-against-ai-hackers-could-impose-permanent-tax-on-the-world/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T18:38:41Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Satya Nadella warns costs of defending against AI hackers could impose ‘permanent tax on the world’ - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTGpaOTVZRWRETU5LTnNzNDVzNmlURUp1czQ1TTVRUHAtRmhERFNHQlIxZGlsdC1xNEVDUUhYSVJPaFljeW5hSGFSbzhMZ2JIVFI0QmJlWDZzcEdKLUlxUjJoSXFKbDFBeUhHRFZOMzhYeFBXVjRpUkpFMjJOTHowZHFfTmF3SkY2ZEtYUC05YjNsVHVqN3h5THU5aV9uUQ?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T18:38:41Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Watch Microsoft CEO Satya Nadella warns of AI cybersecurity risks - FOX Across America - FOX One",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTE4tS2tRSS1fMVBuN3diSG92LURCOWY2ZW85WnNWdHJrdHlBckhKQ0luWnBlWHlNZG1weUVSWEp1dE9yZEVxRTZMRUdXMzY1WWcxeXdVVlZST3RPLWJDZ3lDZ040bDAzd1RnLVVCT0ZnekdaYnZrT0lUMkVUc3d2WHJwT1ZUdVN4WnI0WUdQaEEtek40QkJ5ZHVicHd2T1dLSnlWTkwxcTBCWnJLNXNOZA?oc=5",
-          "publisher": "FOX One",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T18:54:33Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO warns AI is ‘finding vulnerabilities everywhere’ - Deltaplex News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaWxTUUtJcUZfT1luUFkyaUpmaDdCNUdTbUpZSTNiMU9FNUtIazFlZkZfVzZXcmRBd21uT2VKT3FreFhpbjFiSFVZOFUwWTlISkxlWnUzZ0l1TVY4dWRncVI3RE0tWXNDM1FVazhFeDNqQmxDWS1rdGVEaW9IR1JpVUpSVkVJYXZUMEs0c25EaDY5WXJFbzVQLXFYb1hLc3VmaHRVcTVxTGs?oc=5",
-          "publisher": "Deltaplex News",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T19:32:55Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Satya Nadella Warns AI Cyberattacks Could Impose a ‘Permanent Tax’ on Businesses - Android Headlines",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVUhZdGRJVkJPaHF5MTBJRDZoN1lkNkxaeXkxSGpVREFiT29tZy1abnRJTExKdERGLWxaLTdlb0ZzN2ozRXhwanVNbVQ2OFdaaWVNRFlpRXNTekNDV19aZEZhb01xNnBnWTdkb1NSR0w3RjZPT3BLTzdPaFR6R1ltTElUa1otNUhZdElqSXRvMzJRTTFLa2RubWxyOA?oc=5",
-          "publisher": "Android Headlines",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T19:47:33Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO warns AI could impose 'permanent tax' on cyber defense - Fox Business",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWkRWeWFYb3JnNFdVdzBta2drT25kRE1WRGp3ZVdSb1JZdWRjeVFSQkdsa1RjQWJMcHZOZEZGc2xkWnc0Q1RXWUZWNVgweTlNMFM0ekdHU3JmZmhFbTZ0TFZRV3hyMG9ZdkRURk1VSEhRMkVScFVlQ1R3RHliSHZ0TUExd25lbnRoekljQzRJWEJXSU9zall5aktqeTNqaENDYWhuV9IBqgFBVV95cUxPN1JIam84LXNhVUNwOF8xY0NQSWI3MkJnMy00VnB1YTdRLUNobHo2YXVPTFZTMWtVZTh3SnBVT0NuZlpuZ3l3WmRoMDBTMTBoUzFxNDJCZm1ZWU51TlRvaHotQ09IRG42NDlQVEpMSk5VT3RTMnFpY1BCTU5hc3lZLUhsV3FkNkJmY01PMlk3enlrM1hQRXZicFBxVEhHMkFCVXp6MWZBc2lpUQ?oc=5",
-          "publisher": "Fox Business",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T20:11:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO warns AI could impose 'permanent tax' on cyber defense",
-          "url": "https://www.foxbusiness.com/technology/microsoft-ceo-warns-ai-could-impose-permanent-tax-cyber-defense?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T20:11:09Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO warns AI cyberattacks risk imposing a ‘permanent tax on the world’ as costs mount - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU0Z3Vm5OR0p2QTRIblYwN0dFMGJKWUxfanZUc2s4UkRDcTBBa3JCb19TUEVnM2NLVGlNZkppVHRVeS01VlBSZTJzMktwUlJsNThwSTJDc2psVEJlbjNYMlNvRXdwMnI2aDZzWjZqSEZhQ2ZNSW5nOWNNQkIxT0RhM2pvQmpIbzl0X0hjQUhRMFFpTmRvdjFRNWtET0wtUy1BNGxSX2ZTcFlLWHRsOFRudU53?oc=5",
-          "publisher": "Fortune",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T22:39:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft's CEO warns that artificial intelligence could impose a “permanent tax” on companies to defend against cyberattacks - Informat.ro",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT2haZmtra1hHdlU5QzNZNWRqdnM5YzBDS05leF9ibW1wMXF2UndBcFBoMTNTdFl3QVd4ZXBKckRrRXItLTlIOWlqTmprdjh0SnNEcElPT1VHX1VwOUpmSDFLbzU2OUhsb25hX3M1R3lSTGZpV09MVHZvWENGNjc4c2RfWnYxczRobnp4YXR6M3p6RllUdUNaYmh3?oc=5",
-          "publisher": "Informat.ro",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T06:21:53Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO says frontier AI models and cyberattacks are creating a 'permanent tax' that needs to be addressed - TweakTown",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONDNQcXQ3bENxWENvc0xQSUNZOUhWb1ZqNkJpMmpjTXRXWGh2OFB3N2xYeGlIc0VZLXYzU3paalBJcHpiZHBoZ3hCNjk0cUtfUVI2N0M5M2E4UV9EQUQ4MkRyMkNndUFKY1htTEs0dXliUEtxVHFvR1hWTkJ4NFlYam5rek5ha0dtSHZ4N2pHMXI0bENFLWFQS1hnNGFMempndS1sdXZqUUVpdVRyNlVuc0lBbkl3NmdOQU0yQ3lqT045bFBFN3dOVXhTSm50RGJKVjFvWF9ndzVRWWlyWEZHaVRsa19uZDJnUmFGRV8tMGE?oc=5",
-          "publisher": "TweakTown",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T07:03:10Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO warns AI is lowering barriers to cyberattacks - CGTN",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcWc3SmtBNlJySHk4ODhtYU1QeDlVUGszS1pVbXc5bDhlbGhGUWFSZVp0TllXTDFldmJSNjhGVE00NENEX2REYXU2M3c2MlNJX1pRRmkwRGZaUHp1Tk5NSkJGa0o3LWhaZmNvdnFmdVdFVG9WN3l4ZTNJbGUwYnctV2dzaVZCMU5ERjlLRW0xU05tcEZRWWRHNkpTbHJjdEFHcGRBUHJ4Qk84OUpkTHlxc2xKWlZKb1k?oc=5",
-          "publisher": "CGTN",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T10:16:16Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO warns AI could drive up the price of staying safe - Help Net Security",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORzVUTkstVkhLckxVbFlYSF9Eako1N21HSUR4bnIzSE1GMEgzdDZfX1BLamxWOFBRSkM1V2stY1phZkNWeVJuMlpEaHBvRDJ4SzIweUtUWloycFJQRkkzTl9iN3JndlBkUjJBa3lRajVCTGpOYzBQNU5JNS05c0NSRzlRRE93OXhXbmlNRTdnUGc3U0d3X0tiUjJwckFDbGNOVXc?oc=5",
-          "publisher": "Help Net Security",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T12:27:55Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Video Microsoft CEO warns AI is 'finding vulnerabilities everywhere' - ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE94cjhSbFRET19JNG9LMFQyOE42N1B6bFNBNGV1MElvcDNmdVFKQVVrTThuV1ZLZ2M3QTlRYmJxR0FPazF5Mm0tbU5aWjY?oc=5",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T16:55:53Z",
           "form": null,
           "accession": null
         }
