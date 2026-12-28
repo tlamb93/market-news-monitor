@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T21:16:05Z",
+  "generated_at": "2026-12-28T21:58:35Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-28T21:16:05Z"
+    "end": "2026-12-28T21:58:35Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 54,
+      "items_fetched": 55,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 213,
+      "items_fetched": 214,
       "errors": []
     },
     {
@@ -417,7 +417,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-28T21:16:05Z",
+      "first_seen_at": "2026-12-28T21:58:35Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -452,7 +452,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-28T21:16:05Z",
+      "first_seen_at": "2026-12-28T21:58:35Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -901,7 +901,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-28T21:16:05Z",
+      "first_seen_at": "2026-12-28T21:58:35Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1233,45 +1233,6 @@
       ]
     },
     {
-      "id": "8b149223af8f",
-      "ticker": "CRWD",
-      "event_type": "Executive Change",
-      "sentiment": "Negative",
-      "watch": true,
-      "materiality": 47,
-      "tier": "Medium",
-      "headline": "CrowdStrike files 8-K: Item 5.02 Departure/Appointment of Certain Officers",
-      "what_happened": "On December 21, 2026, the Compensation Committee of the Board of Directors (the “ Committee ”) of CrowdStrike Holdings, Inc. (the “ Company ”) approved an amendment (the “ Amendment ”) to the CrowdStrike, Inc. Deferred Compensation Plan, as previously amended and restated as of January 1, 2024 (the “ DCP ” and together with the Amendment, the “ Amended DCP ”). The Amended DCP is a non-qualified deferred…",
-      "key_numbers": [
-        "Participants in the Amended DCP, who are members of a select group of management or highly compensated employees and are employed in the United States (unless otherwise determined by the administrator of the Amended…",
-        "Participants who defer Equity Awards will have the opportunity to elect during specified open window periods that up to 50% of the value of the deferred Equity Award will be deemed to be invested in a notional account…"
-      ],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-23T21:43:30Z",
-      "first_seen_at": "2026-12-23T21:43:30Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base officer_director_change 55",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-23 older than 4 days"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 5.02 Departure/Appointment of Certain Officers",
-          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/tm2632608d1_8k.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-23T21:43:30Z",
-          "form": "8-K",
-          "accession": "0001104659-26-140602"
-        }
-      ]
-    },
-    {
       "id": "c9f08a6ad978",
       "ticker": "IONQ",
       "event_type": "SEC Filing",
@@ -1323,7 +1284,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-28T21:16:05Z",
+      "first_seen_at": "2026-12-28T21:58:35Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1660,6 +1621,45 @@
       ]
     },
     {
+      "id": "8b149223af8f",
+      "ticker": "CRWD",
+      "event_type": "Executive Change",
+      "sentiment": "Negative",
+      "watch": true,
+      "materiality": 44,
+      "tier": "Low",
+      "headline": "CrowdStrike files 8-K: Item 5.02 Departure/Appointment of Certain Officers",
+      "what_happened": "On December 21, 2026, the Compensation Committee of the Board of Directors (the “ Committee ”) of CrowdStrike Holdings, Inc. (the “ Company ”) approved an amendment (the “ Amendment ”) to the CrowdStrike, Inc. Deferred Compensation Plan, as previously amended and restated as of January 1, 2024 (the “ DCP ” and together with the Amendment, the “ Amended DCP ”). The Amended DCP is a non-qualified deferred…",
+      "key_numbers": [
+        "Participants in the Amended DCP, who are members of a select group of management or highly compensated employees and are employed in the United States (unless otherwise determined by the administrator of the Amended…",
+        "Participants who defer Equity Awards will have the opportunity to elect during specified open window periods that up to 50% of the value of the deferred Equity Award will be deemed to be invested in a notional account…"
+      ],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T21:43:30Z",
+      "first_seen_at": "2026-12-23T21:43:30Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base officer_director_change 55",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-26 older than 5 days"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 5.02 Departure/Appointment of Certain Officers",
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/tm2632608d1_8k.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-23T21:43:30Z",
+          "form": "8-K",
+          "accession": "0001104659-26-140602"
+        }
+      ]
+    },
+    {
       "id": "b01f8bb93473",
       "ticker": "CRWV",
       "event_type": "M&A / Contract",
@@ -1798,6 +1798,42 @@
           "published_at": "2026-12-23T22:25:00Z",
           "form": null,
           "accession": null
+        }
+      ]
+    },
+    {
+      "id": "f379a72e323c",
+      "ticker": "AVGO",
+      "event_type": "SEC Filing",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 36,
+      "tier": "Low",
+      "headline": "Broadcom files 10-K: Annual report",
+      "what_happened": "Broadcom files 10-K: Annual report.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T02:55:54Z",
+      "first_seen_at": "2026-12-28T21:58:35Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "+10 restatement/material weakness/going concern",
+        "-44 older than 11 days"
+      ],
+      "sources": [
+        {
+          "title": "10-K: Annual report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T02:55:54Z",
+          "form": "10-K",
+          "accession": "0001730168-26-000094"
         }
       ]
     },
