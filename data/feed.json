@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T11:52:43Z",
+  "generated_at": "2026-12-28T13:01:57Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-28T11:52:43Z"
+    "end": "2026-12-28T13:01:57Z"
   },
   "source_health": [
     {
@@ -15,14 +15,16 @@
     },
     {
       "source": "google_news",
-      "status": "ok",
-      "items_fetched": 34,
-      "errors": []
+      "status": "partial",
+      "items_fetched": 32,
+      "errors": [
+        "http 429: PANW"
+      ]
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 165,
+      "items_fetched": 156,
       "errors": []
     },
     {
@@ -595,7 +597,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Positive",
       "watch": false,
-      "materiality": 56,
+      "materiality": 55,
       "tier": "Medium",
       "headline": "D-Wave Quantum files 8-K: Item 7.01 Regulation FD Disclosure",
       "what_happened": "On December 16, 2026, D-Wave Quantum Inc. (“D-Wave” or the “Company”) announced that QuantumCT, a public-private partnership accelerating the adoption of quantum technologies in Connecticut, has entered into an agreement to purchase a D-Wave™ 17-qubit gate-model quantum computer for $15 million, becoming the company’s first gate-model system customer. Also on December 16, 2026, D-Wave announced that its first…",
@@ -612,7 +614,7 @@
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-44 older than 11 days"
+        "-45 older than 12 days"
       ],
       "sources": [
         {
@@ -733,41 +735,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-26T04:20:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "b01f8bb93473",
-      "ticker": "CRWV",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
-      "what_happened": "CoreWeave, a significant player in the AI cloud sector, has partnered with Bastille to enhance its security measures by implementing wireless countersurveillance at its AI data centers. This development is aimed at protecting customer data and AI intellectual property from wireless threats that escape traditional network defenses.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-25T12:37:48Z",
-      "first_seen_at": "2026-12-25T13:19:47Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
-          "url": "https://finance.yahoo.com/technology/ai/articles/week-cloud-ai-securing-ai-123748440.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-25T12:37:48Z",
           "form": null,
           "accession": null
         }
@@ -1082,6 +1049,39 @@
       ]
     },
     {
+      "id": "6fb30f879e78",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off",
+      "what_happened": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T12:21:31Z",
+      "first_seen_at": "2026-12-28T13:01:57Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off - Quartz",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EWVpFa3A4bnRxZ3B5U3o1ZWt5ZTZkM2R1dWpkQ1EtVllkejdBdUZUU2Q3Wl81Qnp5X0VxWEk1dlp1RmduYkxUcnZBbU9rT01XUEdjTWdyelZnSWhEZ3hEUXZIRlRZbDlsRWNIWlAyR1hXNVBfT0E?oc=5",
+          "publisher": "Quartz",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T12:21:31Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "3d1d30368e75",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
@@ -1298,6 +1298,41 @@
       ]
     },
     {
+      "id": "b01f8bb93473",
+      "ticker": "CRWV",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
+      "what_happened": "CoreWeave, a significant player in the AI cloud sector, has partnered with Bastille to enhance its security measures by implementing wireless countersurveillance at its AI data centers. This development is aimed at protecting customer data and AI intellectual property from wireless threats that escape traditional network defenses.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-25T12:37:48Z",
+      "first_seen_at": "2026-12-25T13:19:47Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
+          "url": "https://finance.yahoo.com/technology/ai/articles/week-cloud-ai-securing-ai-123748440.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-25T12:37:48Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "c00f3ea6cbaa",
       "ticker": "PLTR",
       "event_type": "M&A / Contract",
@@ -1405,38 +1440,38 @@
       ]
     },
     {
-      "id": "4df7ab09f6b8",
-      "ticker": "CRWD",
-      "event_type": "Guidance",
-      "sentiment": "Neutral",
+      "id": "f379a72e323c",
+      "ticker": "AVGO",
+      "event_type": "SEC Filing",
+      "sentiment": "Negative",
       "watch": false,
-      "materiality": 37,
+      "materiality": 36,
       "tier": "Low",
-      "headline": "CrowdStrike lifts earnings outlook as AI security spending is forecast to reach $221 billion",
-      "what_happened": "CrowdStrike lifts earnings outlook as AI security spending is forecast to reach $221 billion.",
+      "headline": "Broadcom files 10-K: Annual report",
+      "what_happened": "Broadcom files 10-K: Annual report.",
       "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
       "summary_method": "extractive",
-      "published_at": "2026-12-23T12:18:48Z",
-      "first_seen_at": "2026-12-23T13:40:45Z",
-      "is_new": false,
+      "published_at": "2026-12-17T02:55:54Z",
+      "first_seen_at": "2026-12-28T13:01:57Z",
+      "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-23 older than 4 days"
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "+10 restatement/material weakness/going concern",
+        "-44 older than 11 days"
       ],
       "sources": [
         {
-          "title": "CrowdStrike lifts earnings outlook as AI security spending is forecast to reach $221 billion - Traders Union",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU0RoU0xMRm95MU5aQVFKSkgwWklTWnhSNjliMmdOblZhVFVHb3BoT0dSZnVTMlNzbnZ2d3JWNkZOMlZKcW9QbU10QmM2QTBuajVMaWUxS0tUeFNnai13aDE5SXdmbVJtUGZDMlA3WV9GWUhQcXppN2FUNGF5UnV6RWhlZHNfdjhaMEFlUlRuRnZDZXF0N2c?oc=5",
-          "publisher": "Traders Union",
+          "title": "10-K: Annual report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "SEC EDGAR",
           "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-23T12:18:48Z",
-          "form": null,
-          "accession": null
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T02:55:54Z",
+          "form": "10-K",
+          "accession": "0001730168-26-000094"
         }
       ]
     },
@@ -1470,6 +1505,42 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-25T14:52:08Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "4df7ab09f6b8",
+      "ticker": "CRWD",
+      "event_type": "Guidance",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 34,
+      "tier": "Low",
+      "headline": "CrowdStrike lifts earnings outlook as AI security spending is forecast to reach $221 billion",
+      "what_happened": "CrowdStrike lifts earnings outlook as AI security spending is forecast to reach $221 billion.",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T12:18:48Z",
+      "first_seen_at": "2026-12-23T13:40:45Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-26 older than 5 days"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike lifts earnings outlook as AI security spending is forecast to reach $221 billion - Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU0RoU0xMRm95MU5aQVFKSkgwWklTWnhSNjliMmdOblZhVFVHb3BoT0dSZnVTMlNzbnZ2d3JWNkZOMlZKcW9QbU10QmM2QTBuajVMaWUxS0tUeFNnai13aDE5SXdmbVJtUGZDMlA3WV9GWUhQcXppN2FUNGF5UnV6RWhlZHNfdjhaMEFlUlRuRnZDZXF0N2c?oc=5",
+          "publisher": "Traders Union",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T12:18:48Z",
           "form": null,
           "accession": null
         }
@@ -1599,7 +1670,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Positive",
       "watch": false,
-      "materiality": 34,
+      "materiality": 31,
       "tier": "Low",
       "headline": "Aptiv Expands NVIDIA Collaboration with Global Channel Program and Broader Commercial Linux Support for Jetson",
       "what_happened": "SCHAFFHAUSEN, Switzerland, December 22, 2026--Aptiv PLC (NYSE: APTV), a global industrial technology company, today announced expanded collaboration with NVIDIA for commercial Yocto Project-based Linux to accelerate physical AI deployment at scale. This strategic collaboration enables customers to benefit from new Wind River Linux board support packages (BSPs) for NVIDIA Jetson Thor and Jetson Orin platforms, and…",
@@ -1613,7 +1684,7 @@
       "score_breakdown": [
         "base major_contract 70",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-26 older than 5 days"
+        "-29 older than 6 days"
       ],
       "sources": [
         {
