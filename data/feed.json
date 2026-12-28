@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T19:51:52Z",
+  "generated_at": "2026-12-28T20:30:16Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-28T19:51:52Z"
+    "end": "2026-12-28T20:30:16Z"
   },
   "source_health": [
     {
@@ -22,7 +22,7 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 200,
+      "items_fetched": 201,
       "errors": []
     },
     {
@@ -404,6 +404,41 @@
       ]
     },
     {
+      "id": "cbb61ec7cd1b",
+      "ticker": "PANW",
+      "event_type": "Earnings",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
+      "what_happened": "Palo Alto Networks’ (PANW) accelerating sales growth could push the stock higher in 2027 as businesses give artificial intelligence (AI) agents more responsibility. AI agent traffic across its network platform jumped ninefold, and Fiscal Q1 revenue growth accelerated 39% year-over-year to $3.44 billion, per the enterprise cybersecurity leader’s Q1 FY2027 earnings report.",
+      "key_numbers": [],
+      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T20:23:00Z",
+      "first_seen_at": "2026-12-28T20:30:16Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base earnings 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-accelerating-202300864.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T20:23:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "5f4bd08f1a67",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -417,7 +452,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-28T19:51:52Z",
+      "first_seen_at": "2026-12-28T20:30:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -778,7 +813,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-28T19:51:52Z",
+      "first_seen_at": "2026-12-28T20:30:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1243,7 +1278,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-28T19:51:52Z",
+      "first_seen_at": "2026-12-28T20:30:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1722,6 +1757,42 @@
       ]
     },
     {
+      "id": "f379a72e323c",
+      "ticker": "AVGO",
+      "event_type": "SEC Filing",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 36,
+      "tier": "Low",
+      "headline": "Broadcom files 10-K: Annual report",
+      "what_happened": "Broadcom files 10-K: Annual report.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T02:55:54Z",
+      "first_seen_at": "2026-12-28T20:30:16Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "+10 restatement/material weakness/going concern",
+        "-44 older than 11 days"
+      ],
+      "sources": [
+        {
+          "title": "10-K: Annual report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T02:55:54Z",
+          "form": "10-K",
+          "accession": "0001730168-26-000094"
+        }
+      ]
+    },
+    {
       "id": "2894fde6b0f8",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
@@ -1797,7 +1868,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 34,
+      "materiality": 31,
       "tier": "Low",
       "headline": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
       "what_happened": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks.",
@@ -1813,7 +1884,7 @@
         "+5 contains a quantified figure",
         "+5 disclosed value is large relative to the company",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-26 older than 5 days"
+        "-29 older than 6 days"
       ],
       "sources": [
         {
@@ -2353,43 +2424,6 @@
       ]
     },
     {
-      "id": "f5d9b1e953f8",
-      "ticker": "NET",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 28,
-      "tier": "Low",
-      "headline": "A $8.6 Billion Reason to Buy Cloudflare Stock Now",
-      "what_happened": "Cloudflare's landmark AI agreement could generate a major new source of compute revenue as demand for CPU capacity expands alongside AI agents",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-20T20:30:03Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-32 older than 7 days"
-      ],
-      "sources": [
-        {
-          "title": "A $8.6 Billion Reason to Buy Cloudflare Stock Now",
-          "url": "https://www.barchart.com/story/news/9372761/a-8-6-billion-reason-to-buy-cloudflare-stock-now?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-20T20:30:03Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "17ec9bd2a4d5",
       "ticker": "PLTR",
       "event_type": "Insider Trade",
@@ -2419,6 +2453,43 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-25T14:52:08Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "f5d9b1e953f8",
+      "ticker": "NET",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "A $8.6 Billion Reason to Buy Cloudflare Stock Now",
+      "what_happened": "Cloudflare's landmark AI agreement could generate a major new source of compute revenue as demand for CPU capacity expands alongside AI agents",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-20T20:30:03Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-35 older than 8 days"
+      ],
+      "sources": [
+        {
+          "title": "A $8.6 Billion Reason to Buy Cloudflare Stock Now",
+          "url": "https://www.barchart.com/story/news/9372761/a-8-6-billion-reason-to-buy-cloudflare-stock-now?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-20T20:30:03Z",
           "form": null,
           "accession": null
         }
