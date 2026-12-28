@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T20:30:16Z",
+  "generated_at": "2026-12-28T21:16:05Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
-    "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-28T20:30:16Z"
+    "start": "2026-12-28T21:00:00Z",
+    "end": "2026-12-28T21:16:05Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 49,
+      "items_fetched": 54,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 201,
+      "items_fetched": 213,
       "errors": []
     },
     {
@@ -417,7 +417,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-28T20:30:16Z",
+      "first_seen_at": "2026-12-28T21:16:05Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -452,7 +452,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-28T20:30:16Z",
+      "first_seen_at": "2026-12-28T21:16:05Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -475,6 +475,40 @@
       ]
     },
     {
+      "id": "7e1ecb0494c7",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
+      "what_happened": "The extended partnership will see Palo Alto's Prisma AIRS incorporated into Cognizant Secure AI Services",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T14:30:03Z",
+      "first_seen_at": "2026-12-28T21:16:05Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
+          "url": "https://www.barchart.com/story/news/9453448/cognizant-enhances-security-partnership-with-palo-alto-what-this-means-for-ctshs-security-apparatus?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T14:30:03Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "79763a8846fd",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -489,7 +523,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-28T13:05:01Z",
       "first_seen_at": "2026-12-28T14:12:45Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -523,7 +557,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-28T13:00:00Z",
       "first_seen_at": "2026-12-28T14:12:45Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -558,7 +592,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-27T22:53:00Z",
       "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -592,7 +626,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-27T22:23:00Z",
       "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -800,6 +834,60 @@
       ]
     },
     {
+      "id": "922a973cf6fd",
+      "ticker": "CRWD",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
+      "what_happened": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T19:02:00Z",
+      "first_seen_at": "2026-12-28T19:51:52Z",
+      "is_new": false,
+      "cluster_size": 3,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY3JNeC12M2owYXVuZHRfbkdBWnhvS0hzQWZxNFdPYjFFQ1AxTXVXb3ltRW5lbnNVUWdoUGRFVWIyRnVLSWQ2WE1FYTJrMVkwY3dvaXo3aS02Qm05SDRzTEdZM01hU2JETmUwV2NnTHBnaHc5YmhEYWZRbmlaQ0VrZjlneEJqSFdpaGJUU2JkR0o1ckc3T3I4LWtQNDJ0czdJcDM4SXVjWE9ndmJ3SjRhampsd1JhaUNZS1RObFZRSVpUOWxtTms1ejR1TFlBOElNNHIyQ0l2V0ZRaHNueEIzN09VVFhpaDh4ZmlkY29DcUZrclE?oc=5",
+          "publisher": "Stocktwits",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T19:02:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNW10bEdlaDlQN3RwOWF1X1BCbC1vUkZkZVBPRVBPQVk0VlFNQi1LdU9Mb2VUcnVVY1hvV201QWJ4eklqRmpDeUtvOTNEVDY2M2tVZnY2azQ2OVFqNHFZSTRCWFpKMWRxWWRFaV9Idkl1dmwwOXd4cld6UHoxN0Vua3lHcUpTYTlvZTZqeTRNaGlubmstQklMQjczMUFNaGROcHpHbV9RRlA2UkNQUUU4WXZIREZyMkk4dTdDb0MtOFZfUzFKZzhHUkFLSjFSWFF0U2lYUHNpVGNuem9rb2tlOWhhQjBrTUl2Z3VnU1l3?oc=5",
+          "publisher": "TradingView",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T19:02:47Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
+          "url": "https://stocktwits.com/news-articles/markets/equity/crowd-strike-ceo-says-anthropic-lost-one-big-bucket-of-trust-after-undisclosed-pc-inspection-tool/cNdMvNeRaag?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T19:02:47Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "fd531baf36dd",
       "ticker": "NVDA",
       "event_type": "Executive Statement",
@@ -813,7 +901,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-28T20:30:16Z",
+      "first_seen_at": "2026-12-28T21:16:05Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -848,7 +936,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-27T15:23:24Z",
       "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -883,7 +971,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-26T04:20:00Z",
       "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base ma_definitive 85",
@@ -1222,49 +1310,6 @@
       ]
     },
     {
-      "id": "922a973cf6fd",
-      "ticker": "CRWD",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
-      "what_happened": "That’s one big bucket,” the cybersecurity firm CEO wrote in a post on X after researchers found an encrypted component called Umber Finch in Claude Desktop",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T19:02:47Z",
-      "first_seen_at": "2026-12-28T19:51:52Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNW10bEdlaDlQN3RwOWF1X1BCbC1vUkZkZVBPRVBPQVk0VlFNQi1LdU9Mb2VUcnVVY1hvV201QWJ4eklqRmpDeUtvOTNEVDY2M2tVZnY2azQ2OVFqNHFZSTRCWFpKMWRxWWRFaV9Idkl1dmwwOXd4cld6UHoxN0Vua3lHcUpTYTlvZTZqeTRNaGlubmstQklMQjczMUFNaGROcHpHbV9RRlA2UkNQUUU4WXZIREZyMkk4dTdDb0MtOFZfUzFKZzhHUkFLSjFSWFF0U2lYUHNpVGNuem9rb2tlOWhhQjBrTUl2Z3VnU1l3?oc=5",
-          "publisher": "TradingView",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T19:02:47Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
-          "url": "https://stocktwits.com/news-articles/markets/equity/crowd-strike-ceo-says-anthropic-lost-one-big-bucket-of-trust-after-undisclosed-pc-inspection-tool/cNdMvNeRaag?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T19:02:47Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "d87b54e535fa",
       "ticker": "SHOP",
       "event_type": "Insider Trade",
@@ -1278,7 +1323,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-28T20:30:16Z",
+      "first_seen_at": "2026-12-28T21:16:05Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1313,7 +1358,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:29:42Z",
       "first_seen_at": "2026-12-28T18:53:53Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base insider_trade 40",
@@ -1347,7 +1392,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-28T17:22:48Z",
       "first_seen_at": "2026-12-28T18:02:26Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1380,7 +1425,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-28T16:02:36Z",
       "first_seen_at": "2026-12-28T17:14:20Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1413,7 +1458,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-28T12:21:31Z",
       "first_seen_at": "2026-12-28T13:01:57Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1446,7 +1491,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-28T06:51:29Z",
       "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1479,7 +1524,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-28T01:55:00Z",
       "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1512,7 +1557,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-27T23:35:00Z",
       "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1629,7 +1674,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-25T12:37:48Z",
       "first_seen_at": "2026-12-25T13:19:47Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -1655,7 +1700,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 40,
+      "materiality": 37,
       "tier": "Low",
       "headline": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA)",
       "what_happened": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA).",
@@ -1664,12 +1709,12 @@
       "summary_method": "extractive",
       "published_at": "2026-12-24T21:11:17Z",
       "first_seen_at": "2026-12-24T23:26:27Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-20 older than 72 hours"
+        "-23 older than 4 days"
       ],
       "sources": [
         {
@@ -1757,42 +1802,6 @@
       ]
     },
     {
-      "id": "f379a72e323c",
-      "ticker": "AVGO",
-      "event_type": "SEC Filing",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 36,
-      "tier": "Low",
-      "headline": "Broadcom files 10-K: Annual report",
-      "what_happened": "Broadcom files 10-K: Annual report.",
-      "key_numbers": [],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T02:55:54Z",
-      "first_seen_at": "2026-12-28T20:30:16Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base periodic_report 60",
-        "+10 primary source (SEC filing or company release)",
-        "+10 restatement/material weakness/going concern",
-        "-44 older than 11 days"
-      ],
-      "sources": [
-        {
-          "title": "10-K: Annual report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-17T02:55:54Z",
-          "form": "10-K",
-          "accession": "0001730168-26-000094"
-        }
-      ]
-    },
-    {
       "id": "2894fde6b0f8",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
@@ -1807,7 +1816,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-27T17:27:00Z",
       "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45",
@@ -2438,7 +2447,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-25T14:52:08Z",
       "first_seen_at": "2026-12-25T15:46:36Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base insider_trade 40",
