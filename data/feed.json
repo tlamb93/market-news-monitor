@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T16:12:49Z",
+  "generated_at": "2026-12-28T17:14:20Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-28T16:12:49Z"
+    "end": "2026-12-28T17:14:20Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 36,
+      "items_fetched": 42,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 186,
+      "items_fetched": 191,
       "errors": []
     },
     {
@@ -713,7 +713,7 @@
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-45 older than 19 days"
+        "-45 older than 20 days"
       ],
       "sources": [
         {
@@ -1117,6 +1117,39 @@
       ]
     },
     {
+      "id": "04da58c1bfd5",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin",
+      "what_happened": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T16:02:36Z",
+      "first_seen_at": "2026-12-28T17:14:20Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdktTSC0tZldQOFpEMkpGSkdoRG05S1BZRE5EOTMyZkpRUWtweHZDVVBCNUR3RnV2dHFLYmFGeVUtN01PZDlkTUNlNVhIN1dleWV6aklWNWQtNWVnWGQyb3FCSWllVmRNMHBvQUhKZXE0WHZjWXNQaXhHMDZiem9rZEh4empOUQ?oc=5",
+          "publisher": "Yahoo! Finance Canada",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T16:02:36Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "6fb30f879e78",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
@@ -1441,7 +1474,7 @@
       "event_type": "Guidance",
       "sentiment": "Negative",
       "watch": false,
-      "materiality": 40,
+      "materiality": 37,
       "tier": "Low",
       "headline": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative",
       "what_happened": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative.",
@@ -1456,7 +1489,7 @@
         "base guidance 90",
         "+5 contains a quantified figure",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-20 older than 72 hours"
+        "-23 older than 4 days"
       ],
       "sources": [
         {
@@ -1504,6 +1537,42 @@
           "published_at": "2026-12-23T22:25:00Z",
           "form": null,
           "accession": null
+        }
+      ]
+    },
+    {
+      "id": "f379a72e323c",
+      "ticker": "AVGO",
+      "event_type": "SEC Filing",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 36,
+      "tier": "Low",
+      "headline": "Broadcom files 10-K: Annual report",
+      "what_happened": "Broadcom files 10-K: Annual report.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T02:55:54Z",
+      "first_seen_at": "2026-12-28T17:14:20Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "+10 restatement/material weakness/going concern",
+        "-44 older than 11 days"
+      ],
+      "sources": [
+        {
+          "title": "10-K: Annual report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T02:55:54Z",
+          "form": "10-K",
+          "accession": "0001730168-26-000094"
         }
       ]
     },
@@ -1851,40 +1920,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T17:36:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "b405079fcb6b",
-      "ticker": "CRWD",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Insider trades: Micron, Broadcom, CrowdStrike among notable names (MU)",
-      "what_happened": "Insider trades: Micron, Broadcom, CrowdStrike among notable names (MU).",
-      "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-25T16:35:23Z",
-      "first_seen_at": "2026-12-25T17:18:27Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base insider_trade 40",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Insider trades: Micron, Broadcom, CrowdStrike among notable names (MU) - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMkRSb2N2VGNNcWhCbHdkZ3J6US1DT3JSc3VjUm1wcWZwekZfU0g3cHdjVklEcVFrcERwLWJma3dIci0zZmhxbjNZZG04S3N1bFhGaThHZklvYThzZE5RUDZ5ZVh2dkdjT1ljY3Z0Rl9IZTVJcWxMdE5RcHJfSGI2UjJOclAxUWl3QlpnRENqLVBvZ1ZDNGZSM1ZPOEc4VG16Z1E?oc=5",
-          "publisher": "Seeking Alpha",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-25T16:35:23Z",
           "form": null,
           "accession": null
         }
