@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T00:52:08Z",
+  "generated_at": "2026-12-28T11:52:43Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-26T00:52:08Z"
+    "end": "2026-12-28T11:52:43Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 73,
+      "items_fetched": 34,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 282,
+      "items_fetched": 165,
       "errors": []
     },
     {
@@ -45,8 +45,8 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 95,
-      "tier": "Critical",
+      "materiality": 82,
+      "tier": "High",
       "headline": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
       "what_happened": "Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced its intent to acquire Terra Security, a pioneer in agentic offensive security, to unite AI-powered offense and defense in one platform. Terra's agent swarms attack like real adversaries, chaining exploits across surfaces and exploiting business context at machine speed, safely in production.",
       "key_numbers": [],
@@ -61,7 +61,7 @@
         "+10 primary source (SEC filing or company release)",
         "+5 corroborated by 3+ distinct publishers",
         "+5 contains a quantified figure",
-        "-10 older than 24 hours"
+        "-23 older than 4 days"
       ],
       "sources": [
         {
@@ -302,8 +302,8 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 70,
-      "tier": "High",
+      "materiality": 64,
+      "tier": "Medium",
       "headline": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
       "what_happened": "Palo Alto Networks® (NASDAQ: PANW), the global AI cybersecurity leader, announced today its intent to acquire Clutch Security, a pioneer in Non-Human Identity (NHI) Security. Clutch discovers AI agents, maps their underlying non-human, agentic, and human identity relationships across endpoints, SaaS, and cloud environments, prevents identity threats in real time, and governs the lifecycle of these identities.",
       "key_numbers": [],
@@ -318,7 +318,7 @@
         "+10 primary source (SEC filing or company release)",
         "+5 corroborated by 3+ distinct publishers",
         "+5 contains a quantified figure",
-        "-35 older than 8 days"
+        "-41 older than 10 days"
       ],
       "sources": [
         {
@@ -404,12 +404,198 @@
       ]
     },
     {
+      "id": "2f5778484a9c",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide",
+      "what_happened": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-27T22:53:00Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide - Foreign Policy Journal",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNGo0aWNVRWJ4bGxQbmZCRGVodnE0RE9JWTduUktnRzhnakVmcjJPcHdkNGtiM2tEY2h5ZnBKcC1lYUJDVm5uVllLbzJQb2JXRHZLQ2JxcXotSVFtS2RDdmlqVXhkZDlTWm16OVhqRGl6ZHY0WnRHZ2VqMnhBNDNFYjZ5TFdxREFoYkxXWlhtVTlhMlpDb0J5UzNGeXJQbVZzYW1sS0dXT0FkWFE0MFFYd0FDN2lfNEhDb0dKZ25ibm1WbVJ2LXVzTkwtXy1FN1A2T1ZjWFlRVWR1SFhwZDNDekNrZU5URU4xaVln?oc=5",
+          "publisher": "Foreign Policy Journal",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-27T22:53:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "32537e053be3",
+      "ticker": "MSFT",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
+      "what_happened": "Steve Ballmer paid a record $2 billion for the Clippers in 2014. The NBA just sold a Las Vegas team with no players for $10.5 billion.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-27T22:23:00Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
+          "url": "https://247wallst.com/investing/2026/12/27/steve-ballmer-paid-a-record-2-billion-for-the-clippers-in-2014-and-said-it-doesnt-look-like-the-craziest-thing-ive-ever-acquired-the-nba-just-sold-a-las-vegas-team-for-10-5-billion-the-sam/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-27T22:23:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "423a0197d204",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security",
+      "what_happened": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-27T15:23:24Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security - The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HVDhnZzFWd0wxSUFIRGxLeGdzWTBnLTRZOUdESXVqQ0FOY3V6cEczUWxPeGFfMjNGQWRSdzFWZDZ4T0tiSTB4bUtLcTQ4cV9aVHVfUGlUWlFkUEFUVVBkLXVIVWkwQzZEaTR0aA?oc=5",
+          "publisher": "The Jerusalem Post",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-27T15:23:24Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "82ca85863ac3",
+      "ticker": "AVGO",
+      "event_type": "Earnings",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Broadcom files 8-K: Item 2.02 Results of Operations and Financial Condition; Item 8.01 Other Events",
+      "what_happened": "EX-99.1 2 avgo-11012026x8kxex99.htm EX-99.1 Document . Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend . • Revenue of $35.4 billion for the fourth quarter, up 97 percent from the prior year period . • GAAP operating income of $19.4 billion for the fourth quarter; Non-GAAP operating income of $23.6 billion for the fourth quarter . • GAAP diluted EPS of $3.22 for…",
+      "key_numbers": [
+        "PALO ALTO, Calif. – December 9, 2026 – Broadcom Inc. (Nasdaq: AVGO), a global technology leader that designs, develops and supplies semiconductor and infrastructure software solutions, today reported financial results…",
+        "In Q4, AI semiconductor revenue of $22.3 billion increased 245% year-over-year,” said Hock Tan, President and CEO of Broadcom Inc. “The robust growth continues in Q1 2027, and we expect AI semiconductor revenue of…",
+        "“Broadcom achieved record revenue and operating profit in Q4.",
+        "Revenue $ 35,442 $ 18,015 +97 % $ 35,442 $ 18,015 +97 % ."
+      ],
+      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-10T02:17:56Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base earnings 90",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-45 older than 18 days"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 2.02 Results of Operations and Financial Condition; Item 8.01 Other Events",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-10T02:17:56Z",
+          "form": "8-K",
+          "accession": "0001730168-26-000089"
+        }
+      ]
+    },
+    {
+      "id": "787dcdcf50ca",
+      "ticker": "PATH",
+      "event_type": "Earnings",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "UiPath files 8-K: Item 2.02 Results of Operations and Financial Condition; Item 8.01 Other Events",
+      "what_happened": "EX-99.1 2 path-20261031xex991.htm EX-99.1 Document . UiPath Reports Third Quarter Fiscal 2027 Financial Results .",
+      "key_numbers": [
+        "Revenue of $461 million increased 12 percent year-over-year .",
+        "ARR of $1.998 billion increased 12 percent year-over-year .",
+        "GAAP operating income of $80 million and non-GAAP operating income of $133 million .",
+        "Third Quarter Fiscal 2027 Financial Highlights . • Revenue of $461 million increased 12 percent year-over-year. • ARR of $1.998 billion as of October 31, 2026 increased 12 percent year-over-year. • Net new ARR of $60…"
+      ],
+      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-04T02:13:11Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base earnings 90",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-45 older than 24 days"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 2.02 Results of Operations and Financial Condition; Item 8.01 Other Events",
+          "url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/path-20261203.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-04T02:13:11Z",
+          "form": "8-K",
+          "accession": "0001734722-26-000053"
+        }
+      ]
+    },
+    {
       "id": "5f7dce1b8b72",
       "ticker": "QBTS",
       "event_type": "M&A / Contract",
       "sentiment": "Positive",
       "watch": false,
-      "materiality": 62,
+      "materiality": 56,
       "tier": "Medium",
       "headline": "D-Wave Quantum files 8-K: Item 7.01 Regulation FD Disclosure",
       "what_happened": "On December 16, 2026, D-Wave Quantum Inc. (“D-Wave” or the “Company”) announced that QuantumCT, a public-private partnership accelerating the adoption of quantum technologies in Connecticut, has entered into an agreement to purchase a D-Wave™ 17-qubit gate-model quantum computer for $15 million, becoming the company’s first gate-model system customer. Also on December 16, 2026, D-Wave announced that its first…",
@@ -426,7 +612,7 @@
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-38 older than 9 days"
+        "-44 older than 11 days"
       ],
       "sources": [
         {
@@ -472,269 +658,6 @@
       ]
     },
     {
-      "id": "95eac57277e7",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order",
-      "what_happened": "SpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027. Dell, which built servers for SpaceX’s Colossus 1 alongside Super Micro, needs a big US buyer more than Nvidia does",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-25T18:20:32Z",
-      "first_seen_at": "2026-12-26T00:52:08Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order",
-          "url": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?ref=yahoofinance&tlnk=yf-261225-wh23xgr5&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-25T18:20:32Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "b01f8bb93473",
-      "ticker": "CRWV",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
-      "what_happened": "CoreWeave, a significant player in the AI cloud sector, has partnered with Bastille to enhance its security measures by implementing wireless countersurveillance at its AI data centers. This development is aimed at protecting customer data and AI intellectual property from wireless threats that escape traditional network defenses.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-25T12:37:48Z",
-      "first_seen_at": "2026-12-25T13:19:47Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
-          "url": "https://finance.yahoo.com/technology/ai/articles/week-cloud-ai-securing-ai-123748440.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-25T12:37:48Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "fb0de2d1d4d4",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
-      "what_happened": "Palantir Technologies (NasdaqGS:PLTR) expanded its collaboration with Zeta Global and Tealium to focus on customer-specific AI models. The trio will combine Palantir Foundry with Tealium's real-time customer data tools and Zeta's proprietary intelligence for tailored model training.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-25T07:08:37Z",
-      "first_seen_at": "2026-12-26T00:52:08Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
-          "url": "https://finance.yahoo.com/technology/ai/articles/palantir-pltr-backs-customer-specific-070837429.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-25T07:08:37Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "8b149223af8f",
-      "ticker": "CRWD",
-      "event_type": "Executive Change",
-      "sentiment": "Negative",
-      "watch": true,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "CrowdStrike files 8-K: Item 5.02 Departure/Appointment of Certain Officers",
-      "what_happened": "On December 21, 2026, the Compensation Committee of the Board of Directors (the “ Committee ”) of CrowdStrike Holdings, Inc. (the “ Company ”) approved an amendment (the “ Amendment ”) to the CrowdStrike, Inc. Deferred Compensation Plan, as previously amended and restated as of January 1, 2024 (the “ DCP ” and together with the Amendment, the “ Amended DCP ”). The Amended DCP is a non-qualified deferred…",
-      "key_numbers": [
-        "Participants in the Amended DCP, who are members of a select group of management or highly compensated employees and are employed in the United States (unless otherwise determined by the administrator of the Amended…",
-        "Participants who defer Equity Awards will have the opportunity to elect during specified open window periods that up to 50% of the value of the deferred Equity Award will be deemed to be invested in a notional account…"
-      ],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-23T21:43:30Z",
-      "first_seen_at": "2026-12-23T21:43:30Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base officer_director_change 55",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 5.02 Departure/Appointment of Certain Officers",
-          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/tm2632608d1_8k.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-23T21:43:30Z",
-          "form": "8-K",
-          "accession": "0001104659-26-140602"
-        }
-      ]
-    },
-    {
-      "id": "82ca85863ac3",
-      "ticker": "AVGO",
-      "event_type": "Earnings",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Broadcom files 8-K: Item 2.02 Results of Operations and Financial Condition; Item 8.01 Other Events",
-      "what_happened": "EX-99.1 2 avgo-11012026x8kxex99.htm EX-99.1 Document . Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend . • Revenue of $35.4 billion for the fourth quarter, up 97 percent from the prior year period . • GAAP operating income of $19.4 billion for the fourth quarter; Non-GAAP operating income of $23.6 billion for the fourth quarter . • GAAP diluted EPS of $3.22 for…",
-      "key_numbers": [
-        "PALO ALTO, Calif. – December 9, 2026 – Broadcom Inc. (Nasdaq: AVGO), a global technology leader that designs, develops and supplies semiconductor and infrastructure software solutions, today reported financial results…",
-        "In Q4, AI semiconductor revenue of $22.3 billion increased 245% year-over-year,” said Hock Tan, President and CEO of Broadcom Inc. “The robust growth continues in Q1 2027, and we expect AI semiconductor revenue of…",
-        "“Broadcom achieved record revenue and operating profit in Q4.",
-        "Revenue $ 35,442 $ 18,015 +97 % $ 35,442 $ 18,015 +97 % ."
-      ],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-10T02:17:56Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base earnings 90",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-45 older than 15 days"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 2.02 Results of Operations and Financial Condition; Item 8.01 Other Events",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-10T02:17:56Z",
-          "form": "8-K",
-          "accession": "0001730168-26-000089"
-        }
-      ]
-    },
-    {
-      "id": "787dcdcf50ca",
-      "ticker": "PATH",
-      "event_type": "Earnings",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "UiPath files 8-K: Item 2.02 Results of Operations and Financial Condition; Item 8.01 Other Events",
-      "what_happened": "EX-99.1 2 path-20261031xex991.htm EX-99.1 Document . UiPath Reports Third Quarter Fiscal 2027 Financial Results .",
-      "key_numbers": [
-        "Revenue of $461 million increased 12 percent year-over-year .",
-        "ARR of $1.998 billion increased 12 percent year-over-year .",
-        "GAAP operating income of $80 million and non-GAAP operating income of $133 million .",
-        "Third Quarter Fiscal 2027 Financial Highlights . • Revenue of $461 million increased 12 percent year-over-year. • ARR of $1.998 billion as of October 31, 2026 increased 12 percent year-over-year. • Net new ARR of $60…"
-      ],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-04T02:13:11Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base earnings 90",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-45 older than 21 days"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 2.02 Results of Operations and Financial Condition; Item 8.01 Other Events",
-          "url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/path-20261203.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-04T02:13:11Z",
-          "form": "8-K",
-          "accession": "0001734722-26-000053"
-        }
-      ]
-    },
-    {
-      "id": "c9f08a6ad978",
-      "ticker": "IONQ",
-      "event_type": "SEC Filing",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 55,
-      "tier": "Medium",
-      "headline": "IonQ files 8-K: Item 3.02 Unregistered Sales of Equity Securities",
-      "what_happened": "On December 22, 2026, IonQ, Inc. (the “Company”) filed with the Securities and Exchange Commission (the “SEC”) a prospectus supplement to the prospectus included in the Company’s Registration Statement on Form S-3ASR filed with the SEC on February 26, 2025 (File No. 333-285279) (the “Registration Statement”), covering the resale by the selling stockholder of an aggregate of 3,450,179 shares of Company common stock,…",
-      "key_numbers": [
-        "The issuance of shares of common stock of the Company, par value $0.0001 per share, in connection with the transaction was made in reliance on the private offering exemption of Section 4(a)(2) of the Securities Act of…"
-      ],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T11:33:23Z",
-      "first_seen_at": "2026-12-22T11:33:23Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base offering 60",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 3.02 Unregistered Sales of Equity Securities",
-          "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/ionq-20261222.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-22T11:33:23Z",
-          "form": "8-K",
-          "accession": "0001193125-26-506080"
-        }
-      ]
-    },
-    {
       "id": "3326e21d794d",
       "ticker": "QBTS",
       "event_type": "M&A / Contract",
@@ -755,7 +678,7 @@
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-45 older than 17 days"
+        "-45 older than 19 days"
       ],
       "sources": [
         {
@@ -771,20 +694,65 @@
       ]
     },
     {
-      "id": "c00f3ea6cbaa",
-      "ticker": "PLTR",
+      "id": "b680a2606fd5",
+      "ticker": "AVGO",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 50,
       "tier": "Medium",
-      "headline": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA)",
-      "what_happened": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA).",
+      "headline": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.",
+      "what_happened": "Broadcom's growth in 2027 and 2028 will push the stock to new heights",
       "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-24T21:11:17Z",
-      "first_seen_at": "2026-12-24T23:26:27Z",
+      "published_at": "2026-12-26T04:20:00Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbHZXSG1TUUJtYkNVaWszQXFNZVN3U3JWaXdTazhUUWhLUWdKSmp6NFlSUTlvWXRqUGZ3YTU0aEFjMDZ1RVRPTXV6V0FrRVJZQk9vWWdKVUxHZnpDMDQzME96ZEE3VS1sakdaUEVtZ2M3Vm5WekpXSnpUbFQ1YmZMY01yWnNiQTVYQkMyank4X0NHTHBwZzFaRFZ3?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-26T04:20:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now",
+          "url": "https://www.fool.com/investing/2026/12/25/2027-is-about-to-be-a-banner-year-for-broadcom-the-time-to-buy-is-now/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-26T04:20:02Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "b01f8bb93473",
+      "ticker": "CRWV",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
+      "what_happened": "CoreWeave, a significant player in the AI cloud sector, has partnered with Bastille to enhance its security measures by implementing wireless countersurveillance at its AI data centers. This development is aimed at protecting customer data and AI intellectual property from wireless threats that escape traditional network defenses.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-25T12:37:48Z",
+      "first_seen_at": "2026-12-25T13:19:47Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -794,193 +762,12 @@
       ],
       "sources": [
         {
-          "title": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA) - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd2dlajY4ZG4wNkVPUG1IbDh3VlFscVdCQW1HblV1NGx5OHBFV1JBcVNfamZNVl85Mm1NaEU0OUY0RnZpTmp3MmJSN3ZCNF9td3pueDJhTm9XWmc0Nmp3c3BTb3haTzZFS1F2T09GZ0JMWFpTbXFkVjZPbHFWeW1iX0J4SnlZNkFfT0pGWm5YYV81SUZYU0c3TlJyNXlZTHNobzY2dS1QY2FOZHh3Q0NxTEltTG9RM1NOZHdtc0UwQVN1b1ZQVUhuT0dMMUwxMm9FbkHSAdcBQVVfeXFMUGsxeHlWQ1pHdExMc0Z0eHREc01vak04VEdrZnJsMDN2WWt6MmNEdkdSR3RBcVJzY2tXd3o4c09acENvaXFLaDJQQUNHWkpFWloyNE5YbnI4b1pmTzI1cFZ4aTIwb2pYODc3YXNSX1hhbjdsb0pzMC1GR3B1OHVZM29RUlRoR1N0dTA0MkZFYnJNSHVGZC1PdEk0eXY0VFlTSHVrdG50OFZNVVlsSjluRkJJZllhNGtRZ0plZjVnd1hJWlRVM2NLV3ZJaDFSaFU4a1c2YUMwTjg?oc=5",
-          "publisher": "Simply Wall St",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T21:11:17Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "a54523cdc280",
-      "ticker": "NVDA",
-      "event_type": "Guidance",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative",
-      "what_happened": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative.",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-24T16:20:00Z",
-      "first_seen_at": "2026-12-24T17:21:23Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDd2VWszUDk2WkctNjVLMFBtZUVsLWROeTJqQUx1cXA3ZnhGdWtta0FULUkxUjNoU0dYMmFvdEZ4eUVQTUlQcHBqc1MtMU1xRmE4LUJPckk1bUpYTW4zMXl3akc3S0JHN0NMS1QwY2ZmbjI1eDJxcm9HMTRvRGxBY2Z2SU9ySWRTcllWTk5MSGgyTF9zYV9V?oc=5",
-          "publisher": "Fortune",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T16:20:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "2a0dbbccb5fb",
-      "ticker": "CRWV",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
-      "what_happened": "SpaceX is reportedly on track to buy about $250 billion of Nvidia chips next year. That’s a problem for CoreWeave: SpaceX rents out GPUs from the same 1",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-24T13:00:47Z",
-      "first_seen_at": "2026-12-26T00:52:08Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
-          "url": "https://www.tikr.com/blog/coreweave-has-a-spacex-problem-same-1-7-gw-today-250-billion-of-nvidia-chips-reportedly-coming?ref=yahoofinance&tlnk=yf-261224-xjgxv3jf&.tsrc=rss",
+          "title": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
+          "url": "https://finance.yahoo.com/technology/ai/articles/week-cloud-ai-securing-ai-123748440.html?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-24T13:00:47Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "6abae4cd2188",
-      "ticker": "ZS",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "What Zscaler (ZS) Holders Bought Into",
-      "what_happened": "Zscaler spent 2026 talking about AI security with concrete launches like its Agentic SOC platform that ties together telemetry and specialist AI agents to hunt threats at machine speed. For Zscaler shareholders, the return from the start of the year was 30.2%, including dividends.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-24T09:12:06Z",
-      "first_seen_at": "2026-12-26T00:52:08Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "What Zscaler (ZS) Holders Bought Into",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/zscaler-zs-holders-bought-091206368.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T09:12:06Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "c84d9fa5d02e",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal",
-      "what_happened": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-23T22:25:00Z",
-      "first_seen_at": "2026-12-23T23:16:43Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal - Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMkozQXJJc1JYNHBoNGEtWWcyNW9fM2QxdDFZbEx6UUZqMUNITGRaMlNWTFVZbUs4Ymc5eS1Jc09iekJkam5aTGlyZUp2RHhxVDY4ZkZ4NFJQZkV4N2ZLZ3FzbXIzQUphc1BFcjVPb3JsMF85TUMtMGJndHNJZzByb0hOcXRIM09BcTdVd3RCYm52QmtsUzZJMzc1NXhEZzhUdXpjeTZZcFVDYU1aNkU4V19IUnY3Vmo3aGRsczZXVmphMHR3aGpneXNqSy1UeWp3R3BiWUFoWGp6RmhsWVhHazVUOVI5TWZyUUk2VDI4V29NZHNGbldFMjZkc2Z2OVFhTGE1eFUyUFdCMm1XcWNvaThIOA?oc=5",
-          "publisher": "Haaretz",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-23T22:25:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "4df7ab09f6b8",
-      "ticker": "CRWD",
-      "event_type": "Guidance",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "CrowdStrike lifts earnings outlook as AI security spending is forecast to reach $221 billion",
-      "what_happened": "CrowdStrike lifts earnings outlook as AI security spending is forecast to reach $221 billion.",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-23T12:18:48Z",
-      "first_seen_at": "2026-12-23T13:40:45Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "CrowdStrike lifts earnings outlook as AI security spending is forecast to reach $221 billion - Traders Union",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU0RoU0xMRm95MU5aQVFKSkgwWklTWnhSNjliMmdOblZhVFVHb3BoT0dSZnVTMlNzbnZ2d3JWNkZOMlZKcW9QbU10QmM2QTBuajVMaWUxS0tUeFNnai13aDE5SXdmbVJtUGZDMlA3WV9GWUhQcXppN2FUNGF5UnV6RWhlZHNfdjhaMEFlUlRuRnZDZXF0N2c?oc=5",
-          "publisher": "Traders Union",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-23T12:18:48Z",
+          "published_at": "2026-12-25T12:37:48Z",
           "form": null,
           "accession": null
         }
@@ -1012,7 +799,7 @@
         "base exec_change_c_suite 80",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-45 older than 15 days"
+        "-45 older than 18 days"
       ],
       "sources": [
         {
@@ -1047,7 +834,7 @@
       "score_breakdown": [
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
-        "-45 older than 16 days"
+        "-45 older than 19 days"
       ],
       "sources": [
         {
@@ -1112,7 +899,7 @@
       "score_breakdown": [
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
-        "-45 older than 21 days"
+        "-45 older than 24 days"
       ],
       "sources": [
         {
@@ -1218,12 +1005,221 @@
       ]
     },
     {
+      "id": "8b149223af8f",
+      "ticker": "CRWD",
+      "event_type": "Executive Change",
+      "sentiment": "Negative",
+      "watch": true,
+      "materiality": 47,
+      "tier": "Medium",
+      "headline": "CrowdStrike files 8-K: Item 5.02 Departure/Appointment of Certain Officers",
+      "what_happened": "On December 21, 2026, the Compensation Committee of the Board of Directors (the “ Committee ”) of CrowdStrike Holdings, Inc. (the “ Company ”) approved an amendment (the “ Amendment ”) to the CrowdStrike, Inc. Deferred Compensation Plan, as previously amended and restated as of January 1, 2024 (the “ DCP ” and together with the Amendment, the “ Amended DCP ”). The Amended DCP is a non-qualified deferred…",
+      "key_numbers": [
+        "Participants in the Amended DCP, who are members of a select group of management or highly compensated employees and are employed in the United States (unless otherwise determined by the administrator of the Amended…",
+        "Participants who defer Equity Awards will have the opportunity to elect during specified open window periods that up to 50% of the value of the deferred Equity Award will be deemed to be invested in a notional account…"
+      ],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T21:43:30Z",
+      "first_seen_at": "2026-12-23T21:43:30Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base officer_director_change 55",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-23 older than 4 days"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 5.02 Departure/Appointment of Certain Officers",
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/tm2632608d1_8k.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-23T21:43:30Z",
+          "form": "8-K",
+          "accession": "0001104659-26-140602"
+        }
+      ]
+    },
+    {
+      "id": "c9f08a6ad978",
+      "ticker": "IONQ",
+      "event_type": "SEC Filing",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 46,
+      "tier": "Medium",
+      "headline": "IonQ files 8-K: Item 3.02 Unregistered Sales of Equity Securities",
+      "what_happened": "On December 22, 2026, IonQ, Inc. (the “Company”) filed with the Securities and Exchange Commission (the “SEC”) a prospectus supplement to the prospectus included in the Company’s Registration Statement on Form S-3ASR filed with the SEC on February 26, 2025 (File No. 333-285279) (the “Registration Statement”), covering the resale by the selling stockholder of an aggregate of 3,450,179 shares of Company common stock,…",
+      "key_numbers": [
+        "The issuance of shares of common stock of the Company, par value $0.0001 per share, in connection with the transaction was made in reliance on the private offering exemption of Section 4(a)(2) of the Securities Act of…"
+      ],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T11:33:23Z",
+      "first_seen_at": "2026-12-22T11:33:23Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base offering 60",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-29 older than 6 days"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 3.02 Unregistered Sales of Equity Securities",
+          "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/ionq-20261222.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-22T11:33:23Z",
+          "form": "8-K",
+          "accession": "0001193125-26-506080"
+        }
+      ]
+    },
+    {
+      "id": "3d1d30368e75",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou",
+      "what_happened": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T06:51:29Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmp2SV9YQlNoMmUyV2ppUkFNTWFwa04zSUJiV3BCcXJuczgwLVRQLTYwdEo1Z3ktbGRYcDRvVF9sTm5DMXpTV3NHYy1iR1o1TlNwNHl0NGJRNTkwYU95RjNQUWlzeWJ4R2Z0T2FjWGRnUTY4dGxBekJ2NFp4SHpqYktpbnRJVVU?oc=5",
+          "publisher": "Benzinga",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T06:51:29Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "660d033af3eb",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Microsoft CEO Satya Nadella Says AI Progress Should Be Measured by Real-World Outcomes, Not Model Benchmarks",
+      "what_happened": "Microsoft CEO Satya Nadella Says AI Progress Should Be Measured by Real-World Outcomes, Not Model Benchmarks.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T01:55:00Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Satya Nadella Says AI Progress Should Be Measured by Real-World Outcomes, Not Model Benchmarks - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeThaQndYWnd2OFM2VnhUUVVQYUxGNmVxTXlOc0dINm9OV3VwenJGb1lnckpNQzZrQlJLNG11WVFqTm9idmh0RlhFamY1UUtvOGJRNWs0Z3JvX0dRWFVkeUZ0SzBqa3RfVUFDWVpXeDRUbDlQT1lVSjdYRmVFQTI4Wko0SHBjVE0xdFFrVEJVNzNnVHpwOEZ3eXVuWmZDWEtLNk52Tm0yN29KaWFIdjZmLTVhU1NEQU9LeGt3R09YZUNqd21LWHQxOWV1U0dyUG80N09kYk9yT2VLR1lId2RhQ202MzB3Vk5fNWh5cU5GRG9MSU43cUR6OTdVOGRjUnM?oc=5",
+          "publisher": "TradingView",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T01:55:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "07e0f790e68e",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Microsoft CEO Says AI Progress Alone Won't 'Make Society Better,' Stresses Human Control and Speed of Adoption",
+      "what_happened": "Microsoft CEO Says AI Progress Alone Won't 'Make Society Better,' Stresses Human Control and Speed of Adoption.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-27T23:35:00Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Says AI Progress Alone Won't 'Make Society Better,' Stresses Human Control and Speed of Adoption - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFNDkzNjM0NGxVMW11SU1aaktjd2dabk1QX1BxaTRaVl9xUUk3bEVSVTduR3NTN0gyOXJjc08tR2NJNWxjaXpVQWRZMlc5OWIxdlpxSjJIM2pvZFc0d3RLckZHMld1UE9taGR1dkRCY1pGclpEelE?oc=5",
+          "publisher": "BigGo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-27T23:35:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "2894fde6b0f8",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Microsoft CEO Satya Nadella has a confession about the AI boom; says: While often the scaling laws feel l",
+      "what_happened": "Microsoft CEO Satya Nadella has a confession about the AI boom; says: While often the scaling laws feel l.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-27T17:27:00Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Satya Nadella has a confession about the AI boom; says: While often the scaling laws feel l - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPeXVXa2IzNXl1aG1JLW1xRHAzUlB3bXRQRGI1VWFLV1VRanFHYVRqOVBETlVnVVJQNTNfQ09vM2JZWVJNYTNQdXlFbXNqTXZmalhRZ0lXWVRMOExqaE1jVlhjd0JCQVdxQl81YmFzeGJXbm5meUpFZXRFd056MGlnU3ZHNE90R3dueFVGVHdOcjlhZmo2ZmN4UWZYMy0xU2Y3QXhlX19kcDl0SU9zUUxiQjI2dmZFT2p6cC01bWx4dWlybHNpNFdycnkzcWRKWFhySHplOWJreTdnOERRZEQ2WkpIbzJ3VG1CbWNhNWJnenllNnFtUm96YWc3NE0zSmtSbllmdURKTnltdklPeExkdjV0TUFHLVhhV28tRVdpRXA4eng0dXkybUZfVEtMWmhuZEtNS3Z4ck53X0tObzhYRmVNU2ExOS0zUkYyYmUzOW1hUW1razZYelIwSnVXeUo2X3dEeGxIVXlhb0h5c0I1WjYtc2NERnhyVWpB0gGAA0FVX3lxTE5MaFlLcXpWdHB5eWk2cHdoNjB0Y1FfN2VNUTNzWGJwYkgxVDBXWkZMSDBreDVCTGhIUU5zMVRSVEhlWnU4NDBpam1FVnpSVVVQekxjSGVkTWtyZldMOUlOLVpQUDRlX1NqdGlxVXR0dmRNYWZRR01XMWdmSEMyTldEbVdXTHJvVFBrVnAyWTlubW8zVjJrcG9UMDgxVEY1RmlZMUR6dFB1SXhxZVNsdjE3WW5pOUU1X3RZTGFWQWhrb21RdFoxRUdscDN2MXZWMk92WklDUUV4TmlWUFk1bXVmb0hIbVNxSWgtbXJLTU5wQnh4dDFIOFlMa1VpWDF6SHpOZnk4dVdoaXkxdFpZa3kyT1psUFVtWU5nd0JoVVAtS3BWRExHXzJTcVBpNUJyTjJsX3ZnUTVHa0lDWUdmNHI5N2VmN29USjZpcE13Q19RU1VDY01odDV6RFVqWlE0OVpzamZCdm91dnVkMnFfOEczWjBkWDJiZ0ZoaGpqRmx3Sw?oc=5",
+          "publisher": "The Times of India",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-27T17:27:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "0d8aa28c2f07",
       "ticker": "NET",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 49,
+      "materiality": 45,
       "tier": "Medium",
       "headline": "Cloudflare files 8-K: Item 1.01 Entry into a Material Definitive Agreement; Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events",
       "what_happened": "On December 10, 2026, Cloudflare, Inc. (the “Company”) entered into an agreement (the “CPU Compute Infrastructure Agreement”) with a leading US-based AI company (“Customer”) pursuant to which the Company has agreed to provide Customer with CPU compute infrastructure services. The services will be provided in multiple tranches during 2027 and each tranche will have a commitment end date of 84 months from the…",
@@ -1244,7 +1240,7 @@
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
         "+5 disclosed value is large relative to the company",
-        "-41 older than 10 days"
+        "-45 older than 13 days"
       ],
       "sources": [
         {
@@ -1265,7 +1261,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 49,
+      "materiality": 45,
       "tier": "Medium",
       "headline": "CoreWeave files 8-K: Item 1.01 Entry into a Material Definitive Agreement; Item 2.03 Creation of a Direct Financial Obligation; Item 7.01 Regulation FD Disclosure",
       "what_happened": "EX-99.1 4 ex991ddtl45.htm EX-99.1 Document . CoreWeave Closes $4.3 Billion Investment-Grade Financing Facility, Further Capitalizing on the Strength of its Contracted Customer Demand .",
@@ -1286,7 +1282,7 @@
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
         "+5 disclosed value is large relative to the company",
-        "-41 older than 10 days"
+        "-45 older than 13 days"
       ],
       "sources": [
         {
@@ -1302,13 +1298,156 @@
       ]
     },
     {
+      "id": "c00f3ea6cbaa",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA)",
+      "what_happened": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA).",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-24T21:11:17Z",
+      "first_seen_at": "2026-12-24T23:26:27Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA) - Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd2dlajY4ZG4wNkVPUG1IbDh3VlFscVdCQW1HblV1NGx5OHBFV1JBcVNfamZNVl85Mm1NaEU0OUY0RnZpTmp3MmJSN3ZCNF9td3pueDJhTm9XWmc0Nmp3c3BTb3haTzZFS1F2T09GZ0JMWFpTbXFkVjZPbHFWeW1iX0J4SnlZNkFfT0pGWm5YYV81SUZYU0c3TlJyNXlZTHNobzY2dS1QY2FOZHh3Q0NxTEltTG9RM1NOZHdtc0UwQVN1b1ZQVUhuT0dMMUwxMm9FbkHSAdcBQVVfeXFMUGsxeHlWQ1pHdExMc0Z0eHREc01vak04VEdrZnJsMDN2WWt6MmNEdkdSR3RBcVJzY2tXd3o4c09acENvaXFLaDJQQUNHWkpFWloyNE5YbnI4b1pmTzI1cFZ4aTIwb2pYODc3YXNSX1hhbjdsb0pzMC1GR3B1OHVZM29RUlRoR1N0dTA0MkZFYnJNSHVGZC1PdEk0eXY0VFlTSHVrdG50OFZNVVlsSjluRkJJZllhNGtRZ0plZjVnd1hJWlRVM2NLV3ZJaDFSaFU4a1c2YUMwTjg?oc=5",
+          "publisher": "Simply Wall St",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T21:11:17Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "a54523cdc280",
+      "ticker": "NVDA",
+      "event_type": "Guidance",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative",
+      "what_happened": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative.",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-24T16:20:00Z",
+      "first_seen_at": "2026-12-24T17:21:23Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDd2VWszUDk2WkctNjVLMFBtZUVsLWROeTJqQUx1cXA3ZnhGdWtta0FULUkxUjNoU0dYMmFvdEZ4eUVQTUlQcHBqc1MtMU1xRmE4LUJPckk1bUpYTW4zMXl3akc3S0JHN0NMS1QwY2ZmbjI1eDJxcm9HMTRvRGxBY2Z2SU9ySWRTcllWTk5MSGgyTF9zYV9V?oc=5",
+          "publisher": "Fortune",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T16:20:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "c84d9fa5d02e",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 37,
+      "tier": "Low",
+      "headline": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal",
+      "what_happened": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T22:25:00Z",
+      "first_seen_at": "2026-12-23T23:16:43Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-23 older than 4 days"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal - Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMkozQXJJc1JYNHBoNGEtWWcyNW9fM2QxdDFZbEx6UUZqMUNITGRaMlNWTFVZbUs4Ymc5eS1Jc09iekJkam5aTGlyZUp2RHhxVDY4ZkZ4NFJQZkV4N2ZLZ3FzbXIzQUphc1BFcjVPb3JsMF85TUMtMGJndHNJZzByb0hOcXRIM09BcTdVd3RCYm52QmtsUzZJMzc1NXhEZzhUdXpjeTZZcFVDYU1aNkU4V19IUnY3Vmo3aGRsczZXVmphMHR3aGpneXNqSy1UeWp3R3BiWUFoWGp6RmhsWVhHazVUOVI5TWZyUUk2VDI4V29NZHNGbldFMjZkc2Z2OVFhTGE1eFUyUFdCMm1XcWNvaThIOA?oc=5",
+          "publisher": "Haaretz",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T22:25:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "4df7ab09f6b8",
+      "ticker": "CRWD",
+      "event_type": "Guidance",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 37,
+      "tier": "Low",
+      "headline": "CrowdStrike lifts earnings outlook as AI security spending is forecast to reach $221 billion",
+      "what_happened": "CrowdStrike lifts earnings outlook as AI security spending is forecast to reach $221 billion.",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T12:18:48Z",
+      "first_seen_at": "2026-12-23T13:40:45Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-23 older than 4 days"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike lifts earnings outlook as AI security spending is forecast to reach $221 billion - Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU0RoU0xMRm95MU5aQVFKSkgwWklTWnhSNjliMmdOblZhVFVHb3BoT0dSZnVTMlNzbnZ2d3JWNkZOMlZKcW9QbU10QmM2QTBuajVMaWUxS0tUeFNnai13aDE5SXdmbVJtUGZDMlA3WV9GWUhQcXppN2FUNGF5UnV6RWhlZHNfdjhaMEFlUlRuRnZDZXF0N2c?oc=5",
+          "publisher": "Traders Union",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T12:18:48Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "17ec9bd2a4d5",
       "ticker": "PLTR",
       "event_type": "Insider Trade",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
+      "materiality": 35,
+      "tier": "Low",
       "headline": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He’s Up $55 Million",
       "what_happened": "The paper gain looks like a masterstroke, but the date was not chosen the way it appears. A preset plan, a much bigger sale earlier in the year, and a quiet warning in the contract numbers complicate the story",
       "key_numbers": [],
@@ -1320,7 +1459,8 @@
       "cluster_size": 1,
       "score_breakdown": [
         "base insider_trade 40",
-        "+5 contains a quantified figure"
+        "+5 contains a quantified figure",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
@@ -1336,81 +1476,12 @@
       ]
     },
     {
-      "id": "c125eb2658b1",
-      "ticker": "AVGO",
-      "event_type": "SEC Filing",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Broadcom files 10-K: 10-K",
-      "what_happened": "Broadcom files 10-K: 10-K.",
-      "key_numbers": [],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T02:55:54Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base periodic_report 60",
-        "+10 primary source (SEC filing or company release)",
-        "+10 restatement/material weakness/going concern",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "10-K: 10-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-17T02:55:54Z",
-          "form": "10-K",
-          "accession": "0001730168-26-000094"
-        }
-      ]
-    },
-    {
-      "id": "b405079fcb6b",
-      "ticker": "CRWD",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 40,
-      "tier": "Low",
-      "headline": "Insider trades: Micron, Broadcom, CrowdStrike among notable names (MU)",
-      "what_happened": "Insider trades: Micron, Broadcom, CrowdStrike among notable names (MU).",
-      "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-25T16:35:23Z",
-      "first_seen_at": "2026-12-25T17:18:27Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base insider_trade 40"
-      ],
-      "sources": [
-        {
-          "title": "Insider trades: Micron, Broadcom, CrowdStrike among notable names (MU) - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMkRSb2N2VGNNcWhCbHdkZ3J6US1DT3JSc3VjUm1wcWZwekZfU0g3cHdjVklEcVFrcERwLWJma3dIci0zZmhxbjNZZG04S3N1bFhGaThHZklvYThzZE5RUDZ5ZVh2dkdjT1ljY3Z0Rl9IZTVJcWxMdE5RcHJfSGI2UjJOclAxUWl3QlpnRENqLVBvZ1ZDNGZSM1ZPOEc4VG16Z1E?oc=5",
-          "publisher": "Seeking Alpha",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-25T16:35:23Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "fc854af885c3",
       "ticker": "CRWD",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 40,
+      "materiality": 34,
       "tier": "Low",
       "headline": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
       "what_happened": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks.",
@@ -1426,7 +1497,7 @@
         "+5 contains a quantified figure",
         "+5 disclosed value is large relative to the company",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-20 older than 72 hours"
+        "-26 older than 5 days"
       ],
       "sources": [
         {
@@ -1457,7 +1528,7 @@
       "event_type": "Guidance",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 40,
+      "materiality": 34,
       "tier": "Low",
       "headline": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
       "what_happened": "Investing.com -- S&P Global Ratings lowered its long-term issuer credit rating on NVIDIA Corp. to ’AA-’ from ’AA’ on Tuesday, citing concerns about the company’s management and governance framework. The short-term issuer credit rating and commercial paper rating remain at ’A-1+’",
@@ -1471,7 +1542,7 @@
       "score_breakdown": [
         "base guidance 90",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-20 older than 72 hours"
+        "-26 older than 5 days"
       ],
       "sources": [
         {
@@ -1492,7 +1563,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Positive",
       "watch": false,
-      "materiality": 40,
+      "materiality": 34,
       "tier": "Low",
       "headline": "Nebius Wins $778M Israeli Government AI Computing Contract: Report",
       "what_happened": "Nebius Wins $778M Israeli Government AI Computing Contract: Report.",
@@ -1507,7 +1578,7 @@
         "base major_contract 70",
         "+5 contains a quantified figure",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-20 older than 72 hours"
+        "-26 older than 5 days"
       ],
       "sources": [
         {
@@ -1528,7 +1599,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Positive",
       "watch": false,
-      "materiality": 40,
+      "materiality": 34,
       "tier": "Low",
       "headline": "Aptiv Expands NVIDIA Collaboration with Global Channel Program and Broader Commercial Linux Support for Jetson",
       "what_happened": "SCHAFFHAUSEN, Switzerland, December 22, 2026--Aptiv PLC (NYSE: APTV), a global industrial technology company, today announced expanded collaboration with NVIDIA for commercial Yocto Project-based Linux to accelerate physical AI deployment at scale. This strategic collaboration enables customers to benefit from new Wind River Linux board support packages (BSPs) for NVIDIA Jetson Thor and Jetson Orin platforms, and…",
@@ -1542,7 +1613,7 @@
       "score_breakdown": [
         "base major_contract 70",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-20 older than 72 hours"
+        "-26 older than 5 days"
       ],
       "sources": [
         {
@@ -1563,7 +1634,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Positive",
       "watch": false,
-      "materiality": 40,
+      "materiality": 31,
       "tier": "Low",
       "headline": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
       "what_happened": "Cognizant (Nasdaq: CTSH) today announced the inclusion of Palo Alto Networks Prisma AIRS into Cognizant® Secure AI Services, extending protection for clients' AI systems across build-time, runtime, governance and compliance",
@@ -1577,7 +1648,7 @@
       "score_breakdown": [
         "base major_contract 70",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-20 older than 72 hours"
+        "-29 older than 6 days"
       ],
       "sources": [
         {
@@ -1608,7 +1679,7 @@
       "event_type": "Guidance",
       "sentiment": "Positive",
       "watch": false,
-      "materiality": 37,
+      "materiality": 31,
       "tier": "Low",
       "headline": "Palo Alto Networks (NASDAQ:PANW) Beats Guidance, Lifts Outlook and Plans an AI Deal",
       "what_happened": "Palo Alto Networks (NASDAQ:PANW) Beats Guidance, Lifts Outlook and Plans an AI Deal.",
@@ -1622,7 +1693,7 @@
       "score_breakdown": [
         "base guidance 90",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-23 older than 4 days"
+        "-29 older than 6 days"
       ],
       "sources": [
         {
@@ -1643,7 +1714,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 37,
+      "materiality": 31,
       "tier": "Low",
       "headline": "Leading Dems Urge DOJ to Consider Blocking Nvidia’s Acquisition of Hugging Face",
       "what_happened": "Leading Dems Urge DOJ to Consider Blocking Nvidia’s Acquisition of Hugging Face.",
@@ -1657,7 +1728,7 @@
       "score_breakdown": [
         "base ma_definitive 85",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-23 older than 4 days"
+        "-29 older than 6 days"
       ],
       "sources": [
         {
@@ -1678,7 +1749,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 37,
+      "materiality": 31,
       "tier": "Low",
       "headline": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens",
       "what_happened": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens.",
@@ -1692,7 +1763,7 @@
       "score_breakdown": [
         "base major_contract 70",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-23 older than 4 days"
+        "-29 older than 6 days"
       ],
       "sources": [
         {
@@ -1723,7 +1794,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 37,
+      "materiality": 31,
       "tier": "Low",
       "headline": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
       "what_happened": "The contract is part of approximately $67 million in aggregate contract value Exascale has signed since its Nasdaq listing in August 2026 The two companies also plan to validate SUNON’s cooling solutions for AI data centers HOUSTON, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Exascale Labs Holdings Inc. (Nasdaq: XLAB) (“Exascale”), a next-generation AI infrastructure provider operating a software-defined GPU compute platform…",
@@ -1738,7 +1809,7 @@
         "base major_contract 70",
         "+5 contains a quantified figure",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-23 older than 4 days"
+        "-29 older than 6 days"
       ],
       "sources": [
         {
@@ -1759,7 +1830,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 37,
+      "materiality": 31,
       "tier": "Low",
       "headline": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand",
       "what_happened": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand.",
@@ -1773,7 +1844,7 @@
       "score_breakdown": [
         "base major_contract 70",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-23 older than 4 days"
+        "-29 older than 6 days"
       ],
       "sources": [
         {
@@ -1789,12 +1860,46 @@
       ]
     },
     {
+      "id": "b405079fcb6b",
+      "ticker": "CRWD",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 30,
+      "tier": "Low",
+      "headline": "Insider trades: Micron, Broadcom, CrowdStrike among notable names (MU)",
+      "what_happened": "Insider trades: Micron, Broadcom, CrowdStrike among notable names (MU).",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-25T16:35:23Z",
+      "first_seen_at": "2026-12-25T17:18:27Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base insider_trade 40",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Insider trades: Micron, Broadcom, CrowdStrike among notable names (MU) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMkRSb2N2VGNNcWhCbHdkZ3J6US1DT3JSc3VjUm1wcWZwekZfU0g3cHdjVklEcVFrcERwLWJma3dIci0zZmhxbjNZZG04S3N1bFhGaThHZklvYThzZE5RUDZ5ZVh2dkdjT1ljY3Z0Rl9IZTVJcWxMdE5RcHJfSGI2UjJOclAxUWl3QlpnRENqLVBvZ1ZDNGZSM1ZPOEc4VG16Z1E?oc=5",
+          "publisher": "Seeking Alpha",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-25T16:35:23Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "026940df80d3",
       "ticker": "NVDA",
       "event_type": "Executive Change",
       "sentiment": "Neutral",
       "watch": true,
-      "materiality": 37,
+      "materiality": 28,
       "tier": "Low",
       "headline": "Nvidia reinstates Jensen Huang as CEO 11 days after resignation amid scandals",
       "what_happened": "Nvidia reinstates Jensen Huang as CEO 11 days after resignation amid scandals.",
@@ -1808,7 +1913,7 @@
       "score_breakdown": [
         "base exec_change_c_suite 80",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-23 older than 4 days"
+        "-32 older than 7 days"
       ],
       "sources": [
         {
@@ -1829,7 +1934,7 @@
       "event_type": "Guidance",
       "sentiment": "Positive",
       "watch": false,
-      "materiality": 37,
+      "materiality": 28,
       "tier": "Low",
       "headline": "Weekly Recap: Palo Alto Networks raises guidance and proposes Applied Compute deal",
       "what_happened": "Weekly Recap: Palo Alto Networks raises guidance and proposes Applied Compute deal.",
@@ -1843,7 +1948,7 @@
       "score_breakdown": [
         "base guidance 90",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-23 older than 4 days"
+        "-32 older than 7 days"
       ],
       "sources": [
         {
@@ -1864,7 +1969,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Positive",
       "watch": false,
-      "materiality": 37,
+      "materiality": 28,
       "tier": "Low",
       "headline": "IBM Wins $488M FAA ATLAS Legacy IT Modernization Contract",
       "what_happened": "IBM Wins $488M FAA ATLAS Legacy IT Modernization Contract.",
@@ -1879,7 +1984,7 @@
         "base major_contract 70",
         "+5 contains a quantified figure",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-23 older than 4 days"
+        "-32 older than 7 days"
       ],
       "sources": [
         {
@@ -1900,7 +2005,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 37,
+      "materiality": 28,
       "tier": "Low",
       "headline": "Israel's Sheba Medical Center announces partnership with Nvidia, days after chip giant said that it would",
       "what_happened": "Israel's Sheba Medical Center announces partnership with Nvidia, days after chip giant said that it would.",
@@ -1914,7 +2019,7 @@
       "score_breakdown": [
         "base major_contract 70",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-23 older than 4 days"
+        "-32 older than 7 days"
       ],
       "sources": [
         {
@@ -1935,7 +2040,7 @@
       "event_type": "Earnings",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 37,
+      "materiality": 28,
       "tier": "Low",
       "headline": "Nvidia, Broadcom, Microsoft and Micron Will Deliver “Half of the Expected 16% Growth” in S&P Earnings, Talkington Says",
       "what_happened": "Key TakeawaysBryn Talkington said on CNBC’s Halftime Report that Nvidia, Broadcom, Microsoft and Micron will supply 8 of the 16 points of S&P 500 earnings growth expected next year. She said Micron alone adds 2",
@@ -1950,7 +2055,7 @@
         "base earnings 90",
         "+5 contains a quantified figure",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-23 older than 4 days"
+        "-32 older than 7 days"
       ],
       "sources": [
         {
@@ -1966,432 +2071,12 @@
       ]
     },
     {
-      "id": "2ddf7c36aa8f",
-      "ticker": "AVGO",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Michael Burry Buys Broadcom Stock, Calling It a 'Natural Winner' in AI",
-      "what_happened": "Broadcom edged 0.07% lower Thursday, a day after the investor disclosed common shares and long-dated call options",
-      "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-24T17:37:00Z",
-      "first_seen_at": "2026-12-24T18:05:03Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base insider_trade 40",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Michael Burry Buys Broadcom Stock, Calling It a 'Natural Winner' in AI",
-          "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-buys-broadcom-stock-173700473.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T17:37:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "a95df591eef1",
-      "ticker": "AVGO",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400 - 24/7 Wall St",
-      "what_happened": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400 - 24/7 Wall St.",
-      "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-24T14:37:00Z",
-      "first_seen_at": "2026-12-24T15:27:52Z",
-      "is_new": false,
-      "cluster_size": 3,
-      "score_breakdown": [
-        "base insider_trade 40",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400 - 24/7 Wall St",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWHdwamxSUHJHMWVBSWFTWGtUeUFKREJSeWpMOTRxQlJsaTcwRVNfSjQ1LXFpajc1YldlcEdmZ3kwc0RvSUt4WXVJRExVVUl0YW9wVUFvYjYwVkRXclc5dk9menpDbDFBOTdBZmJwaGZabGF2RjlvVHZlMU5MRWRXQ1J5MEUxc1loNXFZZlRpM2tCTUV0ajNBOTJwSWJOUEQySjRJSEFoWFI?oc=5",
-          "publisher": "24/7 Wall St.",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T14:37:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400",
-          "url": "https://247wallst.com/investing/2026/12/24/broadcom-ceo-hock-tan-sells-17-million-of-avgo-stock-near-400/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-24T14:37:50Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400 - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTVMwT1FqM1hha0IxRWgwbGdlbFhZMnNpN3hYR1pYbG9URFo1R2ZjbjVYajI0YVdPWXR4VnZtUFN4eUZtY2UyQjN2UTFfM2lrM1pUc2N1dGNtemdXNTFTMjRZS3JleHVJSi13M0hueGFidVY3eE1veTZlRXNqbmxxY3Atay1HS3pLT2ZGYnB6UUFXNHdNa3lZ?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-24T14:37:50Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "f3aca1602caa",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking",
-      "what_happened": "Jensen Huang continues to take heavy fire despite beginning his public apology tour this week",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-24T13:32:53Z",
-      "first_seen_at": "2026-12-24T13:44:55Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcWc4cVdVMDNhXzFneGl3ZFZQeW1XcWdGaGVYbGhRZzA5VDBuVE5MUjlCUmVsS1RldDhBcEdyeENZVzZLNWlJcWRFaEp5LVVVZnRDZjBsMHIwSkEyLUlwQUpNTlJlZm1UT1FqaDVqZndJc2ZneWF4emZ0bjdMZWZZVmVDM1hwUnM2NGNBT29jTFZHbzJ4c0FIeUc4MUkzejZDTWtVLXhFRE1xdV8zQ053WHlfRVRnM0VzR3ZiZ0pBaVRTNXJXMDRCcC1hSl96SV9pLUNQWmRPRDBJV0YwX2ZHdF9KT0tpOTl1TUpoSzEzM0Q?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T13:32:53Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking",
-          "url": "https://finance.yahoo.com/markets/stocks/article/bradley-tusk-wants-nvidia-ceo-jensen-huang-out-and-mohamed-el-erian-says-he-should-stop-talking-133253716.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-24T13:32:53Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "057fc8b5efdc",
-      "ticker": "AVGO",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Broadcom (AVGO) CEO Tan sold 43,836 shares for $17.2M at an average $392.66",
-      "what_happened": "Broadcom (AVGO) CEO Tan sold 43,836 shares for $17.2M at an average $392.66.",
-      "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-24T11:04:01Z",
-      "first_seen_at": "2026-12-25T15:01:08Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base insider_trade 40",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Broadcom (AVGO) CEO Tan sold 43,836 shares for $17.2M at an average $392.66 - Quantisnow",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTHRpeDA5VzU3b0U3ajRUdmVNZ3FBSjdURFZVRjlpN1FTSDN1a190RFlPMThSbWVMcGI4aGNiVGlqT1ZjQzBzVFFmekcwQjVnOWxZd0JPTmFYSHNWOERhRlBpclU1bWJoaWQxOW9qX3gxcWhwMjU2Nk5BTnZhSVZ4LWZJbU0tU1UxLUp6RWExbHBJTWE5YXpNY0hR?oc=5",
-          "publisher": "Quantisnow",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T11:04:01Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "77f86d682bf6",
-      "ticker": "SHOP",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Cathie Wood Just Sold $10 Million of Shopify Across 2 ARK Funds",
-      "what_happened": "Cathie Wood’s ARK Invest sold 57,255 Shopify shares from two of its ETFs on Dec. 23, worth about $10 million at that day’s close",
-      "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-24T07:26:43Z",
-      "first_seen_at": "2026-12-26T00:52:08Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base insider_trade 40",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Cathie Wood Just Sold $10 Million of Shopify Across 2 ARK Funds",
-          "url": "https://www.tikr.com/blog/cathie-wood-just-sold-10-million-of-shopify-across-2-ark-funds?ref=yahoofinance&tlnk=yf-261224-mq6v4xx7&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T07:26:43Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "ee48c441970a",
-      "ticker": "SHOP",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "TSM Gets A $9M ARK Vote Of Confidence As Cathie Wood Trims Shopify And Anthropic",
-      "what_happened": "ARK Investment Management made six trades on Wednesday, buying shares worth $10.5 million and selling shares worth $11.8 million",
-      "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-24T03:48:58Z",
-      "first_seen_at": "2026-12-26T00:52:08Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base insider_trade 40",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "TSM Gets A $9M ARK Vote Of Confidence As Cathie Wood Trims Shopify And Anthropic",
-          "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-buy-tsm-sell-shopify-anthropic-crsp-stock-trades/cNdkLZMRa7Q?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T03:48:58Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "9697ede2e7a4",
-      "ticker": "PLTR",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
-      "what_happened": "Cathie Wood’s ARK Invest bought 944,962 shares of Archer Aviation (ACHR) on Tuesday, according to its daily trade disclosures. The purchase was worth about $2.7 million, based on the stock’s December 22 closing price of $2.89.",
-      "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-23T20:42:42Z",
-      "first_seen_at": "2026-12-23T21:01:38Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base insider_trade 40",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-buys-archer-204242437.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-23T20:42:42Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "059d9de78227",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Token Prices Are “Going to Go Way Up,” Says IBM’s CEO. That Would Rescue Microsoft and Amazon’s AI Payback",
-      "what_happened": "Key TakeawaysIBM CEO Arvind Krishna said token prices are “going to go way up” to justify the industry’s capital spending. Higher token prices would help Microsoft, Amazon and Alphabet earn back their data-center spending, mostly because the AI labs that rent their capacity could then afford to pay",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-23T13:39:57Z",
-      "first_seen_at": "2026-12-23T14:37:53Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Token Prices Are “Going to Go Way Up,” Says IBM’s CEO. That Would Rescue Microsoft and Amazon’s AI Payback",
-          "url": "https://www.tikr.com/blog/token-prices-are-going-to-go-way-up-says-ibms-ceo-that-would-rescue-microsoft-and-amazons-ai-payback?ref=yahoofinance&tlnk=yf-261223-4j9498m7&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-23T13:39:57Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "76abb06200fd",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Microsoft CEO warns AI’s advances risk a ‘permanent tax’ on businesses as they try to keep up with cybersecurity threats",
-      "what_happened": "“We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before.\"",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-23T12:30:00Z",
-      "first_seen_at": "2026-12-23T13:40:45Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft CEO warns AI’s advances risk a ‘permanent tax’ on businesses as they try to keep up with cybersecurity threats - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeXlENnllbm9zR3F4TU9PUklCUW50UGxndEZ4eG81T1lQZUtBajRWMU5SRkJtX3piczQwWHdlVjNlMmR5ZkxkUHRsRHY5WDhTektDUVJMWC1vZHdoOUNkNkotbllFX3BuMjZQTGZLTkpqQ3ctdENyeFAyeWVXT09pUEhFOWFLQzlSRm00QmZfMjg5RFN3OWJaRFBpNA?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-23T12:30:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO warns AI’s advances risk a ‘permanent tax’ on businesses as they try to keep up with cybersecurity threats",
-          "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-warns-ai-advances-123000642.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-23T12:30:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "380515b8a7ef",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Nvidia CEO Huang Says Naming Heir Would Hurt Morale. Why That’s Flawed.",
-      "what_happened": "Nvidia CEO Huang Says Naming Heir Would Hurt Morale. Why That’s Flawed.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-23T11:17:00Z",
-      "first_seen_at": "2026-12-23T11:36:04Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia CEO Huang Says Naming Heir Would Hurt Morale. Why That’s Flawed. - Barron's",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lb1hpdnJLbUtGbDhBM0xFdkhHelB2SjFpV25hOUdxcGtmNDFFVWpRaEV1TmRoaFZaVWxWYldZaHNGQTFPelNlbDBEX1VLc2c5b2xnQW9LbE5haExFekw0MUM3YTRLTklIekVlM1ZSQjMyaUs3aGVEbw?oc=5",
-          "publisher": "Barron's",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-23T11:17:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "aad8413acbc1",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Nvidia CEO Jensen Huang admits he hurt Americans, says: I hurt the American public, and it hurt them more",
-      "what_happened": "Nvidia CEO Jensen Huang admits he hurt Americans, says: I hurt the American public, and it hurt them more.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-23T07:21:00Z",
-      "first_seen_at": "2026-12-23T11:36:04Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia CEO Jensen Huang admits he hurt Americans, says: I hurt the American public, and it hurt them more - The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQSmF6TkM3dTN2S3ZhOWpaYTZFa3VsZjZZWUlWY0dBXzVlampzREdwSl9MM2g2b1RGYnlSTnFIaVBNcTUtaXF6MWJ6X2h1anpiY0t4YWpERE0xcnhULXNnSFpoLTZpdlozYmp6aFU1WkJEcTBKT2o2S0RTT01kc3kwcU1IOUctSUV1ZWdmSnpDZDBjX3BCTFFPb0d2LXNuSGFtRjBqQjJ5ZUY1MnBIMXBVVFFyVnoycWVYbGZFVnZJVWNvb09PVTY0R2h6d051aXM1ZlFqR2Q4UVBNV09vTktMSlRYTWlzU1RuOVlFTWVhckZiNEIwMEphZnRRRWlLNGI1VnNMS09pZ0V4U084dGxiMGJRMjlmNUx5NFJ4d0hkT0hyYUhUODNrZtIBrgJBVV95cUxQQ2JWaU91S3lXTGw3V3daYU9ZWW5hXy1aMF8xQmUxN2w3YW1XMy01LWZPcGtfRGhtU2FDUHQxVUFKRC1oY2tLdGE3Um96QTkxZ0t1S1BCMUtzcDY5MlVmejVuZS1zYkJ6eW12eEVEUDRxeVc1OG81MkN6blRGdnBUNzZvVnd5Z29vWUFBSG1VbkY2M01pb0lXaDBFVkMxenlYbzlXakN4Y2lEbGQ3M0dIWk5hQ1kySWlLWkN3MXZjOTZtWEhtNElhNVI3RF84YmJINnkweE9VZnplSHBQdlZkQVBWbTh2d1dKMzVIQWU1cktaTEdqUFkzRzFNV1duVE9PQUhHckljVEFBb0RoZFYxcy11OUtHODA2RDhuX08yLWFUQlJicEtZTmVDSXloUQ?oc=5",
-          "publisher": "The Times of India",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-23T07:21:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "f5d9b1e953f8",
       "ticker": "NET",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 34,
+      "materiality": 28,
       "tier": "Low",
       "headline": "A $8.6 Billion Reason to Buy Cloudflare Stock Now",
       "what_happened": "Cloudflare's landmark AI agreement could generate a major new source of compute revenue as demand for CPU capacity expands alongside AI agents",
@@ -2407,7 +2092,7 @@
         "+5 contains a quantified figure",
         "+5 disclosed value is large relative to the company",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-26 older than 5 days"
+        "-32 older than 7 days"
       ],
       "sources": [
         {
@@ -2423,47 +2108,12 @@
       ]
     },
     {
-      "id": "6a6affd545ab",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 34,
-      "tier": "Low",
-      "headline": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies",
-      "what_happened": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-20T03:22:16Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-26 older than 5 days"
-      ],
-      "sources": [
-        {
-          "title": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies - Pressenza - International Press Agency",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQalU0YlMtVWRSeWdyQkFKSWxDTUM1T2FvT2ExaHFqNDBUVDltYjdBTnhhcVNKaGx3ZG5fSC1EMHhMUlVQU0MtaUk0ZExuczJZVS1rZmZKSnFrMVVqZGZobnlKaWlHM1NuSHNZM21ucks2b0tXd195d2M1ZFhISTFkYVdrYmN0eGZXSHJVU1Q1WDVxNWdFTnhNZGtST2ZSQ2djOTFsRlRzOVpIV044aVRuTEgxWE9oUEpfTUh6RUZPV3MtMlFkNmo2TWpvNzNpQ2RNWExHWm4zaHd2dmFpT0lHOENNejZxMGtJQ1VFMg?oc=5",
-          "publisher": "Pressenza - International Press Agency",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-20T03:22:16Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "da2b62a5d5db",
       "ticker": "NVDA",
       "event_type": "Executive Statement",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 32,
+      "materiality": 26,
       "tier": "Low",
       "headline": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust",
       "what_happened": "Read the memo: Nvidia CEO Jensen Huang says he regrets 'personal failings' and tells staff he'll try to earn back trust.",
@@ -2478,7 +2128,7 @@
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
         "+5 contains a quantified figure",
-        "-23 older than 4 days"
+        "-29 older than 6 days"
       ],
       "sources": [
         {
@@ -2534,572 +2184,169 @@
       ]
     },
     {
-      "id": "87e07c31dc82",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 31,
-      "tier": "Low",
-      "headline": "Palantir Technologies (PLTR) Alumni Built AI Firm Acquired To Scale Federal Projects",
-      "what_happened": "Palantir Technologies (NasdaqGS:PLTR) alumni founded Foxtrot Professional Services, which has been acquired by Washington Harbour Partners. The deal centers on Foxtrot's AI engineering services used in commercial and federal projects built by former Palantir engineers.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-19T05:12:23Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-29 older than 6 days"
-      ],
-      "sources": [
-        {
-          "title": "Palantir Technologies (PLTR) Alumni Built AI Firm Acquired To Scale Federal Projects",
-          "url": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-alumni-built-051223070.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-19T05:12:23Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "d60975389f02",
-      "ticker": "MSFT",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 31,
-      "tier": "Low",
-      "headline": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer",
-      "what_happened": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-19T01:12:01Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-29 older than 6 days"
-      ],
-      "sources": [
-        {
-          "title": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer - KOB 4",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdktzQjRMQVQyR0J3WF9sS0FuVnJDZFBBQzR2RG5nUjloV3gtME41VFQtbkNWdzZ6b0IzeWlaLXIzdEc3VlFaRVQyUW5qdGIxMXRzM0VxdXptTVhxUzRrQ0k2eF9kS05JRWhtemQwYWl1NTRHZlg5MThrdjdEbURYS1pOVlR3Z2NfOUZiRUd5ZG1wQnM3Q2RHYUVZT0c0QU0?oc=5",
-          "publisher": "KOB 4",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-19T01:12:01Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "6a236b6902f1",
-      "ticker": "IREN",
+      "id": "2ddf7c36aa8f",
+      "ticker": "AVGO",
       "event_type": "Insider Trade",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 30,
+      "materiality": 25,
       "tier": "Low",
-      "headline": "IREN Has Ugly Balance-Sheet Headlines and Loud Critics—I’m Buying Anyway",
-      "what_happened": "Debt has exploded, shares have cratered, and critics are circling. Yet one investor sees the same filings as proof that IREN owns something its richer rivals can only rent, and he is adding to his position",
+      "headline": "Michael Burry Buys Broadcom Stock, Calling It a 'Natural Winner' in AI",
+      "what_happened": "Broadcom edged 0.07% lower Thursday, a day after the investor disclosed common shares and long-dated call options",
       "key_numbers": [],
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
-      "published_at": "2026-12-23T15:40:42Z",
-      "first_seen_at": "2026-12-26T00:52:08Z",
+      "published_at": "2026-12-24T17:37:00Z",
+      "first_seen_at": "2026-12-24T18:05:03Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
         "base insider_trade 40",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "IREN Has Ugly Balance-Sheet Headlines and Loud Critics—I’m Buying Anyway",
-          "url": "https://247wallst.com/investing/2026/12/23/iren-has-ugly-balance-sheet-headlines-and-loud-critics-im-buying-anyway/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-23T15:40:42Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "51596e31a018",
-      "ticker": "CRWD",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 28,
-      "tier": "Low",
-      "headline": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-      "what_happened": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T21:41:58Z",
-      "first_seen_at": "2026-12-18T22:17:38Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-32 older than 7 days"
-      ],
-      "sources": [
-        {
-          "title": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-          "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-stock.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T21:41:58Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "96e0ac5de35b",
-      "ticker": "AVGO",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 28,
-      "tier": "Low",
-      "headline": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise",
-      "what_happened": "Musk shot down the report in two words, but analysts had already pointed to a mystery customer inside Broadcom's books. Follow the clues, and the financing pressure behind SpaceX's AI ambitions, to see why the denial may not settle anything",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T16:37:31Z",
-      "first_seen_at": "2026-12-18T18:52:15Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-32 older than 7 days"
-      ],
-      "sources": [
-        {
-          "title": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise",
-          "url": "https://247wallst.com/investing/2026/12/18/elon-musk-says-not-true-on-spacex-ai-chip-deal-with-broadcom-wall-street-has-good-reason-to-think-otherwise/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T16:37:31Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "4ecd6dd34e73",
-      "ticker": "QBTS",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 28,
-      "tier": "Low",
-      "headline": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
-      "what_happened": "D-Wave's bookings are exploding and analysts see more than double the upside, yet the cash pile keeps shrinking and shares keep multiplying. One fourth-quarter delivery could tip the stock toward a very different verdict",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T15:27:33Z",
-      "first_seen_at": "2026-12-18T16:04:05Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
         "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-32 older than 7 days"
-      ],
-      "sources": [
-        {
-          "title": "Hold D-Wave Quantum Near Current Levels: $503.4M in Cash Buys Time, But $55.9M in Quarterly OpEx Bites",
-          "url": "https://247wallst.com/investing/2026/12/18/hold-d-wave-quantum-near-current-levels-503-4m-in-cash-buys-time-but-55-9m-in-quarterly-opex-bites/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T15:27:33Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "55c01c6ae35b",
-      "ticker": "IBM",
-      "event_type": "Earnings",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 28,
-      "tier": "Low",
-      "headline": "Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM)",
-      "what_happened": "Voya Investment Management released its third-quarter 2026 investor letter for its “Voya Large Cap Value Fund.” The letter cna be downloaded here. Large-cap equities rose in Q3 2026, while mid- and small-cap indices declined, with value stocks generally outperforming growth.",
-      "key_numbers": [],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T14:13:49Z",
-      "first_seen_at": "2026-12-18T14:33:09Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base earnings 90",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-32 older than 7 days"
-      ],
-      "sources": [
-        {
-          "title": "Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM) - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON2VyaDUzS2Q2RDhBS1BuejY5MWJVLU1wSTQ0M1RFcXRhM1MxR3BkcTdzR0N3Q0lkRDJWZUktR1h2NXFxZ2hkaDY4RkdNNkVGbnp4bXo2U0ZvVGNHOUg0VTg2VmxEVVFIa0VHRzZxOVBuNlpNR3Yta25vMlQ1UDNCZEFMY1dtNnBVbVBzNFZ3OHZuSGltRXNpQUl2aFRmaHBNSm9zQ2NvbGxjOWc0?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T14:13:49Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Disappointing Q2 Earnings and Software Weakness Drag Down International Business Machines (IBM)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/disappointing-q2-earnings-software-weakness-141349237.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-18T14:13:49Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "3ffb13f79d04",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 28,
-      "tier": "Low",
-      "headline": "Palo Alto Networks clutches ninth acquisition of the year",
-      "what_happened": "Palo Alto Networks clutches ninth acquisition of the year.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-18T12:02:14Z",
-      "first_seen_at": "2026-12-19T00:08:49Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-32 older than 7 days"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks clutches ninth acquisition of the year - SDxCentral",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRk5lbWdmX3hudVE0UzkyVWZadTlaRnd6TDZMZEpUUGl0TDVDbmtMYTRwOGpSVHNPbm5YOFBXSHRscWIyOGgxVmRLMFd6U2lEY09lME5IVGlEWTY0bzBmVHJQemptTFNBX0VrSk5URUl6eTYxUzdRY2w1VXhId3A1Zk9sVzNwUmg0T0tNWGdGVXRYSlFU?oc=5",
-          "publisher": "SDxCentral",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-18T12:02:14Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "05d0f0a16844",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
-      "what_happened": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T19:34:03Z",
-      "first_seen_at": "2026-12-22T21:43:36Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45",
         "-20 older than 72 hours"
       ],
       "sources": [
         {
-          "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says - New Hampshire Union Leader",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObmFqUHBOWXhhVEJ2WmhiS3kwLVh0M2FlRTM2b1FMUUYtSzVLVktJejJoSzl1SXpIYlN0Y3FLM19VXzkxMF90V2dkcmt2TGhDc1p3cWVTU0xsSlBRZzJuY3ljRnRvVmY5SHM2NGpueU5kbFNjT3MxU0hpZlRPMmI1cnR2TjdEUUp4UTNJaW1udXlaYUtPekJpM0xlaWpoVmlNVFdydnBnaWJtdHJCRWZ0XzNyYkIzejR0ZFNHY0VlVGdtXzAtV0dHb2RXRFUwaTNfSVZN?oc=5",
-          "publisher": "New Hampshire Union Leader",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T19:34:03Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says - The Standard (HK)",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUjFqalQ4SWt6RDVEeWZobVlfWkxFSnZBVWEycjFCcENMaTByM2lDUlpPT3pnbzNITmJxVnhaOUJUbVNpcWVIajcteGc3Uk9Jbi1BSzFLN2RhVi1JS0hHQUp0Rk01eHVfN21xSlJiR21yR3EzVUdtVnlxQ1JEQnJHcG1QdlZicVlKT19lUDFwRk1SbktIOWYydWhnLTZEdzJ1RXRBQzFnSVJHakxRNmdSODZ5SnJFVXlLaFFjeVNFSUdVamM?oc=5",
-          "publisher": "The Standard (HK)",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T20:41:56Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "2d66cac92d8d",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
-      "what_happened": "Nvidia CEO Jensen Huang says the company's new business for regional neoclouds could become one of the biggest recurring models in the world",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T17:52:34Z",
-      "first_seen_at": "2026-12-22T18:18:41Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-were-going-to-build-one-of-the-largest-recurring-revenue-businesses-in-the-world-175234871.html?.tsrc=rss",
+          "title": "Michael Burry Buys Broadcom Stock, Calling It a 'Natural Winner' in AI",
+          "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-buys-broadcom-stock-173700473.html?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-22T17:52:34Z",
+          "published_at": "2026-12-24T17:37:00Z",
           "form": null,
           "accession": null
         }
       ]
     },
     {
-      "id": "f1c267b91ff8",
-      "ticker": "QBTS",
-      "event_type": "Executive Statement",
+      "id": "a95df591eef1",
+      "ticker": "AVGO",
+      "event_type": "Insider Trade",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 25,
       "tier": "Low",
-      "headline": "D-Wave CEO warns quantum computers could break today's encryption in just 5 to 7 years",
-      "what_happened": "A big breakthrough could be coming soon on the quantum computing front",
+      "headline": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400 - 24/7 Wall St",
+      "what_happened": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400 - 24/7 Wall St.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
-      "published_at": "2026-12-22T17:37:39Z",
-      "first_seen_at": "2026-12-22T18:18:41Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "D-Wave CEO warns quantum computers could break today's encryption in just 5 to 7 years",
-          "url": "https://finance.yahoo.com/technology/article/d-wave-ceo-warns-quantum-computers-could-break-todays-encryption-in-just-5-to-7-years-173739673.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T17:37:39Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "b38bf7caab94",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access",
-      "what_happened": "In a year-end message to employees, Huang argued that AI accessibility and safety can coexist as OpenAI and Anthropic impose new limits",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T14:22:27Z",
-      "first_seen_at": "2026-12-22T14:27:31Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access",
-          "url": "https://www.ibtimes.com/jensen-huang-defends-open-ai-access-3811162?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T14:22:27Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang Says 'AI Is For All Of Us.' OpenAI And Anthropic Are Tightening Access. - International Business Times",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JMXZkOG9FMEFGRjA2RTRXd0RQTWhFQWVTd0JPNWE5Y2RFWUJ2U1FwRWRvdUpLMnYtbGZrOUtSeERDcmtPSVhlYWh3Y1FyRm5QLTUzUWJEZldydWF6TjZaVVJpeTV5b1g0Si1GSzN0VHV4M2lMSlE?oc=5",
-          "publisher": "International Business Times",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T14:22:27Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "53703a34b755",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Nvidia CEO Jensen Huang says ‘practically free’ AI models crucial to fighting cyber threats | Hindustan Times",
-      "what_happened": "Nvidia CEO Jensen Huang says ‘practically free’ AI models crucial to fighting cyber threats | Hindustan Times.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T11:01:40Z",
-      "first_seen_at": "2026-12-22T11:33:23Z",
+      "published_at": "2026-12-24T14:37:00Z",
+      "first_seen_at": "2026-12-24T15:27:52Z",
       "is_new": false,
       "cluster_size": 3,
       "score_breakdown": [
+        "base insider_trade 40",
+        "+5 contains a quantified figure",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400 - 24/7 Wall St",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWHdwamxSUHJHMWVBSWFTWGtUeUFKREJSeWpMOTRxQlJsaTcwRVNfSjQ1LXFpajc1YldlcEdmZ3kwc0RvSUt4WXVJRExVVUl0YW9wVUFvYjYwVkRXclc5dk9menpDbDFBOTdBZmJwaGZabGF2RjlvVHZlMU5MRWRXQ1J5MEUxc1loNXFZZlRpM2tCTUV0ajNBOTJwSWJOUEQySjRJSEFoWFI?oc=5",
+          "publisher": "24/7 Wall St.",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T14:37:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400",
+          "url": "https://247wallst.com/investing/2026/12/24/broadcom-ceo-hock-tan-sells-17-million-of-avgo-stock-near-400/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-24T14:37:50Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400 - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTVMwT1FqM1hha0IxRWgwbGdlbFhZMnNpN3hYR1pYbG9URFo1R2ZjbjVYajI0YVdPWXR4VnZtUFN4eUZtY2UyQjN2UTFfM2lrM1pUc2N1dGNtemdXNTFTMjRZS3JleHVJSi13M0hueGFidVY3eE1veTZlRXNqbmxxY3Atay1HS3pLT2ZGYnB6UUFXNHdNa3lZ?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-24T14:37:50Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "f3aca1602caa",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking",
+      "what_happened": "Jensen Huang continues to take heavy fire despite beginning his public apology tour this week",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-24T13:32:53Z",
+      "first_seen_at": "2026-12-24T13:44:55Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
         "base executive_statement 45",
         "-20 older than 72 hours"
       ],
       "sources": [
         {
-          "title": "Nvidia CEO Jensen Huang says ‘practically free’ AI models crucial to fighting cyber threats | Hindustan Times - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNakR4b2trbzg1eTBwM0hqT2lIQ3A5cGJucS1ncF8xcnA3OVRzbXgtOG1SUVpXVmMyVjA2QXRIMlh1VDRnVkx0OEhQa2pOQ3hkckxTNU9vczc0cER2cE9zSU5MQ0tVWnAtbUd4MEJWcDE2aDlRXzQ1T3Y2MmJ6OE04TmRyZEktaFFNeGE5REVLMHd2N1l6QjZyNmxCZXVfRE9kQjEySU1mLXU0azJteFJHRlV6V1Y3SnBzOHVRaTZkMFhzeXFYMEtzU3dUYy1nOXNoRjY5TFRzdG1yekdZUl9icUVnWDBBUXJWX3dKT3Z3ZzljUdIB9wFBVV95cUxPbGZDNDgxT2pyd1VXdzI3MmE2Z1djbHBCWDE5dXlzWEhrYUNBT3lFY0pmRW5aS2ZZenc3WFJEcWl1N3lWN0pwZUQyTzJZV1Jfdkk1bHVTV21DeDJUZU10SVRTRlNFbzhLNkkyUEJBeFh4OHRDUzhZSEF6aU9CbVktMXdrV1QxX1o4dUZkbGxNQ1FWd3B1SHJSQktZZEhBeWhWNzkxZmZJdEo1NEd2TXhrN04xVDhIRGNHTzNWaXhwR09ieVpfSzEzZmhQTkxpS1RnZkpUempYNVVYSUt5QTExbUlkbGY0U21fZFFsdTg0S3JKdi1tR29B?oc=5",
-          "publisher": "Hindustan Times",
+          "title": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcWc4cVdVMDNhXzFneGl3ZFZQeW1XcWdGaGVYbGhRZzA5VDBuVE5MUjlCUmVsS1RldDhBcEdyeENZVzZLNWlJcWRFaEp5LVVVZnRDZjBsMHIwSkEyLUlwQUpNTlJlZm1UT1FqaDVqZndJc2ZneWF4emZ0bjdMZWZZVmVDM1hwUnM2NGNBT29jTFZHbzJ4c0FIeUc4MUkzejZDTWtVLXhFRE1xdV8zQ053WHlfRVRnM0VzR3ZiZ0pBaVRTNXJXMDRCcC1hSl96SV9pLUNQWmRPRDBJV0YwX2ZHdF9KT0tpOTl1TUpoSzEzM0Q?oc=5",
+          "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-22T11:01:40Z",
+          "published_at": "2026-12-24T13:32:53Z",
           "form": null,
           "accession": null
         },
         {
-          "title": "Nvidia CEO Jensen Huang says company has drawn up a succession plan for emergencies | Hindustan Times - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOHRKckFwZ1haeVh5YjVQUU8xelBnUGFuSzRPeG9FMVhpVVUtZXZZTmExOVJSRmhQNnNPdWswWlBvMWtvQ3FDZFYyc1Zpd1pKT0JWak1FTmdpZXR0SUU3V2dOX0l4T2NreHo1eGF6bGtjeWZqX05lOGFUcVBCYUk4NUw3aGJHZkJuMUpPREhPblVxQkZfQ29hTExsMlhNcTFNSlhVUjI2bFZFYnRmaUpFMGZXTkdEUm9KRUw4YjhWdWZzQ2xGUnFRaEZZLTJmLV9jZGhRbmhwdGVPakRRMTIxR3hQSDR6bmQyLVHSAe8BQVVfeXFMTWtrdDhzeW9XZWQ3TXY5dHo5aXVFaUdRTnV3RXdaMGtjVkg4X05KbHFsQ3JQd05SSG1YcnN3MzdlbG5VTjNuQ0hkU2pDcmxXS3E0cTZtWE5CLUdsZ0t4SW8xbTJyWDJmSjAyOWk3SmE3UkhaUzJGb3dMcVBTdjB1OEhZX29HT2c2S2N2QlpDbGxYdG45a1VBY0ptOGZkaEIyMXY2SVBWYTNueDNlWExJTXlnS1ZLN1ZpTnRMX3liYWhObThBbWV4WGRsZGt6dlF0UDVFTTRCWU1ySzFaUHRtZ3dnRzQycjJsNlM0bTZkVDg?oc=5",
-          "publisher": "Hindustan Times",
+          "title": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking",
+          "url": "https://finance.yahoo.com/markets/stocks/article/bradley-tusk-wants-nvidia-ceo-jensen-huang-out-and-mohamed-el-erian-says-he-should-stop-talking-133253716.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
           "role": "secondary",
           "kind": "news",
-          "published_at": "2026-12-22T18:14:58Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Has Nvidia finally drawn up a succession plan? Here's what CEO Huang said - Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUzJQS2hjeUtjVEhNNzhRaFdOVXZPRVhfaE02Z2d4a1kzVzBOeXdRQ2I1UW5Sek4wYThtX0kwTURLZWpiSWhPZVNsZzBnb3lxNDdLa0hwemtmODdrcDZZS1dYSkxLRVdzekVUVWttNi1UVUpoUkJyRmZrUzZ6SHpHMHNKTElJSURkaGdNN2g3QkliaGVkRVgtZl9FMXAtQW9VdGswMVRfZ29QWkNLc05zWmR2T2d3dURHdld6bkdzaHFsYTjSAcgBQVVfeXFMUHBUWXB2Y1hCZ3NDcTFzSHVWZ3BxeFBENHBaMXFZZEI3VkFxTzNMcnNHYngtMWItUkY0MzJrRFBPQlc4STAtVXNsOG5ndlcyb09DYnRobXBXeXVIeUctd0ZNNFdTVVZjanFTYmtNQkhydl9kUzN2YkdsUlJVX2ZEZl9JdVRhZkl4ei1HMzRPUWFmSTFrUk1mUVlSUjdGUklqamJkamFESmZyVzU5OUJpMTNMV1NsY0x5SVZGMzRlaUxJSFlHMl8tQU8?oc=5",
-          "publisher": "Business Standard",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-23T04:44:36Z",
+          "published_at": "2026-12-24T13:32:53Z",
           "form": null,
           "accession": null
         }
       ]
     },
     {
-      "id": "2d405737c7ae",
-      "ticker": "AVGO",
-      "event_type": "Guidance",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Broadcom Earnings Review: Strong AI Chip Growth Drives 2027 Guidance Higher",
-      "what_happened": "Broadcom Earnings Review: Strong AI Chip Growth Drives 2027 Guidance Higher.",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T11:00:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "Broadcom Earnings Review: Strong AI Chip Growth Drives 2027 Guidance Higher - Morningstar",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcF9pV20yYUJ0cExQRjhGVm5VaFN0WmtlQzJiRkYwbGRwekRvZmJCOFRJX05EdHhFZkZ6N00zLWZuMnhWTTZEaXFaTjJROTlqNE9CNm1XTnB2S3c4bUNxel9IVFRnZUJTaEczLUVCOUpRSlRRMnZqd1hqOHJYLWN6SGM5a1VJd21TUld2VEVIbm5jdHltVnhwaGYxcTkybFBfNlhIU2RjMEdjYUlUMlE?oc=5",
-          "publisher": "Morningstar",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-17T11:00:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "6cadd1609012",
-      "ticker": "AVGO",
+      "id": "6a6affd545ab",
+      "ticker": "PLTR",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 25,
       "tier": "Low",
-      "headline": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
-      "what_happened": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers.",
+      "headline": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies",
+      "what_happened": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies.",
       "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-17T09:21:17Z",
-      "first_seen_at": "2026-12-18T11:34:54Z",
+      "published_at": "2026-12-20T03:22:16Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
       "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
-        "+5 contains a quantified figure",
         "capped at 60 (no primary source or tier-1 outlet)",
         "-35 older than 8 days"
       ],
       "sources": [
         {
-          "title": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZUxIbEo3aVc1Q3lTazd6UWJmRWJxV1VFWmkxXzk4UXJ1WnRBRWVFQU1HX2JEMzlzN05FaFFjajY0S0s2b2R4eDFxV01pbngxVWhxQjdhWWlyLTBKVnNvX1VzRklNQVFaYWhURkJyQVZSa29RWnVjQjJJdy0zaG5JSmxCNGc4R2lEQkFyNkN3N0xWSE1ZcFdWeUtITkhreHd2VXVONGNuRXdSeFZmLUEySnFWa2R3OGtBWnZBdUVMemYxbmpXZndmRmNWM1ZIVDAzLWN1bnVJdENpLTZjV2pLMHZqZjFDTFAwRFE?oc=5",
-          "publisher": "Yahoo Finance",
+          "title": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies - Pressenza - International Press Agency",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQalU0YlMtVWRSeWdyQkFKSWxDTUM1T2FvT2ExaHFqNDBUVDltYjdBTnhhcVNKaGx3ZG5fSC1EMHhMUlVQU0MtaUk0ZExuczJZVS1rZmZKSnFrMVVqZGZobnlKaWlHM1NuSHNZM21ucks2b0tXd195d2M1ZFhISTFkYVdrYmN0eGZXSHJVU1Q1WDVxNWdFTnhNZGtST2ZSQ2djOTFsRlRzOVpIV044aVRuTEgxWE9oUEpfTUh6RUZPV3MtMlFkNmo2TWpvNzNpQ2RNWExHWm4zaHd2dmFpT0lHOENNejZxMGtJQ1VFMg?oc=5",
+          "publisher": "Pressenza - International Press Agency",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-17T09:21:17Z",
+          "published_at": "2026-12-20T03:22:16Z",
           "form": null,
           "accession": null
         }
