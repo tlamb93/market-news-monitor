@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T18:02:26Z",
+  "generated_at": "2026-12-28T18:53:53Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-28T18:02:26Z"
+    "end": "2026-12-28T18:53:53Z"
   },
   "source_health": [
     {
@@ -22,7 +22,7 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 195,
+      "items_fetched": 202,
       "errors": []
     },
     {
@@ -1117,6 +1117,40 @@
       ]
     },
     {
+      "id": "d6d458e40086",
+      "ticker": "NVDA",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
+      "what_happened": "ARK Invest reshuffles its technology holdings heading into 2027",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T18:29:42Z",
+      "first_seen_at": "2026-12-28T18:53:53Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base insider_trade 40",
+        "+5 contains a quantified figure"
+      ],
+      "sources": [
+        {
+          "title": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-9-million-182942915.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T18:29:42Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "cc6141e1e714",
       "ticker": "PLTR",
       "event_type": "Executive Statement",
@@ -1537,6 +1571,42 @@
           "published_at": "2026-12-23T22:25:00Z",
           "form": null,
           "accession": null
+        }
+      ]
+    },
+    {
+      "id": "f379a72e323c",
+      "ticker": "AVGO",
+      "event_type": "SEC Filing",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 36,
+      "tier": "Low",
+      "headline": "Broadcom files 10-K: Annual report",
+      "what_happened": "Broadcom files 10-K: Annual report.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T02:55:54Z",
+      "first_seen_at": "2026-12-28T18:53:53Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "+10 restatement/material weakness/going concern",
+        "-44 older than 11 days"
+      ],
+      "sources": [
+        {
+          "title": "10-K: Annual report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T02:55:54Z",
+          "form": "10-K",
+          "accession": "0001730168-26-000094"
         }
       ]
     },
