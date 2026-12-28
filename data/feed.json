@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T22:46:32Z",
+  "generated_at": "2026-12-28T23:27:48Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-28T22:46:32Z"
+    "end": "2026-12-28T23:27:48Z"
   },
   "source_health": [
     {
@@ -22,7 +22,7 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 216,
+      "items_fetched": 220,
       "errors": []
     },
     {
@@ -404,6 +404,76 @@
       ]
     },
     {
+      "id": "f4894edcd8b2",
+      "ticker": "IONQ",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle",
+      "what_happened": "Investing.com -- S&P Dow Jones Indices announced a sweeping reshuffle across its flagship equity benchmarks on Monday, highlighted by the addition of Axiom Solutions International Inc to the S&P 500. The incoming spin-off from existing constituent Flex Ltd (NASDAQ:FLEX)), expected to close on January 4, 2027, will replace Aptiv PLC (NYSE:APTV) prior to the market open that same day, before undergoing a Global…",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T23:02:32Z",
+      "first_seen_at": "2026-12-28T23:27:48Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/axiom-solutions-join-p-500-230232144.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T23:02:32Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "2a4ef594aded",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
+      "what_happened": "Investing.com -- Starting Friday, Amazon can tap a loan of up to $80 billion to help pay for the machines behind its artificial intelligence push",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T22:42:32Z",
+      "first_seen_at": "2026-12-28T23:27:48Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
+          "url": "https://finance.yahoo.com/technology/ai/articles/risky-business-amazon-purported-80b-224232958.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T22:42:32Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "4b673af3949c",
       "ticker": "IBM",
       "event_type": "Executive Change",
@@ -461,7 +531,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-28T22:46:32Z",
+      "first_seen_at": "2026-12-28T23:27:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -580,40 +650,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T13:00:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "2f5778484a9c",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide",
-      "what_happened": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-27T22:53:00Z",
-      "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide - Foreign Policy Journal",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNGo0aWNVRWJ4bGxQbmZCRGVodnE0RE9JWTduUktnRzhnakVmcjJPcHdkNGtiM2tEY2h5ZnBKcC1lYUJDVm5uVllLbzJQb2JXRHZLQ2JxcXotSVFtS2RDdmlqVXhkZDlTWm16OVhqRGl6ZHY0WnRHZ2VqMnhBNDNFYjZ5TFdxREFoYkxXWlhtVTlhMlpDb0J5UzNGeXJQbVZzYW1sS0dXT0FkWFE0MFFYd0FDN2lfNEhDb0dKZ25ibm1WbVJ2LXVzTkwtXy1FN1A2T1ZjWFlRVWR1SFhwZDNDekNrZU5URU4xaVln?oc=5",
-          "publisher": "Foreign Policy Journal",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-27T22:53:00Z",
           "form": null,
           "accession": null
         }
@@ -854,6 +890,41 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T19:02:47Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "2f5778484a9c",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide",
+      "what_happened": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-27T22:53:00Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide - Foreign Policy Journal",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNGo0aWNVRWJ4bGxQbmZCRGVodnE0RE9JWTduUktnRzhnakVmcjJPcHdkNGtiM2tEY2h5ZnBKcC1lYUJDVm5uVllLbzJQb2JXRHZLQ2JxcXotSVFtS2RDdmlqVXhkZDlTWm16OVhqRGl6ZHY0WnRHZ2VqMnhBNDNFYjZ5TFdxREFoYkxXWlhtVTlhMlpDb0J5UzNGeXJQbVZzYW1sS0dXT0FkWFE0MFFYd0FDN2lfNEhDb0dKZ25ibm1WbVJ2LXVzTkwtXy1FN1A2T1ZjWFlRVWR1SFhwZDNDekNrZU5URU4xaVln?oc=5",
+          "publisher": "Foreign Policy Journal",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-27T22:53:00Z",
           "form": null,
           "accession": null
         }
@@ -1259,7 +1330,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-28T22:46:32Z",
+      "first_seen_at": "2026-12-28T23:27:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1741,6 +1812,42 @@
       ]
     },
     {
+      "id": "f379a72e323c",
+      "ticker": "AVGO",
+      "event_type": "SEC Filing",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 36,
+      "tier": "Low",
+      "headline": "Broadcom files 10-K: Annual report",
+      "what_happened": "Broadcom files 10-K: Annual report.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T02:55:54Z",
+      "first_seen_at": "2026-12-28T23:27:48Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "+10 restatement/material weakness/going concern",
+        "-44 older than 11 days"
+      ],
+      "sources": [
+        {
+          "title": "10-K: Annual report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T02:55:54Z",
+          "form": "10-K",
+          "accession": "0001730168-26-000094"
+        }
+      ]
+    },
+    {
       "id": "2894fde6b0f8",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
@@ -2050,7 +2157,7 @@
       "event_type": "Guidance",
       "sentiment": "Positive",
       "watch": false,
-      "materiality": 31,
+      "materiality": 28,
       "tier": "Low",
       "headline": "Palo Alto Networks (NASDAQ:PANW) Beats Guidance, Lifts Outlook and Plans an AI Deal",
       "what_happened": "Palo Alto Networks (NASDAQ:PANW) Beats Guidance, Lifts Outlook and Plans an AI Deal.",
@@ -2064,7 +2171,7 @@
       "score_breakdown": [
         "base guidance 90",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-29 older than 6 days"
+        "-32 older than 7 days"
       ],
       "sources": [
         {
@@ -2085,7 +2192,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 31,
+      "materiality": 28,
       "tier": "Low",
       "headline": "Leading Dems Urge DOJ to Consider Blocking Nvidia’s Acquisition of Hugging Face",
       "what_happened": "Leading Dems Urge DOJ to Consider Blocking Nvidia’s Acquisition of Hugging Face.",
@@ -2099,7 +2206,7 @@
       "score_breakdown": [
         "base ma_definitive 85",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-29 older than 6 days"
+        "-32 older than 7 days"
       ],
       "sources": [
         {
