@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T14:12:45Z",
+  "generated_at": "2026-12-28T15:11:29Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-24T18:00:00Z",
-    "end": "2026-12-28T14:12:45Z"
+    "end": "2026-12-28T15:11:29Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 37,
+      "items_fetched": 39,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 175,
+      "items_fetched": 187,
       "errors": []
     },
     {
@@ -398,40 +398,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-18T14:07:57Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "3cf5a8ff8872",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Own Nvidia? Watch Export Probes, Not The Chip Law",
-      "what_happened": "If you own NVIDIA or have been waiting to buy it, the China chip law probably sounds like one more blow to a stock that has already struggled. President Trump said on Sunday, Dec 27, that he would not sign the bill but would let it go forward.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T13:45:07Z",
-      "first_seen_at": "2026-12-28T14:12:45Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Own Nvidia? Watch Export Probes, Not The Chip Law",
-          "url": "https://www.trefis.com/stock/nvda/articles/638954/own-nvidia-watch-export-probes-not-the-chip-law/2026-12-28?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T13:45:07Z",
           "form": null,
           "accession": null
         }
@@ -1541,37 +1507,38 @@
       ]
     },
     {
-      "id": "17ec9bd2a4d5",
-      "ticker": "PLTR",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
+      "id": "f379a72e323c",
+      "ticker": "AVGO",
+      "event_type": "SEC Filing",
+      "sentiment": "Negative",
       "watch": false,
-      "materiality": 35,
+      "materiality": 36,
       "tier": "Low",
-      "headline": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He’s Up $55 Million",
-      "what_happened": "The paper gain looks like a masterstroke, but the date was not chosen the way it appears. A preset plan, a much bigger sale earlier in the year, and a quiet warning in the contract numbers complicate the story",
+      "headline": "Broadcom files 10-K: Annual report",
+      "what_happened": "Broadcom files 10-K: Annual report.",
       "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
       "summary_method": "extractive",
-      "published_at": "2026-12-25T14:52:08Z",
-      "first_seen_at": "2026-12-25T15:46:36Z",
+      "published_at": "2026-12-17T02:55:54Z",
+      "first_seen_at": "2026-12-28T15:11:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
-        "base insider_trade 40",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "+10 restatement/material weakness/going concern",
+        "-44 older than 11 days"
       ],
       "sources": [
         {
-          "title": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He’s Up $55 Million",
-          "url": "https://247wallst.com/investing/2026/12/25/peter-thiel-bought-122-million-of-palantir-stock-5-weeks-ago-hes-up-55-million/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
+          "title": "10-K: Annual report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "SEC EDGAR",
           "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-25T14:52:08Z",
-          "form": null,
-          "accession": null
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T02:55:54Z",
+          "form": "10-K",
+          "accession": "0001730168-26-000094"
         }
       ]
     },
@@ -2320,6 +2287,41 @@
       ]
     },
     {
+      "id": "17ec9bd2a4d5",
+      "ticker": "PLTR",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He’s Up $55 Million",
+      "what_happened": "The paper gain looks like a masterstroke, but the date was not chosen the way it appears. A preset plan, a much bigger sale earlier in the year, and a quiet warning in the contract numbers complicate the story",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-25T14:52:08Z",
+      "first_seen_at": "2026-12-25T15:46:36Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base insider_trade 40",
+        "+5 contains a quantified figure",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He’s Up $55 Million",
+          "url": "https://247wallst.com/investing/2026/12/25/peter-thiel-bought-122-million-of-palantir-stock-5-weeks-ago-hes-up-55-million/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-25T14:52:08Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "2ddf7c36aa8f",
       "ticker": "AVGO",
       "event_type": "Insider Trade",
@@ -2349,61 +2351,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-24T17:37:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "a95df591eef1",
-      "ticker": "AVGO",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400 - 24/7 Wall St",
-      "what_happened": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400 - 24/7 Wall St.",
-      "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-24T14:37:00Z",
-      "first_seen_at": "2026-12-24T15:27:52Z",
-      "is_new": false,
-      "cluster_size": 3,
-      "score_breakdown": [
-        "base insider_trade 40",
-        "+5 contains a quantified figure",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400 - 24/7 Wall St",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWHdwamxSUHJHMWVBSWFTWGtUeUFKREJSeWpMOTRxQlJsaTcwRVNfSjQ1LXFpajc1YldlcEdmZ3kwc0RvSUt4WXVJRExVVUl0YW9wVUFvYjYwVkRXclc5dk9menpDbDFBOTdBZmJwaGZabGF2RjlvVHZlMU5MRWRXQ1J5MEUxc1loNXFZZlRpM2tCTUV0ajNBOTJwSWJOUEQySjRJSEFoWFI?oc=5",
-          "publisher": "24/7 Wall St.",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T14:37:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400",
-          "url": "https://247wallst.com/investing/2026/12/24/broadcom-ceo-hock-tan-sells-17-million-of-avgo-stock-near-400/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-24T14:37:50Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400 - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTVMwT1FqM1hha0IxRWgwbGdlbFhZMnNpN3hYR1pYbG9URFo1R2ZjbjVYajI0YVdPWXR4VnZtUFN4eUZtY2UyQjN2UTFfM2lrM1pUc2N1dGNtemdXNTFTMjRZS3JleHVJSi13M0hueGFidVY3eE1veTZlRXNqbmxxY3Atay1HS3pLT2ZGYnB6UUFXNHdNa3lZ?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-24T14:37:50Z",
           "form": null,
           "accession": null
         }
