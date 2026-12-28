@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T21:58:35Z",
+  "generated_at": "2026-12-28T22:46:32Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-28T21:58:35Z"
+    "end": "2026-12-28T22:46:32Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 55,
+      "items_fetched": 57,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 214,
+      "items_fetched": 216,
       "errors": []
     },
     {
@@ -404,6 +404,50 @@
       ]
     },
     {
+      "id": "4b673af3949c",
+      "ticker": "IBM",
+      "event_type": "Executive Change",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, 'I Want to Compete With IBM.' Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the - 24/7 Wall St",
+      "what_happened": "Michael Dell was 18 when his parents flew to Austin to make him stop selling computers from his dorm. The Economist just named him its CEO of the year.",
+      "key_numbers": [],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T22:23:00Z",
+      "first_seen_at": "2026-12-28T22:46:32Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base exec_change_c_suite 80",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, 'I Want to Compete With IBM.' Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the - 24/7 Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPRG1MbFE5LXVlUDR3WTdBLXViQ3ZYeXE3VDRVMHJGUUhyelR2ZGx1VmRLUjRGSkpEclhkaWpvUEEtXzVhbnlPZ3dUVXBpWlNPSTVyRi1aYkFELUlIdm9XemhWeUxuMVRMUlcyZHU3OE05OU1jTHV4OWl4ajBiSUhHNXhlYjI3Slg3QUtJMG52WlM0c2dlSFFzbUtCWU1Bb203eFdHcEQ4Tll0WHQ1NmtzSU9pS2gyYVBSbVNUdXVuVFlFZHNZdGlwenJkbTdoNWhGajZpSWFTM1N3N3VITmpNRGIxWllEc1YzUEtxaEM1VTJ5Tm03TGp4RXVnajVHMEhTUTJKcUJ6cS1HY3dTT09COFV4WldZUXRpT2ZCQlVGMF9lNmkzN193RDJmUlNnT0lna0tmQVI0aUdSTnVZdlFhRTh5dFpFT3QyT2lUbk1nZkNCaFh0ZHYzUA?oc=5",
+          "publisher": "24/7 Wall St.",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T22:23:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, ‘I Want to Compete With IBM.’ Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the Year",
+          "url": "https://247wallst.com/investing/2026/12/28/michael-dell-was-18-in-1983-when-his-parents-made-a-surprise-visit-to-his-dorm-to-make-him-quit-selling-computers-he-told-his-father-i-want-to-compete-with-ibm-dell-now-sells-3-times-as-much-as/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T22:23:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "cbb61ec7cd1b",
       "ticker": "PANW",
       "event_type": "Earnings",
@@ -417,7 +461,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-28T21:58:35Z",
+      "first_seen_at": "2026-12-28T22:46:32Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -433,42 +477,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T20:23:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "5f4bd08f1a67",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Musk: AI’s “Intelligence Density Potential Is Vastly Greater.” That Makes SpaceX’s Reported $250 Billion Nvidia Order Go Further",
-      "what_happened": "SpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, more than a third of the revenue analysts expect from Nvidia that year. Elon Musk argues AI’s biggest gains will come from better algorithms, so each chip SpaceX buys should do more over time and earn a better return",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T18:50:24Z",
-      "first_seen_at": "2026-12-28T21:58:35Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Musk: AI’s “Intelligence Density Potential Is Vastly Greater.” That Makes SpaceX’s Reported $250 Billion Nvidia Order Go Further",
-          "url": "https://www.tikr.com/blog/musk-ais-intelligence-density-potential-is-vastly-greater-that-makes-spacexs-reported-250-billion-nvidia-order-go-further?ref=yahoofinance&tlnk=yf-261228-79p8xjrp&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T18:50:24Z",
           "form": null,
           "accession": null
         }
@@ -606,42 +614,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-27T22:53:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "32537e053be3",
-      "ticker": "MSFT",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
-      "what_happened": "Steve Ballmer paid a record $2 billion for the Clippers in 2014. The NBA just sold a Las Vegas team with no players for $10.5 billion.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-27T22:23:00Z",
-      "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
-          "url": "https://247wallst.com/investing/2026/12/27/steve-ballmer-paid-a-record-2-billion-for-the-clippers-in-2014-and-said-it-doesnt-look-like-the-craziest-thing-ive-ever-acquired-the-nba-just-sold-a-las-vegas-team-for-10-5-billion-the-sam/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-27T22:23:00Z",
           "form": null,
           "accession": null
         }
@@ -888,34 +860,37 @@
       ]
     },
     {
-      "id": "fd531baf36dd",
-      "ticker": "NVDA",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
+      "id": "32537e053be3",
+      "ticker": "MSFT",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
       "watch": false,
       "materiality": 50,
       "tier": "Medium",
-      "headline": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia ‘Counted Every One’ of Its GPUs",
-      "what_happened": "Singapore charged Megaspeed International on Monday with conspiring to illegally transfer nearly $162 million worth of servers containing Nvidia (NASDAQ:NVDA) chips between two local companies. Two months ago, Nvidia CEO Jensen Huang said his company had counted every GPU Megaspeed",
+      "headline": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
+      "what_happened": "Steve Ballmer paid a record $2 billion for the Clippers in 2014. The NBA just sold a Las Vegas team with no players for $10.5 billion.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-28T19:00:12Z",
-      "first_seen_at": "2026-12-28T21:58:35Z",
-      "is_new": true,
+      "published_at": "2026-12-27T22:23:00Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
-        "base executive_statement 45",
-        "+5 contains a quantified figure"
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "Singapore Charges Megaspeed Over 576 Servers After Jensen Huang Said Nvidia ‘Counted Every One’ of Its GPUs",
-          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64462382/nvidia-megaspeed-singapore-server-charges?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+          "title": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
+          "url": "https://247wallst.com/investing/2026/12/27/steve-ballmer-paid-a-record-2-billion-for-the-clippers-in-2014-and-said-it-doesnt-look-like-the-craziest-thing-ive-ever-acquired-the-nba-just-sold-a-las-vegas-team-for-10-5-billion-the-sam/?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-28T19:00:12Z",
+          "published_at": "2026-12-27T22:23:00Z",
           "form": null,
           "accession": null
         }
@@ -1284,7 +1259,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-28T21:58:35Z",
+      "first_seen_at": "2026-12-28T22:46:32Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1766,78 +1741,6 @@
       ]
     },
     {
-      "id": "c84d9fa5d02e",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 37,
-      "tier": "Low",
-      "headline": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal",
-      "what_happened": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-23T22:25:00Z",
-      "first_seen_at": "2026-12-23T23:16:43Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-23 older than 4 days"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal - Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMkozQXJJc1JYNHBoNGEtWWcyNW9fM2QxdDFZbEx6UUZqMUNITGRaMlNWTFVZbUs4Ymc5eS1Jc09iekJkam5aTGlyZUp2RHhxVDY4ZkZ4NFJQZkV4N2ZLZ3FzbXIzQUphc1BFcjVPb3JsMF85TUMtMGJndHNJZzByb0hOcXRIM09BcTdVd3RCYm52QmtsUzZJMzc1NXhEZzhUdXpjeTZZcFVDYU1aNkU4V19IUnY3Vmo3aGRsczZXVmphMHR3aGpneXNqSy1UeWp3R3BiWUFoWGp6RmhsWVhHazVUOVI5TWZyUUk2VDI4V29NZHNGbldFMjZkc2Z2OVFhTGE1eFUyUFdCMm1XcWNvaThIOA?oc=5",
-          "publisher": "Haaretz",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-23T22:25:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "f379a72e323c",
-      "ticker": "AVGO",
-      "event_type": "SEC Filing",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 36,
-      "tier": "Low",
-      "headline": "Broadcom files 10-K: Annual report",
-      "what_happened": "Broadcom files 10-K: Annual report.",
-      "key_numbers": [],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T02:55:54Z",
-      "first_seen_at": "2026-12-28T21:58:35Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base periodic_report 60",
-        "+10 primary source (SEC filing or company release)",
-        "+10 restatement/material weakness/going concern",
-        "-44 older than 11 days"
-      ],
-      "sources": [
-        {
-          "title": "10-K: Annual report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-17T02:55:54Z",
-          "form": "10-K",
-          "accession": "0001730168-26-000094"
-        }
-      ]
-    },
-    {
       "id": "2894fde6b0f8",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
@@ -1866,6 +1769,42 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-27T17:27:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "c84d9fa5d02e",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 34,
+      "tier": "Low",
+      "headline": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal",
+      "what_happened": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T22:25:00Z",
+      "first_seen_at": "2026-12-23T23:16:43Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-26 older than 5 days"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal - Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMkozQXJJc1JYNHBoNGEtWWcyNW9fM2QxdDFZbEx6UUZqMUNITGRaMlNWTFVZbUs4Ymc5eS1Jc09iekJkam5aTGlyZUp2RHhxVDY4ZkZ4NFJQZkV4N2ZLZ3FzbXIzQUphc1BFcjVPb3JsMF85TUMtMGJndHNJZzByb0hOcXRIM09BcTdVd3RCYm52QmtsUzZJMzc1NXhEZzhUdXpjeTZZcFVDYU1aNkU4V19IUnY3Vmo3aGRsczZXVmphMHR3aGpneXNqSy1UeWp3R3BiWUFoWGp6RmhsWVhHazVUOVI5TWZyUUk2VDI4V29NZHNGbldFMjZkc2Z2OVFhTGE1eFUyUFdCMm1XcWNvaThIOA?oc=5",
+          "publisher": "Haaretz",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T22:25:00Z",
           "form": null,
           "accession": null
         }
