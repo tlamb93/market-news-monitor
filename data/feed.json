@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T14:34:36Z",
+  "generated_at": "2026-12-29T15:29:37Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-29T14:34:36Z"
+    "end": "2026-12-29T15:29:37Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 67,
+      "items_fetched": 72,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 260,
+      "items_fetched": 268,
       "errors": []
     },
     {
@@ -297,34 +297,69 @@
       ]
     },
     {
-      "id": "fd60c9bfb84c",
-      "ticker": "MSFT",
-      "event_type": "Executive Change",
+      "id": "82859f0f0cbd",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 60,
       "tier": "Medium",
-      "headline": "Trump Moves to Stop “the Corporate Offshoring of White-Collar Jobs.” Microsoft Is Already Under Scrutiny",
-      "what_happened": "Microsoft (MSFT) and Kroger (KR) were named in a White House fact sheet accompanying President Trump’s December 24 memorandum on white-collar offshoring. Cognizant (CTSH) and Infosys (INFY) generated approximately 75% and 55% of their September-quarter revenue from North America, respectively",
+      "headline": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip",
+      "what_happened": "OpenAI buys Nvidia's chips, takes its investment money, and now eyes its customers. One benchmark flips depending on a single response-time limit, and that twist shows how much of Nvidia's stock price rests on a threat that may never arrive",
       "key_numbers": [],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-29T14:34:36Z",
+      "published_at": "2026-12-29T15:08:34Z",
+      "first_seen_at": "2026-12-29T15:29:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
-        "base officer_director_change 55",
-        "+5 contains a quantified figure"
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)"
       ],
       "sources": [
         {
-          "title": "Trump Moves to Stop “the Corporate Offshoring of White-Collar Jobs.” Microsoft Is Already Under Scrutiny",
-          "url": "https://www.tikr.com/blog/trump-moves-to-stop-the-corporate-offshoring-of-white-collar-jobs-microsoft-is-already-under-scrutiny?ref=yahoofinance&tlnk=yf-261229-m4wvcc69&.tsrc=rss",
+          "title": "OpenAI May Soon Compete With Nvidia as It Wants to Sell Its Jalapeno Chip",
+          "url": "https://247wallst.com/investing/2026/12/29/openai-may-soon-compete-with-nvidia-as-it-wants-to-sell-its-jalapeno-chip/?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-29T11:51:00Z",
+          "published_at": "2026-12-29T15:08:34Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "35fffc43bb76",
+      "ticker": "MSFT",
+      "event_type": "Guidance",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Deutsche Bank Sees Anthropic Reaching Half of Microsoft’s Share of Global IT Spending by 2028. That’s a Big Problem for Microsoft",
+      "what_happened": "Deutsche Bank forecasts $273 billion of Anthropic revenue in 2028.",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T13:50:48Z",
+      "first_seen_at": "2026-12-29T15:29:37Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Deutsche Bank Sees Anthropic Reaching Half of Microsoft’s Share of Global IT Spending by 2028. That’s a Big Problem for Microsoft",
+          "url": "https://www.tikr.com/blog/deutsche-bank-sees-anthropic-reaching-half-of-microsofts-share-of-global-it-spending-by-2028-thats-a-big-problem-for-microsoft?ref=yahoofinance&tlnk=yf-261229-9qc6jmq7&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T13:50:48Z",
           "form": null,
           "accession": null
         }
@@ -344,7 +379,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-29T14:34:36Z",
+      "first_seen_at": "2026-12-29T15:29:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -458,7 +493,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T14:34:36Z",
+      "first_seen_at": "2026-12-29T15:29:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -474,6 +509,41 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T20:23:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "ce5fe7bc9e07",
+      "ticker": "NVDA",
+      "event_type": "Capital Return",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run",
+      "what_happened": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run.",
+      "key_numbers": [],
+      "why_it_matters": "Signals management's view of cash generation and valuation; compare size to market cap and free cash flow.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T16:19:02Z",
+      "first_seen_at": "2026-12-29T15:29:37Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base capital_return_program 65",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run - Gadget Review",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORkRwNWF2TDVGZHkyem9EZzZhUVJWWlNtYkZGNEZLeWlIaWlKT19FVjhMYjdXcWFubllpX1NFMHdUTWUyZnB5V1h6LU5CTnVkRnQyamc4U3B6cFlZM3NtVW9mazREQXpxZFg1N2FrNzJwamFiR0ZKYVZPTmNyUXRUWWZ4bHVxT0dVRlQ2bFBVZWpJVzVJV0syaFEtWlV1aWFWU0F3dUFsNHpBdG51amZJ?oc=5",
+          "publisher": "Gadget Review",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T16:19:02Z",
           "form": null,
           "accession": null
         }
@@ -825,7 +895,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-29T14:34:36Z",
+      "first_seen_at": "2026-12-29T15:29:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1521,7 +1591,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-29T14:34:36Z",
+      "first_seen_at": "2026-12-29T15:29:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2197,6 +2267,42 @@
       ]
     },
     {
+      "id": "f379a72e323c",
+      "ticker": "AVGO",
+      "event_type": "SEC Filing",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Broadcom files 10-K: Annual report",
+      "what_happened": "Broadcom files 10-K: Annual report.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T02:55:54Z",
+      "first_seen_at": "2026-12-29T15:29:37Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "+10 restatement/material weakness/going concern",
+        "-45 older than 12 days"
+      ],
+      "sources": [
+        {
+          "title": "10-K: Annual report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T02:55:54Z",
+          "form": "10-K",
+          "accession": "0001730168-26-000094"
+        }
+      ]
+    },
+    {
       "id": "c84d9fa5d02e",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
@@ -2576,41 +2682,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T17:36:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "17ec9bd2a4d5",
-      "ticker": "PLTR",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He’s Up $55 Million",
-      "what_happened": "The paper gain looks like a masterstroke, but the date was not chosen the way it appears. A preset plan, a much bigger sale earlier in the year, and a quiet warning in the contract numbers complicate the story",
-      "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-25T14:52:08Z",
-      "first_seen_at": "2026-12-25T15:46:36Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base insider_trade 40",
-        "+5 contains a quantified figure",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He’s Up $55 Million",
-          "url": "https://247wallst.com/investing/2026/12/25/peter-thiel-bought-122-million-of-palantir-stock-5-weeks-ago-hes-up-55-million/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-25T14:52:08Z",
           "form": null,
           "accession": null
         }
