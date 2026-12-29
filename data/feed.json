@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T00:24:04Z",
+  "generated_at": "2026-12-29T11:50:37Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-29T00:24:04Z"
+    "end": "2026-12-29T11:50:37Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 11,
+      "items_fetched": 9,
       "errors": []
     },
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 56,
+      "items_fetched": 64,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 222,
+      "items_fetched": 235,
       "errors": []
     },
     {
@@ -417,7 +417,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-29T00:24:04Z",
+      "first_seen_at": "2026-12-29T11:50:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -531,7 +531,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T00:24:04Z",
+      "first_seen_at": "2026-12-29T11:50:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -636,7 +636,7 @@
       "published_at": "2026-12-28T13:00:00Z",
       "first_seen_at": "2026-12-28T14:12:45Z",
       "is_new": false,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base major_contract 70",
         "+5 contains a quantified figure",
@@ -648,6 +648,16 @@
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSzN4OV93M0NqOW1aQ1N0MnIyNnZFMWpBcVVubmVaTnRmMTZKRUY0RmZ4aFoxM0dXRy1jVXlSY09ROWVEOWJrSGgxR2ZhN1ZCTUQxWGNYWk9QNUx0M0hqanFERU1tTU9LUHQ5LXI1Z3NoN3JYYmR5RWYxNWNQaTFhZnQtTHZYc25FakQwWWFJajczZHE5Qk8wUUlzYkVfanptRHRCSlBzaF9JVXd3a0ZfcnI2VG5YZ0tkemZ1ZERXWDNfQ09uMVN1QlNLN3h4TmNmUWR3LTE4d0lXc1hLeUdjb2owWVhxVjA?oc=5",
           "publisher": "Washington Technology",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T13:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "FAA changes course, picks IBM for $488M modernization challenge contract - Washington Technology",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzR1Q1NQcjM0OHZSV3lfeFVVNzAwLXNBNllVa05OOW9QUnpBUG85XzIwb20yNVh0MUE3M05BdEIxSnNPNllXdXdrdkp1OTFjd0dLN3N3R2Mza05ad09BRG1QdFhiZGNvWkhTNzQ5OHlGR08wbFpBOUNHZjExNVFhZ1FJV1R2SU9QcjJkMU5DdG42bDNvNVhfQlFZT3daUEpPTUk2OVR4RDRmT0tBV2dxT0s2M0NEc0ttU3lPcXVLVktZV21lYV9aNg?oc=5",
+          "publisher": "Washington Technology",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T13:00:00Z",
           "form": null,
@@ -681,7 +691,7 @@
         "base earnings 90",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-45 older than 18 days"
+        "-45 older than 19 days"
       ],
       "sources": [
         {
@@ -722,7 +732,7 @@
         "base earnings 90",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-45 older than 24 days"
+        "-45 older than 25 days"
       ],
       "sources": [
         {
@@ -1003,51 +1013,6 @@
       ]
     },
     {
-      "id": "b680a2606fd5",
-      "ticker": "AVGO",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.",
-      "what_happened": "Broadcom's growth in 2027 and 2028 will push the stock to new heights",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-26T04:20:00Z",
-      "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbHZXSG1TUUJtYkNVaWszQXFNZVN3U3JWaXdTazhUUWhLUWdKSmp6NFlSUTlvWXRqUGZ3YTU0aEFjMDZ1RVRPTXV6V0FrRVJZQk9vWWdKVUxHZnpDMDQzME96ZEE3VS1sakdaUEVtZ2M3Vm5WekpXSnpUbFQ1YmZMY01yWnNiQTVYQkMyank4X0NHTHBwZzFaRFZ3?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-26T04:20:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now",
-          "url": "https://www.fool.com/investing/2026/12/25/2027-is-about-to-be-a-banner-year-for-broadcom-the-time-to-buy-is-now/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-26T04:20:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "784d061627e9",
       "ticker": "NVDA",
       "event_type": "Executive Change",
@@ -1073,7 +1038,7 @@
         "base exec_change_c_suite 80",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-45 older than 18 days"
+        "-45 older than 19 days"
       ],
       "sources": [
         {
@@ -1108,7 +1073,7 @@
       "score_breakdown": [
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
-        "-45 older than 19 days"
+        "-45 older than 20 days"
       ],
       "sources": [
         {
@@ -1173,7 +1138,7 @@
       "score_breakdown": [
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
-        "-45 older than 24 days"
+        "-45 older than 25 days"
       ],
       "sources": [
         {
@@ -1279,40 +1244,35 @@
       ]
     },
     {
-      "id": "c9f08a6ad978",
-      "ticker": "IONQ",
-      "event_type": "SEC Filing",
+      "id": "62d3596a728d",
+      "ticker": "AVGO",
+      "event_type": "Executive Statement",
       "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 46,
+      "watch": false,
+      "materiality": 45,
       "tier": "Medium",
-      "headline": "IonQ files 8-K: Item 3.02 Unregistered Sales of Equity Securities",
-      "what_happened": "On December 22, 2026, IonQ, Inc. (the “Company”) filed with the Securities and Exchange Commission (the “SEC”) a prospectus supplement to the prospectus included in the Company’s Registration Statement on Form S-3ASR filed with the SEC on February 26, 2025 (File No. 333-285279) (the “Registration Statement”), covering the resale by the selling stockholder of an aggregate of 3,450,179 shares of Company common stock,…",
-      "key_numbers": [
-        "The issuance of shares of common stock of the Company, par value $0.0001 per share, in connection with the transaction was made in reliance on the private offering exemption of Section 4(a)(2) of the Securities Act of…"
-      ],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "headline": "Broadcom CEO Hock Tan says custom AI chips are taking share from GPUs",
+      "what_happened": "Broadcom CEO Hock Tan says custom AI chips are taking share from GPUs.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
-      "published_at": "2026-12-22T11:33:23Z",
-      "first_seen_at": "2026-12-22T11:33:23Z",
-      "is_new": false,
+      "published_at": "2026-12-29T10:03:41Z",
+      "first_seen_at": "2026-12-29T11:50:37Z",
+      "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
-        "base offering 60",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-29 older than 6 days"
+        "base executive_statement 45"
       ],
       "sources": [
         {
-          "title": "8-K: Item 3.02 Unregistered Sales of Equity Securities",
-          "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/ionq-20261222.htm",
-          "publisher": "SEC EDGAR",
+          "title": "Broadcom CEO Hock Tan says custom AI chips are taking share from GPUs - PrimeXBT",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDRWVklzZml2SnF2eU1NUGhOX2R0UzFVNWY0SmpEaElEZHhfdFdtVnZoaHM0N0h2WVFTSWM4OGlWbVNYSEdySEVxOTBjM1FzWktqNlMwRUhDcEZ6QkNvLTdKTWY0MTVQVkpVYjVTeFVIY0dET3h1eTF5S0pWVW1Qajg3NHhqYjUycnViOU1rT1oweWFnemZCQzFXNUs?oc=5",
+          "publisher": "PrimeXBT",
           "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-22T11:33:23Z",
-          "form": "8-K",
-          "accession": "0001193125-26-506080"
+          "kind": "news",
+          "published_at": "2026-12-29T10:03:41Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -1330,7 +1290,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-29T00:24:04Z",
+      "first_seen_at": "2026-12-29T11:50:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1484,72 +1444,6 @@
       ]
     },
     {
-      "id": "3d1d30368e75",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou",
-      "what_happened": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T06:51:29Z",
-      "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmp2SV9YQlNoMmUyV2ppUkFNTWFwa04zSUJiV3BCcXJuczgwLVRQLTYwdEo1Z3ktbGRYcDRvVF9sTm5DMXpTV3NHYy1iR1o1TlNwNHl0NGJRNTkwYU95RjNQUWlzeWJ4R2Z0T2FjWGRnUTY4dGxBekJ2NFp4SHpqYktpbnRJVVU?oc=5",
-          "publisher": "Benzinga",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T06:51:29Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "660d033af3eb",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Microsoft CEO Satya Nadella Says AI Progress Should Be Measured by Real-World Outcomes, Not Model Benchmarks",
-      "what_happened": "Microsoft CEO Satya Nadella Says AI Progress Should Be Measured by Real-World Outcomes, Not Model Benchmarks.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T01:55:00Z",
-      "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft CEO Satya Nadella Says AI Progress Should Be Measured by Real-World Outcomes, Not Model Benchmarks - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeThaQndYWnd2OFM2VnhUUVVQYUxGNmVxTXlOc0dINm9OV3VwenJGb1lnckpNQzZrQlJLNG11WVFqTm9idmh0RlhFamY1UUtvOGJRNWs0Z3JvX0dRWFVkeUZ0SzBqa3RfVUFDWVpXeDRUbDlQT1lVSjdYRmVFQTI4Wko0SHBjVE0xdFFrVEJVNzNnVHpwOEZ3eXVuWmZDWEtLNk52Tm0yN29KaWFIdjZmLTVhU1NEQU9LeGt3R09YZUNqd21LWHQxOWV1U0dyUG80N09kYk9yT2VLR1lId2RhQ202MzB3Vk5fNWh5cU5GRG9MSU43cUR6OTdVOGRjUnM?oc=5",
-          "publisher": "TradingView",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T01:55:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "0d8aa28c2f07",
       "ticker": "NET",
       "event_type": "M&A / Contract",
@@ -1576,7 +1470,7 @@
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
         "+5 disclosed value is large relative to the company",
-        "-45 older than 13 days"
+        "-45 older than 14 days"
       ],
       "sources": [
         {
@@ -1618,7 +1512,7 @@
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
         "+5 disclosed value is large relative to the company",
-        "-45 older than 13 days"
+        "-45 older than 14 days"
       ],
       "sources": [
         {
@@ -1669,6 +1563,155 @@
           "published_at": "2026-12-23T21:43:30Z",
           "form": "8-K",
           "accession": "0001104659-26-140602"
+        }
+      ]
+    },
+    {
+      "id": "c9f08a6ad978",
+      "ticker": "IONQ",
+      "event_type": "SEC Filing",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 43,
+      "tier": "Low",
+      "headline": "IonQ files 8-K: Item 3.02 Unregistered Sales of Equity Securities",
+      "what_happened": "On December 22, 2026, IonQ, Inc. (the “Company”) filed with the Securities and Exchange Commission (the “SEC”) a prospectus supplement to the prospectus included in the Company’s Registration Statement on Form S-3ASR filed with the SEC on February 26, 2025 (File No. 333-285279) (the “Registration Statement”), covering the resale by the selling stockholder of an aggregate of 3,450,179 shares of Company common stock,…",
+      "key_numbers": [
+        "The issuance of shares of common stock of the Company, par value $0.0001 per share, in connection with the transaction was made in reliance on the private offering exemption of Section 4(a)(2) of the Securities Act of…"
+      ],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T11:33:23Z",
+      "first_seen_at": "2026-12-22T11:33:23Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base offering 60",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-32 older than 7 days"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 3.02 Unregistered Sales of Equity Securities",
+          "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/ionq-20261222.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-22T11:33:23Z",
+          "form": "8-K",
+          "accession": "0001193125-26-506080"
+        }
+      ]
+    },
+    {
+      "id": "feee04cb20ab",
+      "ticker": "CRWD",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December",
+      "what_happened": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December.",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T01:30:44Z",
+      "first_seen_at": "2026-12-29T11:50:37Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base insider_trade 40"
+      ],
+      "sources": [
+        {
+          "title": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December - Investing.com Australia",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObjA0VC1SWDBaTm1NYi1fRHB1YjF6R01zMDNiUXh0VzhZSExxSV9yM29GQXYxMXlod0U5Rmc4Y3YzR3Fua0E5aEZGNEFIYkdGQXhUa01lSmxYOG1pVnU5Y3F4RkJVajBNVFFLVHBhd0NoMl9OS1F5RGJsQU10cGhXOWhlalFFM04xUFFpMkdJR2pNRi1Ud3UxVEpxLTdjRUJ2cU4xTTB6c2ZQX2RnWVRTenpFU2ZqcGNydFpCZXlJSTJQME4wVldxTkNKWVp4TFBQTG9iTVdTT0tzSmlpZWs0cnVB?oc=5",
+          "publisher": "Investing.com Australia",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T01:30:44Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "83edbcebf4d7",
+      "ticker": "CRWD",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Form 4 CrowdStrike Holdings Inc: Burt W. Podbere (CFO) For: 24 December",
+      "what_happened": "Form 4 CrowdStrike Holdings Inc: Burt W. Podbere (CFO) For: 24 December.",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T01:16:00Z",
+      "first_seen_at": "2026-12-29T11:50:37Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base insider_trade 40"
+      ],
+      "sources": [
+        {
+          "title": "Form 4 CrowdStrike Holdings Inc: Burt W. Podbere (CFO) For: 24 December - Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaXBuT0w2WnFBTVMyOWtJZ1RPaTY3QkJDNmRCaTdsRUpjS0IwQ0RvaVppVFY3T0FPaks4VDNNWUtPXzI5SV9uQjducU83aGF5RUZ0SjlPelJGRThTSTl3eEp4aUV6Y1VocHZBa2s0TFB5OU5YZnNDajlQUmVKakhldU5ud3lEenR6bXlZVzNMd1NwX1JlZUV0NV9CazFDZHZjdGpaN1FwcmVUVW1mTF93NjUzb0l5SHA2TjN3YUVkU2lvRXYwWHc?oc=5",
+          "publisher": "Investing.com UK",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T01:16:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "b680a2606fd5",
+      "ticker": "AVGO",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.",
+      "what_happened": "Broadcom's growth in 2027 and 2028 will push the stock to new heights",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-26T04:20:00Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbHZXSG1TUUJtYkNVaWszQXFNZVN3U3JWaXdTazhUUWhLUWdKSmp6NFlSUTlvWXRqUGZ3YTU0aEFjMDZ1RVRPTXV6V0FrRVJZQk9vWWdKVUxHZnpDMDQzME96ZEE3VS1sakdaUEVtZ2M3Vm5WekpXSnpUbFQ1YmZMY01yWnNiQTVYQkMyank4X0NHTHBwZzFaRFZ3?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-26T04:20:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now",
+          "url": "https://www.fool.com/investing/2026/12/25/2027-is-about-to-be-a-banner-year-for-broadcom-the-time-to-buy-is-now/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-26T04:20:02Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -1779,6 +1822,74 @@
       ]
     },
     {
+      "id": "3d1d30368e75",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou",
+      "what_happened": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T06:51:29Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmp2SV9YQlNoMmUyV2ppUkFNTWFwa04zSUJiV3BCcXJuczgwLVRQLTYwdEo1Z3ktbGRYcDRvVF9sTm5DMXpTV3NHYy1iR1o1TlNwNHl0NGJRNTkwYU95RjNQUWlzeWJ4R2Z0T2FjWGRnUTY4dGxBekJ2NFp4SHpqYktpbnRJVVU?oc=5",
+          "publisher": "Benzinga",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T06:51:29Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "660d033af3eb",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Microsoft CEO Satya Nadella Says AI Progress Should Be Measured by Real-World Outcomes, Not Model Benchmarks",
+      "what_happened": "Microsoft CEO Satya Nadella Says AI Progress Should Be Measured by Real-World Outcomes, Not Model Benchmarks.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T01:55:00Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Satya Nadella Says AI Progress Should Be Measured by Real-World Outcomes, Not Model Benchmarks - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeThaQndYWnd2OFM2VnhUUVVQYUxGNmVxTXlOc0dINm9OV3VwenJGb1lnckpNQzZrQlJLNG11WVFqTm9idmh0RlhFamY1UUtvOGJRNWs0Z3JvX0dRWFVkeUZ0SzBqa3RfVUFDWVpXeDRUbDlQT1lVSjdYRmVFQTI4Wko0SHBjVE0xdFFrVEJVNzNnVHpwOEZ3eXVuWmZDWEtLNk52Tm0yN29KaWFIdjZmLTVhU1NEQU9LeGt3R09YZUNqd21LWHQxOWV1U0dyUG80N09kYk9yT2VLR1lId2RhQ202MzB3Vk5fNWh5cU5GRG9MSU43cUR6OTdVOGRjUnM?oc=5",
+          "publisher": "TradingView",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T01:55:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "07e0f790e68e",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
@@ -1843,6 +1954,42 @@
           "published_at": "2026-12-27T17:27:00Z",
           "form": null,
           "accession": null
+        }
+      ]
+    },
+    {
+      "id": "f379a72e323c",
+      "ticker": "AVGO",
+      "event_type": "SEC Filing",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Broadcom files 10-K: Annual report",
+      "what_happened": "Broadcom files 10-K: Annual report.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T02:55:54Z",
+      "first_seen_at": "2026-12-29T11:50:37Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "+10 restatement/material weakness/going concern",
+        "-45 older than 12 days"
+      ],
+      "sources": [
+        {
+          "title": "10-K: Annual report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T02:55:54Z",
+          "form": "10-K",
+          "accession": "0001730168-26-000094"
         }
       ]
     },
@@ -2077,7 +2224,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Positive",
       "watch": false,
-      "materiality": 31,
+      "materiality": 28,
       "tier": "Low",
       "headline": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
       "what_happened": "Cognizant (Nasdaq: CTSH) today announced the inclusion of Palo Alto Networks Prisma AIRS into Cognizant® Secure AI Services, extending protection for clients' AI systems across build-time, runtime, governance and compliance",
@@ -2091,7 +2238,7 @@
       "score_breakdown": [
         "base major_contract 70",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-29 older than 6 days"
+        "-32 older than 7 days"
       ],
       "sources": [
         {
@@ -2303,183 +2450,6 @@
       ]
     },
     {
-      "id": "026940df80d3",
-      "ticker": "NVDA",
-      "event_type": "Executive Change",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 28,
-      "tier": "Low",
-      "headline": "Nvidia reinstates Jensen Huang as CEO 11 days after resignation amid scandals",
-      "what_happened": "Nvidia reinstates Jensen Huang as CEO 11 days after resignation amid scandals.",
-      "key_numbers": [],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T11:09:23Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base exec_change_c_suite 80",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-32 older than 7 days"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia reinstates Jensen Huang as CEO 11 days after resignation amid scandals - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZWJHQnFRTnVFS1lmU2NQS0I5VmJWMDAyOE1lalpZTWRqZFVFUno3a0xZYURvVW1lYjJ4b0h0VUlhb3A3eE1TRFg1TEwtNDhaN3BHUTdBa0Q4TjlPaVpXcjI5TXcxSXFYVlExLW4wcExxXzJMaFk3WDFZSjRON1hmNm54dEhCR3RkTmFGVEtDaUVReEZ2ZWZTdnVhbUlOQkE3MXd4Y2dyR3Q?oc=5",
-          "publisher": "Crypto Briefing",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T11:09:23Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "0a7508de81d2",
-      "ticker": "PANW",
-      "event_type": "Guidance",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 28,
-      "tier": "Low",
-      "headline": "Weekly Recap: Palo Alto Networks raises guidance and proposes Applied Compute deal",
-      "what_happened": "Weekly Recap: Palo Alto Networks raises guidance and proposes Applied Compute deal.",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T11:00:00Z",
-      "first_seen_at": "2026-12-21T18:03:43Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-32 older than 7 days"
-      ],
-      "sources": [
-        {
-          "title": "Weekly Recap: Palo Alto Networks raises guidance and proposes Applied Compute deal - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZkpuTGUtSWpLZ1llT3Ixb3ZqVmQ1QmpXNzc5M3BLSmxwazY2TVpWMDNCMGxibEE0LWUtbmpRMnhoY1AwSkpsZ1hWUWlIUFJWWnVka2RQWjVVN2FxdVR5VzlKNFFrbGVDMlVid3lZeUhNVnJqYkZJZGxscFZ4MF9LWFRTUUE0c0dYcU54emsxeU9LMVoxOHNDLWZLQUo5VU9Hc2JVNEg5SUV3ZEFhSlN5NzdiUWlUd0RnaG1iUE9yd09teEpYX054YTA0dFpaY1Z0MUVSNUVXMndpdnM?oc=5",
-          "publisher": "TradingView",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T11:00:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "4cfc7ce02621",
-      "ticker": "IBM",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 28,
-      "tier": "Low",
-      "headline": "IBM Wins $488M FAA ATLAS Legacy IT Modernization Contract",
-      "what_happened": "IBM Wins $488M FAA ATLAS Legacy IT Modernization Contract.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T10:33:45Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-32 older than 7 days"
-      ],
-      "sources": [
-        {
-          "title": "IBM Wins $488M FAA ATLAS Legacy IT Modernization Contract - GovCon Wire",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ1E1TEJfTDh5UkNOOEV3dUZXZjRnUmk0R2N4WDRadFhDV015UUJWUUFEMk1GdGhXb0Y1NXpSNF9KcDd1ZTFTWDUtTE00eDFtQUllMWRsMTE2NGh1UmZnYXUzMGRjSUdrSDVaaGlFdnpWSVlMeklxYVBkWS04bzY4aEtyUU1jNlVpa25BeFBUUQ?oc=5",
-          "publisher": "GovCon Wire",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T10:33:45Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "fd5083369305",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 28,
-      "tier": "Low",
-      "headline": "Israel's Sheba Medical Center announces partnership with Nvidia, days after chip giant said that it would",
-      "what_happened": "Israel's Sheba Medical Center announces partnership with Nvidia, days after chip giant said that it would.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T08:28:00Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-32 older than 7 days"
-      ],
-      "sources": [
-        {
-          "title": "Israel's Sheba Medical Center announces partnership with Nvidia, days after chip giant said that it would - The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQZVI5WV9IZlg0Wmp2U3d0TlN3Y3RvMExNZ0tZUjByUDZOSjcxYThjT3B4VTkxMGpoVEU5Y2FTcnUwQVF4SHFkZnNjVUlGeTl5NVI5TllkQm4yUDdrMlBNV0FScUFsMUQ2ZzJKWnZ4UlAwWHRvdTZKeDl4Y3dIR2VqREhnVjR0TXB4NE44RW1uczhWVE9qd2U5SVVWMjA1dTI1RGNoY2t1LXFQZ2RMd2VUMkx0ZER2dnRHMFItTlRZbHppemY1UUl5OGE3TEoteVJLcktqY1l4Q0NWY0xIdTdRWVZSM0Vna3BRM01VOUs0V3hQWi1tbUhsbVhSTzdER3VsNDhKdkZyLWlCbC1SZ2o0aDVlLVRrM3o0Q2c0QlVmUDhCMERkcF9iaXV0eHlPS1ZBbEJFOWtBUk1pUEduLWF1V2l4VnFNeV92TGxVZXFUZU1MbDdjMDhmWVJzaENkbnFnV2xOdG9sVnR2ZkxhZHJ1clJlRnkzYnlCc1ROUHpaSXZ6SEpINFZTR29EWVkyV0JNckZ5T2hfZ2lXcVBBUWVTenBqMW93RWw4ZGppXzAzZFViQ1VZOElfbFl5TGtwVmI4VnpfUGZCaGJwTkR2cWFqOGpZUnhFMDMzZTRtWng3QdIB5ANBVV95cUxORHMzOERvNVhMc0Q5TkhmZnhuR0NnVTdNTWdwMHBVUXI4bTY2MnN1cHlDUmtxY1k2bjZLSnprUWZXWTZFNFh0N1Q3OW4yVTdNaVZIbEFoa1dkR2Q3TUQ2cTBWVGlleG00YThSWGJUYzBaS3FMekY3VjQxM2YweUxpbW9DODNpeVNFTWlsNjVfeF92Z2tRb3k1LV9rbEZETVFwdy1JUjVnbTh0Y19VNDVsbk0zUjZPd21fZkpwYkUyck9VMXhVTGdKMFhLWS1LSXZKU19TY0ktUF9QRlNORTRtT0pudkpzT3BLeHpSbkxLeWZSMDhvaHlKamJjZ0hmbkRZMGlmblBqdFN0Uk43dFFzT3R3ME5BWEFsWHdKZ1dzTGlCR0owbGN4SU54VUJiSDZQTF9keFZDMDd1Ty1PWFk3ZUVkYnNxLWhFdlQtU0dtNy1tNFUyVUFsQ2hjX2lic2dUd1B2UGRXeVRsT0wybEhrMkJTOU1vSWF4TllFLWlIcklva1hZajk0ajY4azRvc3licy1SakxtXzBfd0praE04QjNpTzBoVXNmcGpfZnRKODRWZWdwSGVNZVZBOHotWHlSQXRHa3gzbG1yTHZTYUU1T3lMa0hLeDJ5VmYyOUVGeFdaUms5?oc=5",
-          "publisher": "The Times of India",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T08:28:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "38147337f7fc",
-      "ticker": "AVGO",
-      "event_type": "Earnings",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 28,
-      "tier": "Low",
-      "headline": "Nvidia, Broadcom, Microsoft and Micron Will Deliver “Half of the Expected 16% Growth” in S&P Earnings, Talkington Says",
-      "what_happened": "Key TakeawaysBryn Talkington said on CNBC’s Halftime Report that Nvidia, Broadcom, Microsoft and Micron will supply 8 of the 16 points of S&P 500 earnings growth expected next year. She said Micron alone adds 2",
-      "key_numbers": [],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T06:28:10Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base earnings 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-32 older than 7 days"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia, Broadcom, Microsoft and Micron Will Deliver “Half of the Expected 16% Growth” in S&P Earnings, Talkington Says",
-          "url": "https://www.tikr.com/blog/nvidia-broadcom-microsoft-and-micron-will-deliver-half-of-the-expected-16-growth-in-sp-earnings-talkington-says?ref=yahoofinance&tlnk=yf-261221-58358943&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T06:28:10Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "17ec9bd2a4d5",
       "ticker": "PLTR",
       "event_type": "Insider Trade",
@@ -2509,6 +2479,183 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-25T14:52:08Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "026940df80d3",
+      "ticker": "NVDA",
+      "event_type": "Executive Change",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Nvidia reinstates Jensen Huang as CEO 11 days after resignation amid scandals",
+      "what_happened": "Nvidia reinstates Jensen Huang as CEO 11 days after resignation amid scandals.",
+      "key_numbers": [],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T11:09:23Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base exec_change_c_suite 80",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-35 older than 8 days"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia reinstates Jensen Huang as CEO 11 days after resignation amid scandals - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZWJHQnFRTnVFS1lmU2NQS0I5VmJWMDAyOE1lalpZTWRqZFVFUno3a0xZYURvVW1lYjJ4b0h0VUlhb3A3eE1TRFg1TEwtNDhaN3BHUTdBa0Q4TjlPaVpXcjI5TXcxSXFYVlExLW4wcExxXzJMaFk3WDFZSjRON1hmNm54dEhCR3RkTmFGVEtDaUVReEZ2ZWZTdnVhbUlOQkE3MXd4Y2dyR3Q?oc=5",
+          "publisher": "Crypto Briefing",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T11:09:23Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "0a7508de81d2",
+      "ticker": "PANW",
+      "event_type": "Guidance",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Weekly Recap: Palo Alto Networks raises guidance and proposes Applied Compute deal",
+      "what_happened": "Weekly Recap: Palo Alto Networks raises guidance and proposes Applied Compute deal.",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T11:00:00Z",
+      "first_seen_at": "2026-12-21T18:03:43Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-35 older than 8 days"
+      ],
+      "sources": [
+        {
+          "title": "Weekly Recap: Palo Alto Networks raises guidance and proposes Applied Compute deal - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZkpuTGUtSWpLZ1llT3Ixb3ZqVmQ1QmpXNzc5M3BLSmxwazY2TVpWMDNCMGxibEE0LWUtbmpRMnhoY1AwSkpsZ1hWUWlIUFJWWnVka2RQWjVVN2FxdVR5VzlKNFFrbGVDMlVid3lZeUhNVnJqYkZJZGxscFZ4MF9LWFRTUUE0c0dYcU54emsxeU9LMVoxOHNDLWZLQUo5VU9Hc2JVNEg5SUV3ZEFhSlN5NzdiUWlUd0RnaG1iUE9yd09teEpYX054YTA0dFpaY1Z0MUVSNUVXMndpdnM?oc=5",
+          "publisher": "TradingView",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T11:00:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "4cfc7ce02621",
+      "ticker": "IBM",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "IBM Wins $488M FAA ATLAS Legacy IT Modernization Contract",
+      "what_happened": "IBM Wins $488M FAA ATLAS Legacy IT Modernization Contract.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T10:33:45Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-35 older than 8 days"
+      ],
+      "sources": [
+        {
+          "title": "IBM Wins $488M FAA ATLAS Legacy IT Modernization Contract - GovCon Wire",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ1E1TEJfTDh5UkNOOEV3dUZXZjRnUmk0R2N4WDRadFhDV015UUJWUUFEMk1GdGhXb0Y1NXpSNF9KcDd1ZTFTWDUtTE00eDFtQUllMWRsMTE2NGh1UmZnYXUzMGRjSUdrSDVaaGlFdnpWSVlMeklxYVBkWS04bzY4aEtyUU1jNlVpa25BeFBUUQ?oc=5",
+          "publisher": "GovCon Wire",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T10:33:45Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "fd5083369305",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Israel's Sheba Medical Center announces partnership with Nvidia, days after chip giant said that it would",
+      "what_happened": "Israel's Sheba Medical Center announces partnership with Nvidia, days after chip giant said that it would.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T08:28:00Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-35 older than 8 days"
+      ],
+      "sources": [
+        {
+          "title": "Israel's Sheba Medical Center announces partnership with Nvidia, days after chip giant said that it would - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQZVI5WV9IZlg0Wmp2U3d0TlN3Y3RvMExNZ0tZUjByUDZOSjcxYThjT3B4VTkxMGpoVEU5Y2FTcnUwQVF4SHFkZnNjVUlGeTl5NVI5TllkQm4yUDdrMlBNV0FScUFsMUQ2ZzJKWnZ4UlAwWHRvdTZKeDl4Y3dIR2VqREhnVjR0TXB4NE44RW1uczhWVE9qd2U5SVVWMjA1dTI1RGNoY2t1LXFQZ2RMd2VUMkx0ZER2dnRHMFItTlRZbHppemY1UUl5OGE3TEoteVJLcktqY1l4Q0NWY0xIdTdRWVZSM0Vna3BRM01VOUs0V3hQWi1tbUhsbVhSTzdER3VsNDhKdkZyLWlCbC1SZ2o0aDVlLVRrM3o0Q2c0QlVmUDhCMERkcF9iaXV0eHlPS1ZBbEJFOWtBUk1pUEduLWF1V2l4VnFNeV92TGxVZXFUZU1MbDdjMDhmWVJzaENkbnFnV2xOdG9sVnR2ZkxhZHJ1clJlRnkzYnlCc1ROUHpaSXZ6SEpINFZTR29EWVkyV0JNckZ5T2hfZ2lXcVBBUWVTenBqMW93RWw4ZGppXzAzZFViQ1VZOElfbFl5TGtwVmI4VnpfUGZCaGJwTkR2cWFqOGpZUnhFMDMzZTRtWng3QdIB5ANBVV95cUxORHMzOERvNVhMc0Q5TkhmZnhuR0NnVTdNTWdwMHBVUXI4bTY2MnN1cHlDUmtxY1k2bjZLSnprUWZXWTZFNFh0N1Q3OW4yVTdNaVZIbEFoa1dkR2Q3TUQ2cTBWVGlleG00YThSWGJUYzBaS3FMekY3VjQxM2YweUxpbW9DODNpeVNFTWlsNjVfeF92Z2tRb3k1LV9rbEZETVFwdy1JUjVnbTh0Y19VNDVsbk0zUjZPd21fZkpwYkUyck9VMXhVTGdKMFhLWS1LSXZKU19TY0ktUF9QRlNORTRtT0pudkpzT3BLeHpSbkxLeWZSMDhvaHlKamJjZ0hmbkRZMGlmblBqdFN0Uk43dFFzT3R3ME5BWEFsWHdKZ1dzTGlCR0owbGN4SU54VUJiSDZQTF9keFZDMDd1Ty1PWFk3ZUVkYnNxLWhFdlQtU0dtNy1tNFUyVUFsQ2hjX2lic2dUd1B2UGRXeVRsT0wybEhrMkJTOU1vSWF4TllFLWlIcklva1hZajk0ajY4azRvc3licy1SakxtXzBfd0praE04QjNpTzBoVXNmcGpfZnRKODRWZWdwSGVNZVZBOHotWHlSQXRHa3gzbG1yTHZTYUU1T3lMa0hLeDJ5VmYyOUVGeFdaUms5?oc=5",
+          "publisher": "The Times of India",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T08:28:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "38147337f7fc",
+      "ticker": "AVGO",
+      "event_type": "Earnings",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Nvidia, Broadcom, Microsoft and Micron Will Deliver “Half of the Expected 16% Growth” in S&P Earnings, Talkington Says",
+      "what_happened": "Key TakeawaysBryn Talkington said on CNBC’s Halftime Report that Nvidia, Broadcom, Microsoft and Micron will supply 8 of the 16 points of S&P 500 earnings growth expected next year. She said Micron alone adds 2",
+      "key_numbers": [],
+      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T06:28:10Z",
+      "first_seen_at": "2026-12-21T11:51:12Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base earnings 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-35 older than 8 days"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia, Broadcom, Microsoft and Micron Will Deliver “Half of the Expected 16% Growth” in S&P Earnings, Talkington Says",
+          "url": "https://www.tikr.com/blog/nvidia-broadcom-microsoft-and-micron-will-deliver-half-of-the-expected-16-growth-in-sp-earnings-talkington-says?ref=yahoofinance&tlnk=yf-261221-58358943&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T06:28:10Z",
           "form": null,
           "accession": null
         }
@@ -2546,41 +2693,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-20T20:30:03Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "6a6affd545ab",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies",
-      "what_happened": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-20T03:22:16Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "DROP PALANTIR An open letter from civil society to the World Food Programme on its partnership with Palantir Technologies - Pressenza - International Press Agency",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQalU0YlMtVWRSeWdyQkFKSWxDTUM1T2FvT2ExaHFqNDBUVDltYjdBTnhhcVNKaGx3ZG5fSC1EMHhMUlVQU0MtaUk0ZExuczJZVS1rZmZKSnFrMVVqZGZobnlKaWlHM1NuSHNZM21ucks2b0tXd195d2M1ZFhISTFkYVdrYmN0eGZXSHJVU1Q1WDVxNWdFTnhNZGtST2ZSQ2djOTFsRlRzOVpIV044aVRuTEgxWE9oUEpfTUh6RUZPV3MtMlFkNmo2TWpvNzNpQ2RNWExHWm4zaHd2dmFpT0lHOENNejZxMGtJQ1VFMg?oc=5",
-          "publisher": "Pressenza - International Press Agency",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-20T03:22:16Z",
           "form": null,
           "accession": null
         }
