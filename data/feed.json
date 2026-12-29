@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T20:22:26Z",
+  "generated_at": "2026-12-29T21:20:09Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
-    "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-29T20:22:26Z"
+    "start": "2026-12-29T21:00:00Z",
+    "end": "2026-12-29T21:20:09Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 77,
+      "items_fetched": 78,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 297,
+      "items_fetched": 301,
       "errors": []
     },
     {
@@ -311,7 +311,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-28T22:42:32Z",
       "first_seen_at": "2026-12-28T23:27:48Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -347,7 +347,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-28T22:23:00Z",
       "first_seen_at": "2026-12-28T22:46:32Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base exec_change_c_suite 80",
@@ -371,41 +371,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T22:23:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "cbb61ec7cd1b",
-      "ticker": "PANW",
-      "event_type": "Earnings",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
-      "what_happened": "Palo Alto Networks’ (PANW) accelerating sales growth could push the stock higher in 2027 as businesses give artificial intelligence (AI) agents more responsibility. AI agent traffic across its network platform jumped ninefold, and Fiscal Q1 revenue growth accelerated 39% year-over-year to $3.44 billion, per the enterprise cybersecurity leader’s Q1 FY2027 earnings report.",
-      "key_numbers": [],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T20:22:26Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base earnings 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-accelerating-202300864.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T20:23:00Z",
           "form": null,
           "accession": null
         }
@@ -619,7 +584,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:47:37Z",
       "first_seen_at": "2026-12-29T13:47:37Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base reg_fd_other 40",
@@ -757,7 +722,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-29T20:22:26Z",
+      "first_seen_at": "2026-12-29T21:20:09Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -778,6 +743,42 @@
       ]
     },
     {
+      "id": "cbb61ec7cd1b",
+      "ticker": "PANW",
+      "event_type": "Earnings",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
+      "what_happened": "Palo Alto Networks’ (PANW) accelerating sales growth could push the stock higher in 2027 as businesses give artificial intelligence (AI) agents more responsibility. AI agent traffic across its network platform jumped ninefold, and Fiscal Q1 revenue growth accelerated 39% year-over-year to $3.44 billion, per the enterprise cybersecurity leader’s Q1 FY2027 earnings report.",
+      "key_numbers": [],
+      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T20:23:00Z",
+      "first_seen_at": "2026-12-29T21:20:09Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base earnings 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-accelerating-202300864.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T20:23:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "ce5fe7bc9e07",
       "ticker": "NVDA",
       "event_type": "Capital Return",
@@ -792,7 +793,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-28T16:19:02Z",
       "first_seen_at": "2026-12-29T15:29:37Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base capital_return_program 65",
@@ -828,7 +829,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-28T14:30:03Z",
       "first_seen_at": "2026-12-28T21:16:05Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base major_contract 70",
@@ -1281,7 +1282,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-29T20:22:26Z",
+      "first_seen_at": "2026-12-29T21:20:09Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1315,7 +1316,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:53:11Z",
       "first_seen_at": "2026-12-29T14:34:36Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base insider_trade 40",
@@ -1349,7 +1350,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:03:23Z",
       "first_seen_at": "2026-12-29T13:47:37Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1382,7 +1383,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:03:41Z",
       "first_seen_at": "2026-12-29T11:50:37Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base executive_statement 45"
@@ -1415,7 +1416,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-29T01:26:07Z",
       "first_seen_at": "2026-12-29T11:50:37Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 3,
       "score_breakdown": [
         "base insider_trade 40",
@@ -1630,7 +1631,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:09:36Z",
       "first_seen_at": "2026-12-29T14:34:36Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
         "base insider_trade 40"
@@ -1663,7 +1664,7 @@
       "summary_method": "extractive",
       "published_at": "2026-12-29T01:16:00Z",
       "first_seen_at": "2026-12-29T11:50:37Z",
-      "is_new": true,
+      "is_new": false,
       "cluster_size": 2,
       "score_breakdown": [
         "base insider_trade 40"
@@ -1912,41 +1913,6 @@
       ]
     },
     {
-      "id": "c00f3ea6cbaa",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 37,
-      "tier": "Low",
-      "headline": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA)",
-      "what_happened": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA).",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-24T21:11:17Z",
-      "first_seen_at": "2026-12-24T23:26:27Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-23 older than 4 days"
-      ],
-      "sources": [
-        {
-          "title": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA) - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd2dlajY4ZG4wNkVPUG1IbDh3VlFscVdCQW1HblV1NGx5OHBFV1JBcVNfamZNVl85Mm1NaEU0OUY0RnZpTmp3MmJSN3ZCNF9td3pueDJhTm9XWmc0Nmp3c3BTb3haTzZFS1F2T09GZ0JMWFpTbXFkVjZPbHFWeW1iX0J4SnlZNkFfT0pGWm5YYV81SUZYU0c3TlJyNXlZTHNobzY2dS1QY2FOZHh3Q0NxTEltTG9RM1NOZHdtc0UwQVN1b1ZQVUhuT0dMMUwxMm9FbkHSAdcBQVVfeXFMUGsxeHlWQ1pHdExMc0Z0eHREc01vak04VEdrZnJsMDN2WWt6MmNEdkdSR3RBcVJzY2tXd3o4c09acENvaXFLaDJQQUNHWkpFWloyNE5YbnI4b1pmTzI1cFZ4aTIwb2pYODc3YXNSX1hhbjdsb0pzMC1GR3B1OHVZM29RUlRoR1N0dTA0MkZFYnJNSHVGZC1PdEk0eXY0VFlTSHVrdG50OFZNVVlsSjluRkJJZllhNGtRZ0plZjVnd1hJWlRVM2NLV3ZJaDFSaFU4a1c2YUMwTjg?oc=5",
-          "publisher": "Simply Wall St",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T21:11:17Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "d87b54e535fa",
       "ticker": "SHOP",
       "event_type": "Insider Trade",
@@ -1960,7 +1926,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-29T20:22:26Z",
+      "first_seen_at": "2026-12-29T21:20:09Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2197,6 +2163,77 @@
       ]
     },
     {
+      "id": "f379a72e323c",
+      "ticker": "AVGO",
+      "event_type": "SEC Filing",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Broadcom files 10-K: Annual report",
+      "what_happened": "Broadcom files 10-K: Annual report.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T02:55:54Z",
+      "first_seen_at": "2026-12-29T21:20:09Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "+10 restatement/material weakness/going concern",
+        "-45 older than 12 days"
+      ],
+      "sources": [
+        {
+          "title": "10-K: Annual report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T02:55:54Z",
+          "form": "10-K",
+          "accession": "0001730168-26-000094"
+        }
+      ]
+    },
+    {
+      "id": "c00f3ea6cbaa",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 34,
+      "tier": "Low",
+      "headline": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA)",
+      "what_happened": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA).",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-24T21:11:17Z",
+      "first_seen_at": "2026-12-24T23:26:27Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-26 older than 5 days"
+      ],
+      "sources": [
+        {
+          "title": "Palantir Partnership Could Be A Game Changer For Zeta Stock (ZETA) - Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd2dlajY4ZG4wNkVPUG1IbDh3VlFscVdCQW1HblV1NGx5OHBFV1JBcVNfamZNVl85Mm1NaEU0OUY0RnZpTmp3MmJSN3ZCNF9td3pueDJhTm9XWmc0Nmp3c3BTb3haTzZFS1F2T09GZ0JMWFpTbXFkVjZPbHFWeW1iX0J4SnlZNkFfT0pGWm5YYV81SUZYU0c3TlJyNXlZTHNobzY2dS1QY2FOZHh3Q0NxTEltTG9RM1NOZHdtc0UwQVN1b1ZQVUhuT0dMMUwxMm9FbkHSAdcBQVVfeXFMUGsxeHlWQ1pHdExMc0Z0eHREc01vak04VEdrZnJsMDN2WWt6MmNEdkdSR3RBcVJzY2tXd3o4c09acENvaXFLaDJQQUNHWkpFWloyNE5YbnI4b1pmTzI1cFZ4aTIwb2pYODc3YXNSX1hhbjdsb0pzMC1GR3B1OHVZM29RUlRoR1N0dTA0MkZFYnJNSHVGZC1PdEk0eXY0VFlTSHVrdG50OFZNVVlsSjluRkJJZllhNGtRZ0plZjVnd1hJWlRVM2NLV3ZJaDFSaFU4a1c2YUMwTjg?oc=5",
+          "publisher": "Simply Wall St",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T21:11:17Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "a54523cdc280",
       "ticker": "NVDA",
       "event_type": "Guidance",
@@ -2310,7 +2347,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 31,
+      "materiality": 28,
       "tier": "Low",
       "headline": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
       "what_happened": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks.",
@@ -2326,7 +2363,7 @@
         "+5 contains a quantified figure",
         "+5 disclosed value is large relative to the company",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-29 older than 6 days"
+        "-32 older than 7 days"
       ],
       "sources": [
         {
@@ -2860,43 +2897,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-21T06:28:10Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "f5d9b1e953f8",
-      "ticker": "NET",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "A $8.6 Billion Reason to Buy Cloudflare Stock Now",
-      "what_happened": "Cloudflare's landmark AI agreement could generate a major new source of compute revenue as demand for CPU capacity expands alongside AI agents",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-20T20:30:03Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "A $8.6 Billion Reason to Buy Cloudflare Stock Now",
-          "url": "https://www.barchart.com/story/news/9372761/a-8-6-billion-reason-to-buy-cloudflare-stock-now?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-20T20:30:03Z",
           "form": null,
           "accession": null
         }
