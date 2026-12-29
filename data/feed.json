@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T17:26:28Z",
+  "generated_at": "2026-12-29T18:20:30Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-29T17:26:28Z"
+    "end": "2026-12-29T18:20:30Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 75,
+      "items_fetched": 85,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 284,
+      "items_fetched": 286,
       "errors": []
     },
     {
@@ -297,41 +297,6 @@
       ]
     },
     {
-      "id": "35fffc43bb76",
-      "ticker": "MSFT",
-      "event_type": "Guidance",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Deutsche Bank Sees Anthropic Reaching Half of Microsoft’s Share of Global IT Spending by 2028. That’s a Big Problem for Microsoft",
-      "what_happened": "Deutsche Bank forecasts $273 billion of Anthropic revenue in 2028.",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-29T17:26:28Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Deutsche Bank Sees Anthropic Reaching Half of Microsoft’s Share of Global IT Spending by 2028. That’s a Big Problem for Microsoft",
-          "url": "https://www.tikr.com/blog/deutsche-bank-sees-anthropic-reaching-half-of-microsofts-share-of-global-it-spending-by-2028-thats-a-big-problem-for-microsoft?ref=yahoofinance&tlnk=yf-261229-9qc6jmq7&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T13:50:48Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "2a4ef594aded",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -425,7 +390,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T17:26:28Z",
+      "first_seen_at": "2026-12-29T18:20:30Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -792,7 +757,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-29T17:26:28Z",
+      "first_seen_at": "2026-12-29T18:20:30Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -828,7 +793,7 @@
       "published_at": "2026-12-28T19:02:00Z",
       "first_seen_at": "2026-12-28T19:51:52Z",
       "is_new": false,
-      "cluster_size": 4,
+      "cluster_size": 5,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers"
@@ -868,6 +833,16 @@
           "title": "Anthropic Lost ‘One Big Bucket’ of Trust Over Hidden Claude Tool, Crowdstrike CEO Says - Benzinga",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGRVd1NnbHktZnNFak5oTjg4VXpDU1hJSVlPN2lWRW9Rb3dzNTRSdVplam5PVTFqaktsczV5REZBejlJeEVLY2x2d0JZRVMtTEVRc1Q3NjdCcVJETXVXbVFReHBUeENDVGgteUp0XzRiRjM3S3hBZ1R4N1ZtQmN5SHl5cmNVWDZhRXRGcjJ6dVRraEp5NHk5UkdwV0hiRE9CakQ5aGJRWmlkazg3UlV0S0VXRUpVQQ?oc=5",
           "publisher": "Benzinga",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T16:18:27Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Anthropic Lost ‘One Big Bucket’ of Trust Over Hidden Claude Tool, Crowdstrike CEO Says - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRV9QdHFxbFhXcGw4cmZqOVc3VFk0N3dvaVRqY1FBelgwOWcwX1NOVXk3UnZGT2thUDVuYURZZXZFeEVxRFY4R0RWdUFRRzVzbnZhdjZuV1h4b0dwTGlsSTI1dzVmRWtYNUFISmE1M2d2M2VPcDNVc0xIVU1LLVpreVZtck9kMUZGWV90U093Y3UtaFhaQ2NVVlJLcEFfNUhoYllWN3RiUFFNVm16blgxWmt1TUZiTVhGV0pEMUs0UkY3Ri00NUlsWUxEVFZkZjhJY2VJckZpVU42UQ?oc=5",
+          "publisher": "TradingView",
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T16:18:27Z",
@@ -1367,6 +1342,39 @@
       ]
     },
     {
+      "id": "76b1f5826b13",
+      "ticker": "RGTI",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Rigetti Hits Major Quantum Computing Milestone In India – What Investors Need To Know",
+      "what_happened": "CEO Subodh Kulkarni said Rigetti believes it is the only company to have delivered quantum processing units (QPUs) to national laboratories in the U.S., U.K. and India",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T17:23:03Z",
+      "first_seen_at": "2026-12-29T18:20:30Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Rigetti Hits Major Quantum Computing Milestone In India – What Investors Need To Know",
+          "url": "https://stocktwits.com/news-articles/markets/equity/rigetti-hits-major-quantum-computing-milestone-in-india-what-investors-need-to-know/cNdw6cuRafT?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T17:23:03Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "3b0539374d3c",
       "ticker": "PLTR",
       "event_type": "Insider Trade",
@@ -1534,7 +1542,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-29T17:26:28Z",
+      "first_seen_at": "2026-12-29T18:20:30Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2176,42 +2184,6 @@
       ]
     },
     {
-      "id": "f379a72e323c",
-      "ticker": "AVGO",
-      "event_type": "SEC Filing",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Broadcom files 10-K: Annual report",
-      "what_happened": "Broadcom files 10-K: Annual report.",
-      "key_numbers": [],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T02:55:54Z",
-      "first_seen_at": "2026-12-29T17:26:28Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base periodic_report 60",
-        "+10 primary source (SEC filing or company release)",
-        "+10 restatement/material weakness/going concern",
-        "-45 older than 12 days"
-      ],
-      "sources": [
-        {
-          "title": "10-K: Annual report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-17T02:55:54Z",
-          "form": "10-K",
-          "accession": "0001730168-26-000094"
-        }
-      ]
-    },
-    {
       "id": "a54523cdc280",
       "ticker": "NVDA",
       "event_type": "Guidance",
@@ -2372,7 +2344,7 @@
       "event_type": "Guidance",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 31,
+      "materiality": 28,
       "tier": "Low",
       "headline": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
       "what_happened": "Investing.com -- S&P Global Ratings lowered its long-term issuer credit rating on NVIDIA Corp. to ’AA-’ from ’AA’ on Tuesday, citing concerns about the company’s management and governance framework. The short-term issuer credit rating and commercial paper rating remain at ’A-1+’",
@@ -2386,7 +2358,7 @@
       "score_breakdown": [
         "base guidance 90",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-29 older than 6 days"
+        "-32 older than 7 days"
       ],
       "sources": [
         {
@@ -2407,7 +2379,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Positive",
       "watch": false,
-      "materiality": 31,
+      "materiality": 28,
       "tier": "Low",
       "headline": "Nebius Wins $778M Israeli Government AI Computing Contract: Report",
       "what_happened": "Nebius Wins $778M Israeli Government AI Computing Contract: Report.",
@@ -2422,7 +2394,7 @@
         "base major_contract 70",
         "+5 contains a quantified figure",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-29 older than 6 days"
+        "-32 older than 7 days"
       ],
       "sources": [
         {
