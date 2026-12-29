@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T12:42:01Z",
+  "generated_at": "2026-12-29T13:47:37Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-29T12:42:01Z"
+    "end": "2026-12-29T13:47:37Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 9,
+      "items_fetched": 10,
       "errors": []
     },
     {
@@ -22,7 +22,7 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 242,
+      "items_fetched": 252,
       "errors": []
     },
     {
@@ -417,7 +417,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-29T12:42:01Z",
+      "first_seen_at": "2026-12-29T13:47:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -438,41 +438,6 @@
       ]
     },
     {
-      "id": "11d396f0f516",
-      "ticker": "NVDA",
-      "event_type": "Earnings",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Chip Curbs “Will Trigger a Trade War,” per Brad Gerstner. Nvidia Loses Twice if He’s Right",
-      "what_happened": "Nvidia (NVDA) faces tighter AI chip export restrictions, although its $130 billion quarterly revenue guidance already excludes Chinese data center compute sales. Advanced Micro Devices (AMD) grew its third-quarter data center revenue by 97%, while Qualcomm (QCOM) generated 42% of its fiscal 2026 revenue from customers and licensees headquartered in China and Hong Kong",
-      "key_numbers": [],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T11:20:26Z",
-      "first_seen_at": "2026-12-29T12:42:01Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base earnings 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Chip Curbs “Will Trigger a Trade War,” per Brad Gerstner. Nvidia Loses Twice if He’s Right",
-          "url": "https://www.tikr.com/blog/chip-curbs-will-trigger-a-trade-war-per-brad-gerstner-nvidia-loses-twice-if-hes-right?ref=yahoofinance&tlnk=yf-261229-p8h7g9x6&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T11:20:26Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "f4894edcd8b2",
       "ticker": "IONQ",
       "event_type": "M&A / Contract",
@@ -486,7 +451,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-29T12:42:01Z",
+      "first_seen_at": "2026-12-29T13:47:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -600,7 +565,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T12:42:01Z",
+      "first_seen_at": "2026-12-29T13:47:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -650,85 +615,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T14:30:03Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "79763a8846fd",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It",
-      "what_happened": "A commonly used approach to investing could be the best way to buy Nvidia stock right now",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T13:05:01Z",
-      "first_seen_at": "2026-12-28T14:12:45Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It",
-          "url": "https://www.fool.com/investing/2026/12/28/if-you-re-going-to-buy-nvidia-stock-now-here-s-how-you-should-do-it/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T13:05:01Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "972310286488",
-      "ticker": "IBM",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "FAA changes course, picks IBM for $488M modernization challenge contract",
-      "what_happened": "FAA changes course, picks IBM for $488M modernization challenge contract.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T13:00:00Z",
-      "first_seen_at": "2026-12-28T14:12:45Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "FAA changes course, picks IBM for $488M modernization challenge contract - Washington Technology",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSzN4OV93M0NqOW1aQ1N0MnIyNnZFMWpBcVVubmVaTnRmMTZKRUY0RmZ4aFoxM0dXRy1jVXlSY09ROWVEOWJrSGgxR2ZhN1ZCTUQxWGNYWk9QNUx0M0hqanFERU1tTU9LUHQ5LXI1Z3NoN3JYYmR5RWYxNWNQaTFhZnQtTHZYc25FakQwWWFJajczZHE5Qk8wUUlzYkVfanptRHRCSlBzaF9JVXd3a0ZfcnI2VG5YZ0tkemZ1ZERXWDNfQ09uMVN1QlNLN3h4TmNmUWR3LTE4d0lXc1hLeUdjb2owWVhxVjA?oc=5",
-          "publisher": "Washington Technology",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T13:00:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "FAA changes course, picks IBM for $488M modernization challenge contract - Washington Technology",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzR1Q1NQcjM0OHZSV3lfeFVVNzAwLXNBNllVa05OOW9QUnpBUG85XzIwb20yNVh0MUE3M05BdEIxSnNPNllXdXdrdkp1OTFjd0dLN3N3R2Mza05ad09BRG1QdFhiZGNvWkhTNzQ5OHlGR08wbFpBOUNHZjExNVFhZ1FJV1R2SU9QcjJkMU5DdG42bDNvNVhfQlFZT3daUEpPTUk2OVR4RDRmT0tBV2dxT0s2M0NEc0ttU3lPcXVLVktZV21lYV9aNg?oc=5",
-          "publisher": "Washington Technology",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T13:00:00Z",
           "form": null,
           "accession": null
         }
@@ -813,6 +699,45 @@
           "published_at": "2026-12-04T02:13:11Z",
           "form": "8-K",
           "accession": "0001734722-26-000053"
+        }
+      ]
+    },
+    {
+      "id": "390572167268",
+      "ticker": "RGTI",
+      "event_type": "Other",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 55,
+      "tier": "Medium",
+      "headline": "Rigetti Computing files 8-K: Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events",
+      "what_happened": "Rigetti Deploys India’s Largest Operational Quantum Computer: 108-Qubit System Accepted by C-DAC . Delivery and acceptance of a 100-plus-qubit modular superconducting system in a customer facility marks a key milestone . for Rigetti and India’s quantum computing ecosystem .",
+      "key_numbers": [
+        "With customer acceptance complete, Rigetti expects to recognize the associated revenue in the fourth quarter of 2026.",
+        "The Company reaffirms its outlook for full-year 2026 revenue of approximately $20 million, up significantly from 2025.",
+        "On December 29, 2026, Rigetti Computing, Inc. (the “Company”) issued a press release announcing the successful installation and customer acceptance of its 108-qubit Cepheus-class quantum computing system at the…"
+      ],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T13:47:37Z",
+      "first_seen_at": "2026-12-29T13:47:37Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base reg_fd_other 40",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events",
+          "url": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926141165/tm2632842d1_8k.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-29T13:47:37Z",
+          "form": "8-K",
+          "accession": "0001104659-26-141165"
         }
       ]
     },
@@ -969,6 +894,87 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T19:02:47Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "79763a8846fd",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It",
+      "what_happened": "A commonly used approach to investing could be the best way to buy Nvidia stock right now",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T13:05:01Z",
+      "first_seen_at": "2026-12-28T14:12:45Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It",
+          "url": "https://www.fool.com/investing/2026/12/28/if-you-re-going-to-buy-nvidia-stock-now-here-s-how-you-should-do-it/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T13:05:01Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "972310286488",
+      "ticker": "IBM",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "FAA changes course, picks IBM for $488M modernization challenge contract",
+      "what_happened": "FAA changes course, picks IBM for $488M modernization challenge contract.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T13:00:00Z",
+      "first_seen_at": "2026-12-28T14:12:45Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "FAA changes course, picks IBM for $488M modernization challenge contract - Washington Technology",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSzN4OV93M0NqOW1aQ1N0MnIyNnZFMWpBcVVubmVaTnRmMTZKRUY0RmZ4aFoxM0dXRy1jVXlSY09ROWVEOWJrSGgxR2ZhN1ZCTUQxWGNYWk9QNUx0M0hqanFERU1tTU9LUHQ5LXI1Z3NoN3JYYmR5RWYxNWNQaTFhZnQtTHZYc25FakQwWWFJajczZHE5Qk8wUUlzYkVfanptRHRCSlBzaF9JVXd3a0ZfcnI2VG5YZ0tkemZ1ZERXWDNfQ09uMVN1QlNLN3h4TmNmUWR3LTE4d0lXc1hLeUdjb2owWVhxVjA?oc=5",
+          "publisher": "Washington Technology",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T13:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "FAA changes course, picks IBM for $488M modernization challenge contract - Washington Technology",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzR1Q1NQcjM0OHZSV3lfeFVVNzAwLXNBNllVa05OOW9QUnpBUG85XzIwb20yNVh0MUE3M05BdEIxSnNPNllXdXdrdkp1OTFjd0dLN3N3R2Mza05ad09BRG1QdFhiZGNvWkhTNzQ5OHlGR08wbFpBOUNHZjExNVFhZ1FJV1R2SU9QcjJkMU5DdG42bDNvNVhfQlFZT3daUEpPTUk2OVR4RDRmT0tBV2dxT0s2M0NEc0ttU3lPcXVLVktZV21lYV9aNg?oc=5",
+          "publisher": "Washington Technology",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T13:00:00Z",
           "form": null,
           "accession": null
         }
@@ -1313,6 +1319,39 @@
       ]
     },
     {
+      "id": "ce17241e547a",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+      "what_happened": "Some customers of cloud provider Axe Compute (NASDAQ:AGPU) have started asking for alternatives to Nvidia (NASDAQ:NVDA) chips, CEO Chris Miglino told Benzinga. \"To date it’s been all Nvidia, although we have some customers that have been asking for some additional",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T13:03:23Z",
+      "first_seen_at": "2026-12-29T13:47:37Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64473379/nvidia-ai-chip-alternatives-axe?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T13:03:23Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "62d3596a728d",
       "ticker": "AVGO",
       "event_type": "Executive Statement",
@@ -1346,6 +1385,60 @@
       ]
     },
     {
+      "id": "feee04cb20ab",
+      "ticker": "CRWD",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December",
+      "what_happened": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December.",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T01:26:07Z",
+      "first_seen_at": "2026-12-29T11:50:37Z",
+      "is_new": true,
+      "cluster_size": 3,
+      "score_breakdown": [
+        "base insider_trade 40",
+        "+5 corroborated by 3+ distinct publishers"
+      ],
+      "sources": [
+        {
+          "title": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December - Investing.com Canada",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeWRxY0tfR3dsMG51QzNXdmNGYVdfYkxTUDZaTy0yenlZQjN0X3VzMGd5VEdnejlacVQ1NnItSFVENm5SS09wZDNiYlZoUE9ENUhaakVDMmdNWTNGTXNTbTV3R1kxS3BORDE0N0pvLWI0ZXI2YUZpTjFCdUVTY0FLbE4yV1FXdnhyUlNJbmt3eVlpZEVfVzdoZGhiRG9pYU5WdlQzZ3R4THNEYWVUNms1MVhLTkZkMjlJTzRjVWljZG8zX0pBdjNncGdadHlfdTBISEhIck95c0FzQ0RMZXVidkxR?oc=5",
+          "publisher": "Investing.com Canada",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T01:26:07Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December - Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaUctaDZ3b3pTeFR5Y01TNkcyR3ZqM0pTZ2hwVXltLWNLUklhZ1lLYlpxSjNEZ1JnS0dKYkt1bVRIMjJXOTRqdC1wRFRRVTZTVUNTNmJ2MF81S1NqZkxuNk1uMmpfdHVReUJyTGdlbjlMMVlVSEoyUXhlQi14SEFNSnpZV01Sd28yMkhzUmFQWFhCRmdtM2J0dXI0a3BQNGJWUnpnMWN4ME1rUWtJRDdqcHN6M2prQVhwTURkZ1N6c1hBbWZmRzY2c2hvalRQNDg2MXJ1SkpraDh0Y2Z2Yi15Wkl3?oc=5",
+          "publisher": "Investing.com India",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T01:29:17Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December - Investing.com Australia",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObjA0VC1SWDBaTm1NYi1fRHB1YjF6R01zMDNiUXh0VzhZSExxSV9yM29GQXYxMXlod0U5Rmc4Y3YzR3Fua0E5aEZGNEFIYkdGQXhUa01lSmxYOG1pVnU5Y3F4RkJVajBNVFFLVHBhd0NoMl9OS1F5RGJsQU10cGhXOWhlalFFM04xUFFpMkdJR2pNRi1Ud3UxVEpxLTdjRUJ2cU4xTTB6c2ZQX2RnWVRTenpFU2ZqcGNydFpCZXlJSTJQME4wVldxTkNKWVp4TFBQTG9iTVdTT0tzSmlpZWs0cnVB?oc=5",
+          "publisher": "Investing.com Australia",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T01:30:44Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "d87b54e535fa",
       "ticker": "SHOP",
       "event_type": "Insider Trade",
@@ -1359,7 +1452,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-29T12:42:01Z",
+      "first_seen_at": "2026-12-29T13:47:37Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1641,49 +1734,6 @@
       ]
     },
     {
-      "id": "feee04cb20ab",
-      "ticker": "CRWD",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 40,
-      "tier": "Low",
-      "headline": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December",
-      "what_happened": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December.",
-      "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T01:29:17Z",
-      "first_seen_at": "2026-12-29T11:50:37Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base insider_trade 40"
-      ],
-      "sources": [
-        {
-          "title": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December - Investing.com India",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaUctaDZ3b3pTeFR5Y01TNkcyR3ZqM0pTZ2hwVXltLWNLUklhZ1lLYlpxSjNEZ1JnS0dKYkt1bVRIMjJXOTRqdC1wRFRRVTZTVUNTNmJ2MF81S1NqZkxuNk1uMmpfdHVReUJyTGdlbjlMMVlVSEoyUXhlQi14SEFNSnpZV01Sd28yMkhzUmFQWFhCRmdtM2J0dXI0a3BQNGJWUnpnMWN4ME1rUWtJRDdqcHN6M2prQVhwTURkZ1N6c1hBbWZmRzY2c2hvalRQNDg2MXJ1SkpraDh0Y2Z2Yi15Wkl3?oc=5",
-          "publisher": "Investing.com India",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T01:29:17Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December - Investing.com Australia",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObjA0VC1SWDBaTm1NYi1fRHB1YjF6R01zMDNiUXh0VzhZSExxSV9yM29GQXYxMXlod0U5Rmc4Y3YzR3Fua0E5aEZGNEFIYkdGQXhUa01lSmxYOG1pVnU5Y3F4RkJVajBNVFFLVHBhd0NoMl9OS1F5RGJsQU10cGhXOWhlalFFM04xUFFpMkdJR2pNRi1Ud3UxVEpxLTdjRUJ2cU4xTTB6c2ZQX2RnWVRTenpFU2ZqcGNydFpCZXlJSTJQME4wVldxTkNKWVp4TFBQTG9iTVdTT0tzSmlpZWs0cnVB?oc=5",
-          "publisher": "Investing.com Australia",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T01:30:44Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "83edbcebf4d7",
       "ticker": "CRWD",
       "event_type": "Insider Trade",
@@ -1732,7 +1782,7 @@
       "published_at": "2026-12-28T06:51:29Z",
       "first_seen_at": "2026-12-28T11:52:43Z",
       "is_new": false,
-      "cluster_size": 3,
+      "cluster_size": 4,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers",
@@ -1746,6 +1796,16 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T06:51:29Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off - Quartz",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EWVpFa3A4bnRxZ3B5U3o1ZWt5ZTZkM2R1dWpkQ1EtVllkejdBdUZUU2Q3Wl81Qnp5X0VxWEk1dlp1RmduYkxUcnZBbU9rT01XUEdjTWdyelZnSWhEZ3hEUXZIRlRZbDlsRWNIWlAyR1hXNVBfT0E?oc=5",
+          "publisher": "Quartz",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T12:21:31Z",
           "form": null,
           "accession": null
         },
@@ -1923,40 +1983,6 @@
       ]
     },
     {
-      "id": "6fb30f879e78",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off",
-      "what_happened": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T12:21:31Z",
-      "first_seen_at": "2026-12-28T13:01:57Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off - Quartz",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EWVpFa3A4bnRxZ3B5U3o1ZWt5ZTZkM2R1dWpkQ1EtVllkejdBdUZUU2Q3Wl81Qnp5X0VxWEk1dlp1RmduYkxUcnZBbU9rT01XUEdjTWdyelZnSWhEZ3hEUXZIRlRZbDlsRWNIWlAyR1hXNVBfT0E?oc=5",
-          "publisher": "Quartz",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T12:21:31Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "660d033af3eb",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
@@ -2055,6 +2081,42 @@
           "published_at": "2026-12-27T17:27:00Z",
           "form": null,
           "accession": null
+        }
+      ]
+    },
+    {
+      "id": "f379a72e323c",
+      "ticker": "AVGO",
+      "event_type": "SEC Filing",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Broadcom files 10-K: Annual report",
+      "what_happened": "Broadcom files 10-K: Annual report.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T02:55:54Z",
+      "first_seen_at": "2026-12-29T13:47:37Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "+10 restatement/material weakness/going concern",
+        "-45 older than 12 days"
+      ],
+      "sources": [
+        {
+          "title": "10-K: Annual report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T02:55:54Z",
+          "form": "10-K",
+          "accession": "0001730168-26-000094"
         }
       ]
     },
@@ -2254,7 +2316,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Positive",
       "watch": false,
-      "materiality": 31,
+      "materiality": 28,
       "tier": "Low",
       "headline": "Aptiv Expands NVIDIA Collaboration with Global Channel Program and Broader Commercial Linux Support for Jetson",
       "what_happened": "SCHAFFHAUSEN, Switzerland, December 22, 2026--Aptiv PLC (NYSE: APTV), a global industrial technology company, today announced expanded collaboration with NVIDIA for commercial Yocto Project-based Linux to accelerate physical AI deployment at scale. This strategic collaboration enables customers to benefit from new Wind River Linux board support packages (BSPs) for NVIDIA Jetson Thor and Jetson Orin platforms, and…",
@@ -2268,7 +2330,7 @@
       "score_breakdown": [
         "base major_contract 70",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-29 older than 6 days"
+        "-32 older than 7 days"
       ],
       "sources": [
         {
@@ -2444,77 +2506,6 @@
       ]
     },
     {
-      "id": "16e6a870c191",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 28,
-      "tier": "Low",
-      "headline": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
-      "what_happened": "The contract is part of approximately $67 million in aggregate contract value Exascale has signed since its Nasdaq listing in August 2026 The two companies also plan to validate SUNON’s cooling solutions for AI data centers HOUSTON, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Exascale Labs Holdings Inc. (Nasdaq: XLAB) (“Exascale”), a next-generation AI infrastructure provider operating a software-defined GPU compute platform…",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T13:30:00Z",
-      "first_seen_at": "2026-12-21T13:48:10Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-32 older than 7 days"
-      ],
-      "sources": [
-        {
-          "title": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
-          "url": "https://finance.yahoo.com/technology/ai/articles/exascale-sunon-establish-partner-owned-133000225.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T13:30:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "8d321f64c963",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 28,
-      "tier": "Low",
-      "headline": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand",
-      "what_happened": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T13:10:47Z",
-      "first_seen_at": "2026-12-21T13:48:10Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-32 older than 7 days"
-      ],
-      "sources": [
-        {
-          "title": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaGtaakpocnlxdWFjeFdNSUdCYWRudTFoaXFTWjFkU2FCem5EdU83cWpieXdqY0ZqWnFBUlp2WGJwTWk2SVR5TXRRaU1CU0ZPMEFxTk5fVnQ3dzFWT1RNUXFneTlLWmp3LVJ6b0tFbkZRSG9jR092NEg0OE11Q3FCRHpCVndxa243dWJkdlJXN2dWWnB6d193Qjlkcm9zbzdpZHhta3lDSTJSVHk0ajdxMjd1bllGSHNNUVNEbGRiUGFHUUdINWVpNS1xNU0yeHNXOUhDbW90VQ?oc=5",
-          "publisher": "Benzinga",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T13:10:47Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "17ec9bd2a4d5",
       "ticker": "PLTR",
       "event_type": "Insider Trade",
@@ -2544,6 +2535,77 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-25T14:52:08Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "16e6a870c191",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
+      "what_happened": "The contract is part of approximately $67 million in aggregate contract value Exascale has signed since its Nasdaq listing in August 2026 The two companies also plan to validate SUNON’s cooling solutions for AI data centers HOUSTON, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Exascale Labs Holdings Inc. (Nasdaq: XLAB) (“Exascale”), a next-generation AI infrastructure provider operating a software-defined GPU compute platform…",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T13:30:00Z",
+      "first_seen_at": "2026-12-21T13:48:10Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-35 older than 8 days"
+      ],
+      "sources": [
+        {
+          "title": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
+          "url": "https://finance.yahoo.com/technology/ai/articles/exascale-sunon-establish-partner-owned-133000225.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T13:30:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "8d321f64c963",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand",
+      "what_happened": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-21T13:10:47Z",
+      "first_seen_at": "2026-12-21T13:48:10Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-35 older than 8 days"
+      ],
+      "sources": [
+        {
+          "title": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaGtaakpocnlxdWFjeFdNSUdCYWRudTFoaXFTWjFkU2FCem5EdU83cWpieXdqY0ZqWnFBUlp2WGJwTWk2SVR5TXRRaU1CU0ZPMEFxTk5fVnQ3dzFWT1RNUXFneTlLWmp3LVJ6b0tFbkZRSG9jR092NEg0OE11Q3FCRHpCVndxa243dWJkdlJXN2dWWnB6d193Qjlkcm9zbzdpZHhta3lDSTJSVHk0ajdxMjd1bllGSHNNUVNEbGRiUGFHUUdINWVpNS1xNU0yeHNXOUhDbW90VQ?oc=5",
+          "publisher": "Benzinga",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-21T13:10:47Z",
           "form": null,
           "accession": null
         }
