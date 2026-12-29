@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T22:02:05Z",
+  "generated_at": "2026-12-29T22:41:23Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-29T22:02:05Z"
+    "end": "2026-12-29T22:41:23Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 79,
+      "items_fetched": 80,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 303,
+      "items_fetched": 304,
       "errors": []
     },
     {
@@ -297,6 +297,40 @@
       ]
     },
     {
+      "id": "b913afb056e1",
+      "ticker": "IONQ",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That",
+      "what_happened": "Shares of the quantum computing company may have already gotten most of the benefit of joining the S&P MidCap 400",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T22:06:02Z",
+      "first_seen_at": "2026-12-29T22:41:23Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That",
+          "url": "https://www.fool.com/investing/2026/12/29/index-funds-have-to-buy-ionq-stock-by-jan-4-here-s-what-i-expect-after-that/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T22:06:02Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "d370a2eba65b",
       "ticker": "NVDA",
       "event_type": "Guidance",
@@ -310,7 +344,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T21:07:13Z",
-      "first_seen_at": "2026-12-29T22:02:05Z",
+      "first_seen_at": "2026-12-29T22:41:23Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -362,50 +396,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T22:42:32Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "4b673af3949c",
-      "ticker": "IBM",
-      "event_type": "Executive Change",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, 'I Want to Compete With IBM.' Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the - 24/7 Wall St",
-      "what_happened": "Michael Dell was 18 when his parents flew to Austin to make him stop selling computers from his dorm. The Economist just named him its CEO of the year.",
-      "key_numbers": [],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T22:23:00Z",
-      "first_seen_at": "2026-12-28T22:46:32Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base exec_change_c_suite 80",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, 'I Want to Compete With IBM.' Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the - 24/7 Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPRG1MbFE5LXVlUDR3WTdBLXViQ3ZYeXE3VDRVMHJGUUhyelR2ZGx1VmRLUjRGSkpEclhkaWpvUEEtXzVhbnlPZ3dUVXBpWlNPSTVyRi1aYkFELUlIdm9XemhWeUxuMVRMUlcyZHU3OE05OU1jTHV4OWl4ajBiSUhHNXhlYjI3Slg3QUtJMG52WlM0c2dlSFFzbUtCWU1Bb203eFdHcEQ4Tll0WHQ1NmtzSU9pS2gyYVBSbVNUdXVuVFlFZHNZdGlwenJkbTdoNWhGajZpSWFTM1N3N3VITmpNRGIxWllEc1YzUEtxaEM1VTJ5Tm03TGp4RXVnajVHMEhTUTJKcUJ6cS1HY3dTT09COFV4WldZUXRpT2ZCQlVGMF9lNmkzN193RDJmUlNnT0lna0tmQVI0aUdSTnVZdlFhRTh5dFpFT3QyT2lUbk1nZkNCaFh0ZHYzUA?oc=5",
-          "publisher": "24/7 Wall St.",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T22:23:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, ‘I Want to Compete With IBM.’ Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the Year",
-          "url": "https://247wallst.com/investing/2026/12/28/michael-dell-was-18-in-1983-when-his-parents-made-a-surprise-visit-to-his-dorm-to-make-him-quit-selling-computers-he-told-his-father-i-want-to-compete-with-ibm-dell-now-sells-3-times-as-much-as/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T22:23:00Z",
           "form": null,
           "accession": null
         }
@@ -757,7 +747,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-29T22:02:05Z",
+      "first_seen_at": "2026-12-29T22:41:23Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -778,6 +768,51 @@
       ]
     },
     {
+      "id": "4b673af3949c",
+      "ticker": "IBM",
+      "event_type": "Executive Change",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, 'I Want to Compete With IBM.' Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the - 24/7 Wall St",
+      "what_happened": "Michael Dell was 18 when his parents flew to Austin to make him stop selling computers from his dorm. The Economist just named him its CEO of the year.",
+      "key_numbers": [],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T22:23:00Z",
+      "first_seen_at": "2026-12-28T22:46:32Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base exec_change_c_suite 80",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, 'I Want to Compete With IBM.' Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the - 24/7 Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPRG1MbFE5LXVlUDR3WTdBLXViQ3ZYeXE3VDRVMHJGUUhyelR2ZGx1VmRLUjRGSkpEclhkaWpvUEEtXzVhbnlPZ3dUVXBpWlNPSTVyRi1aYkFELUlIdm9XemhWeUxuMVRMUlcyZHU3OE05OU1jTHV4OWl4ajBiSUhHNXhlYjI3Slg3QUtJMG52WlM0c2dlSFFzbUtCWU1Bb203eFdHcEQ4Tll0WHQ1NmtzSU9pS2gyYVBSbVNUdXVuVFlFZHNZdGlwenJkbTdoNWhGajZpSWFTM1N3N3VITmpNRGIxWllEc1YzUEtxaEM1VTJ5Tm03TGp4RXVnajVHMEhTUTJKcUJ6cS1HY3dTT09COFV4WldZUXRpT2ZCQlVGMF9lNmkzN193RDJmUlNnT0lna0tmQVI0aUdSTnVZdlFhRTh5dFpFT3QyT2lUbk1nZkNCaFh0ZHYzUA?oc=5",
+          "publisher": "24/7 Wall St.",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T22:23:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, ‘I Want to Compete With IBM.’ Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the Year",
+          "url": "https://247wallst.com/investing/2026/12/28/michael-dell-was-18-in-1983-when-his-parents-made-a-surprise-visit-to-his-dorm-to-make-him-quit-selling-computers-he-told-his-father-i-want-to-compete-with-ibm-dell-now-sells-3-times-as-much-as/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T22:23:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "cbb61ec7cd1b",
       "ticker": "PANW",
       "event_type": "Earnings",
@@ -791,7 +826,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T22:02:05Z",
+      "first_seen_at": "2026-12-29T22:41:23Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1319,7 +1354,7 @@
       "published_at": "2026-12-29T21:55:59Z",
       "first_seen_at": "2026-12-29T22:02:05Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base insider_trade 40",
         "+5 contains a quantified figure"
@@ -1332,6 +1367,16 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-29T21:55:59Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks CFO sells shares worth $3.72M - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmtEZks4RmRoV3JmUWJ0bHh4SmVOZ0xwUlhMLWluTnU5cDUyZ3JmUHVCUWhPeUdJSklzeHp4cmxrYTc4dmxHaWFPa2hseFB3MFZ0cUo5SlhyUDAxSERuNFA4YWhxckdaZDluSmZBT21NeVA3UTNPVWM3d0J5eEFJN2FGTDV0WGF1Vnh4eFNXUW5UZHJRM2x6NUZzbEJXV3BMNnRUdEpNbEE0d0M0RUQ2NQ?oc=5",
+          "publisher": "Investing.com",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T22:10:41Z",
           "form": null,
           "accession": null
         }
@@ -1351,7 +1396,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-29T22:02:05Z",
+      "first_seen_at": "2026-12-29T22:41:23Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1995,7 +2040,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-29T22:02:05Z",
+      "first_seen_at": "2026-12-29T22:41:23Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2232,6 +2277,42 @@
       ]
     },
     {
+      "id": "f379a72e323c",
+      "ticker": "AVGO",
+      "event_type": "SEC Filing",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Broadcom files 10-K: Annual report",
+      "what_happened": "Broadcom files 10-K: Annual report.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T02:55:54Z",
+      "first_seen_at": "2026-12-29T22:41:23Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "+10 restatement/material weakness/going concern",
+        "-45 older than 12 days"
+      ],
+      "sources": [
+        {
+          "title": "10-K: Annual report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T02:55:54Z",
+          "form": "10-K",
+          "accession": "0001730168-26-000094"
+        }
+      ]
+    },
+    {
       "id": "c00f3ea6cbaa",
       "ticker": "PLTR",
       "event_type": "M&A / Contract",
@@ -2308,7 +2389,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 34,
+      "materiality": 31,
       "tier": "Low",
       "headline": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal",
       "what_happened": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal.",
@@ -2323,7 +2404,7 @@
         "base ma_definitive 85",
         "+5 contains a quantified figure",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-26 older than 5 days"
+        "-29 older than 6 days"
       ],
       "sources": [
         {
