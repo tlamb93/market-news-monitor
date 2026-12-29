@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T15:29:37Z",
+  "generated_at": "2026-12-29T16:27:29Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-29T15:29:37Z"
+    "end": "2026-12-29T16:27:29Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 72,
+      "items_fetched": 73,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 268,
+      "items_fetched": 279,
       "errors": []
     },
     {
@@ -310,7 +310,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T15:08:34Z",
-      "first_seen_at": "2026-12-29T15:29:37Z",
+      "first_seen_at": "2026-12-29T16:27:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -344,7 +344,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T13:50:48Z",
-      "first_seen_at": "2026-12-29T15:29:37Z",
+      "first_seen_at": "2026-12-29T16:27:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -379,7 +379,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-29T15:29:37Z",
+      "first_seen_at": "2026-12-29T16:27:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -493,7 +493,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T15:29:37Z",
+      "first_seen_at": "2026-12-29T16:27:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -509,41 +509,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T20:23:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "ce5fe7bc9e07",
-      "ticker": "NVDA",
-      "event_type": "Capital Return",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run",
-      "what_happened": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run.",
-      "key_numbers": [],
-      "why_it_matters": "Signals management's view of cash generation and valuation; compare size to market cap and free cash flow.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T16:19:02Z",
-      "first_seen_at": "2026-12-29T15:29:37Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base capital_return_program 65",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run - Gadget Review",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORkRwNWF2TDVGZHkyem9EZzZhUVJWWlNtYkZGNEZLeWlIaWlKT19FVjhMYjdXcWFubllpX1NFMHdUTWUyZnB5V1h6LU5CTnVkRnQyamc4U3B6cFlZM3NtVW9mazREQXpxZFg1N2FrNzJwamFiR0ZKYVZPTmNyUXRUWWZ4bHVxT0dVRlQ2bFBVZWpJVzVJV0syaFEtWlV1aWFWU0F3dUFsNHpBdG51amZJ?oc=5",
-          "publisher": "Gadget Review",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T16:19:02Z",
           "form": null,
           "accession": null
         }
@@ -895,7 +860,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-29T15:29:37Z",
+      "first_seen_at": "2026-12-29T16:27:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -931,7 +896,7 @@
       "published_at": "2026-12-28T19:02:00Z",
       "first_seen_at": "2026-12-28T19:51:52Z",
       "is_new": false,
-      "cluster_size": 3,
+      "cluster_size": 4,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers"
@@ -964,6 +929,52 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T19:02:47Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Anthropic Lost ‘One Big Bucket’ of Trust Over Hidden Claude Tool, Crowdstrike CEO Says - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGRVd1NnbHktZnNFak5oTjg4VXpDU1hJSVlPN2lWRW9Rb3dzNTRSdVplam5PVTFqaktsczV5REZBejlJeEVLY2x2d0JZRVMtTEVRc1Q3NjdCcVJETXVXbVFReHBUeENDVGgteUp0XzRiRjM3S3hBZ1R4N1ZtQmN5SHl5cmNVWDZhRXRGcjJ6dVRraEp5NHk5UkdwV0hiRE9CakQ5aGJRWmlkazg3UlV0S0VXRUpVQQ?oc=5",
+          "publisher": "Benzinga",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T16:18:27Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "ce5fe7bc9e07",
+      "ticker": "NVDA",
+      "event_type": "Capital Return",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run",
+      "what_happened": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run.",
+      "key_numbers": [],
+      "why_it_matters": "Signals management's view of cash generation and valuation; compare size to market cap and free cash flow.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T16:19:02Z",
+      "first_seen_at": "2026-12-29T15:29:37Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base capital_return_program 65",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run - Gadget Review",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORkRwNWF2TDVGZHkyem9EZzZhUVJWWlNtYkZGNEZLeWlIaWlKT19FVjhMYjdXcWFubllpX1NFMHdUTWUyZnB5V1h6LU5CTnVkRnQyamc4U3B6cFlZM3NtVW9mazREQXpxZFg1N2FrNzJwamFiR0ZKYVZPTmNyUXRUWWZ4bHVxT0dVRlQ2bFBVZWpJVzVJV0syaFEtWlV1aWFWU0F3dUFsNHpBdG51amZJ?oc=5",
+          "publisher": "Gadget Review",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T16:19:02Z",
           "form": null,
           "accession": null
         }
@@ -1591,7 +1602,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-29T15:29:37Z",
+      "first_seen_at": "2026-12-29T16:27:29Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1673,39 +1684,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T17:22:48Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "04da58c1bfd5",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin",
-      "what_happened": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T16:02:36Z",
-      "first_seen_at": "2026-12-28T17:14:20Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdktTSC0tZldQOFpEMkpGSkdoRG05S1BZRE5EOTMyZkpRUWtweHZDVVBCNUR3RnV2dHFLYmFGeVUtN01PZDlkTUNlNVhIN1dleWV6aklWNWQtNWVnWGQyb3FCSWllVmRNMHBvQUhKZXE0WHZjWXNQaXhHMDZiem9rZEh4empOUQ?oc=5",
-          "publisher": "Yahoo! Finance Canada",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T16:02:36Z",
           "form": null,
           "accession": null
         }
@@ -2129,36 +2107,34 @@
       ]
     },
     {
-      "id": "a54523cdc280",
-      "ticker": "NVDA",
-      "event_type": "Guidance",
-      "sentiment": "Negative",
+      "id": "04da58c1bfd5",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Positive",
       "watch": false,
-      "materiality": 37,
+      "materiality": 35,
       "tier": "Low",
-      "headline": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative",
-      "what_happened": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative.",
+      "headline": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin",
+      "what_happened": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin.",
       "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
-      "published_at": "2026-12-24T16:20:00Z",
-      "first_seen_at": "2026-12-24T17:21:23Z",
+      "published_at": "2026-12-28T16:02:36Z",
+      "first_seen_at": "2026-12-28T17:14:20Z",
       "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-23 older than 4 days"
+        "base executive_statement 45",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDd2VWszUDk2WkctNjVLMFBtZUVsLWROeTJqQUx1cXA3ZnhGdWtta0FULUkxUjNoU0dYMmFvdEZ4eUVQTUlQcHBqc1MtMU1xRmE4LUJPckk1bUpYTW4zMXl3akc3S0JHN0NMS1QwY2ZmbjI1eDJxcm9HMTRvRGxBY2Z2SU9ySWRTcllWTk5MSGgyTF9zYV9V?oc=5",
-          "publisher": "Fortune",
+          "title": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdktTSC0tZldQOFpEMkpGSkdoRG05S1BZRE5EOTMyZkpRUWtweHZDVVBCNUR3RnV2dHFLYmFGeVUtN01PZDlkTUNlNVhIN1dleWV6aklWNWQtNWVnWGQyb3FCSWllVmRNMHBvQUhKZXE0WHZjWXNQaXhHMDZiem9rZEh4empOUQ?oc=5",
+          "publisher": "Yahoo! Finance Canada",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-24T16:20:00Z",
+          "published_at": "2026-12-28T16:02:36Z",
           "form": null,
           "accession": null
         }
@@ -2267,38 +2243,38 @@
       ]
     },
     {
-      "id": "f379a72e323c",
-      "ticker": "AVGO",
-      "event_type": "SEC Filing",
+      "id": "a54523cdc280",
+      "ticker": "NVDA",
+      "event_type": "Guidance",
       "sentiment": "Negative",
       "watch": false,
-      "materiality": 35,
+      "materiality": 34,
       "tier": "Low",
-      "headline": "Broadcom files 10-K: Annual report",
-      "what_happened": "Broadcom files 10-K: Annual report.",
+      "headline": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative",
+      "what_happened": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative.",
       "key_numbers": [],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
-      "published_at": "2026-12-17T02:55:54Z",
-      "first_seen_at": "2026-12-29T15:29:37Z",
-      "is_new": true,
+      "published_at": "2026-12-24T16:20:00Z",
+      "first_seen_at": "2026-12-24T17:21:23Z",
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
-        "base periodic_report 60",
-        "+10 primary source (SEC filing or company release)",
-        "+10 restatement/material weakness/going concern",
-        "-45 older than 12 days"
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-26 older than 5 days"
       ],
       "sources": [
         {
-          "title": "10-K: Annual report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-          "publisher": "SEC EDGAR",
+          "title": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDd2VWszUDk2WkctNjVLMFBtZUVsLWROeTJqQUx1cXA3ZnhGdWtta0FULUkxUjNoU0dYMmFvdEZ4eUVQTUlQcHBqc1MtMU1xRmE4LUJPckk1bUpYTW4zMXl3akc3S0JHN0NMS1QwY2ZmbjI1eDJxcm9HMTRvRGxBY2Z2SU9ySWRTcllWTk5MSGgyTF9zYV9V?oc=5",
+          "publisher": "Fortune",
           "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-17T02:55:54Z",
-          "form": "10-K",
-          "accession": "0001730168-26-000094"
+          "kind": "news",
+          "published_at": "2026-12-24T16:20:00Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
