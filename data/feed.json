@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T23:20:53Z",
+  "generated_at": "2026-12-29T23:58:33Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-29T23:20:53Z"
+    "end": "2026-12-29T23:58:33Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 79,
+      "items_fetched": 81,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 308,
+      "items_fetched": 311,
       "errors": []
     },
     {
@@ -297,6 +297,40 @@
       ]
     },
     {
+      "id": "d0408c0fcf25",
+      "ticker": "IBM",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
+      "what_happened": "IBM (NYSE: IBM) today announced that the State of California has awarded a Quantum FAST (Funding for Accelerated Scale and Transformation) Challenge grant that will include IBM participation to fuel quantum innovation and workforce development across the state. The awards are part of new investments within the Quantum California initiative and build on IBM's commitment to foster an ecosystem of quantum research and…",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T23:43:00Z",
+      "first_seen_at": "2026-12-29T23:58:33Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ibm-collaborate-state-california-advance-234300863.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T23:43:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "305dcdfa565b",
       "ticker": "NVDA",
       "event_type": "Guidance",
@@ -310,7 +344,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T23:07:00Z",
-      "first_seen_at": "2026-12-29T23:20:53Z",
+      "first_seen_at": "2026-12-29T23:58:33Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -360,41 +394,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-29T22:06:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "d370a2eba65b",
-      "ticker": "NVDA",
-      "event_type": "Guidance",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Jensen Huang Leaving Is “on the Table” Next Year, per Gene Munster. Even an Nvidia Bull Allows a Handoff",
-      "what_happened": "Nvidia (NVDA) could face another leadership change in 2027, according to Deepwater Asset Management’s Gene Munster, although he expects Jensen Huang to remain CEO. Wall Street expects Nvidia’s normalized earnings per share to grow approximately 124% between fiscal 2027 and fiscal 2029",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T21:07:13Z",
-      "first_seen_at": "2026-12-29T23:20:53Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Jensen Huang Leaving Is “on the Table” Next Year, per Gene Munster. Even an Nvidia Bull Allows a Handoff",
-          "url": "https://www.tikr.com/blog/jensen-huang-leaving-is-on-the-table-next-year-per-gene-munster-even-an-nvidia-bull-allows-a-handoff?ref=yahoofinance&tlnk=yf-261229-365mg7rc&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T21:07:13Z",
           "form": null,
           "accession": null
         }
@@ -746,7 +745,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-29T23:20:53Z",
+      "first_seen_at": "2026-12-29T23:58:33Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -862,7 +861,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T23:20:53Z",
+      "first_seen_at": "2026-12-29T23:58:33Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1432,7 +1431,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-29T23:20:53Z",
+      "first_seen_at": "2026-12-29T23:58:33Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1767,6 +1766,39 @@
       ]
     },
     {
+      "id": "e6512f005fdf",
+      "ticker": "ZS",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Zscaler CFO Kevin Rubin Sells 529 Shares on Dec. 28, 2026",
+      "what_happened": "Zscaler CFO Kevin Rubin Sells 529 Shares on Dec. 28, 2026.",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T23:14:15Z",
+      "first_seen_at": "2026-12-29T23:58:33Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base insider_trade 40"
+      ],
+      "sources": [
+        {
+          "title": "Zscaler CFO Kevin Rubin Sells 529 Shares on Dec. 28, 2026 - kalkine.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWTZ6T2dRU3FrMlpHVVhoaXF3WVotdWVzZ0V2ZFpXMEFSQWx4d3UybzE5Y0UwQzNoQVRBZnRFSC1CSDMwUmpCUGtvcUxjTzQtck9nOF93ZnJUcEoydFdOV1NxYjI2aDZXeFMxeEMybkhtRXF4aFdINEVrTUhna0VwOHduOFFyLTFxUV84Mno0WmNCTlU4RHhaT1Vn?oc=5",
+          "publisher": "kalkine.com",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T23:14:15Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "7b620e4b5176",
       "ticker": "IONQ",
       "event_type": "Insider Trade",
@@ -2076,7 +2108,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-29T23:20:53Z",
+      "first_seen_at": "2026-12-29T23:58:33Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2309,6 +2341,42 @@
           "published_at": "2026-12-27T17:27:00Z",
           "form": null,
           "accession": null
+        }
+      ]
+    },
+    {
+      "id": "f379a72e323c",
+      "ticker": "AVGO",
+      "event_type": "SEC Filing",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Broadcom files 10-K: Annual report",
+      "what_happened": "Broadcom files 10-K: Annual report.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T02:55:54Z",
+      "first_seen_at": "2026-12-29T23:58:33Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "+10 restatement/material weakness/going concern",
+        "-45 older than 12 days"
+      ],
+      "sources": [
+        {
+          "title": "10-K: Annual report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T02:55:54Z",
+          "form": "10-K",
+          "accession": "0001730168-26-000094"
         }
       ]
     },
