@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T13:47:37Z",
+  "generated_at": "2026-12-29T14:34:36Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-29T13:47:37Z"
+    "end": "2026-12-29T14:34:36Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 70,
+      "items_fetched": 67,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 252,
+      "items_fetched": 260,
       "errors": []
     },
     {
@@ -45,7 +45,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 79,
+      "materiality": 76,
       "tier": "High",
       "headline": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
       "what_happened": "Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced its intent to acquire Terra Security, a pioneer in agentic offensive security, to unite AI-powered offense and defense in one platform. Terra's agent swarms attack like real adversaries, chaining exploits across surfaces and exploiting business context at machine speed, safely in production.",
@@ -61,7 +61,7 @@
         "+10 primary source (SEC filing or company release)",
         "+5 corroborated by 3+ distinct publishers",
         "+5 contains a quantified figure",
-        "-26 older than 5 days"
+        "-29 older than 6 days"
       ],
       "sources": [
         {
@@ -297,113 +297,6 @@
       ]
     },
     {
-      "id": "2a5b610bddb3",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 61,
-      "tier": "Medium",
-      "headline": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
-      "what_happened": "Palo Alto Networks® (NASDAQ: PANW), the global AI cybersecurity leader, announced today its intent to acquire Clutch Security, a pioneer in Non-Human Identity (NHI) Security. Clutch discovers AI agents, maps their underlying non-human, agentic, and human identity relationships across endpoints, SaaS, and cloud environments, prevents identity threats in real time, and governs the lifecycle of these identities.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T14:00:00Z",
-      "first_seen_at": "2026-12-18T00:48:51Z",
-      "is_new": false,
-      "cluster_size": 8,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+10 primary source (SEC filing or company release)",
-        "+5 corroborated by 3+ distinct publishers",
-        "+5 contains a quantified figure",
-        "-44 older than 11 days"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise - PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNb0tiUncwLWpfRFo0cDd5ZnJrSktYcDFYZko3Z1NhcEpPOHE0RTdYODMwc3dKVk9icEYyWDFkZkZ6bmg5eWhWeUFESFlicEhjQXlKai1pdlNtdVFvRS1mY3BBNDh3T0JwVDJyUU1BUTl4MmVJaW9qSlBnLVFqMHlic1IxUEszLURKMDY3NEdxSEk3SDJQUkhtR09qVlNHb1BqUzZnT0xPaENFSnp6OFZoREVkZG44bFhvTGZjODZrckpNbExJTEVsMzkwTUNyT0dwczFoWDNrLTl0TW91dTg1RTNVMTF0emxzZi1kR3RaRnptMFd1T2paQnNnYmp0N0E?oc=5",
-          "publisher": "PR Newswire",
-          "role": "primary",
-          "kind": "press_release",
-          "published_at": "2026-12-17T14:00:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise - Palo Alto Networks",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTUhpMF9lR09DNzJ2NjR5YjMtQWlMdThYRWZXaU9zWXJDMV9pM1huMkNLNU9kM2tXSkFLZ1pkRk9nNUdaYVRkSDZwQm9HeE12VW9WX3RmRWRWak9KZVY5RFNuQXlmV0FfaDhsSFl1NVFUazZSUG52enhYWVUxZ3RPZ2stSUlobV9ZbWZxUDRwcFVnUXN5Rmo0MjdiVVJ5c2g0aS1qNG5MTnQ2M3l1em4tY3k1MXloaU1YSHRkMVJVT0dIckdTWS16WkpmWmtNdTZpWjZmNFVpSmEzV2p2OHh6aUhsYWN4ZGFCTmFNVVk4ekcwQUQwWVIxdTZR?oc=5",
-          "publisher": "Palo Alto Networks",
-          "role": "secondary",
-          "kind": "press_release",
-          "published_at": "2026-12-17T17:43:28Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
-          "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-clutch-140000129.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-17T14:00:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal - CTech",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fQkRXWUhYSllCakkyRE9IMFhLRzNqcHVtenUyb2pfZmRnWnFGLTF6RDVOYmY1VG5Fd3pLeTRlZDZSSWh5THJRNko1QV9ldWdudGlpMU9YMEVabm43a09JNndVTWRDN0U?oc=5",
-          "publisher": "CTech",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-17T14:37:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks to Acquire Clutch Security to Track Agent Credentials - Security Boulevard",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV1pkbXpwRVFTRVhWdDBHSGtucTl2RUplTXJ1VV9rQmlKdFI2UzlOdjQ2OXRoYlB2d0hyWWxuSUp2dVBSOTVtM0lhMlVvdWhESVBRb1dJQUUyMUQwc0FLeEF3QVBEYWFoSTZXclRicWdndVFzZ19FSW9Kc00waEh3Z051TDNKTDZ4ZWIwSQ?oc=5",
-          "publisher": "Security Boulevard",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-18T00:36:50Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks to Acquire Clutch Security to Strengthen AI Agent Identity Protection - The Fast Mode",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLTcwZFEzTGJFcS1INXluRGNHYTAxaUloODhnck1ETHVEZW9UanZzZ0JHWHhOY2pDdkgwZ2Q2amJOOGpSTEF3cExfUU1iYUZHendTUXdQdUt2V1FQQ1pRakZsOWFJR2Q2LUNhQ1AwWGk3WUZrWjFFeFhFMVRJd3dsSkFxWXVhQlRKNWlRdGhnYVNVbGI1Tk81YmRfNWJLeEZ0SkFyTWJjNVlnWVpTbzNSR1NRdlFSandWcXluNG9kVDE3ek0tRWdiNkItSlY3c1VRTS1OaHZaOFdmYXc?oc=5",
-          "publisher": "The Fast Mode",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-18T01:55:36Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks announces plans to buy Clutch Security",
-          "url": "https://www.verdict.co.uk/palo-alto-networks-to-buy-clutch-security/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-18T08:52:01Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks (PANW) Plans Clutch Security Acquisition For AI Identity Risks",
-          "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-panw-plans-140757576.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-18T14:07:57Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "fd60c9bfb84c",
       "ticker": "MSFT",
       "event_type": "Executive Change",
@@ -417,7 +310,7 @@
       "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T11:51:00Z",
-      "first_seen_at": "2026-12-29T13:47:37Z",
+      "first_seen_at": "2026-12-29T14:34:36Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -451,7 +344,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-29T13:47:37Z",
+      "first_seen_at": "2026-12-29T14:34:36Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -565,7 +458,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T13:47:37Z",
+      "first_seen_at": "2026-12-29T14:34:36Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -587,34 +480,107 @@
       ]
     },
     {
-      "id": "7e1ecb0494c7",
+      "id": "2a5b610bddb3",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 60,
       "tier": "Medium",
-      "headline": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
-      "what_happened": "The extended partnership will see Palo Alto's Prisma AIRS incorporated into Cognizant Secure AI Services",
+      "headline": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
+      "what_happened": "Palo Alto Networks® (NASDAQ: PANW), the global AI cybersecurity leader, announced today its intent to acquire Clutch Security, a pioneer in Non-Human Identity (NHI) Security. Clutch discovers AI agents, maps their underlying non-human, agentic, and human identity relationships across endpoints, SaaS, and cloud environments, prevents identity threats in real time, and governs the lifecycle of these identities.",
       "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-28T14:30:03Z",
-      "first_seen_at": "2026-12-28T21:16:05Z",
-      "is_new": true,
-      "cluster_size": 1,
+      "published_at": "2026-12-17T14:00:00Z",
+      "first_seen_at": "2026-12-18T00:48:51Z",
+      "is_new": false,
+      "cluster_size": 8,
       "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)"
+        "base ma_definitive 85",
+        "+10 primary source (SEC filing or company release)",
+        "+5 corroborated by 3+ distinct publishers",
+        "+5 contains a quantified figure",
+        "-45 older than 12 days"
       ],
       "sources": [
         {
-          "title": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
-          "url": "https://www.barchart.com/story/news/9453448/cognizant-enhances-security-partnership-with-palo-alto-what-this-means-for-ctshs-security-apparatus?.tsrc=rss",
-          "publisher": "Yahoo Finance",
+          "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise - PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNb0tiUncwLWpfRFo0cDd5ZnJrSktYcDFYZko3Z1NhcEpPOHE0RTdYODMwc3dKVk9icEYyWDFkZkZ6bmg5eWhWeUFESFlicEhjQXlKai1pdlNtdVFvRS1mY3BBNDh3T0JwVDJyUU1BUTl4MmVJaW9qSlBnLVFqMHlic1IxUEszLURKMDY3NEdxSEk3SDJQUkhtR09qVlNHb1BqUzZnT0xPaENFSnp6OFZoREVkZG44bFhvTGZjODZrckpNbExJTEVsMzkwTUNyT0dwczFoWDNrLTl0TW91dTg1RTNVMTF0emxzZi1kR3RaRnptMFd1T2paQnNnYmp0N0E?oc=5",
+          "publisher": "PR Newswire",
           "role": "primary",
+          "kind": "press_release",
+          "published_at": "2026-12-17T14:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise - Palo Alto Networks",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTUhpMF9lR09DNzJ2NjR5YjMtQWlMdThYRWZXaU9zWXJDMV9pM1huMkNLNU9kM2tXSkFLZ1pkRk9nNUdaYVRkSDZwQm9HeE12VW9WX3RmRWRWak9KZVY5RFNuQXlmV0FfaDhsSFl1NVFUazZSUG52enhYWVUxZ3RPZ2stSUlobV9ZbWZxUDRwcFVnUXN5Rmo0MjdiVVJ5c2g0aS1qNG5MTnQ2M3l1em4tY3k1MXloaU1YSHRkMVJVT0dIckdTWS16WkpmWmtNdTZpWjZmNFVpSmEzV2p2OHh6aUhsYWN4ZGFCTmFNVVk4ekcwQUQwWVIxdTZR?oc=5",
+          "publisher": "Palo Alto Networks",
+          "role": "secondary",
+          "kind": "press_release",
+          "published_at": "2026-12-17T17:43:28Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
+          "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-clutch-140000129.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
           "kind": "news",
-          "published_at": "2026-12-28T14:30:03Z",
+          "published_at": "2026-12-17T14:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal - CTech",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fQkRXWUhYSllCakkyRE9IMFhLRzNqcHVtenUyb2pfZmRnWnFGLTF6RDVOYmY1VG5Fd3pLeTRlZDZSSWh5THJRNko1QV9ldWdudGlpMU9YMEVabm43a09JNndVTWRDN0U?oc=5",
+          "publisher": "CTech",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-17T14:37:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Clutch Security to Track Agent Credentials - Security Boulevard",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV1pkbXpwRVFTRVhWdDBHSGtucTl2RUplTXJ1VV9rQmlKdFI2UzlOdjQ2OXRoYlB2d0hyWWxuSUp2dVBSOTVtM0lhMlVvdWhESVBRb1dJQUUyMUQwc0FLeEF3QVBEYWFoSTZXclRicWdndVFzZ19FSW9Kc00waEh3Z051TDNKTDZ4ZWIwSQ?oc=5",
+          "publisher": "Security Boulevard",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-18T00:36:50Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Clutch Security to Strengthen AI Agent Identity Protection - The Fast Mode",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLTcwZFEzTGJFcS1INXluRGNHYTAxaUloODhnck1ETHVEZW9UanZzZ0JHWHhOY2pDdkgwZ2Q2amJOOGpSTEF3cExfUU1iYUZHendTUXdQdUt2V1FQQ1pRakZsOWFJR2Q2LUNhQ1AwWGk3WUZrWjFFeFhFMVRJd3dsSkFxWXVhQlRKNWlRdGhnYVNVbGI1Tk81YmRfNWJLeEZ0SkFyTWJjNVlnWVpTbzNSR1NRdlFSandWcXluNG9kVDE3ek0tRWdiNkItSlY3c1VRTS1OaHZaOFdmYXc?oc=5",
+          "publisher": "The Fast Mode",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-18T01:55:36Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks announces plans to buy Clutch Security",
+          "url": "https://www.verdict.co.uk/palo-alto-networks-to-buy-clutch-security/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-18T08:52:01Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks (PANW) Plans Clutch Security Acquisition For AI Identity Risks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-panw-plans-140757576.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-18T14:07:57Z",
           "form": null,
           "accession": null
         }
@@ -846,6 +812,40 @@
       ]
     },
     {
+      "id": "65f2838cd9b1",
+      "ticker": "ANET",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
+      "what_happened": "Cisco research found AI agents use up to 450% more network traffic than humans on the same task. Arista’s CFO says agent-driven networks run at 70% to 80% utilization, up from 30% to 40%",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T10:16:48Z",
+      "first_seen_at": "2026-12-29T14:34:36Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 contains a quantified figure"
+      ],
+      "sources": [
+        {
+          "title": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
+          "url": "https://www.tikr.com/blog/ai-agents-generate-up-to-450-more-traffic-than-humans-per-cisco-research-thats-great-news-for-cisco-and-arista?ref=yahoofinance&tlnk=yf-261229-vhh7pwjq&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T10:16:48Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "922a973cf6fd",
       "ticker": "CRWD",
       "event_type": "Executive Statement",
@@ -894,6 +894,41 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T19:02:47Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "7e1ecb0494c7",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
+      "what_happened": "The extended partnership will see Palo Alto's Prisma AIRS incorporated into Cognizant Secure AI Services",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T14:30:03Z",
+      "first_seen_at": "2026-12-28T21:16:05Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
+          "url": "https://www.barchart.com/story/news/9453448/cognizant-enhances-security-partnership-with-palo-alto-what-this-means-for-ctshs-security-apparatus?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T14:30:03Z",
           "form": null,
           "accession": null
         }
@@ -1319,6 +1354,40 @@
       ]
     },
     {
+      "id": "3b0539374d3c",
+      "ticker": "PLTR",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Cathie Wood Dumps $4 Million Worth of Palantir Stock",
+      "what_happened": "Cathie Wood Pulls Back From Palantir Stock Again as ARK Rotates Into Semiconductor Shares",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T13:53:11Z",
+      "first_seen_at": "2026-12-29T14:34:36Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base insider_trade 40",
+        "+5 contains a quantified figure"
+      ],
+      "sources": [
+        {
+          "title": "Cathie Wood Dumps $4 Million Worth of Palantir Stock",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumps-4-million-135311949.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T13:53:11Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "ce17241e547a",
       "ticker": "NVDA",
       "event_type": "Executive Statement",
@@ -1452,7 +1521,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-29T13:47:37Z",
+      "first_seen_at": "2026-12-29T14:34:36Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1734,6 +1803,39 @@
       ]
     },
     {
+      "id": "7b620e4b5176",
+      "ticker": "IONQ",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "IonQ jumps; Under Armour gains on insider buying",
+      "what_happened": "Investing.com - U.S. stock index futures were little changed on Tuesday as investors remained cautious amid escalating geopolitical tensions following U.S. military strikes on Cuba and tighter restrictions on artificial intelligence chip exports to China, with markets heading into the final trading days of 2026",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T13:09:36Z",
+      "first_seen_at": "2026-12-29T14:34:36Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base insider_trade 40"
+      ],
+      "sources": [
+        {
+          "title": "IonQ jumps; Under Armour gains on insider buying",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-jumps-under-armour-gains-130936812.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T13:09:36Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "83edbcebf4d7",
       "ticker": "CRWD",
       "event_type": "Insider Trade",
@@ -1749,7 +1851,7 @@
       "published_at": "2026-12-29T01:16:00Z",
       "first_seen_at": "2026-12-29T11:50:37Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base insider_trade 40"
       ],
@@ -1761,6 +1863,16 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-29T01:16:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Form 4 CrowdStrike Holdings Inc: Burt W. Podbere (CFO) For: 24 December - Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWDhKQXZ0R3IwaFB0dDlhdVNMczcwMFhhYWhfUkxGRmpTalZURXNZZUhGVkdwN0dLd1dqaWNFUVNJeWdqUE9aOEZHYWJZa0I1SXh2X04yMnJkU3VIcTNVLXJkQUNPUnlKbzV2MXdxa1FuUHpiYUdrNTV2Z1JxbFBFY1h0ZlNvX1FuNW16cW5NSU9FRlRWa3ozLWo3OWgyWTdtNjMzV242WEpLS2J3SFdNejhXbm5FOWhNenhDT1B3MmtGVXg5Y2c?oc=5",
+          "publisher": "Investing.com India",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T02:34:29Z",
           "form": null,
           "accession": null
         }
@@ -2081,42 +2193,6 @@
           "published_at": "2026-12-27T17:27:00Z",
           "form": null,
           "accession": null
-        }
-      ]
-    },
-    {
-      "id": "f379a72e323c",
-      "ticker": "AVGO",
-      "event_type": "SEC Filing",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Broadcom files 10-K: Annual report",
-      "what_happened": "Broadcom files 10-K: Annual report.",
-      "key_numbers": [],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T02:55:54Z",
-      "first_seen_at": "2026-12-29T13:47:37Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base periodic_report 60",
-        "+10 primary source (SEC filing or company release)",
-        "+10 restatement/material weakness/going concern",
-        "-45 older than 12 days"
-      ],
-      "sources": [
-        {
-          "title": "10-K: Annual report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-17T02:55:54Z",
-          "form": "10-K",
-          "accession": "0001730168-26-000094"
         }
       ]
     },
