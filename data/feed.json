@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T23:27:48Z",
+  "generated_at": "2026-12-29T00:24:04Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-28T23:27:48Z"
+    "end": "2026-12-29T00:24:04Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 57,
+      "items_fetched": 56,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 220,
+      "items_fetched": 222,
       "errors": []
     },
     {
@@ -417,7 +417,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-28T23:27:48Z",
+      "first_seen_at": "2026-12-29T00:24:04Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -531,7 +531,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-28T23:27:48Z",
+      "first_seen_at": "2026-12-29T00:24:04Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1330,7 +1330,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-28T23:27:48Z",
+      "first_seen_at": "2026-12-29T00:24:04Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1544,39 +1544,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T01:55:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "07e0f790e68e",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Microsoft CEO Says AI Progress Alone Won't 'Make Society Better,' Stresses Human Control and Speed of Adoption",
-      "what_happened": "Microsoft CEO Says AI Progress Alone Won't 'Make Society Better,' Stresses Human Control and Speed of Adoption.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-27T23:35:00Z",
-      "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft CEO Says AI Progress Alone Won't 'Make Society Better,' Stresses Human Control and Speed of Adoption - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFNDkzNjM0NGxVMW11SU1aaktjd2dabk1QX1BxaTRaVl9xUUk3bEVSVTduR3NTN0gyOXJjc08tR2NJNWxjaXpVQWRZMlc5OWIxdlpxSjJIM2pvZFc0d3RLckZHMld1UE9taGR1dkRCY1pGclpEelE?oc=5",
-          "publisher": "BigGo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-27T23:35:00Z",
           "form": null,
           "accession": null
         }
@@ -1812,38 +1779,36 @@
       ]
     },
     {
-      "id": "f379a72e323c",
-      "ticker": "AVGO",
-      "event_type": "SEC Filing",
-      "sentiment": "Negative",
+      "id": "07e0f790e68e",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Positive",
       "watch": false,
-      "materiality": 36,
+      "materiality": 35,
       "tier": "Low",
-      "headline": "Broadcom files 10-K: Annual report",
-      "what_happened": "Broadcom files 10-K: Annual report.",
+      "headline": "Microsoft CEO Says AI Progress Alone Won't 'Make Society Better,' Stresses Human Control and Speed of Adoption",
+      "what_happened": "Microsoft CEO Says AI Progress Alone Won't 'Make Society Better,' Stresses Human Control and Speed of Adoption.",
       "key_numbers": [],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
-      "published_at": "2026-12-17T02:55:54Z",
-      "first_seen_at": "2026-12-28T23:27:48Z",
-      "is_new": true,
+      "published_at": "2026-12-27T23:35:00Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
-        "base periodic_report 60",
-        "+10 primary source (SEC filing or company release)",
-        "+10 restatement/material weakness/going concern",
-        "-44 older than 11 days"
+        "base executive_statement 45",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "10-K: Annual report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-          "publisher": "SEC EDGAR",
+          "title": "Microsoft CEO Says AI Progress Alone Won't 'Make Society Better,' Stresses Human Control and Speed of Adoption - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFNDkzNjM0NGxVMW11SU1aaktjd2dabk1QX1BxaTRaVl9xUUk3bEVSVTduR3NTN0gyOXJjc08tR2NJNWxjaXpVQWRZMlc5OWIxdlpxSjJIM2pvZFc0d3RLckZHMld1UE9taGR1dkRCY1pGclpEelE?oc=5",
+          "publisher": "BigGo Finance",
           "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-17T02:55:54Z",
-          "form": "10-K",
-          "accession": "0001730168-26-000094"
+          "kind": "news",
+          "published_at": "2026-12-27T23:35:00Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
