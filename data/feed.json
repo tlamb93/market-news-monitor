@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T22:41:23Z",
+  "generated_at": "2026-12-29T23:20:53Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-29T22:41:23Z"
+    "end": "2026-12-29T23:20:53Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 80,
+      "items_fetched": 79,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 304,
+      "items_fetched": 308,
       "errors": []
     },
     {
@@ -297,6 +297,41 @@
       ]
     },
     {
+      "id": "305dcdfa565b",
+      "ticker": "NVDA",
+      "event_type": "Guidance",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
+      "what_happened": "Wall Street expects a sharp earnings recovery for the $2.6 billion data center company in 2027",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T23:07:00Z",
+      "first_seen_at": "2026-12-29T23:20:53Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
+          "url": "https://www.thestreet.com/investing/stocks/ionic-digital-ai-stock-with-nvidia-ties-pares-11-plunge?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T23:07:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "b913afb056e1",
       "ticker": "IONQ",
       "event_type": "M&A / Contract",
@@ -344,7 +379,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T21:07:13Z",
-      "first_seen_at": "2026-12-29T22:41:23Z",
+      "first_seen_at": "2026-12-29T23:20:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -360,42 +395,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-29T21:07:13Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "2a4ef594aded",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
-      "what_happened": "Investing.com -- Starting Friday, Amazon can tap a loan of up to $80 billion to help pay for the machines behind its artificial intelligence push",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T22:42:32Z",
-      "first_seen_at": "2026-12-28T23:27:48Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
-          "url": "https://finance.yahoo.com/technology/ai/articles/risky-business-amazon-purported-80b-224232958.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T22:42:32Z",
           "form": null,
           "accession": null
         }
@@ -747,7 +746,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-29T22:41:23Z",
+      "first_seen_at": "2026-12-29T23:20:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -762,6 +761,43 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-29T10:16:48Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "2a4ef594aded",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
+      "what_happened": "Investing.com -- Starting Friday, Amazon can tap a loan of up to $80 billion to help pay for the machines behind its artificial intelligence push",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T22:42:32Z",
+      "first_seen_at": "2026-12-28T23:27:48Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
+          "url": "https://finance.yahoo.com/technology/ai/articles/risky-business-amazon-purported-80b-224232958.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T22:42:32Z",
           "form": null,
           "accession": null
         }
@@ -826,7 +862,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T22:41:23Z",
+      "first_seen_at": "2026-12-29T23:20:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1396,7 +1432,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-29T22:41:23Z",
+      "first_seen_at": "2026-12-29T23:20:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2040,7 +2076,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-29T22:41:23Z",
+      "first_seen_at": "2026-12-29T23:20:53Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2273,42 +2309,6 @@
           "published_at": "2026-12-27T17:27:00Z",
           "form": null,
           "accession": null
-        }
-      ]
-    },
-    {
-      "id": "f379a72e323c",
-      "ticker": "AVGO",
-      "event_type": "SEC Filing",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Broadcom files 10-K: Annual report",
-      "what_happened": "Broadcom files 10-K: Annual report.",
-      "key_numbers": [],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T02:55:54Z",
-      "first_seen_at": "2026-12-29T22:41:23Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base periodic_report 60",
-        "+10 primary source (SEC filing or company release)",
-        "+10 restatement/material weakness/going concern",
-        "-45 older than 12 days"
-      ],
-      "sources": [
-        {
-          "title": "10-K: Annual report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-17T02:55:54Z",
-          "form": "10-K",
-          "accession": "0001730168-26-000094"
         }
       ]
     },
@@ -2659,7 +2659,7 @@
       "event_type": "Guidance",
       "sentiment": "Positive",
       "watch": false,
-      "materiality": 28,
+      "materiality": 25,
       "tier": "Low",
       "headline": "Palo Alto Networks (NASDAQ:PANW) Beats Guidance, Lifts Outlook and Plans an AI Deal",
       "what_happened": "Palo Alto Networks (NASDAQ:PANW) Beats Guidance, Lifts Outlook and Plans an AI Deal.",
@@ -2673,7 +2673,7 @@
       "score_breakdown": [
         "base guidance 90",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-32 older than 7 days"
+        "-35 older than 8 days"
       ],
       "sources": [
         {
@@ -2694,7 +2694,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 28,
+      "materiality": 25,
       "tier": "Low",
       "headline": "Leading Dems Urge DOJ to Consider Blocking Nvidia’s Acquisition of Hugging Face",
       "what_happened": "Leading Dems Urge DOJ to Consider Blocking Nvidia’s Acquisition of Hugging Face.",
@@ -2708,7 +2708,7 @@
       "score_breakdown": [
         "base ma_definitive 85",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-32 older than 7 days"
+        "-35 older than 8 days"
       ],
       "sources": [
         {
