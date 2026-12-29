@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T11:50:37Z",
+  "generated_at": "2026-12-29T12:42:01Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-28T21:00:00Z",
-    "end": "2026-12-29T11:50:37Z"
+    "end": "2026-12-29T12:42:01Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 64,
+      "items_fetched": 70,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 235,
+      "items_fetched": 242,
       "errors": []
     },
     {
@@ -404,6 +404,75 @@
       ]
     },
     {
+      "id": "fd60c9bfb84c",
+      "ticker": "MSFT",
+      "event_type": "Executive Change",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Trump Moves to Stop “the Corporate Offshoring of White-Collar Jobs.” Microsoft Is Already Under Scrutiny",
+      "what_happened": "Microsoft (MSFT) and Kroger (KR) were named in a White House fact sheet accompanying President Trump’s December 24 memorandum on white-collar offshoring. Cognizant (CTSH) and Infosys (INFY) generated approximately 75% and 55% of their September-quarter revenue from North America, respectively",
+      "key_numbers": [],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T11:51:00Z",
+      "first_seen_at": "2026-12-29T12:42:01Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base officer_director_change 55",
+        "+5 contains a quantified figure"
+      ],
+      "sources": [
+        {
+          "title": "Trump Moves to Stop “the Corporate Offshoring of White-Collar Jobs.” Microsoft Is Already Under Scrutiny",
+          "url": "https://www.tikr.com/blog/trump-moves-to-stop-the-corporate-offshoring-of-white-collar-jobs-microsoft-is-already-under-scrutiny?ref=yahoofinance&tlnk=yf-261229-m4wvcc69&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T11:51:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "11d396f0f516",
+      "ticker": "NVDA",
+      "event_type": "Earnings",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Chip Curbs “Will Trigger a Trade War,” per Brad Gerstner. Nvidia Loses Twice if He’s Right",
+      "what_happened": "Nvidia (NVDA) faces tighter AI chip export restrictions, although its $130 billion quarterly revenue guidance already excludes Chinese data center compute sales. Advanced Micro Devices (AMD) grew its third-quarter data center revenue by 97%, while Qualcomm (QCOM) generated 42% of its fiscal 2026 revenue from customers and licensees headquartered in China and Hong Kong",
+      "key_numbers": [],
+      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T11:20:26Z",
+      "first_seen_at": "2026-12-29T12:42:01Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base earnings 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Chip Curbs “Will Trigger a Trade War,” per Brad Gerstner. Nvidia Loses Twice if He’s Right",
+          "url": "https://www.tikr.com/blog/chip-curbs-will-trigger-a-trade-war-per-brad-gerstner-nvidia-loses-twice-if-hes-right?ref=yahoofinance&tlnk=yf-261229-p8h7g9x6&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T11:20:26Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "f4894edcd8b2",
       "ticker": "IONQ",
       "event_type": "M&A / Contract",
@@ -417,7 +486,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T23:02:32Z",
-      "first_seen_at": "2026-12-29T11:50:37Z",
+      "first_seen_at": "2026-12-29T12:42:01Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -531,7 +600,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T11:50:37Z",
+      "first_seen_at": "2026-12-29T12:42:01Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -770,7 +839,7 @@
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-45 older than 12 days"
+        "-45 older than 13 days"
       ],
       "sources": [
         {
@@ -1290,7 +1359,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-29T11:50:37Z",
+      "first_seen_at": "2026-12-29T12:42:01Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1405,39 +1474,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T16:02:36Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "6fb30f879e78",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off",
-      "what_happened": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T12:21:31Z",
-      "first_seen_at": "2026-12-28T13:01:57Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off - Quartz",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EWVpFa3A4bnRxZ3B5U3o1ZWt5ZTZkM2R1dWpkQ1EtVllkejdBdUZUU2Q3Wl81Qnp5X0VxWEk1dlp1RmduYkxUcnZBbU9rT01XUEdjTWdyelZnSWhEZ3hEUXZIRlRZbDlsRWNIWlAyR1hXNVBfT0E?oc=5",
-          "publisher": "Quartz",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T12:21:31Z",
           "form": null,
           "accession": null
         }
@@ -1617,19 +1653,29 @@
       "key_numbers": [],
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
-      "published_at": "2026-12-29T01:30:44Z",
+      "published_at": "2026-12-29T01:29:17Z",
       "first_seen_at": "2026-12-29T11:50:37Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base insider_trade 40"
       ],
       "sources": [
         {
+          "title": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December - Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaUctaDZ3b3pTeFR5Y01TNkcyR3ZqM0pTZ2hwVXltLWNLUklhZ1lLYlpxSjNEZ1JnS0dKYkt1bVRIMjJXOTRqdC1wRFRRVTZTVUNTNmJ2MF81S1NqZkxuNk1uMmpfdHVReUJyTGdlbjlMMVlVSEoyUXhlQi14SEFNSnpZV01Sd28yMkhzUmFQWFhCRmdtM2J0dXI0a3BQNGJWUnpnMWN4ME1rUWtJRDdqcHN6M2prQVhwTURkZ1N6c1hBbWZmRzY2c2hvalRQNDg2MXJ1SkpraDh0Y2Z2Yi15Wkl3?oc=5",
+          "publisher": "Investing.com India",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T01:29:17Z",
+          "form": null,
+          "accession": null
+        },
+        {
           "title": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December - Investing.com Australia",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObjA0VC1SWDBaTm1NYi1fRHB1YjF6R01zMDNiUXh0VzhZSExxSV9yM29GQXYxMXlod0U5Rmc4Y3YzR3Fua0E5aEZGNEFIYkdGQXhUa01lSmxYOG1pVnU5Y3F4RkJVajBNVFFLVHBhd0NoMl9OS1F5RGJsQU10cGhXOWhlalFFM04xUFFpMkdJR2pNRi1Ud3UxVEpxLTdjRUJ2cU4xTTB6c2ZQX2RnWVRTenpFU2ZqcGNydFpCZXlJSTJQME4wVldxTkNKWVp4TFBQTG9iTVdTT0tzSmlpZWs0cnVB?oc=5",
           "publisher": "Investing.com Australia",
-          "role": "primary",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T01:30:44Z",
           "form": null,
@@ -1665,6 +1711,61 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-29T01:16:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "3d1d30368e75",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou",
+      "what_happened": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T06:51:29Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": false,
+      "cluster_size": 3,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmp2SV9YQlNoMmUyV2ppUkFNTWFwa04zSUJiV3BCcXJuczgwLVRQLTYwdEo1Z3ktbGRYcDRvVF9sTm5DMXpTV3NHYy1iR1o1TlNwNHl0NGJRNTkwYU95RjNQUWlzeWJ4R2Z0T2FjWGRnUTY4dGxBekJ2NFp4SHpqYktpbnRJVVU?oc=5",
+          "publisher": "Benzinga",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T06:51:29Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella Warns of Growing Global AI Risks - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbXp4bWl4LU1URHgxMHgwejRUZW0xaXJqdlI4VlZtWm9DRlVEUWthQnJqc3Q1SVAyb0REaHRXSjBpQ2dxa3ViaVhlMmpTLTdTaUxpclRlTFFnejl4Tl85U2NjOXlRamFBWnBDajJ1dUU5aV95YnBWLXlsVEZvQ1pQMFIzejM5dmt2VzlOT01TNEVLSG5MUTdLdTdzSjFZYUV5V2plcUFfOXZPQm1PZU9GMTI3N0VRcEk1b1pKbg?oc=5",
+          "publisher": "TradingView",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T11:38:53Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella Warns of Growing Global AI Risks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-satya-nadella-warns-113853010.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T11:38:53Z",
           "form": null,
           "accession": null
         }
@@ -1721,7 +1822,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 40,
+      "materiality": 37,
       "tier": "Low",
       "headline": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
       "what_happened": "CoreWeave, a significant player in the AI cloud sector, has partnered with Bastille to enhance its security measures by implementing wireless countersurveillance at its AI data centers. This development is aimed at protecting customer data and AI intellectual property from wireless threats that escape traditional network defenses.",
@@ -1735,7 +1836,7 @@
       "score_breakdown": [
         "base major_contract 70",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-20 older than 72 hours"
+        "-23 older than 4 days"
       ],
       "sources": [
         {
@@ -1822,20 +1923,20 @@
       ]
     },
     {
-      "id": "3d1d30368e75",
+      "id": "6fb30f879e78",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 35,
       "tier": "Low",
-      "headline": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou",
-      "what_happened": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou.",
+      "headline": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off",
+      "what_happened": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off.",
       "key_numbers": [],
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
-      "published_at": "2026-12-28T06:51:29Z",
-      "first_seen_at": "2026-12-28T11:52:43Z",
+      "published_at": "2026-12-28T12:21:31Z",
+      "first_seen_at": "2026-12-28T13:01:57Z",
       "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1844,12 +1945,12 @@
       ],
       "sources": [
         {
-          "title": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmp2SV9YQlNoMmUyV2ppUkFNTWFwa04zSUJiV3BCcXJuczgwLVRQLTYwdEo1Z3ktbGRYcDRvVF9sTm5DMXpTV3NHYy1iR1o1TlNwNHl0NGJRNTkwYU95RjNQUWlzeWJ4R2Z0T2FjWGRnUTY4dGxBekJ2NFp4SHpqYktpbnRJVVU?oc=5",
-          "publisher": "Benzinga",
+          "title": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off - Quartz",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EWVpFa3A4bnRxZ3B5U3o1ZWt5ZTZkM2R1dWpkQ1EtVllkejdBdUZUU2Q3Wl81Qnp5X0VxWEk1dlp1RmduYkxUcnZBbU9rT01XUEdjTWdyelZnSWhEZ3hEUXZIRlRZbDlsRWNIWlAyR1hXNVBfT0E?oc=5",
+          "publisher": "Quartz",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-28T06:51:29Z",
+          "published_at": "2026-12-28T12:21:31Z",
           "form": null,
           "accession": null
         }
@@ -1958,42 +2059,6 @@
       ]
     },
     {
-      "id": "f379a72e323c",
-      "ticker": "AVGO",
-      "event_type": "SEC Filing",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Broadcom files 10-K: Annual report",
-      "what_happened": "Broadcom files 10-K: Annual report.",
-      "key_numbers": [],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T02:55:54Z",
-      "first_seen_at": "2026-12-29T11:50:37Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base periodic_report 60",
-        "+10 primary source (SEC filing or company release)",
-        "+10 restatement/material weakness/going concern",
-        "-45 older than 12 days"
-      ],
-      "sources": [
-        {
-          "title": "10-K: Annual report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-17T02:55:54Z",
-          "form": "10-K",
-          "accession": "0001730168-26-000094"
-        }
-      ]
-    },
-    {
       "id": "c84d9fa5d02e",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
@@ -2035,7 +2100,7 @@
       "event_type": "Guidance",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 34,
+      "materiality": 31,
       "tier": "Low",
       "headline": "CrowdStrike lifts earnings outlook as AI security spending is forecast to reach $221 billion",
       "what_happened": "CrowdStrike lifts earnings outlook as AI security spending is forecast to reach $221 billion.",
@@ -2050,7 +2115,7 @@
         "base guidance 90",
         "+5 contains a quantified figure",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-26 older than 5 days"
+        "-29 older than 6 days"
       ],
       "sources": [
         {
