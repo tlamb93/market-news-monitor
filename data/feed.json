@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T21:45:29Z",
+  "generated_at": "2026-12-30T22:26:58Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-30T21:00:00Z",
-    "end": "2026-12-30T21:45:29Z"
+    "end": "2026-12-30T22:26:58Z"
   },
   "source_health": [
     {
@@ -15,14 +15,34 @@
     },
     {
       "source": "google_news",
-      "status": "ok",
-      "items_fetched": 94,
-      "errors": []
+      "status": "failed",
+      "items_fetched": 0,
+      "errors": [
+        "http 503: ANET",
+        "http 503: CRWD",
+        "http 503: ZS",
+        "http 503: PANW",
+        "http 503: NET",
+        "http 503: NVDA",
+        "http 503: AVGO",
+        "http 503: VRT",
+        "http 503: CRWV",
+        "http 429: IREN",
+        "http 503: NBIS",
+        "http 503: MSFT",
+        "http 503: PLTR",
+        "http 503: SHOP",
+        "http 503: PATH",
+        "http 503: IONQ",
+        "http 503: QBTS",
+        "http 503: RGTI",
+        "http 503: IBM"
+      ]
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 340,
+      "items_fetched": 341,
       "errors": []
     },
     {
@@ -297,6 +317,42 @@
       ]
     },
     {
+      "id": "7dcbc000c22f",
+      "ticker": "CRWV",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Applied Digital Is the Real Winner in CoreWeave’s Takeover Talk. Here’s the $11 Billion Reason",
+      "what_happened": "Applied Digital (APLD) has approximately $11 billion in long-term lease commitments from CoreWeave (CRWV) at its Polaris Forge 1 campus. A potential acquisition of CoreWeave by Microsoft (MSFT) could help Applied Digital refinance billions of dollars in debt if its leases receive stronger credit backing",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T21:20:38Z",
+      "first_seen_at": "2026-12-30T22:26:58Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Applied Digital Is the Real Winner in CoreWeave’s Takeover Talk. Here’s the $11 Billion Reason",
+          "url": "https://www.tikr.com/blog/applied-digital-is-the-real-winner-in-coreweaves-takeover-talk-heres-the-11-billion-reason?ref=yahoofinance&tlnk=yf-261230-4j82vv6g&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T21:20:38Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "a17506b223cf",
       "ticker": "CRWD",
       "event_type": "Earnings",
@@ -496,7 +552,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-30T21:45:29Z",
+      "first_seen_at": "2026-12-30T22:26:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -511,40 +567,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-30T00:12:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "b913afb056e1",
-      "ticker": "IONQ",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That",
-      "what_happened": "Shares of the quantum computing company may have already gotten most of the benefit of joining the S&P MidCap 400",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T22:06:02Z",
-      "first_seen_at": "2026-12-29T22:41:23Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That",
-          "url": "https://www.fool.com/investing/2026/12/29/index-funds-have-to-buy-ionq-stock-by-jan-4-here-s-what-i-expect-after-that/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T22:06:02Z",
           "form": null,
           "accession": null
         }
@@ -908,55 +930,35 @@
       ]
     },
     {
-      "id": "909cd6e2200c",
-      "ticker": "PANW",
-      "event_type": "Insider Trade",
+      "id": "b913afb056e1",
+      "ticker": "IONQ",
+      "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 50,
       "tier": "Medium",
-      "headline": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com",
-      "what_happened": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com.",
+      "headline": "Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That",
+      "what_happened": "Shares of the quantum computing company may have already gotten most of the benefit of joining the S&P MidCap 400",
       "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-29T21:46:00Z",
-      "first_seen_at": "2026-12-29T22:02:05Z",
+      "published_at": "2026-12-29T22:06:02Z",
+      "first_seen_at": "2026-12-29T22:41:23Z",
       "is_new": false,
-      "cluster_size": 3,
+      "cluster_size": 1,
       "score_breakdown": [
-        "base insider_trade 40",
-        "+5 corroborated by 3+ distinct publishers",
-        "+5 contains a quantified figure"
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com - Investing.com UK",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkVXLVBDNDRWeTV5U3FOQU0wOUk0UTF5SUI5Zy1KbWV4V0J4ZktzOHJ2MHBVYzE0WkVMX3BlM0toU24tVC1sWjgzU19ISEFTSjdOQ0NCejNpSDJ4TnpWTjdFdy1VRktVVlRXX0NxOGZSR0RrVGtQSkN3anZEdFdDc19DTC1HVzJhYzYxNU43LUM0WVo4VXFZenpHUUJMUHlyWkNub253c0RoLXc?oc=5",
-          "publisher": "Investing.com UK",
+          "title": "Index Funds Have to Buy IonQ Stock by Jan. 4. Here's What I Expect After That",
+          "url": "https://www.fool.com/investing/2026/12/29/index-funds-have-to-buy-ionq-stock-by-jan-4-here-s-what-i-expect-after-that/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-29T21:46:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com - Investing.com Nigeria",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZlU5NnB5Q2VqMDBkNDJjSnc0Y3g2OHF0T3lIYWJCb2F1Ym1NZXlBUV9mLW9VNEYxUmd2dXl3Rnpjc2ZIRmVHUzgtUXpKdHVBdm1pRzF5d0hjUVRSZzZsdDQ0WW5mVl96ZzVIYW4yWVlOZG90QkJwQkFOMnVBSG5LSmNEeWdEU2RqaGI2ZEpBVEZCN3ZCVk1GV3NaLVpxck5QTFRNRGZoN2YyYkU?oc=5",
-          "publisher": "Investing.com Nigeria",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T21:55:59Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks CFO sells shares worth $3.72M - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmtEZks4RmRoV3JmUWJ0bHh4SmVOZ0xwUlhMLWluTnU5cDUyZ3JmUHVCUWhPeUdJSklzeHp4cmxrYTc4dmxHaWFPa2hseFB3MFZ0cUo5SlhyUDAxSERuNFA4YWhxckdaZDluSmZBT21NeVA3UTNPVWM3d0J5eEFJN2FGTDV0WGF1Vnh4eFNXUW5UZHJRM2x6NUZzbEJXV3BMNnRUdEpNbEE0d0M0RUQ2NQ?oc=5",
-          "publisher": "Investing.com",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T22:10:41Z",
+          "published_at": "2026-12-29T22:06:02Z",
           "form": null,
           "accession": null
         }
@@ -1277,43 +1279,6 @@
       ]
     },
     {
-      "id": "32537e053be3",
-      "ticker": "MSFT",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
-      "what_happened": "Steve Ballmer paid a record $2 billion for the Clippers in 2014. The NBA just sold a Las Vegas team with no players for $10.5 billion.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-27T22:23:00Z",
-      "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
-          "url": "https://247wallst.com/investing/2026/12/27/steve-ballmer-paid-a-record-2-billion-for-the-clippers-in-2014-and-said-it-doesnt-look-like-the-craziest-thing-ive-ever-acquired-the-nba-just-sold-a-las-vegas-team-for-10-5-billion-the-sam/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-27T22:23:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "784d061627e9",
       "ticker": "NVDA",
       "event_type": "Executive Change",
@@ -1545,6 +1510,40 @@
       ]
     },
     {
+      "id": "f922a371a989",
+      "ticker": "NVDA",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Jensen Huang Gives Away $126 Million of Nvidia Stock in a Single Day",
+      "what_happened": "A December 28 filing shows 933,000 shares went to charity, while Nvidia itself keeps buying shares back",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T22:10:32Z",
+      "first_seen_at": "2026-12-30T22:26:58Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base insider_trade 40",
+        "+5 contains a quantified figure"
+      ],
+      "sources": [
+        {
+          "title": "Jensen Huang Gives Away $126 Million of Nvidia Stock in a Single Day",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-gives-away-126-221032920.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T22:10:32Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "290e7fd019a9",
       "ticker": "NVDA",
       "event_type": "Insider Trade",
@@ -1560,7 +1559,7 @@
       "published_at": "2026-12-30T14:25:00Z",
       "first_seen_at": "2026-12-30T15:25:38Z",
       "is_new": false,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base insider_trade 40",
         "+5 contains a quantified figure"
@@ -1573,6 +1572,16 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-30T14:25:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-ark-raises-tsmc-215902193.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T21:59:02Z",
           "form": null,
           "accession": null
         }
@@ -1857,35 +1866,56 @@
       ]
     },
     {
-      "id": "bd202c06388c",
-      "ticker": "IONQ",
+      "id": "909cd6e2200c",
+      "ticker": "PANW",
       "event_type": "Insider Trade",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 40,
       "tier": "Low",
-      "headline": "Why IonQ's Sold-Out Year Doesn't Settle The Stock",
-      "what_happened": "IonQ says it has sold out all the Superion 256 quantum computers it can build in 2027. That sounds like growth already locked in, and the orders are plainly coming in.",
-      "key_numbers": [
-        "What a sold-out year does not tell you is how much money it means, because management has not said how many machines that is or what 2027 revenue could be"
-      ],
+      "headline": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com",
+      "what_happened": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com.",
+      "key_numbers": [],
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
-      "published_at": "2026-12-29T22:07:55Z",
-      "first_seen_at": "2026-12-30T14:29:08Z",
+      "published_at": "2026-12-29T21:46:00Z",
+      "first_seen_at": "2026-12-29T22:02:05Z",
       "is_new": false,
-      "cluster_size": 1,
+      "cluster_size": 3,
       "score_breakdown": [
-        "base insider_trade 40"
+        "base insider_trade 40",
+        "+5 corroborated by 3+ distinct publishers",
+        "+5 contains a quantified figure",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "Why IonQ's Sold-Out Year Doesn't Settle The Stock",
-          "url": "https://www.trefis.com/stock/ionq/articles/639811/why-ionq-s-sold-out-year-doesn-t-settle-the-stock/2026-12-29?.tsrc=rss",
-          "publisher": "Yahoo Finance",
+          "title": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com - Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkVXLVBDNDRWeTV5U3FOQU0wOUk0UTF5SUI5Zy1KbWV4V0J4ZktzOHJ2MHBVYzE0WkVMX3BlM0toU24tVC1sWjgzU19ISEFTSjdOQ0NCejNpSDJ4TnpWTjdFdy1VRktVVlRXX0NxOGZSR0RrVGtQSkN3anZEdFdDc19DTC1HVzJhYzYxNU43LUM0WVo4VXFZenpHUUJMUHlyWkNub253c0RoLXc?oc=5",
+          "publisher": "Investing.com UK",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-29T22:07:55Z",
+          "published_at": "2026-12-29T21:46:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com - Investing.com Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZlU5NnB5Q2VqMDBkNDJjSnc0Y3g2OHF0T3lIYWJCb2F1Ym1NZXlBUV9mLW9VNEYxUmd2dXl3Rnpjc2ZIRmVHUzgtUXpKdHVBdm1pRzF5d0hjUVRSZzZsdDQ0WW5mVl96ZzVIYW4yWVlOZG90QkJwQkFOMnVBSG5LSmNEeWdEU2RqaGI2ZEpBVEZCN3ZCVk1GV3NaLVpxck5QTFRNRGZoN2YyYkU?oc=5",
+          "publisher": "Investing.com Nigeria",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T21:55:59Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks CFO sells shares worth $3.72M - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmtEZks4RmRoV3JmUWJ0bHh4SmVOZ0xwUlhMLWluTnU5cDUyZ3JmUHVCUWhPeUdJSklzeHp4cmxrYTc4dmxHaWFPa2hseFB3MFZ0cUo5SlhyUDAxSERuNFA4YWhxckdaZDluSmZBT21NeVA3UTNPVWM3d0J5eEFJN2FGTDV0WGF1Vnh4eFNXUW5UZHJRM2x6NUZzbEJXV3BMNnRUdEpNbEE0d0M0RUQ2NQ?oc=5",
+          "publisher": "Investing.com",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T22:10:41Z",
           "form": null,
           "accession": null
         }
@@ -1905,7 +1935,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-30T21:45:29Z",
+      "first_seen_at": "2026-12-30T22:26:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2061,6 +2091,43 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T11:38:53Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "32537e053be3",
+      "ticker": "MSFT",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
+      "what_happened": "Steve Ballmer paid a record $2 billion for the Clippers in 2014. The NBA just sold a Las Vegas team with no players for $10.5 billion.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-27T22:23:00Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
+          "url": "https://247wallst.com/investing/2026/12/27/steve-ballmer-paid-a-record-2-billion-for-the-clippers-in-2014-and-said-it-doesnt-look-like-the-craziest-thing-ive-ever-acquired-the-nba-just-sold-a-las-vegas-team-for-10-5-billion-the-sam/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-27T22:23:00Z",
           "form": null,
           "accession": null
         }
@@ -2552,7 +2619,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-30T21:45:29Z",
+      "first_seen_at": "2026-12-30T22:26:58Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2755,6 +2822,42 @@
       ]
     },
     {
+      "id": "f379a72e323c",
+      "ticker": "AVGO",
+      "event_type": "SEC Filing",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Broadcom files 10-K: Annual report",
+      "what_happened": "Broadcom files 10-K: Annual report.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T02:55:54Z",
+      "first_seen_at": "2026-12-30T22:26:58Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "+10 restatement/material weakness/going concern",
+        "-45 older than 13 days"
+      ],
+      "sources": [
+        {
+          "title": "10-K: Annual report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T02:55:54Z",
+          "form": "10-K",
+          "accession": "0001730168-26-000094"
+        }
+      ]
+    },
+    {
       "id": "b01f8bb93473",
       "ticker": "CRWV",
       "event_type": "M&A / Contract",
@@ -2861,36 +2964,36 @@
       ]
     },
     {
-      "id": "c84d9fa5d02e",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
+      "id": "bd202c06388c",
+      "ticker": "IONQ",
+      "event_type": "Insider Trade",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 31,
+      "materiality": 30,
       "tier": "Low",
-      "headline": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal",
-      "what_happened": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "headline": "Why IonQ's Sold-Out Year Doesn't Settle The Stock",
+      "what_happened": "IonQ says it has sold out all the Superion 256 quantum computers it can build in 2027. That sounds like growth already locked in, and the orders are plainly coming in.",
+      "key_numbers": [
+        "What a sold-out year does not tell you is how much money it means, because management has not said how many machines that is or what 2027 revenue could be"
+      ],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
-      "published_at": "2026-12-23T22:25:00Z",
-      "first_seen_at": "2026-12-23T23:16:43Z",
+      "published_at": "2026-12-29T22:07:55Z",
+      "first_seen_at": "2026-12-30T14:29:08Z",
       "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-29 older than 6 days"
+        "base insider_trade 40",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal - Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMkozQXJJc1JYNHBoNGEtWWcyNW9fM2QxdDFZbEx6UUZqMUNITGRaMlNWTFVZbUs4Ymc5eS1Jc09iekJkam5aTGlyZUp2RHhxVDY4ZkZ4NFJQZkV4N2ZLZ3FzbXIzQUphc1BFcjVPb3JsMF85TUMtMGJndHNJZzByb0hOcXRIM09BcTdVd3RCYm52QmtsUzZJMzc1NXhEZzhUdXpjeTZZcFVDYU1aNkU4V19IUnY3Vmo3aGRsczZXVmphMHR3aGpneXNqSy1UeWp3R3BiWUFoWGp6RmhsWVhHazVUOVI5TWZyUUk2VDI4V29NZHNGbldFMjZkc2Z2OVFhTGE1eFUyUFdCMm1XcWNvaThIOA?oc=5",
-          "publisher": "Haaretz",
+          "title": "Why IonQ's Sold-Out Year Doesn't Settle The Stock",
+          "url": "https://www.trefis.com/stock/ionq/articles/639811/why-ionq-s-sold-out-year-doesn-t-settle-the-stock/2026-12-29?.tsrc=rss",
+          "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-23T22:25:00Z",
+          "published_at": "2026-12-29T22:07:55Z",
           "form": null,
           "accession": null
         }
@@ -2969,6 +3072,42 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T02:34:29Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "c84d9fa5d02e",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 28,
+      "tier": "Low",
+      "headline": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal",
+      "what_happened": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T22:25:00Z",
+      "first_seen_at": "2026-12-23T23:16:43Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-32 older than 7 days"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks to buy Israeli cyber startup in $450 million-plus deal - Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMkozQXJJc1JYNHBoNGEtWWcyNW9fM2QxdDFZbEx6UUZqMUNITGRaMlNWTFVZbUs4Ymc5eS1Jc09iekJkam5aTGlyZUp2RHhxVDY4ZkZ4NFJQZkV4N2ZLZ3FzbXIzQUphc1BFcjVPb3JsMF85TUMtMGJndHNJZzByb0hOcXRIM09BcTdVd3RCYm52QmtsUzZJMzc1NXhEZzhUdXpjeTZZcFVDYU1aNkU4V19IUnY3Vmo3aGRsczZXVmphMHR3aGpneXNqSy1UeWp3R3BiWUFoWGp6RmhsWVhHazVUOVI5TWZyUUk2VDI4V29NZHNGbldFMjZkc2Z2OVFhTGE1eFUyUFdCMm1XcWNvaThIOA?oc=5",
+          "publisher": "Haaretz",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T22:25:00Z",
           "form": null,
           "accession": null
         }
