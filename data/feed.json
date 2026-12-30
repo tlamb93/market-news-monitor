@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T11:32:51Z",
+  "generated_at": "2026-12-30T12:19:52Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-30T11:32:51Z"
+    "end": "2026-12-30T12:19:52Z"
   },
   "source_health": [
     {
@@ -22,7 +22,7 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 309,
+      "items_fetched": 310,
       "errors": []
     },
     {
@@ -378,7 +378,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-30T11:32:51Z",
+      "first_seen_at": "2026-12-30T12:19:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -683,7 +683,7 @@
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-45 older than 13 days"
+        "-45 older than 14 days"
       ],
       "sources": [
         {
@@ -1482,7 +1482,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-30T11:32:51Z",
+      "first_seen_at": "2026-12-30T12:19:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1653,44 +1653,6 @@
       ]
     },
     {
-      "id": "c9f08a6ad978",
-      "ticker": "IONQ",
-      "event_type": "SEC Filing",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 43,
-      "tier": "Low",
-      "headline": "IonQ files 8-K: Item 3.02 Unregistered Sales of Equity Securities",
-      "what_happened": "On December 22, 2026, IonQ, Inc. (the “Company”) filed with the Securities and Exchange Commission (the “SEC”) a prospectus supplement to the prospectus included in the Company’s Registration Statement on Form S-3ASR filed with the SEC on February 26, 2025 (File No. 333-285279) (the “Registration Statement”), covering the resale by the selling stockholder of an aggregate of 3,450,179 shares of Company common stock,…",
-      "key_numbers": [
-        "The issuance of shares of common stock of the Company, par value $0.0001 per share, in connection with the transaction was made in reliance on the private offering exemption of Section 4(a)(2) of the Securities Act of…"
-      ],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T11:33:23Z",
-      "first_seen_at": "2026-12-22T11:33:23Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base offering 60",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-32 older than 7 days"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 3.02 Unregistered Sales of Equity Securities",
-          "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/ionq-20261222.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-22T11:33:23Z",
-          "form": "8-K",
-          "accession": "0001193125-26-506080"
-        }
-      ]
-    },
-    {
       "id": "8b149223af8f",
       "ticker": "CRWD",
       "event_type": "Executive Change",
@@ -1819,7 +1781,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-30T11:32:51Z",
+      "first_seen_at": "2026-12-30T12:19:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1977,6 +1939,44 @@
           "published_at": "2026-12-29T11:38:53Z",
           "form": null,
           "accession": null
+        }
+      ]
+    },
+    {
+      "id": "c9f08a6ad978",
+      "ticker": "IONQ",
+      "event_type": "SEC Filing",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "IonQ files 8-K: Item 3.02 Unregistered Sales of Equity Securities",
+      "what_happened": "On December 22, 2026, IonQ, Inc. (the “Company”) filed with the Securities and Exchange Commission (the “SEC”) a prospectus supplement to the prospectus included in the Company’s Registration Statement on Form S-3ASR filed with the SEC on February 26, 2025 (File No. 333-285279) (the “Registration Statement”), covering the resale by the selling stockholder of an aggregate of 3,450,179 shares of Company common stock,…",
+      "key_numbers": [
+        "The issuance of shares of common stock of the Company, par value $0.0001 per share, in connection with the transaction was made in reliance on the private offering exemption of Section 4(a)(2) of the Securities Act of…"
+      ],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T11:33:23Z",
+      "first_seen_at": "2026-12-22T11:33:23Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base offering 60",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-35 older than 8 days"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 3.02 Unregistered Sales of Equity Securities",
+          "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/ionq-20261222.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-22T11:33:23Z",
+          "form": "8-K",
+          "accession": "0001193125-26-506080"
         }
       ]
     },
@@ -2242,7 +2242,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-30T11:32:51Z",
+      "first_seen_at": "2026-12-30T12:19:52Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2479,42 +2479,6 @@
       ]
     },
     {
-      "id": "f379a72e323c",
-      "ticker": "AVGO",
-      "event_type": "SEC Filing",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Broadcom files 10-K: Annual report",
-      "what_happened": "Broadcom files 10-K: Annual report.",
-      "key_numbers": [],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T02:55:54Z",
-      "first_seen_at": "2026-12-30T11:32:51Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base periodic_report 60",
-        "+10 primary source (SEC filing or company release)",
-        "+10 restatement/material weakness/going concern",
-        "-45 older than 13 days"
-      ],
-      "sources": [
-        {
-          "title": "10-K: Annual report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-17T02:55:54Z",
-          "form": "10-K",
-          "accession": "0001730168-26-000094"
-        }
-      ]
-    },
-    {
       "id": "c00f3ea6cbaa",
       "ticker": "PLTR",
       "event_type": "M&A / Contract",
@@ -2622,42 +2586,6 @@
       ]
     },
     {
-      "id": "4df7ab09f6b8",
-      "ticker": "CRWD",
-      "event_type": "Guidance",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 31,
-      "tier": "Low",
-      "headline": "CrowdStrike lifts earnings outlook as AI security spending is forecast to reach $221 billion",
-      "what_happened": "CrowdStrike lifts earnings outlook as AI security spending is forecast to reach $221 billion.",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-23T12:18:48Z",
-      "first_seen_at": "2026-12-23T13:40:45Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-29 older than 6 days"
-      ],
-      "sources": [
-        {
-          "title": "CrowdStrike lifts earnings outlook as AI security spending is forecast to reach $221 billion - Traders Union",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU0RoU0xMRm95MU5aQVFKSkgwWklTWnhSNjliMmdOblZhVFVHb3BoT0dSZnVTMlNzbnZ2d3JWNkZOMlZKcW9QbU10QmM2QTBuajVMaWUxS0tUeFNnai13aDE5SXdmbVJtUGZDMlA3WV9GWUhQcXppN2FUNGF5UnV6RWhlZHNfdjhaMEFlUlRuRnZDZXF0N2c?oc=5",
-          "publisher": "Traders Union",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-23T12:18:48Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "83edbcebf4d7",
       "ticker": "CRWD",
       "event_type": "Insider Trade",
@@ -2696,6 +2624,42 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T02:34:29Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "4df7ab09f6b8",
+      "ticker": "CRWD",
+      "event_type": "Guidance",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 28,
+      "tier": "Low",
+      "headline": "CrowdStrike lifts earnings outlook as AI security spending is forecast to reach $221 billion",
+      "what_happened": "CrowdStrike lifts earnings outlook as AI security spending is forecast to reach $221 billion.",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T12:18:48Z",
+      "first_seen_at": "2026-12-23T13:40:45Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-32 older than 7 days"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike lifts earnings outlook as AI security spending is forecast to reach $221 billion - Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU0RoU0xMRm95MU5aQVFKSkgwWklTWnhSNjliMmdOblZhVFVHb3BoT0dSZnVTMlNzbnZ2d3JWNkZOMlZKcW9QbU10QmM2QTBuajVMaWUxS0tUeFNnai13aDE5SXdmbVJtUGZDMlA3WV9GWUhQcXppN2FUNGF5UnV6RWhlZHNfdjhaMEFlUlRuRnZDZXF0N2c?oc=5",
+          "publisher": "Traders Union",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-23T12:18:48Z",
           "form": null,
           "accession": null
         }
