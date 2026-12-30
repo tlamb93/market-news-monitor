@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T22:26:58Z",
+  "generated_at": "2026-12-30T23:14:45Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-30T21:00:00Z",
-    "end": "2026-12-30T22:26:58Z"
+    "end": "2026-12-30T23:14:45Z"
   },
   "source_health": [
     {
@@ -15,29 +15,9 @@
     },
     {
       "source": "google_news",
-      "status": "failed",
-      "items_fetched": 0,
-      "errors": [
-        "http 503: ANET",
-        "http 503: CRWD",
-        "http 503: ZS",
-        "http 503: PANW",
-        "http 503: NET",
-        "http 503: NVDA",
-        "http 503: AVGO",
-        "http 503: VRT",
-        "http 503: CRWV",
-        "http 429: IREN",
-        "http 503: NBIS",
-        "http 503: MSFT",
-        "http 503: PLTR",
-        "http 503: SHOP",
-        "http 503: PATH",
-        "http 503: IONQ",
-        "http 503: QBTS",
-        "http 503: RGTI",
-        "http 503: IBM"
-      ]
+      "status": "ok",
+      "items_fetched": 97,
+      "errors": []
     },
     {
       "source": "yahoo_finance",
@@ -552,7 +532,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-30T22:26:58Z",
+      "first_seen_at": "2026-12-30T23:14:45Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1128,6 +1108,41 @@
       ]
     },
     {
+      "id": "58b5d1d31531",
+      "ticker": "AVGO",
+      "event_type": "Guidance",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance",
+      "what_happened": "How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance.",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T15:09:25Z",
+      "first_seen_at": "2026-12-30T23:14:45Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYjJGUW9pNkdCdGVyV1h5X2h6Y2JCSm5kZUZGTXpkTDEyalYwSHNmMHVCa0R5SDBldHhvNGdxcHRLWFJNU0xhYzd1U2hzaWR3cVp2Q19WdzA0clFuWjV3MlBERXRYbFdVNlJkQXNnVzQ5ZEVuY0RGb0Z0OFcyRDVOYVhtZWJmZC11cE1MT1g5dV9TcXJrWTJmM2FMVVhKOEF3?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T15:09:25Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "7e1ecb0494c7",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
@@ -1238,41 +1253,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T13:00:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "2f5778484a9c",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide",
-      "what_happened": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-27T22:53:00Z",
-      "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide - Foreign Policy Journal",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNGo0aWNVRWJ4bGxQbmZCRGVodnE0RE9JWTduUktnRzhnakVmcjJPcHdkNGtiM2tEY2h5ZnBKcC1lYUJDVm5uVllLbzJQb2JXRHZLQ2JxcXotSVFtS2RDdmlqVXhkZDlTWm16OVhqRGl6ZHY0WnRHZ2VqMnhBNDNFYjZ5TFdxREFoYkxXWlhtVTlhMlpDb0J5UzNGeXJQbVZzYW1sS0dXT0FkWFE0MFFYd0FDN2lfNEhDb0dKZ25ibm1WbVJ2LXVzTkwtXy1FN1A2T1ZjWFlRVWR1SFhwZDNDekNrZU5URU4xaVln?oc=5",
-          "publisher": "Foreign Policy Journal",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-27T22:53:00Z",
           "form": null,
           "accession": null
         }
@@ -1523,7 +1503,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T22:10:32Z",
-      "first_seen_at": "2026-12-30T22:26:58Z",
+      "first_seen_at": "2026-12-30T23:14:45Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1823,49 +1803,6 @@
       ]
     },
     {
-      "id": "e6512f005fdf",
-      "ticker": "ZS",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 40,
-      "tier": "Low",
-      "headline": "Zscaler CFO Kevin Rubin Sells 529 Shares of Common Stock",
-      "what_happened": "Zscaler CFO Kevin Rubin Sells 529 Shares of Common Stock.",
-      "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T23:11:45Z",
-      "first_seen_at": "2026-12-29T23:58:33Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base insider_trade 40"
-      ],
-      "sources": [
-        {
-          "title": "Zscaler CFO Kevin Rubin Sells 529 Shares of Common Stock - StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNUt5WHVSbVkxbTZidU5wUFVzMVBUUzFGdEltNEFfWTBrcVFCbGFfZXhEdHN3aktVSlVWZnlrYkRiMzEzVTJPZUtJODF4T3JYdHprc2p4RVZGR01Kb2xPeDV4Y2dYdXI5NFFzbUtDRlBYUm5RdEJXSTZOMVo3ZFFoRzdLTzF6b0NRZHJndU4zcDZERzJncEp1cEc0YVpLdFZlT19uWmJB?oc=5",
-          "publisher": "StockTitan",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T23:11:45Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Zscaler CFO Kevin Rubin Sells 529 Shares on Dec. 28, 2026 - kalkine.com",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWTZ6T2dRU3FrMlpHVVhoaXF3WVotdWVzZ0V2ZFpXMEFSQWx4d3UybzE5Y0UwQzNoQVRBZnRFSC1CSDMwUmpCUGtvcUxjTzQtck9nOF93ZnJUcEoydFdOV1NxYjI2aDZXeFMxeEMybkhtRXF4aFdINEVrTUhna0VwOHduOFFyLTFxUV84Mno0WmNCTlU4RHhaT1Vn?oc=5",
-          "publisher": "kalkine.com",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T23:14:15Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "909cd6e2200c",
       "ticker": "PANW",
       "event_type": "Insider Trade",
@@ -1935,7 +1872,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-30T22:26:58Z",
+      "first_seen_at": "2026-12-30T23:14:45Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2091,6 +2028,41 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T11:38:53Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "2f5778484a9c",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide",
+      "what_happened": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-27T22:53:00Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide - Foreign Policy Journal",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNGo0aWNVRWJ4bGxQbmZCRGVodnE0RE9JWTduUktnRzhnakVmcjJPcHdkNGtiM2tEY2h5ZnBKcC1lYUJDVm5uVllLbzJQb2JXRHZLQ2JxcXotSVFtS2RDdmlqVXhkZDlTWm16OVhqRGl6ZHY0WnRHZ2VqMnhBNDNFYjZ5TFdxREFoYkxXWlhtVTlhMlpDb0J5UzNGeXJQbVZzYW1sS0dXT0FkWFE0MFFYd0FDN2lfNEhDb0dKZ25ibm1WbVJ2LXVzTkwtXy1FN1A2T1ZjWFlRVWR1SFhwZDNDekNrZU5URU4xaVln?oc=5",
+          "publisher": "Foreign Policy Journal",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-27T22:53:00Z",
           "form": null,
           "accession": null
         }
@@ -2619,7 +2591,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-30T22:26:58Z",
+      "first_seen_at": "2026-12-30T23:14:45Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2822,42 +2794,6 @@
       ]
     },
     {
-      "id": "f379a72e323c",
-      "ticker": "AVGO",
-      "event_type": "SEC Filing",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Broadcom files 10-K: Annual report",
-      "what_happened": "Broadcom files 10-K: Annual report.",
-      "key_numbers": [],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T02:55:54Z",
-      "first_seen_at": "2026-12-30T22:26:58Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base periodic_report 60",
-        "+10 primary source (SEC filing or company release)",
-        "+10 restatement/material weakness/going concern",
-        "-45 older than 13 days"
-      ],
-      "sources": [
-        {
-          "title": "10-K: Annual report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-17T02:55:54Z",
-          "form": "10-K",
-          "accession": "0001730168-26-000094"
-        }
-      ]
-    },
-    {
       "id": "b01f8bb93473",
       "ticker": "CRWV",
       "event_type": "M&A / Contract",
@@ -2958,6 +2894,50 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-24T16:20:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "e6512f005fdf",
+      "ticker": "ZS",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 30,
+      "tier": "Low",
+      "headline": "Zscaler CFO Kevin Rubin Sells 529 Shares of Common Stock",
+      "what_happened": "Zscaler CFO Kevin Rubin Sells 529 Shares of Common Stock.",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T23:11:45Z",
+      "first_seen_at": "2026-12-29T23:58:33Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base insider_trade 40",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Zscaler CFO Kevin Rubin Sells 529 Shares of Common Stock - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNUt5WHVSbVkxbTZidU5wUFVzMVBUUzFGdEltNEFfWTBrcVFCbGFfZXhEdHN3aktVSlVWZnlrYkRiMzEzVTJPZUtJODF4T3JYdHprc2p4RVZGR01Kb2xPeDV4Y2dYdXI5NFFzbUtDRlBYUm5RdEJXSTZOMVo3ZFFoRzdLTzF6b0NRZHJndU4zcDZERzJncEp1cEc0YVpLdFZlT19uWmJB?oc=5",
+          "publisher": "StockTitan",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T23:11:45Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Zscaler CFO Kevin Rubin Sells 529 Shares on Dec. 28, 2026 - kalkine.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWTZ6T2dRU3FrMlpHVVhoaXF3WVotdWVzZ0V2ZFpXMEFSQWx4d3UybzE5Y0UwQzNoQVRBZnRFSC1CSDMwUmpCUGtvcUxjTzQtck9nOF93ZnJUcEoydFdOV1NxYjI2aDZXeFMxeEMybkhtRXF4aFdINEVrTUhna0VwOHduOFFyLTFxUV84Mno0WmNCTlU4RHhaT1Vn?oc=5",
+          "publisher": "kalkine.com",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T23:14:15Z",
           "form": null,
           "accession": null
         }
@@ -3376,76 +3356,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-22T07:18:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "24d39ff1a0a6",
-      "ticker": "PANW",
-      "event_type": "Guidance",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Palo Alto Networks (NASDAQ:PANW) Beats Guidance, Lifts Outlook and Plans an AI Deal",
-      "what_happened": "Palo Alto Networks (NASDAQ:PANW) Beats Guidance, Lifts Outlook and Plans an AI Deal.",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T23:08:00Z",
-      "first_seen_at": "2026-12-21T23:21:53Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks (NASDAQ:PANW) Beats Guidance, Lifts Outlook and Plans an AI Deal - Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYlRqdS1ySmJwMzA0dWFzRlBTNGVqX3R4MzdvVW9xT0NTaDFNN0dBNUNBVjlHa1RTVk8xem10OGtrM1FqY1ZhVTVGYTlUMk9lb0pqa05CcFE3QmVRaE4zVk5pQ0Zibzc1MlF5Y2gtd2hmc081Qkswd1RLOW81VEdtTEYxSXlFRmJmc2IzNlBsN0Y0WmpKU1V2cXBxdDFtUWlqb2NEX25rbnJsSnhKM2JmemJKS21xX3dEVzF4bUJzSTBRNFE?oc=5",
-          "publisher": "Kalkine Media",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T23:08:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "ea20f3b18091",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Leading Dems Urge DOJ to Consider Blocking Nvidia’s Acquisition of Hugging Face",
-      "what_happened": "Leading Dems Urge DOJ to Consider Blocking Nvidia’s Acquisition of Hugging Face.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T22:59:54Z",
-      "first_seen_at": "2026-12-21T23:21:53Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "Leading Dems Urge DOJ to Consider Blocking Nvidia’s Acquisition of Hugging Face - Gizmodo",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNekVxSjE1UTRISzZsVWZ6b0VtSVlwdzJZcVR4TVE2ME1nOV9sZ21FNlRpMFlJR2ktS3ZuZ2VpdHR6NmZKQ2pFMFhPUW5SNWFrVVBxNllBRmdldzBNcXhGZjJWMTFKZWVsU3g0Ull4ME1VOElseFp6NnNxVS1qRVpSVGp3OXFEUXo2c0g3NlNaY21UOFdTUW1IMjVzcFVwOUhfYVV2T2dtVHhzZ0pLcEE?oc=5",
-          "publisher": "Gizmodo",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T22:59:54Z",
           "form": null,
           "accession": null
         }
