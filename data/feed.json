@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T15:25:38Z",
+  "generated_at": "2026-12-30T16:26:43Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-30T15:25:38Z"
+    "end": "2026-12-30T16:26:43Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 91,
+      "items_fetched": 95,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 326,
+      "items_fetched": 327,
       "errors": []
     },
     {
@@ -297,6 +297,42 @@
       ]
     },
     {
+      "id": "f9db21017a92",
+      "ticker": "CRWV",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "CoreWeave Could Become a Microsoft Takeover Target Near Build Cost. Its $62 Billion of Debt Is the Catch",
+      "what_happened": "28 that Microsoft may have the strongest reason to buy CoreWeave, at an enterprise value near the cost of building its data centers",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T14:50:53Z",
+      "first_seen_at": "2026-12-30T16:26:43Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "CoreWeave Could Become a Microsoft Takeover Target Near Build Cost. Its $62 Billion of Debt Is the Catch",
+          "url": "https://www.tikr.com/blog/coreweave-could-become-a-microsoft-takeover-target-near-build-cost-its-62-billion-of-debt-is-the-catch?ref=yahoofinance&tlnk=yf-261230-5ghpmqfj&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T14:50:53Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "30a51bf5188f",
       "ticker": "AVGO",
       "event_type": "M&A / Contract",
@@ -306,13 +342,15 @@
       "tier": "Medium",
       "headline": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
       "what_happened": "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported. Oracle could then lease the chips to OpenAI, and the total purchase could",
-      "key_numbers": [],
+      "key_numbers": [
+        "Yahoo Finance's Julie Hyman and Jake Conley welcome Interactive Brokers Chief Strategist Steve Sosnick to \"The 8:30\" to discuss The Information reporting that Broadcom (AVGO) is the lender behind the $15.7 billion…"
+      ],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T13:57:00Z",
-      "first_seen_at": "2026-12-30T15:25:38Z",
+      "first_seen_at": "2026-12-30T16:26:43Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base ma_definitive 85",
         "+5 contains a quantified figure",
@@ -327,6 +365,16 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-30T13:57:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
+          "url": "https://finance.yahoo.com/video/broadcom-reportedly-lending-oracle-157b-to-buy-openai-chips-141846467.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T14:18:46Z",
           "form": null,
           "accession": null
         }
@@ -414,7 +462,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-30T15:25:38Z",
+      "first_seen_at": "2026-12-30T16:26:43Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1369,7 +1417,7 @@
       "published_at": "2026-12-30T15:18:00Z",
       "first_seen_at": "2026-12-30T15:25:38Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base executive_statement 45"
       ],
@@ -1381,6 +1429,16 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-30T15:18:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust “in Buckets.” That Was Supposed to Be Its Competitive Advantage. - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQRVpHalFrRTN1Mm9CYWtubTNsSXZDUjc1dWYweUl0dDcwV1d3RnQ5SkVoeTUtNDdGWElNdXZTd0dKU3hvek9TYVB3S1pwdEdnQjN6OTRuTXc4Mjg2WFNBa1ozMXhrb2RhcjFwbmtxT1VnWVFwc0RCQ1Vza2hzbXFSQ25iT1ZEazdkNkNkX1hIVm5wR2ticjNNZEtocHMxeVNhUlJCeEhBeEVGZUJONVltNnh2RVlmRlBFU0g4TGFJdDJqM2pOOG1UajdVRFdEWWVnUTc0LTY5T3FfRzc0b3QyMUVGdGVmZkM3U3V6am5nR1dlYUxBVDA4UHZ5RS1mYzg0UWh1MnFrWnBySUlISzgwcWFPUjB2MmhZdjNHcA?oc=5",
+          "publisher": "The Globe and Mail",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T15:28:39Z",
           "form": null,
           "accession": null
         }
@@ -1588,7 +1646,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-30T15:25:38Z",
+      "first_seen_at": "2026-12-30T16:26:43Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1862,7 +1920,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-30T15:25:38Z",
+      "first_seen_at": "2026-12-30T16:26:43Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2392,7 +2450,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-30T15:25:38Z",
+      "first_seen_at": "2026-12-30T16:26:43Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2629,42 +2687,6 @@
       ]
     },
     {
-      "id": "f379a72e323c",
-      "ticker": "AVGO",
-      "event_type": "SEC Filing",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Broadcom files 10-K: Annual report",
-      "what_happened": "Broadcom files 10-K: Annual report.",
-      "key_numbers": [],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T02:55:54Z",
-      "first_seen_at": "2026-12-30T15:25:38Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base periodic_report 60",
-        "+10 primary source (SEC filing or company release)",
-        "+10 restatement/material weakness/going concern",
-        "-45 older than 13 days"
-      ],
-      "sources": [
-        {
-          "title": "10-K: Annual report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-17T02:55:54Z",
-          "form": "10-K",
-          "accession": "0001730168-26-000094"
-        }
-      ]
-    },
-    {
       "id": "b01f8bb93473",
       "ticker": "CRWV",
       "event_type": "M&A / Contract",
@@ -2740,7 +2762,7 @@
       "event_type": "Guidance",
       "sentiment": "Negative",
       "watch": false,
-      "materiality": 34,
+      "materiality": 31,
       "tier": "Low",
       "headline": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative",
       "what_happened": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative.",
@@ -2755,7 +2777,7 @@
         "base guidance 90",
         "+5 contains a quantified figure",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-26 older than 5 days"
+        "-29 older than 6 days"
       ],
       "sources": [
         {
