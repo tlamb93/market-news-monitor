@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T00:50:59Z",
+  "generated_at": "2026-12-30T11:32:51Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-30T00:50:59Z"
+    "end": "2026-12-30T11:32:51Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 10,
+      "items_fetched": 8,
       "errors": []
     },
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 79,
+      "items_fetched": 92,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 312,
+      "items_fetched": 309,
       "errors": []
     },
     {
@@ -297,6 +297,74 @@
       ]
     },
     {
+      "id": "384ccc3585da",
+      "ticker": "MSFT",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Cegeka named supplier on Antwerp framework Microsoft contract",
+      "what_happened": "Cegeka named supplier on Antwerp framework Microsoft contract.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T09:13:47Z",
+      "first_seen_at": "2026-12-30T11:32:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Cegeka named supplier on Antwerp framework Microsoft contract - Telecompaper",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeVhtX2ltbmxnd2hud1JibUVzQWN6NFNDSC1rWm5ZdHlOTDR5Q253UGpOcmttZG90NGtvWFYydFpBc2FPOXktb25VUnBBVGtoUVA0ZEVsNkNLcHh0Y1EzWWFnYUt5QWxUWThlQ19EMkJhSWMtX0xFTEdmWFk0TUZmMFRBVTc2TGJ5Ujd2emtxd0s2OU1WckVuYkxXNHpaVTZZd3NJZDZRMA?oc=5",
+          "publisher": "Telecompaper",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T09:13:47Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "b93aaf3db682",
+      "ticker": "IBM",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "IBM and Mashreq expand long-standing technology partnership to advance banking modernisation",
+      "what_happened": "IBM and Mashreq expand long-standing technology partnership to advance banking modernisation.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T06:00:54Z",
+      "first_seen_at": "2026-12-30T11:32:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "IBM and Mashreq expand long-standing technology partnership to advance banking modernisation - TahawulTech.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcm5mRTdCQmN4dG1vQTI1SXI5aW1SenJvSk1qUVNUaVY3UnZfcWxWNF8wQW0zQmhCQl9mV0JmakdQMVl2bksyTkxsUGhBSnZDd0VOSkJ4S1FOc0hma3l4ZXB6amJRcTZUVGk1bFBYbldYcWI2Y0M0U3JMbFNrbVA0SnZCa3FVUXloTl8tQUNrMVRsTzJONHBuT0dCN1VRWDFEdWg3S05pZ2JfQTF3UjB3bTJIb0xXbEt6LWM5SmRSUjRqOFRUc0hlTA?oc=5",
+          "publisher": "TahawulTech.com",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T06:00:54Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "d0408c0fcf25",
       "ticker": "IBM",
       "event_type": "M&A / Contract",
@@ -310,7 +378,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-30T00:50:59Z",
+      "first_seen_at": "2026-12-30T11:32:51Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -325,41 +393,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-30T00:12:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "305dcdfa565b",
-      "ticker": "NVDA",
-      "event_type": "Guidance",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
-      "what_happened": "Wall Street expects a sharp earnings recovery for the $2.6 billion data center company in 2027",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T23:07:00Z",
-      "first_seen_at": "2026-12-30T00:50:59Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
-          "url": "https://www.thestreet.com/investing/stocks/ionic-digital-ai-stock-with-nvidia-ties-pares-11-plunge?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T23:07:00Z",
           "form": null,
           "accession": null
         }
@@ -532,7 +565,7 @@
         "base earnings 90",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-45 older than 19 days"
+        "-45 older than 20 days"
       ],
       "sources": [
         {
@@ -573,7 +606,7 @@
         "base earnings 90",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-45 older than 25 days"
+        "-45 older than 26 days"
       ],
       "sources": [
         {
@@ -732,34 +765,55 @@
       ]
     },
     {
-      "id": "65f2838cd9b1",
-      "ticker": "ANET",
-      "event_type": "Executive Statement",
+      "id": "909cd6e2200c",
+      "ticker": "PANW",
+      "event_type": "Insider Trade",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 50,
       "tier": "Medium",
-      "headline": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
-      "what_happened": "Cisco research found AI agents use up to 450% more network traffic than humans on the same task. Arista’s CFO says agent-driven networks run at 70% to 80% utilization, up from 30% to 40%",
+      "headline": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com",
+      "what_happened": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
-      "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-30T00:50:59Z",
+      "published_at": "2026-12-29T21:46:00Z",
+      "first_seen_at": "2026-12-29T22:02:05Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 3,
       "score_breakdown": [
-        "base executive_statement 45",
+        "base insider_trade 40",
+        "+5 corroborated by 3+ distinct publishers",
         "+5 contains a quantified figure"
       ],
       "sources": [
         {
-          "title": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
-          "url": "https://www.tikr.com/blog/ai-agents-generate-up-to-450-more-traffic-than-humans-per-cisco-research-thats-great-news-for-cisco-and-arista?ref=yahoofinance&tlnk=yf-261229-vhh7pwjq&.tsrc=rss",
-          "publisher": "Yahoo Finance",
+          "title": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com - Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkVXLVBDNDRWeTV5U3FOQU0wOUk0UTF5SUI5Zy1KbWV4V0J4ZktzOHJ2MHBVYzE0WkVMX3BlM0toU24tVC1sWjgzU19ISEFTSjdOQ0NCejNpSDJ4TnpWTjdFdy1VRktVVlRXX0NxOGZSR0RrVGtQSkN3anZEdFdDc19DTC1HVzJhYzYxNU43LUM0WVo4VXFZenpHUUJMUHlyWkNub253c0RoLXc?oc=5",
+          "publisher": "Investing.com UK",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-29T10:16:48Z",
+          "published_at": "2026-12-29T21:46:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com - Investing.com Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZlU5NnB5Q2VqMDBkNDJjSnc0Y3g2OHF0T3lIYWJCb2F1Ym1NZXlBUV9mLW9VNEYxUmd2dXl3Rnpjc2ZIRmVHUzgtUXpKdHVBdm1pRzF5d0hjUVRSZzZsdDQ0WW5mVl96ZzVIYW4yWVlOZG90QkJwQkFOMnVBSG5LSmNEeWdEU2RqaGI2ZEpBVEZCN3ZCVk1GV3NaLVpxck5QTFRNRGZoN2YyYkU?oc=5",
+          "publisher": "Investing.com Nigeria",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T21:55:59Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks CFO sells shares worth $3.72M - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmtEZks4RmRoV3JmUWJ0bHh4SmVOZ0xwUlhMLWluTnU5cDUyZ3JmUHVCUWhPeUdJSklzeHp4cmxrYTc4dmxHaWFPa2hseFB3MFZ0cUo5SlhyUDAxSERuNFA4YWhxckdaZDluSmZBT21NeVA3UTNPVWM3d0J5eEFJN2FGTDV0WGF1Vnh4eFNXUW5UZHJRM2x6NUZzbEJXV3BMNnRUdEpNbEE0d0M0RUQ2NQ?oc=5",
+          "publisher": "Investing.com",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T22:10:41Z",
           "form": null,
           "accession": null
         }
@@ -842,42 +896,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T22:23:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "cbb61ec7cd1b",
-      "ticker": "PANW",
-      "event_type": "Earnings",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
-      "what_happened": "Palo Alto Networks’ (PANW) accelerating sales growth could push the stock higher in 2027 as businesses give artificial intelligence (AI) agents more responsibility. AI agent traffic across its network platform jumped ninefold, and Fiscal Q1 revenue growth accelerated 39% year-over-year to $3.44 billion, per the enterprise cybersecurity leader’s Q1 FY2027 earnings report.",
-      "key_numbers": [],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-30T00:50:59Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base earnings 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-accelerating-202300864.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T20:23:00Z",
           "form": null,
           "accession": null
         }
@@ -1168,7 +1186,7 @@
         "base exec_change_c_suite 80",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-45 older than 19 days"
+        "-45 older than 20 days"
       ],
       "sources": [
         {
@@ -1203,7 +1221,7 @@
       "score_breakdown": [
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
-        "-45 older than 20 days"
+        "-45 older than 21 days"
       ],
       "sources": [
         {
@@ -1268,7 +1286,7 @@
       "score_breakdown": [
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
-        "-45 older than 25 days"
+        "-45 older than 26 days"
       ],
       "sources": [
         {
@@ -1374,44 +1392,77 @@
       ]
     },
     {
-      "id": "909cd6e2200c",
+      "id": "1ac274021c0f",
       "ticker": "PANW",
       "event_type": "Insider Trade",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 45,
       "tier": "Medium",
-      "headline": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com",
-      "what_happened": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com.",
+      "headline": "Palo Alto Networks (PANW) CFO Golechha sold 7,500 shares for $3.72M at an average $496.24 under a 10b5-1 plan",
+      "what_happened": "Palo Alto Networks (PANW) CFO Golechha sold 7,500 shares for $3.72M at an average $496.24 under a 10b5-1 plan.",
       "key_numbers": [],
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
-      "published_at": "2026-12-29T21:55:59Z",
-      "first_seen_at": "2026-12-29T22:02:05Z",
+      "published_at": "2026-12-30T10:25:21Z",
+      "first_seen_at": "2026-12-30T11:32:51Z",
       "is_new": true,
-      "cluster_size": 2,
+      "cluster_size": 1,
       "score_breakdown": [
         "base insider_trade 40",
         "+5 contains a quantified figure"
       ],
       "sources": [
         {
-          "title": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com - Investing.com Nigeria",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZlU5NnB5Q2VqMDBkNDJjSnc0Y3g2OHF0T3lIYWJCb2F1Ym1NZXlBUV9mLW9VNEYxUmd2dXl3Rnpjc2ZIRmVHUzgtUXpKdHVBdm1pRzF5d0hjUVRSZzZsdDQ0WW5mVl96ZzVIYW4yWVlOZG90QkJwQkFOMnVBSG5LSmNEeWdEU2RqaGI2ZEpBVEZCN3ZCVk1GV3NaLVpxck5QTFRNRGZoN2YyYkU?oc=5",
-          "publisher": "Investing.com Nigeria",
+          "title": "Palo Alto Networks (PANW) CFO Golechha sold 7,500 shares for $3.72M at an average $496.24 under a 10b5-1 plan - Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbVlBLTNxc0JKMFE1UEtnZmMwVUdvNTE1RjUwNjNwVVBzdWgtTEZwMWxOS0Nsa1NjdzZ3NWNWODJIbF9ZUzZ0RlFLYlFRVml3Tjh0VWtnRUFzeWhIMGQ2VURzYmZrdTh5TXpkOUphcHFrMDRqeU9uM0JZVWxCT0dYd3Y3cFVxTHBlNHpyMllxUjdCbTFSTXVVaGNWWWR0blE5dzhSUXlwdkhSanc?oc=5",
+          "publisher": "Quantisnow",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-29T21:55:59Z",
+          "published_at": "2026-12-30T10:25:21Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "9ad40ef17737",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027",
+      "what_happened": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T21:19:12Z",
+      "first_seen_at": "2026-12-30T11:32:51Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027 - Inven Global",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUFc1UnlsNlVDeUV0enZLVEhKanFfdXV5OFJ5T2thM21pZks2Q3J3MkV2eWR3Skx6TUFyU09fTWwwYTZudTkweVBsWUF4eUxoVGVMRHpYSGJwVjZkVURQcU5ONTBUTzhEeU1wcHQ1R25NelVzYWdhZjA4QnA5QVVvU040aUotYU5QRW83MHBhbFpDVVhCN1kwQ3pVQ2xNQ0VhMTM4RkUzZWp1YU5zVjZVVDllc0RUc0QzSU5QUm15eGxBZHlkUWVhUHgtSS1ET09PaEJR?oc=5",
+          "publisher": "Inven Global",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T21:19:12Z",
           "form": null,
           "accession": null
         },
         {
-          "title": "Palo Alto Networks CFO sells shares worth $3.72M - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmtEZks4RmRoV3JmUWJ0bHh4SmVOZ0xwUlhMLWluTnU5cDUyZ3JmUHVCUWhPeUdJSklzeHp4cmxrYTc4dmxHaWFPa2hseFB3MFZ0cUo5SlhyUDAxSERuNFA4YWhxckdaZDluSmZBT21NeVA3UTNPVWM3d0J5eEFJN2FGTDV0WGF1Vnh4eFNXUW5UZHJRM2x6NUZzbEJXV3BMNnRUdEpNbEE0d0M0RUQ2NQ?oc=5",
-          "publisher": "Investing.com",
+          "title": "Microsoft AI CEO Mustafa Suleyman shares '15 predictions for AI in 2027', warns the year will see ‘AI dis - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPRlZGejRkUFBlRWdvNWFOUGFlTmk2TnEyUmhnOUJULUlUT3dndU5fem12NkoxTldDdVFWTUxCOHRiR1FuR080Q2wyVi14Ulh5OC1xeFlmQmtTQVVtSXJVSW5ma2RNMTVDMU13dDRPZzZ0b1QybjVRR0Y3MlR6TC1rODVybm5ZbXpRQXpqRHNFWWgtRUdybEtLY3VWcVZhQXFxYnN2V3lJRXFLb1Z0TUtocUFUaThFeWZqdGthQWlxVUJvZC1jandyMk1lbXE0ZnlqbUt2c0M1blA3eG9rZkc3VG5BVTJYY0poNGdqMkRPVTJMOWFza1dFQUpCVzVBWFNDenJsU2g4ZGU2Y1F5TTFhdUF4Z1NWVUJyWC1GYlNrdms3M2xlZDd4QVBnSkI5T243MHozeWdybnFseTlHQnVjRzg0T3BsaXg1T1Z5QkhmU21GWHBwRm5hVzkzNlhJYmlYY1JpM2RNVU5ENlJWcnVjY0tyMjA3QdIB-wJBVV95cUxOMzkyZDdvdXMybkszMnJjMlhzeFdab2VUTXdXQXVveFBtTE42djU1WlZwd3AyU2JFUllOT0JmVmxxc2ozaXhWS09xblZ3akdQOU9KZURKNXdxQjJwWDlwbTgyd0dWeXVqLWdUajRrc2NLYU1oSEN5VTVnOU54eDI0TnZOcXBDaGdyRDVDUVB2UFNleUdjNEFUZElXeENLLU44ak9LWThIOHBLNF9yMDZkbjNBZHctb2Etb1UzQmhpTHFuQWZ4dmZkZkRCRnNZTDdPQlNGVHk5M0lCS1VNWUVHWmY1Rm9XaHJDeTZsbnBkTWNIQ3FOV2YybHNwV1M5blIweXRIdWRnMVBRVV9XUU4ya3p2NU1kN3MtMWNfZlRGQl9jMXdUSVkyNF84Nk1lVWhjeGYwTmNHSWMyanZYVTBRNDJDbGxzUHpjRXIzbElpVmNzTzJ0VEc3aVNuYlp5cGtyc2V4RERoODlrdHFqSmQyNThJSmhfREVER3Bj?oc=5",
+          "publisher": "The Times of India",
           "role": "secondary",
           "kind": "news",
-          "published_at": "2026-12-29T22:10:41Z",
+          "published_at": "2026-12-30T08:34:00Z",
           "form": null,
           "accession": null
         }
@@ -1431,7 +1482,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-30T00:50:59Z",
+      "first_seen_at": "2026-12-30T11:32:51Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1518,93 +1569,6 @@
       ]
     },
     {
-      "id": "62d3596a728d",
-      "ticker": "AVGO",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Broadcom CEO Hock Tan says custom AI chips are taking share from GPUs",
-      "what_happened": "Broadcom CEO Hock Tan says custom AI chips are taking share from GPUs.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T10:03:41Z",
-      "first_seen_at": "2026-12-29T11:50:37Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Broadcom CEO Hock Tan says custom AI chips are taking share from GPUs - PrimeXBT",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDRWVklzZml2SnF2eU1NUGhOX2R0UzFVNWY0SmpEaElEZHhfdFdtVnZoaHM0N0h2WVFTSWM4OGlWbVNYSEdySEVxOTBjM1FzWktqNlMwRUhDcEZ6QkNvLTdKTWY0MTVQVkpVYjVTeFVIY0dET3h1eTF5S0pWVW1Qajg3NHhqYjUycnViOU1rT1oweWFnemZCQzFXNUs?oc=5",
-          "publisher": "PrimeXBT",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T10:03:41Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "feee04cb20ab",
-      "ticker": "CRWD",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December",
-      "what_happened": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December.",
-      "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T01:26:07Z",
-      "first_seen_at": "2026-12-29T11:50:37Z",
-      "is_new": false,
-      "cluster_size": 3,
-      "score_breakdown": [
-        "base insider_trade 40",
-        "+5 corroborated by 3+ distinct publishers"
-      ],
-      "sources": [
-        {
-          "title": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December - Investing.com Canada",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeWRxY0tfR3dsMG51QzNXdmNGYVdfYkxTUDZaTy0yenlZQjN0X3VzMGd5VEdnejlacVQ1NnItSFVENm5SS09wZDNiYlZoUE9ENUhaakVDMmdNWTNGTXNTbTV3R1kxS3BORDE0N0pvLWI0ZXI2YUZpTjFCdUVTY0FLbE4yV1FXdnhyUlNJbmt3eVlpZEVfVzdoZGhiRG9pYU5WdlQzZ3R4THNEYWVUNms1MVhLTkZkMjlJTzRjVWljZG8zX0pBdjNncGdadHlfdTBISEhIck95c0FzQ0RMZXVidkxR?oc=5",
-          "publisher": "Investing.com Canada",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T01:26:07Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December - Investing.com India",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaUctaDZ3b3pTeFR5Y01TNkcyR3ZqM0pTZ2hwVXltLWNLUklhZ1lLYlpxSjNEZ1JnS0dKYkt1bVRIMjJXOTRqdC1wRFRRVTZTVUNTNmJ2MF81S1NqZkxuNk1uMmpfdHVReUJyTGdlbjlMMVlVSEoyUXhlQi14SEFNSnpZV01Sd28yMkhzUmFQWFhCRmdtM2J0dXI0a3BQNGJWUnpnMWN4ME1rUWtJRDdqcHN6M2prQVhwTURkZ1N6c1hBbWZmRzY2c2hvalRQNDg2MXJ1SkpraDh0Y2Z2Yi15Wkl3?oc=5",
-          "publisher": "Investing.com India",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T01:29:17Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December - Investing.com Australia",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObjA0VC1SWDBaTm1NYi1fRHB1YjF6R01zMDNiUXh0VzhZSExxSV9yM29GQXYxMXlod0U5Rmc4Y3YzR3Fua0E5aEZGNEFIYkdGQXhUa01lSmxYOG1pVnU5Y3F4RkJVajBNVFFLVHBhd0NoMl9OS1F5RGJsQU10cGhXOWhlalFFM04xUFFpMkdJR2pNRi1Ud3UxVEpxLTdjRUJ2cU4xTTB6c2ZQX2RnWVRTenpFU2ZqcGNydFpCZXlJSTJQME4wVldxTkNKWVp4TFBQTG9iTVdTT0tzSmlpZWs0cnVB?oc=5",
-          "publisher": "Investing.com Australia",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T01:30:44Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "0d8aa28c2f07",
       "ticker": "NET",
       "event_type": "M&A / Contract",
@@ -1631,7 +1595,7 @@
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
         "+5 disclosed value is large relative to the company",
-        "-45 older than 14 days"
+        "-45 older than 15 days"
       ],
       "sources": [
         {
@@ -1673,7 +1637,7 @@
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
         "+5 disclosed value is large relative to the company",
-        "-45 older than 14 days"
+        "-45 older than 15 days"
       ],
       "sources": [
         {
@@ -1773,24 +1737,34 @@
       "watch": false,
       "materiality": 40,
       "tier": "Low",
-      "headline": "Zscaler CFO Kevin Rubin Sells 529 Shares on Dec. 28, 2026",
-      "what_happened": "Zscaler CFO Kevin Rubin Sells 529 Shares on Dec. 28, 2026.",
+      "headline": "Zscaler CFO Kevin Rubin Sells 529 Shares of Common Stock",
+      "what_happened": "Zscaler CFO Kevin Rubin Sells 529 Shares of Common Stock.",
       "key_numbers": [],
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
-      "published_at": "2026-12-29T23:14:15Z",
+      "published_at": "2026-12-29T23:11:45Z",
       "first_seen_at": "2026-12-29T23:58:33Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base insider_trade 40"
       ],
       "sources": [
         {
+          "title": "Zscaler CFO Kevin Rubin Sells 529 Shares of Common Stock - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNUt5WHVSbVkxbTZidU5wUFVzMVBUUzFGdEltNEFfWTBrcVFCbGFfZXhEdHN3aktVSlVWZnlrYkRiMzEzVTJPZUtJODF4T3JYdHprc2p4RVZGR01Kb2xPeDV4Y2dYdXI5NFFzbUtDRlBYUm5RdEJXSTZOMVo3ZFFoRzdLTzF6b0NRZHJndU4zcDZERzJncEp1cEc0YVpLdFZlT19uWmJB?oc=5",
+          "publisher": "StockTitan",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T23:11:45Z",
+          "form": null,
+          "accession": null
+        },
+        {
           "title": "Zscaler CFO Kevin Rubin Sells 529 Shares on Dec. 28, 2026 - kalkine.com",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWTZ6T2dRU3FrMlpHVVhoaXF3WVotdWVzZ0V2ZFpXMEFSQWx4d3UybzE5Y0UwQzNoQVRBZnRFSC1CSDMwUmpCUGtvcUxjTzQtck9nOF93ZnJUcEoydFdOV1NxYjI2aDZXeFMxeEMybkhtRXF4aFdINEVrTUhna0VwOHduOFFyLTFxUV84Mno0WmNCTlU4RHhaT1Vn?oc=5",
           "publisher": "kalkine.com",
-          "role": "primary",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T23:14:15Z",
           "form": null,
@@ -1832,43 +1806,35 @@
       ]
     },
     {
-      "id": "83edbcebf4d7",
-      "ticker": "CRWD",
-      "event_type": "Insider Trade",
+      "id": "65f2838cd9b1",
+      "ticker": "ANET",
+      "event_type": "Executive Statement",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 40,
       "tier": "Low",
-      "headline": "Form 4 CrowdStrike Holdings Inc: Burt W. Podbere (CFO) For: 24 December",
-      "what_happened": "Form 4 CrowdStrike Holdings Inc: Burt W. Podbere (CFO) For: 24 December.",
+      "headline": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
+      "what_happened": "Cisco research found AI agents use up to 450% more network traffic than humans on the same task. Arista’s CFO says agent-driven networks run at 70% to 80% utilization, up from 30% to 40%",
       "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
-      "published_at": "2026-12-29T01:16:00Z",
-      "first_seen_at": "2026-12-29T11:50:37Z",
-      "is_new": false,
-      "cluster_size": 2,
+      "published_at": "2026-12-29T10:16:48Z",
+      "first_seen_at": "2026-12-30T11:32:51Z",
+      "is_new": true,
+      "cluster_size": 1,
       "score_breakdown": [
-        "base insider_trade 40"
+        "base executive_statement 45",
+        "+5 contains a quantified figure",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "Form 4 CrowdStrike Holdings Inc: Burt W. Podbere (CFO) For: 24 December - Investing.com UK",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaXBuT0w2WnFBTVMyOWtJZ1RPaTY3QkJDNmRCaTdsRUpjS0IwQ0RvaVppVFY3T0FPaks4VDNNWUtPXzI5SV9uQjducU83aGF5RUZ0SjlPelJGRThTSTl3eEp4aUV6Y1VocHZBa2s0TFB5OU5YZnNDajlQUmVKakhldU5ud3lEenR6bXlZVzNMd1NwX1JlZUV0NV9CazFDZHZjdGpaN1FwcmVUVW1mTF93NjUzb0l5SHA2TjN3YUVkU2lvRXYwWHc?oc=5",
-          "publisher": "Investing.com UK",
+          "title": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
+          "url": "https://www.tikr.com/blog/ai-agents-generate-up-to-450-more-traffic-than-humans-per-cisco-research-thats-great-news-for-cisco-and-arista?ref=yahoofinance&tlnk=yf-261229-vhh7pwjq&.tsrc=rss",
+          "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-29T01:16:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Form 4 CrowdStrike Holdings Inc: Burt W. Podbere (CFO) For: 24 December - Investing.com India",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWDhKQXZ0R3IwaFB0dDlhdVNMczcwMFhhYWhfUkxGRmpTalZURXNZZUhGVkdwN0dLd1dqaWNFUVNJeWdqUE9aOEZHYWJZa0I1SXh2X04yMnJkU3VIcTNVLXJkQUNPUnlKbzV2MXdxa1FuUHpiYUdrNTV2Z1JxbFBFY1h0ZlNvX1FuNW16cW5NSU9FRlRWa3ozLWo3OWgyWTdtNjMzV242WEpLS2J3SFdNejhXbm5FOWhNenhDT1B3MmtGVXg5Y2c?oc=5",
-          "publisher": "Investing.com India",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T02:34:29Z",
+          "published_at": "2026-12-29T10:16:48Z",
           "form": null,
           "accession": null
         }
@@ -2020,7 +1986,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 40,
+      "materiality": 37,
       "tier": "Low",
       "headline": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.",
       "what_happened": "Broadcom's growth in 2027 and 2028 will push the stock to new heights",
@@ -2034,7 +2000,7 @@
       "score_breakdown": [
         "base ma_definitive 85",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-20 older than 72 hours"
+        "-23 older than 4 days"
       ],
       "sources": [
         {
@@ -2095,6 +2061,174 @@
       ]
     },
     {
+      "id": "62d3596a728d",
+      "ticker": "AVGO",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Broadcom CEO Hock Tan says custom AI chips are taking share from GPUs",
+      "what_happened": "Broadcom CEO Hock Tan says custom AI chips are taking share from GPUs.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T10:03:41Z",
+      "first_seen_at": "2026-12-29T11:50:37Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Broadcom CEO Hock Tan says custom AI chips are taking share from GPUs - PrimeXBT",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDRWVklzZml2SnF2eU1NUGhOX2R0UzFVNWY0SmpEaElEZHhfdFdtVnZoaHM0N0h2WVFTSWM4OGlWbVNYSEdySEVxOTBjM1FzWktqNlMwRUhDcEZ6QkNvLTdKTWY0MTVQVkpVYjVTeFVIY0dET3h1eTF5S0pWVW1Qajg3NHhqYjUycnViOU1rT1oweWFnemZCQzFXNUs?oc=5",
+          "publisher": "PrimeXBT",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T10:03:41Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Broadcom CEO Says Custom Chips Are Stealing Share From Nvidia GPUs. Here Is What It Means for 2027 - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44WEo1aGpEM21VTkwyNDJzc3N3M2E0anlNWmVWTWhuZEtRU3ZEUmNLYm55d19rZTRpcTlUZWtLSWZtMVhnT1g4RkJndGxxdE1QclEtUHpOQjZtdVA4dlRHOFo1Q284SjhjbVJaRWljMGpyNHRiaXc?oc=5",
+          "publisher": "BigGo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T06:05:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "428f0a430fc9",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Nvidia CEO says 'we are the frontier' in AI, except for language",
+      "what_happened": "Nvidia CEO says 'we are the frontier' in AI, except for language.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T05:28:44Z",
+      "first_seen_at": "2026-12-30T11:32:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO says 'we are the frontier' in AI, except for language - NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON0E0UGRjYWEwOFJfQ2E0QlVjMnNQdVhXUlVERE9hTkREakVXM1V3UVRXUHZXYXJVQzNtVFE0Q3Y1b3ktREh6R0g2T2doTG1CeW9ydXFqajVPVDhrUHVsRDl5TUJOclNsdGZRX0JfSW45MlB2OERTM25jemM0NWE0eThudDJJY3ozSmZfU0ctMGxlU3pJQkZyLTZ2MlNlSlgxeG5EcEs5UXpERWxWZTFVNEJxM2VNcXZCZ1VJS2IybDc?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T05:28:44Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "feee04cb20ab",
+      "ticker": "CRWD",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December",
+      "what_happened": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December.",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T01:26:07Z",
+      "first_seen_at": "2026-12-29T11:50:37Z",
+      "is_new": false,
+      "cluster_size": 3,
+      "score_breakdown": [
+        "base insider_trade 40",
+        "+5 corroborated by 3+ distinct publishers",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December - Investing.com Canada",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeWRxY0tfR3dsMG51QzNXdmNGYVdfYkxTUDZaTy0yenlZQjN0X3VzMGd5VEdnejlacVQ1NnItSFVENm5SS09wZDNiYlZoUE9ENUhaakVDMmdNWTNGTXNTbTV3R1kxS3BORDE0N0pvLWI0ZXI2YUZpTjFCdUVTY0FLbE4yV1FXdnhyUlNJbmt3eVlpZEVfVzdoZGhiRG9pYU5WdlQzZ3R4THNEYWVUNms1MVhLTkZkMjlJTzRjVWljZG8zX0pBdjNncGdadHlfdTBISEhIck95c0FzQ0RMZXVidkxR?oc=5",
+          "publisher": "Investing.com Canada",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T01:26:07Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December - Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaUctaDZ3b3pTeFR5Y01TNkcyR3ZqM0pTZ2hwVXltLWNLUklhZ1lLYlpxSjNEZ1JnS0dKYkt1bVRIMjJXOTRqdC1wRFRRVTZTVUNTNmJ2MF81S1NqZkxuNk1uMmpfdHVReUJyTGdlbjlMMVlVSEoyUXhlQi14SEFNSnpZV01Sd28yMkhzUmFQWFhCRmdtM2J0dXI0a3BQNGJWUnpnMWN4ME1rUWtJRDdqcHN6M2prQVhwTURkZ1N6c1hBbWZmRzY2c2hvalRQNDg2MXJ1SkpraDh0Y2Z2Yi15Wkl3?oc=5",
+          "publisher": "Investing.com India",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T01:29:17Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 23 December - Investing.com Australia",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObjA0VC1SWDBaTm1NYi1fRHB1YjF6R01zMDNiUXh0VzhZSExxSV9yM29GQXYxMXlod0U5Rmc4Y3YzR3Fua0E5aEZGNEFIYkdGQXhUa01lSmxYOG1pVnU5Y3F4RkJVajBNVFFLVHBhd0NoMl9OS1F5RGJsQU10cGhXOWhlalFFM04xUFFpMkdJR2pNRi1Ud3UxVEpxLTdjRUJ2cU4xTTB6c2ZQX2RnWVRTenpFU2ZqcGNydFpCZXlJSTJQME4wVldxTkNKWVp4TFBQTG9iTVdTT0tzSmlpZWs0cnVB?oc=5",
+          "publisher": "Investing.com Australia",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T01:30:44Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "43cd7aff844a",
+      "ticker": "CRWD",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "CRWD executive Saha sold 6,098 shares for $1.54M at an average $253.24",
+      "what_happened": "CRWD executive Saha sold 6,098 shares for $1.54M at an average $253.24.",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T01:00:05Z",
+      "first_seen_at": "2026-12-30T11:32:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base insider_trade 40",
+        "+5 contains a quantified figure",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "CRWD executive Saha sold 6,098 shares for $1.54M at an average $253.24 - Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbTNGME5HbVFhS0FvY2JiWUpzNWp6OUEwRkl6aV9NWGd5cjlpbUZ0ZWZ6MEV1Z3ZNRXp5aUJTTjZQOUd1Z2EySmZiYm9pV0pNT3lTM1RtcC10T2VHUkV0b09QczdOa2VnS2gwSjNINnNGa2ljX1F3OTFxT25RelVXUm5hb2VsOU14cXZLUHZfWlVMa2NhOWRIdl9YT0J5WTQySkMtNVBUaEtXajRl?oc=5",
+          "publisher": "Quantisnow",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T01:00:05Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "d87b54e535fa",
       "ticker": "SHOP",
       "event_type": "Insider Trade",
@@ -2108,7 +2242,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-30T00:50:59Z",
+      "first_seen_at": "2026-12-30T11:32:51Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2345,6 +2479,42 @@
       ]
     },
     {
+      "id": "f379a72e323c",
+      "ticker": "AVGO",
+      "event_type": "SEC Filing",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Broadcom files 10-K: Annual report",
+      "what_happened": "Broadcom files 10-K: Annual report.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T02:55:54Z",
+      "first_seen_at": "2026-12-30T11:32:51Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "+10 restatement/material weakness/going concern",
+        "-45 older than 13 days"
+      ],
+      "sources": [
+        {
+          "title": "10-K: Annual report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T02:55:54Z",
+          "form": "10-K",
+          "accession": "0001730168-26-000094"
+        }
+      ]
+    },
+    {
       "id": "c00f3ea6cbaa",
       "ticker": "PLTR",
       "event_type": "M&A / Contract",
@@ -2482,6 +2652,50 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-23T12:18:48Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "83edbcebf4d7",
+      "ticker": "CRWD",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 30,
+      "tier": "Low",
+      "headline": "Form 4 CrowdStrike Holdings Inc: Burt W. Podbere (CFO) For: 24 December",
+      "what_happened": "Form 4 CrowdStrike Holdings Inc: Burt W. Podbere (CFO) For: 24 December.",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T01:16:00Z",
+      "first_seen_at": "2026-12-29T11:50:37Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base insider_trade 40",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Form 4 CrowdStrike Holdings Inc: Burt W. Podbere (CFO) For: 24 December - Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaXBuT0w2WnFBTVMyOWtJZ1RPaTY3QkJDNmRCaTdsRUpjS0IwQ0RvaVppVFY3T0FPaks4VDNNWUtPXzI5SV9uQjducU83aGF5RUZ0SjlPelJGRThTSTl3eEp4aUV6Y1VocHZBa2s0TFB5OU5YZnNDajlQUmVKakhldU5ud3lEenR6bXlZVzNMd1NwX1JlZUV0NV9CazFDZHZjdGpaN1FwcmVUVW1mTF93NjUzb0l5SHA2TjN3YUVkU2lvRXYwWHc?oc=5",
+          "publisher": "Investing.com UK",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T01:16:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Form 4 CrowdStrike Holdings Inc: Burt W. Podbere (CFO) For: 24 December - Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWDhKQXZ0R3IwaFB0dDlhdVNMczcwMFhhYWhfUkxGRmpTalZURXNZZUhGVkdwN0dLd1dqaWNFUVNJeWdqUE9aOEZHYWJZa0I1SXh2X04yMnJkU3VIcTNVLXJkQUNPUnlKbzV2MXdxa1FuUHpiYUdrNTV2Z1JxbFBFY1h0ZlNvX1FuNW16cW5NSU9FRlRWa3ozLWo3OWgyWTdtNjMzV242WEpLS2J3SFdNejhXbm5FOWhNenhDT1B3MmtGVXg5Y2c?oc=5",
+          "publisher": "Investing.com India",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T02:34:29Z",
           "form": null,
           "accession": null
         }
@@ -2646,7 +2860,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Positive",
       "watch": false,
-      "materiality": 28,
+      "materiality": 25,
       "tier": "Low",
       "headline": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
       "what_happened": "Cognizant (Nasdaq: CTSH) today announced the inclusion of Palo Alto Networks Prisma AIRS into Cognizant® Secure AI Services, extending protection for clients' AI systems across build-time, runtime, governance and compliance",
@@ -2660,7 +2874,7 @@
       "score_breakdown": [
         "base major_contract 70",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-32 older than 7 days"
+        "-35 older than 8 days"
       ],
       "sources": [
         {
@@ -2866,183 +3080,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-21T13:10:47Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "026940df80d3",
-      "ticker": "NVDA",
-      "event_type": "Executive Change",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Nvidia reinstates Jensen Huang as CEO 11 days after resignation amid scandals",
-      "what_happened": "Nvidia reinstates Jensen Huang as CEO 11 days after resignation amid scandals.",
-      "key_numbers": [],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T11:09:23Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base exec_change_c_suite 80",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia reinstates Jensen Huang as CEO 11 days after resignation amid scandals - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZWJHQnFRTnVFS1lmU2NQS0I5VmJWMDAyOE1lalpZTWRqZFVFUno3a0xZYURvVW1lYjJ4b0h0VUlhb3A3eE1TRFg1TEwtNDhaN3BHUTdBa0Q4TjlPaVpXcjI5TXcxSXFYVlExLW4wcExxXzJMaFk3WDFZSjRON1hmNm54dEhCR3RkTmFGVEtDaUVReEZ2ZWZTdnVhbUlOQkE3MXd4Y2dyR3Q?oc=5",
-          "publisher": "Crypto Briefing",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T11:09:23Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "0a7508de81d2",
-      "ticker": "PANW",
-      "event_type": "Guidance",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Weekly Recap: Palo Alto Networks raises guidance and proposes Applied Compute deal",
-      "what_happened": "Weekly Recap: Palo Alto Networks raises guidance and proposes Applied Compute deal.",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T11:00:00Z",
-      "first_seen_at": "2026-12-21T18:03:43Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "Weekly Recap: Palo Alto Networks raises guidance and proposes Applied Compute deal - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZkpuTGUtSWpLZ1llT3Ixb3ZqVmQ1QmpXNzc5M3BLSmxwazY2TVpWMDNCMGxibEE0LWUtbmpRMnhoY1AwSkpsZ1hWUWlIUFJWWnVka2RQWjVVN2FxdVR5VzlKNFFrbGVDMlVid3lZeUhNVnJqYkZJZGxscFZ4MF9LWFRTUUE0c0dYcU54emsxeU9LMVoxOHNDLWZLQUo5VU9Hc2JVNEg5SUV3ZEFhSlN5NzdiUWlUd0RnaG1iUE9yd09teEpYX054YTA0dFpaY1Z0MUVSNUVXMndpdnM?oc=5",
-          "publisher": "TradingView",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T11:00:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "4cfc7ce02621",
-      "ticker": "IBM",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "IBM Wins $488M FAA ATLAS Legacy IT Modernization Contract",
-      "what_happened": "IBM Wins $488M FAA ATLAS Legacy IT Modernization Contract.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T10:33:45Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "IBM Wins $488M FAA ATLAS Legacy IT Modernization Contract - GovCon Wire",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ1E1TEJfTDh5UkNOOEV3dUZXZjRnUmk0R2N4WDRadFhDV015UUJWUUFEMk1GdGhXb0Y1NXpSNF9KcDd1ZTFTWDUtTE00eDFtQUllMWRsMTE2NGh1UmZnYXUzMGRjSUdrSDVaaGlFdnpWSVlMeklxYVBkWS04bzY4aEtyUU1jNlVpa25BeFBUUQ?oc=5",
-          "publisher": "GovCon Wire",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T10:33:45Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "fd5083369305",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Israel's Sheba Medical Center announces partnership with Nvidia, days after chip giant said that it would",
-      "what_happened": "Israel's Sheba Medical Center announces partnership with Nvidia, days after chip giant said that it would.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T08:28:00Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "Israel's Sheba Medical Center announces partnership with Nvidia, days after chip giant said that it would - The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQZVI5WV9IZlg0Wmp2U3d0TlN3Y3RvMExNZ0tZUjByUDZOSjcxYThjT3B4VTkxMGpoVEU5Y2FTcnUwQVF4SHFkZnNjVUlGeTl5NVI5TllkQm4yUDdrMlBNV0FScUFsMUQ2ZzJKWnZ4UlAwWHRvdTZKeDl4Y3dIR2VqREhnVjR0TXB4NE44RW1uczhWVE9qd2U5SVVWMjA1dTI1RGNoY2t1LXFQZ2RMd2VUMkx0ZER2dnRHMFItTlRZbHppemY1UUl5OGE3TEoteVJLcktqY1l4Q0NWY0xIdTdRWVZSM0Vna3BRM01VOUs0V3hQWi1tbUhsbVhSTzdER3VsNDhKdkZyLWlCbC1SZ2o0aDVlLVRrM3o0Q2c0QlVmUDhCMERkcF9iaXV0eHlPS1ZBbEJFOWtBUk1pUEduLWF1V2l4VnFNeV92TGxVZXFUZU1MbDdjMDhmWVJzaENkbnFnV2xOdG9sVnR2ZkxhZHJ1clJlRnkzYnlCc1ROUHpaSXZ6SEpINFZTR29EWVkyV0JNckZ5T2hfZ2lXcVBBUWVTenBqMW93RWw4ZGppXzAzZFViQ1VZOElfbFl5TGtwVmI4VnpfUGZCaGJwTkR2cWFqOGpZUnhFMDMzZTRtWng3QdIB5ANBVV95cUxORHMzOERvNVhMc0Q5TkhmZnhuR0NnVTdNTWdwMHBVUXI4bTY2MnN1cHlDUmtxY1k2bjZLSnprUWZXWTZFNFh0N1Q3OW4yVTdNaVZIbEFoa1dkR2Q3TUQ2cTBWVGlleG00YThSWGJUYzBaS3FMekY3VjQxM2YweUxpbW9DODNpeVNFTWlsNjVfeF92Z2tRb3k1LV9rbEZETVFwdy1JUjVnbTh0Y19VNDVsbk0zUjZPd21fZkpwYkUyck9VMXhVTGdKMFhLWS1LSXZKU19TY0ktUF9QRlNORTRtT0pudkpzT3BLeHpSbkxLeWZSMDhvaHlKamJjZ0hmbkRZMGlmblBqdFN0Uk43dFFzT3R3ME5BWEFsWHdKZ1dzTGlCR0owbGN4SU54VUJiSDZQTF9keFZDMDd1Ty1PWFk3ZUVkYnNxLWhFdlQtU0dtNy1tNFUyVUFsQ2hjX2lic2dUd1B2UGRXeVRsT0wybEhrMkJTOU1vSWF4TllFLWlIcklva1hZajk0ajY4azRvc3licy1SakxtXzBfd0praE04QjNpTzBoVXNmcGpfZnRKODRWZWdwSGVNZVZBOHotWHlSQXRHa3gzbG1yTHZTYUU1T3lMa0hLeDJ5VmYyOUVGeFdaUms5?oc=5",
-          "publisher": "The Times of India",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T08:28:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "38147337f7fc",
-      "ticker": "AVGO",
-      "event_type": "Earnings",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Nvidia, Broadcom, Microsoft and Micron Will Deliver “Half of the Expected 16% Growth” in S&P Earnings, Talkington Says",
-      "what_happened": "Key TakeawaysBryn Talkington said on CNBC’s Halftime Report that Nvidia, Broadcom, Microsoft and Micron will supply 8 of the 16 points of S&P 500 earnings growth expected next year. She said Micron alone adds 2",
-      "key_numbers": [],
-      "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T06:28:10Z",
-      "first_seen_at": "2026-12-21T11:51:12Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base earnings 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia, Broadcom, Microsoft and Micron Will Deliver “Half of the Expected 16% Growth” in S&P Earnings, Talkington Says",
-          "url": "https://www.tikr.com/blog/nvidia-broadcom-microsoft-and-micron-will-deliver-half-of-the-expected-16-growth-in-sp-earnings-talkington-says?ref=yahoofinance&tlnk=yf-261221-58358943&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T06:28:10Z",
           "form": null,
           "accession": null
         }
