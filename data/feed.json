@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T14:29:08Z",
+  "generated_at": "2026-12-30T15:25:38Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-30T14:29:08Z"
+    "end": "2026-12-30T15:25:38Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 96,
+      "items_fetched": 91,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 321,
+      "items_fetched": 326,
       "errors": []
     },
     {
@@ -297,6 +297,42 @@
       ]
     },
     {
+      "id": "30a51bf5188f",
+      "ticker": "AVGO",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
+      "what_happened": "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported. Oracle could then lease the chips to OpenAI, and the total purchase could",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T13:57:00Z",
+      "first_seen_at": "2026-12-30T15:25:38Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
+          "url": "https://www.proactiveinvestors.com/companies/news/1104145/oracle-said-to-be-exploring-15-7-billion-broadcom-loan-for-openai-s-jalapeno-chips-1104145.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T13:57:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "384ccc3585da",
       "ticker": "MSFT",
       "event_type": "M&A / Contract",
@@ -378,7 +414,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-30T14:29:08Z",
+      "first_seen_at": "2026-12-30T15:25:38Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1087,41 +1123,6 @@
       ]
     },
     {
-      "id": "423a0197d204",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security",
-      "what_happened": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-27T15:23:24Z",
-      "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security - The Jerusalem Post",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HVDhnZzFWd0wxSUFIRGxLeGdzWTBnLTRZOUdESXVqQ0FOY3V6cEczUWxPeGFfMjNGQWRSdzFWZDZ4T0tiSTB4bUtLcTQ4cV9aVHVfUGlUWlFkUEFUVVBkLXVIVWkwQzZEaTR0aA?oc=5",
-          "publisher": "The Jerusalem Post",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-27T15:23:24Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "784d061627e9",
       "ticker": "NVDA",
       "event_type": "Executive Change",
@@ -1353,6 +1354,73 @@
       ]
     },
     {
+      "id": "87db0090f00a",
+      "ticker": "CRWD",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St",
+      "what_happened": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T15:18:00Z",
+      "first_seen_at": "2026-12-30T15:25:38Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUEpKNTVtMXUtaUlsRXh5ZGJwTjdwU2FPa0R2Y1lsdmF2ZFZzZHRWLTRKZ0t0anNLS3ZpbWZTbWZsbks3ZElLVUdFbzVWamt4UGNSR2hqZ2hDY3JPYnJicndzQjFWTldHbk55ZjlfbGlxYjFvMC11NTMta2RuWTNKbEJ0d3F0YlphVG9nOG95UzB5N1hzOUZITlB6RVBTeFRhU2pXWlE5QkVSZk5rNXc5T1FJUjkxbkQ1SnJsOWV2WEgtNm8ySFR6eTVfUVYxS2NQazVuUjVCXzZKcUoxcFh1Mm5leGZZQQ?oc=5",
+          "publisher": "24/7 Wall St.",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T15:18:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "290e7fd019a9",
+      "ticker": "NVDA",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
+      "what_happened": "Cathie Wood's flagship ARK Innovation fund increased its stake in Taiwan Semiconductor Manufacturing Co (ADR) (NYSE:TSM), the world's largest contract chipmaker, by about 29% in two weeks while nearly halving its Nvidia holding. The fund held 151,881 TSMC American depositary shares (US-listed",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T14:25:00Z",
+      "first_seen_at": "2026-12-30T15:25:38Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base insider_trade 40",
+        "+5 contains a quantified figure"
+      ],
+      "sources": [
+        {
+          "title": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
+          "url": "https://www.proactiveinvestors.com/companies/news/1104146/cathie-wood-s-ark-boosts-tsmc-stake-while-halving-nvidia-holding-1104146.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T14:25:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "8be4cc499ce6",
       "ticker": "CRWD",
       "event_type": "Insider Trade",
@@ -1368,7 +1436,7 @@
       "published_at": "2026-12-30T14:22:00Z",
       "first_seen_at": "2026-12-30T14:29:08Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base insider_trade 40",
         "+5 contains a quantified figure"
@@ -1381,6 +1449,16 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-30T14:22:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike’s CEO Sold $61 Million of Stock in December as Cyber Stocks Ran Hot - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeU5IdXhVeUExakpRdU1oQ0sxVU9iWjUwYXhvT1VHZUo5TExYZEc4YVo0aXYzcWl0LTgwTDNac29wcUVUUzd4a2FhU2o0UFItZEV1NTFES0RncUxfV3k1d0FDWnM3cDhUXzNoeXZRVktmTUJtdkNBemdQbVBwUWxDRXl2Y0JXeWR3YWJHc0M4YV9IRnotYzBScTJmR0Q?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T14:22:02Z",
           "form": null,
           "accession": null
         }
@@ -1510,7 +1588,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-30T14:29:08Z",
+      "first_seen_at": "2026-12-30T15:25:38Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1784,7 +1862,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-30T14:29:08Z",
+      "first_seen_at": "2026-12-30T15:25:38Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1940,6 +2018,41 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T11:38:53Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "423a0197d204",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security",
+      "what_happened": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-27T15:23:24Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security - The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HVDhnZzFWd0wxSUFIRGxLeGdzWTBnLTRZOUdESXVqQ0FOY3V6cEczUWxPeGFfMjNGQWRSdzFWZDZ4T0tiSTB4bUtLcTQ4cV9aVHVfUGlUWlFkUEFUVVBkLXVIVWkwQzZEaTR0aA?oc=5",
+          "publisher": "The Jerusalem Post",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-27T15:23:24Z",
           "form": null,
           "accession": null
         }
@@ -2279,7 +2392,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-30T14:29:08Z",
+      "first_seen_at": "2026-12-30T15:25:38Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2512,6 +2625,42 @@
           "published_at": "2026-12-27T17:27:00Z",
           "form": null,
           "accession": null
+        }
+      ]
+    },
+    {
+      "id": "f379a72e323c",
+      "ticker": "AVGO",
+      "event_type": "SEC Filing",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Broadcom files 10-K: Annual report",
+      "what_happened": "Broadcom files 10-K: Annual report.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T02:55:54Z",
+      "first_seen_at": "2026-12-30T15:25:38Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "+10 restatement/material weakness/going concern",
+        "-45 older than 13 days"
+      ],
+      "sources": [
+        {
+          "title": "10-K: Annual report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T02:55:54Z",
+          "form": "10-K",
+          "accession": "0001730168-26-000094"
         }
       ]
     },
