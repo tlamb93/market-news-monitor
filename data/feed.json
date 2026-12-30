@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T23:58:33Z",
+  "generated_at": "2026-12-30T00:50:59Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-29T23:58:33Z"
+    "end": "2026-12-30T00:50:59Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 81,
+      "items_fetched": 79,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 311,
+      "items_fetched": 312,
       "errors": []
     },
     {
@@ -309,8 +309,8 @@
       "key_numbers": [],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-29T23:43:00Z",
-      "first_seen_at": "2026-12-29T23:58:33Z",
+      "published_at": "2026-12-30T00:12:00Z",
+      "first_seen_at": "2026-12-30T00:50:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -320,11 +320,11 @@
       "sources": [
         {
           "title": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ibm-collaborate-state-california-advance-234300863.html?.tsrc=rss",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ibm-collaborate-state-california-advance-001200034.html?.tsrc=rss",
           "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-29T23:43:00Z",
+          "published_at": "2026-12-30T00:12:00Z",
           "form": null,
           "accession": null
         }
@@ -344,7 +344,7 @@
       "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T23:07:00Z",
-      "first_seen_at": "2026-12-29T23:58:33Z",
+      "first_seen_at": "2026-12-30T00:50:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -745,7 +745,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-29T23:58:33Z",
+      "first_seen_at": "2026-12-30T00:50:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -861,7 +861,7 @@
       "why_it_matters": "Earnings print; compare against consensus and prior guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T20:23:00Z",
-      "first_seen_at": "2026-12-29T23:58:33Z",
+      "first_seen_at": "2026-12-30T00:50:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1431,7 +1431,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-29T23:58:33Z",
+      "first_seen_at": "2026-12-30T00:50:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2108,7 +2108,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-29T23:58:33Z",
+      "first_seen_at": "2026-12-30T00:50:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2341,42 +2341,6 @@
           "published_at": "2026-12-27T17:27:00Z",
           "form": null,
           "accession": null
-        }
-      ]
-    },
-    {
-      "id": "f379a72e323c",
-      "ticker": "AVGO",
-      "event_type": "SEC Filing",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Broadcom files 10-K: Annual report",
-      "what_happened": "Broadcom files 10-K: Annual report.",
-      "key_numbers": [],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T02:55:54Z",
-      "first_seen_at": "2026-12-29T23:58:33Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base periodic_report 60",
-        "+10 primary source (SEC filing or company release)",
-        "+10 restatement/material weakness/going concern",
-        "-45 older than 12 days"
-      ],
-      "sources": [
-        {
-          "title": "10-K: Annual report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-17T02:55:54Z",
-          "form": "10-K",
-          "accession": "0001730168-26-000094"
         }
       ]
     },
