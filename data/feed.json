@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T13:28:11Z",
+  "generated_at": "2026-12-30T14:29:08Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-30T13:28:11Z"
+    "end": "2026-12-30T14:29:08Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 92,
+      "items_fetched": 96,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 314,
+      "items_fetched": 321,
       "errors": []
     },
     {
@@ -45,7 +45,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 76,
+      "materiality": 73,
       "tier": "High",
       "headline": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
       "what_happened": "Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced its intent to acquire Terra Security, a pioneer in agentic offensive security, to unite AI-powered offense and defense in one platform. Terra's agent swarms attack like real adversaries, chaining exploits across surfaces and exploiting business context at machine speed, safely in production.",
@@ -61,7 +61,7 @@
         "+10 primary source (SEC filing or company release)",
         "+5 corroborated by 3+ distinct publishers",
         "+5 contains a quantified figure",
-        "-29 older than 6 days"
+        "-32 older than 7 days"
       ],
       "sources": [
         {
@@ -378,7 +378,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-30T13:28:11Z",
+      "first_seen_at": "2026-12-30T14:29:08Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -454,7 +454,7 @@
         "+10 primary source (SEC filing or company release)",
         "+5 corroborated by 3+ distinct publishers",
         "+5 contains a quantified figure",
-        "-45 older than 12 days"
+        "-45 older than 13 days"
       ],
       "sources": [
         {
@@ -618,45 +618,6 @@
           "published_at": "2026-12-04T02:13:11Z",
           "form": "8-K",
           "accession": "0001734722-26-000053"
-        }
-      ]
-    },
-    {
-      "id": "390572167268",
-      "ticker": "RGTI",
-      "event_type": "Other",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 55,
-      "tier": "Medium",
-      "headline": "Rigetti Computing files 8-K: Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events",
-      "what_happened": "Rigetti Deploys India’s Largest Operational Quantum Computer: 108-Qubit System Accepted by C-DAC . Delivery and acceptance of a 100-plus-qubit modular superconducting system in a customer facility marks a key milestone . for Rigetti and India’s quantum computing ecosystem .",
-      "key_numbers": [
-        "With customer acceptance complete, Rigetti expects to recognize the associated revenue in the fourth quarter of 2026.",
-        "The Company reaffirms its outlook for full-year 2026 revenue of approximately $20 million, up significantly from 2025.",
-        "On December 29, 2026, Rigetti Computing, Inc. (the “Company”) issued a press release announcing the successful installation and customer acceptance of its 108-qubit Cepheus-class quantum computing system at the…"
-      ],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T13:47:37Z",
-      "first_seen_at": "2026-12-29T13:47:37Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base reg_fd_other 40",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events",
-          "url": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926141165/tm2632842d1_8k.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-29T13:47:37Z",
-          "form": "8-K",
-          "accession": "0001104659-26-141165"
         }
       ]
     },
@@ -1392,6 +1353,73 @@
       ]
     },
     {
+      "id": "8be4cc499ce6",
+      "ticker": "CRWD",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "CrowdStrike’s CEO Sold $61 Million of Stock in December as Cyber Stocks Ran Hot - 24/7 Wall St",
+      "what_happened": "CrowdStrike’s CEO Sold $61 Million of Stock in December as Cyber Stocks Ran Hot - 24/7 Wall St.",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T14:22:00Z",
+      "first_seen_at": "2026-12-30T14:29:08Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base insider_trade 40",
+        "+5 contains a quantified figure"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike’s CEO Sold $61 Million of Stock in December as Cyber Stocks Ran Hot - 24/7 Wall St",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaWdHWEpyQ1FsUHRmUjkwdjEyM1lrY0J0UVRRN2dPNENsd2g4U0JNQUZxSGZ4Y250Ynh0bnJzX21KR1pZOV9EX3hjMDM0b3B6eGk1Xy03aVpmWWtmcF9uOGFrNHlvSXZxVmcxV1JPblFaeVNGcXlDN0JaZ0RVS2lLeVBBV2h2SFAwdXFlcFFQdW9sSUJBMVdBUzVSbHBiQU40TlZxOTJDcUswWTB3VTlWendlcVlPWjVpQTNTLTVB?oc=5",
+          "publisher": "24/7 Wall St.",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T14:22:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "904024100f5f",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’",
+      "what_happened": "Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T13:51:00Z",
+      "first_seen_at": "2026-12-30T14:29:08Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’ - Barron's",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTUk5JbFVmTUg1VWJ2QTl5R1lCRDNIdlhNQUFHdUN6Y2RWUDh3SDJhZllmZS0xVm9jRk9oNXpyYXhFRmRxNk9iQk9OT2dQZUVGLXdOUXk0V3NVS2o5cEVSNGZaUUtKcjcyQ1RmY0NRVTk3NU5ycDNoQ1AzMjhhRVk?oc=5",
+          "publisher": "Barron's",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T13:51:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "1ac274021c0f",
       "ticker": "PANW",
       "event_type": "Insider Trade",
@@ -1482,7 +1510,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-30T13:28:11Z",
+      "first_seen_at": "2026-12-30T14:29:08Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1502,36 +1530,42 @@
       ]
     },
     {
-      "id": "3b0539374d3c",
-      "ticker": "PLTR",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
+      "id": "390572167268",
+      "ticker": "RGTI",
+      "event_type": "Other",
+      "sentiment": "Positive",
       "watch": false,
       "materiality": 45,
       "tier": "Medium",
-      "headline": "Cathie Wood Dumps $4 Million Worth of Palantir Stock",
-      "what_happened": "Cathie Wood Pulls Back From Palantir Stock Again as ARK Rotates Into Semiconductor Shares",
-      "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "headline": "Rigetti Computing files 8-K: Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events",
+      "what_happened": "Rigetti Deploys India’s Largest Operational Quantum Computer: 108-Qubit System Accepted by C-DAC . Delivery and acceptance of a 100-plus-qubit modular superconducting system in a customer facility marks a key milestone . for Rigetti and India’s quantum computing ecosystem .",
+      "key_numbers": [
+        "With customer acceptance complete, Rigetti expects to recognize the associated revenue in the fourth quarter of 2026.",
+        "The Company reaffirms its outlook for full-year 2026 revenue of approximately $20 million, up significantly from 2025.",
+        "On December 29, 2026, Rigetti Computing, Inc. (the “Company”) issued a press release announcing the successful installation and customer acceptance of its 108-qubit Cepheus-class quantum computing system at the…"
+      ],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
       "summary_method": "extractive",
-      "published_at": "2026-12-29T13:53:11Z",
-      "first_seen_at": "2026-12-29T14:34:36Z",
+      "published_at": "2026-12-29T13:47:37Z",
+      "first_seen_at": "2026-12-29T13:47:37Z",
       "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
-        "base insider_trade 40",
-        "+5 contains a quantified figure"
+        "base reg_fd_other 40",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "Cathie Wood Dumps $4 Million Worth of Palantir Stock",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumps-4-million-135311949.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
+          "title": "8-K: Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events",
+          "url": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926141165/tm2632842d1_8k.htm",
+          "publisher": "SEC EDGAR",
           "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T13:53:11Z",
-          "form": null,
-          "accession": null
+          "kind": "sec_filing",
+          "published_at": "2026-12-29T13:47:37Z",
+          "form": "8-K",
+          "accession": "0001104659-26-141165"
         }
       ]
     },
@@ -1702,6 +1736,41 @@
       ]
     },
     {
+      "id": "bd202c06388c",
+      "ticker": "IONQ",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Why IonQ's Sold-Out Year Doesn't Settle The Stock",
+      "what_happened": "IonQ says it has sold out all the Superion 256 quantum computers it can build in 2027. That sounds like growth already locked in, and the orders are plainly coming in.",
+      "key_numbers": [
+        "What a sold-out year does not tell you is how much money it means, because management has not said how many machines that is or what 2027 revenue could be"
+      ],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T22:07:55Z",
+      "first_seen_at": "2026-12-30T14:29:08Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base insider_trade 40"
+      ],
+      "sources": [
+        {
+          "title": "Why IonQ's Sold-Out Year Doesn't Settle The Stock",
+          "url": "https://www.trefis.com/stock/ionq/articles/639811/why-ionq-s-sold-out-year-doesn-t-settle-the-stock/2026-12-29?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T22:07:55Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "65f2838cd9b1",
       "ticker": "ANET",
       "event_type": "Executive Statement",
@@ -1715,7 +1784,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-30T13:28:11Z",
+      "first_seen_at": "2026-12-30T14:29:08Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1960,6 +2029,41 @@
       ]
     },
     {
+      "id": "3b0539374d3c",
+      "ticker": "PLTR",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Cathie Wood Dumps $4 Million Worth of Palantir Stock",
+      "what_happened": "Cathie Wood Pulls Back From Palantir Stock Again as ARK Rotates Into Semiconductor Shares",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T13:53:11Z",
+      "first_seen_at": "2026-12-29T14:34:36Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base insider_trade 40",
+        "+5 contains a quantified figure",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cathie Wood Dumps $4 Million Worth of Palantir Stock",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumps-4-million-135311949.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T13:53:11Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "ce17241e547a",
       "ticker": "NVDA",
       "event_type": "Executive Statement",
@@ -2175,7 +2279,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-30T13:28:11Z",
+      "first_seen_at": "2026-12-30T14:29:08Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2408,42 +2512,6 @@
           "published_at": "2026-12-27T17:27:00Z",
           "form": null,
           "accession": null
-        }
-      ]
-    },
-    {
-      "id": "f379a72e323c",
-      "ticker": "AVGO",
-      "event_type": "SEC Filing",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Broadcom files 10-K: Annual report",
-      "what_happened": "Broadcom files 10-K: Annual report.",
-      "key_numbers": [],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T02:55:54Z",
-      "first_seen_at": "2026-12-30T13:28:11Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base periodic_report 60",
-        "+10 primary source (SEC filing or company release)",
-        "+10 restatement/material weakness/going concern",
-        "-45 older than 13 days"
-      ],
-      "sources": [
-        {
-          "title": "10-K: Annual report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-17T02:55:54Z",
-          "form": "10-K",
-          "accession": "0001730168-26-000094"
         }
       ]
     },
@@ -3011,42 +3079,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-21T17:36:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "16e6a870c191",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
-      "what_happened": "The contract is part of approximately $67 million in aggregate contract value Exascale has signed since its Nasdaq listing in August 2026 The two companies also plan to validate SUNON’s cooling solutions for AI data centers HOUSTON, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Exascale Labs Holdings Inc. (Nasdaq: XLAB) (“Exascale”), a next-generation AI infrastructure provider operating a software-defined GPU compute platform…",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T13:30:00Z",
-      "first_seen_at": "2026-12-21T13:48:10Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
-          "url": "https://finance.yahoo.com/technology/ai/articles/exascale-sunon-establish-partner-owned-133000225.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T13:30:00Z",
           "form": null,
           "accession": null
         }
