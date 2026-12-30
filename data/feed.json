@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T16:26:43Z",
+  "generated_at": "2026-12-30T17:24:08Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-30T16:26:43Z"
+    "end": "2026-12-30T17:24:08Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 8,
+      "items_fetched": 7,
       "errors": []
     },
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 95,
+      "items_fetched": 91,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 327,
+      "items_fetched": 330,
       "errors": []
     },
     {
@@ -297,6 +297,40 @@
       ]
     },
     {
+      "id": "c440cc9347bc",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Amazon keeps raising the rent on Nvidia’s chips, but not on its own",
+      "what_happened": "Investing.com -- Amazon rents out two kinds of AI chips: the ones it buys from Nvidia and the ones it designs itself",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T16:51:11Z",
+      "first_seen_at": "2026-12-30T17:24:08Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Amazon keeps raising the rent on Nvidia’s chips, but not on its own",
+          "url": "https://finance.yahoo.com/technology/ai/articles/amazon-keeps-raising-rent-nvidia-165111087.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T16:51:11Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "f9db21017a92",
       "ticker": "CRWV",
       "event_type": "M&A / Contract",
@@ -340,17 +374,17 @@
       "watch": true,
       "materiality": 60,
       "tier": "Medium",
-      "headline": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
+      "headline": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
       "what_happened": "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported. Oracle could then lease the chips to OpenAI, and the total purchase could",
       "key_numbers": [
         "Yahoo Finance's Julie Hyman and Jake Conley welcome Interactive Brokers Chief Strategist Steve Sosnick to \"The 8:30\" to discuss The Information reporting that Broadcom (AVGO) is the lender behind the $15.7 billion…"
       ],
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-30T13:57:00Z",
+      "published_at": "2026-12-30T14:18:46Z",
       "first_seen_at": "2026-12-30T16:26:43Z",
       "is_new": true,
-      "cluster_size": 2,
+      "cluster_size": 1,
       "score_breakdown": [
         "base ma_definitive 85",
         "+5 contains a quantified figure",
@@ -359,20 +393,10 @@
       ],
       "sources": [
         {
-          "title": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
-          "url": "https://www.proactiveinvestors.com/companies/news/1104145/oracle-said-to-be-exploring-15-7-billion-broadcom-loan-for-openai-s-jalapeno-chips-1104145.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T13:57:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
           "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
           "url": "https://finance.yahoo.com/video/broadcom-reportedly-lending-oracle-157b-to-buy-openai-chips-141846467.html?.tsrc=rss",
           "publisher": "Yahoo Finance",
-          "role": "secondary",
+          "role": "primary",
           "kind": "news",
           "published_at": "2026-12-30T14:18:46Z",
           "form": null,
@@ -462,7 +486,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-30T16:26:43Z",
+      "first_seen_at": "2026-12-30T17:24:08Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -794,7 +818,7 @@
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-45 older than 21 days"
+        "-45 older than 22 days"
       ],
       "sources": [
         {
@@ -806,6 +830,70 @@
           "published_at": "2026-12-08T17:01:25Z",
           "form": "8-K",
           "accession": "0001907982-26-000194"
+        }
+      ]
+    },
+    {
+      "id": "87db0090f00a",
+      "ticker": "CRWD",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St",
+      "what_happened": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T15:18:00Z",
+      "first_seen_at": "2026-12-30T15:25:38Z",
+      "is_new": true,
+      "cluster_size": 4,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUEpKNTVtMXUtaUlsRXh5ZGJwTjdwU2FPa0R2Y1lsdmF2ZFZzZHRWLTRKZ0t0anNLS3ZpbWZTbWZsbks3ZElLVUdFbzVWamt4UGNSR2hqZ2hDY3JPYnJicndzQjFWTldHbk55ZjlfbGlxYjFvMC11NTMta2RuWTNKbEJ0d3F0YlphVG9nOG95UzB5N1hzOUZITlB6RVBTeFRhU2pXWlE5QkVSZk5rNXc5T1FJUjkxbkQ1SnJsOWV2WEgtNm8ySFR6eTVfUVYxS2NQazVuUjVCXzZKcUoxcFh1Mm5leGZZQQ?oc=5",
+          "publisher": "24/7 Wall St.",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T15:18:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust “in Buckets.” That Was Supposed to Be Its Competitive Advantage. - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNVRpZG1iLW1fMklhRGJyWnZ3N1J4NWVmX1l4QmtOd1M0TUtycGRYUy1uZlU5NHdudU9BRHFWNGtiMklUSU1VNUl3T0p5UVp0V3oydFBoekxyR01uYU9MSW9NQVQ1dWtqbUlOWUtTdDhSQ3BGV1JpSFlkM0JQVl84UFl6UUNqRWdvcFNCVWlmRXdQMExQUWlPY003X252S24yd3lR?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T15:18:16Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust “in Buckets.” That Was Supposed to Be Its Competitive Advantage. - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQRVpHalFrRTN1Mm9CYWtubTNsSXZDUjc1dWYweUl0dDcwV1d3RnQ5SkVoeTUtNDdGWElNdXZTd0dKU3hvek9TYVB3S1pwdEdnQjN6OTRuTXc4Mjg2WFNBa1ozMXhrb2RhcjFwbmtxT1VnWVFwc0RCQ1Vza2hzbXFSQ25iT1ZEazdkNkNkX1hIVm5wR2ticjNNZEtocHMxeVNhUlJCeEhBeEVGZUJONVltNnh2RVlmRlBFU0g4TGFJdDJqM2pOOG1UajdVRFdEWWVnUTc0LTY5T3FfRzc0b3QyMUVGdGVmZkM3U3V6am5nR1dlYUxBVDA4UHZ5RS1mYzg0UWh1MnFrWnBySUlISzgwcWFPUjB2MmhZdjNHcA?oc=5",
+          "publisher": "The Globe and Mail",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T15:28:39Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust “in Buckets.” That Was Supposed to Be Its Competitive Advantage. - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPa2tNakNJdW14NzFPYjlVT1Rkek0wMS1WMTJmNlNZZHhlcnFPdzcxRmtUNExzcVVpMzYtM3JGbXBXWkQ5NGFyTGJKMk5HcUZicWRuVnhHSjdCbWI1V2ozX2ZHdGJzNVhMaHlpUDBkU1hqSTJfalROcEZ2SnFCUDVONkI5ZGdlX21BQUZuWkxkMldLQzZQaHBDRjh0NVFKTDRoeXFHQ09XNm42SzU3bnI0M0J6TGt2SHZSYW5ZZlRJQ1g5RnctNExoN01hUHg5RnA1WWJzYXdHRmhwbWZQUzAzX3BkUmVmX1hha2kwLWlGNWNkOFpQT2tzSkRtZVRlWmhRT0VDOVRqdWlab3JnYkFsOWI4WE9zQU94MEJz?oc=5",
+          "publisher": "The Globe and Mail",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T15:39:47Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -962,7 +1050,7 @@
       "published_at": "2026-12-28T16:19:02Z",
       "first_seen_at": "2026-12-29T15:29:37Z",
       "is_new": false,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base capital_return_program 65",
         "+5 contains a quantified figure",
@@ -975,6 +1063,16 @@
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORkRwNWF2TDVGZHkyem9EZzZhUVJWWlNtYkZGNEZLeWlIaWlKT19FVjhMYjdXcWFubllpX1NFMHdUTWUyZnB5V1h6LU5CTnVkRnQyamc4U3B6cFlZM3NtVW9mazREQXpxZFg1N2FrNzJwamFiR0ZKYVZPTmNyUXRUWWZ4bHVxT0dVRlQ2bFBVZWpJVzVJV0syaFEtWlV1aWFWU0F3dUFsNHpBdG51amZJ?oc=5",
           "publisher": "Gadget Review",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T16:19:02Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcHV1UWh5LVVaRDJMMFZULWtQcTVJd250MldHUWdYa0Q4dVc1RGhRcHdlcF9HRk0xcHBqcGEzTlViZWpmRDZPVHhNYlNpdDZMM3ZNeXJvSWR1ck53WFB3LV90WGtZNVhZVG5MaEVlRTlfQ1VmZkxIaDBpWHd2NFJ4NC13QjFvaGp2eDJ2MVRLTjBoeGFRTlVwSGhSTGUwN0JvQVVPazhZNTM?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T16:19:02Z",
           "form": null,
@@ -1402,49 +1500,6 @@
       ]
     },
     {
-      "id": "87db0090f00a",
-      "ticker": "CRWD",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St",
-      "what_happened": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T15:18:00Z",
-      "first_seen_at": "2026-12-30T15:25:38Z",
-      "is_new": true,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUEpKNTVtMXUtaUlsRXh5ZGJwTjdwU2FPa0R2Y1lsdmF2ZFZzZHRWLTRKZ0t0anNLS3ZpbWZTbWZsbks3ZElLVUdFbzVWamt4UGNSR2hqZ2hDY3JPYnJicndzQjFWTldHbk55ZjlfbGlxYjFvMC11NTMta2RuWTNKbEJ0d3F0YlphVG9nOG95UzB5N1hzOUZITlB6RVBTeFRhU2pXWlE5QkVSZk5rNXc5T1FJUjkxbkQ1SnJsOWV2WEgtNm8ySFR6eTVfUVYxS2NQazVuUjVCXzZKcUoxcFh1Mm5leGZZQQ?oc=5",
-          "publisher": "24/7 Wall St.",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T15:18:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust “in Buckets.” That Was Supposed to Be Its Competitive Advantage. - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQRVpHalFrRTN1Mm9CYWtubTNsSXZDUjc1dWYweUl0dDcwV1d3RnQ5SkVoeTUtNDdGWElNdXZTd0dKU3hvek9TYVB3S1pwdEdnQjN6OTRuTXc4Mjg2WFNBa1ozMXhrb2RhcjFwbmtxT1VnWVFwc0RCQ1Vza2hzbXFSQ25iT1ZEazdkNkNkX1hIVm5wR2ticjNNZEtocHMxeVNhUlJCeEhBeEVGZUJONVltNnh2RVlmRlBFU0g4TGFJdDJqM2pOOG1UajdVRFdEWWVnUTc0LTY5T3FfRzc0b3QyMUVGdGVmZkM3U3V6am5nR1dlYUxBVDA4UHZ5RS1mYzg0UWh1MnFrWnBySUlISzgwcWFPUjB2MmhZdjNHcA?oc=5",
-          "publisher": "The Globe and Mail",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-30T15:28:39Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "290e7fd019a9",
       "ticker": "NVDA",
       "event_type": "Insider Trade",
@@ -1627,39 +1682,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-30T08:34:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "76b1f5826b13",
-      "ticker": "RGTI",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Rigetti Hits Major Quantum Computing Milestone In India – What Investors Need To Know",
-      "what_happened": "CEO Subodh Kulkarni said Rigetti believes it is the only company to have delivered quantum processing units (QPUs) to national laboratories in the U.S., U.K. and India",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-30T16:26:43Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Rigetti Hits Major Quantum Computing Milestone In India – What Investors Need To Know",
-          "url": "https://stocktwits.com/news-articles/markets/equity/rigetti-hits-major-quantum-computing-milestone-in-india-what-investors-need-to-know/cNdw6cuRafT?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T17:23:03Z",
           "form": null,
           "accession": null
         }
@@ -1920,7 +1942,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-30T16:26:43Z",
+      "first_seen_at": "2026-12-30T17:24:08Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2200,6 +2222,40 @@
       ]
     },
     {
+      "id": "76b1f5826b13",
+      "ticker": "RGTI",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Rigetti Hits Major Quantum Computing Milestone In India – What Investors Need To Know",
+      "what_happened": "CEO Subodh Kulkarni said Rigetti believes it is the only company to have delivered quantum processing units (QPUs) to national laboratories in the U.S., U.K. and India",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T17:23:03Z",
+      "first_seen_at": "2026-12-30T17:24:08Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Rigetti Hits Major Quantum Computing Milestone In India – What Investors Need To Know",
+          "url": "https://stocktwits.com/news-articles/markets/equity/rigetti-hits-major-quantum-computing-milestone-in-india-what-investors-need-to-know/cNdw6cuRafT?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T17:23:03Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "3b0539374d3c",
       "ticker": "PLTR",
       "event_type": "Insider Trade",
@@ -2450,7 +2506,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-30T16:26:43Z",
+      "first_seen_at": "2026-12-30T17:24:08Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2683,6 +2739,42 @@
           "published_at": "2026-12-27T17:27:00Z",
           "form": null,
           "accession": null
+        }
+      ]
+    },
+    {
+      "id": "f379a72e323c",
+      "ticker": "AVGO",
+      "event_type": "SEC Filing",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Broadcom files 10-K: Annual report",
+      "what_happened": "Broadcom files 10-K: Annual report.",
+      "key_numbers": [],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-17T02:55:54Z",
+      "first_seen_at": "2026-12-30T17:24:08Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base periodic_report 60",
+        "+10 primary source (SEC filing or company release)",
+        "+10 restatement/material weakness/going concern",
+        "-45 older than 13 days"
+      ],
+      "sources": [
+        {
+          "title": "10-K: Annual report",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-17T02:55:54Z",
+          "form": "10-K",
+          "accession": "0001730168-26-000094"
         }
       ]
     },
@@ -3205,51 +3297,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-21T22:59:54Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "a11282357768",
-      "ticker": "SHOP",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens",
-      "what_happened": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-21T17:16:17Z",
-      "first_seen_at": "2026-12-21T18:03:43Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ2FQWnN3NjE2Tl9GLV9DLWptME1zSGFXY21IZ0pOYk0wcWFuWURHTVI0ajg1MG9wekRsZWdCQ2c2dGpBbk1mTUFLQjFwdU1FWHBrdnphSFJyOVhIRzFmcTdlaVJ0NGw5Tnh0YTFNQmVDWXJKTjMzckRLR0JXRmlKTUtJaWJQV3hYX0x3U0hjMW9Dc2hCb3c2WmZsZXJMQjNGLVBMN3ZMNzdtdG5BZmoyZ2dkRUxjUFlQSkl6OEk3cDhPREVtVDZTSy1CVUZjdjZsN01Xc0x3?oc=5",
-          "publisher": "The Motley Fool",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-21T17:16:17Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS1BScEF6TU1SWnZld0pkdTVmVjV0cm1neUhJSThHclhRQkQwc3NvbUE3ODN6ZjVaUVYxSEVhQnVjeTYwR2lBcnI5SWlKdXItcnhuWGMtVkIwMGdvc0ppTGNGaWwxNnZFcldEWDFzeVdqNERuMExsVGctTXVhTVlGbzJPWmNiVFFTMWZhNFR6QWh2OTN6NGdRTmRIY09paUg4TXVUWWxfX3dsTGY3LThUVXp0Y2dNS01UYkE?oc=5",
-          "publisher": "Nasdaq",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-21T17:36:00Z",
           "form": null,
           "accession": null
         }
