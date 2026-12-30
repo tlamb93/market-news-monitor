@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T17:24:08Z",
+  "generated_at": "2026-12-30T18:17:02Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-29T21:00:00Z",
-    "end": "2026-12-30T17:24:08Z"
+    "end": "2026-12-30T18:17:02Z"
   },
   "source_health": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 91,
+      "items_fetched": 94,
       "errors": []
     },
     {
@@ -310,7 +310,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T16:51:11Z",
-      "first_seen_at": "2026-12-30T17:24:08Z",
+      "first_seen_at": "2026-12-30T18:17:02Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -325,6 +325,42 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-30T16:51:11Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "0c4f04d0aaeb",
+      "ticker": "AVGO",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Broadcom Agreed To Lend Up To $15.7 Billion, Reportedly To Oracle. The Loan Isn't The Real Risk",
+      "what_happened": "If you own an S&P 500 fund, you own some Broadcom, the AI chip maker. It has agreed to lend a customer up to $15.7 billion to buy its chips.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T16:00:04Z",
+      "first_seen_at": "2026-12-30T18:17:02Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Broadcom Agreed To Lend Up To $15.7 Billion, Reportedly To Oracle. The Loan Isn't The Real Risk",
+          "url": "https://www.trefis.com/stock/avgo/articles/640080/broadcom-agreed-to-lend-up-to-15-7-billion-to-buy-its-chips-the-loan-isn-t-the-real-risk/2026-12-30?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T16:00:04Z",
           "form": null,
           "accession": null
         }
@@ -486,7 +522,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-30T17:24:08Z",
+      "first_seen_at": "2026-12-30T18:17:02Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1942,7 +1978,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-30T17:24:08Z",
+      "first_seen_at": "2026-12-30T18:17:02Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2235,7 +2271,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T17:23:03Z",
-      "first_seen_at": "2026-12-30T17:24:08Z",
+      "first_seen_at": "2026-12-30T18:17:02Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2506,7 +2542,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-30T17:24:08Z",
+      "first_seen_at": "2026-12-30T18:17:02Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2705,76 +2741,6 @@
           "published_at": "2026-12-27T23:35:00Z",
           "form": null,
           "accession": null
-        }
-      ]
-    },
-    {
-      "id": "2894fde6b0f8",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Microsoft CEO Satya Nadella has a confession about the AI boom; says: While often the scaling laws feel l",
-      "what_happened": "Microsoft CEO Satya Nadella has a confession about the AI boom; says: While often the scaling laws feel l.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-27T17:27:00Z",
-      "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft CEO Satya Nadella has a confession about the AI boom; says: While often the scaling laws feel l - The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPeXVXa2IzNXl1aG1JLW1xRHAzUlB3bXRQRGI1VWFLV1VRanFHYVRqOVBETlVnVVJQNTNfQ09vM2JZWVJNYTNQdXlFbXNqTXZmalhRZ0lXWVRMOExqaE1jVlhjd0JCQVdxQl81YmFzeGJXbm5meUpFZXRFd056MGlnU3ZHNE90R3dueFVGVHdOcjlhZmo2ZmN4UWZYMy0xU2Y3QXhlX19kcDl0SU9zUUxiQjI2dmZFT2p6cC01bWx4dWlybHNpNFdycnkzcWRKWFhySHplOWJreTdnOERRZEQ2WkpIbzJ3VG1CbWNhNWJnenllNnFtUm96YWc3NE0zSmtSbllmdURKTnltdklPeExkdjV0TUFHLVhhV28tRVdpRXA4eng0dXkybUZfVEtMWmhuZEtNS3Z4ck53X0tObzhYRmVNU2ExOS0zUkYyYmUzOW1hUW1razZYelIwSnVXeUo2X3dEeGxIVXlhb0h5c0I1WjYtc2NERnhyVWpB0gGAA0FVX3lxTE5MaFlLcXpWdHB5eWk2cHdoNjB0Y1FfN2VNUTNzWGJwYkgxVDBXWkZMSDBreDVCTGhIUU5zMVRSVEhlWnU4NDBpam1FVnpSVVVQekxjSGVkTWtyZldMOUlOLVpQUDRlX1NqdGlxVXR0dmRNYWZRR01XMWdmSEMyTldEbVdXTHJvVFBrVnAyWTlubW8zVjJrcG9UMDgxVEY1RmlZMUR6dFB1SXhxZVNsdjE3WW5pOUU1X3RZTGFWQWhrb21RdFoxRUdscDN2MXZWMk92WklDUUV4TmlWUFk1bXVmb0hIbVNxSWgtbXJLTU5wQnh4dDFIOFlMa1VpWDF6SHpOZnk4dVdoaXkxdFpZa3kyT1psUFVtWU5nd0JoVVAtS3BWRExHXzJTcVBpNUJyTjJsX3ZnUTVHa0lDWUdmNHI5N2VmN29USjZpcE13Q19RU1VDY01odDV6RFVqWlE0OVpzamZCdm91dnVkMnFfOEczWjBkWDJiZ0ZoaGpqRmx3Sw?oc=5",
-          "publisher": "The Times of India",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-27T17:27:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "f379a72e323c",
-      "ticker": "AVGO",
-      "event_type": "SEC Filing",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Broadcom files 10-K: Annual report",
-      "what_happened": "Broadcom files 10-K: Annual report.",
-      "key_numbers": [],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T02:55:54Z",
-      "first_seen_at": "2026-12-30T17:24:08Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base periodic_report 60",
-        "+10 primary source (SEC filing or company release)",
-        "+10 restatement/material weakness/going concern",
-        "-45 older than 13 days"
-      ],
-      "sources": [
-        {
-          "title": "10-K: Annual report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-17T02:55:54Z",
-          "form": "10-K",
-          "accession": "0001730168-26-000094"
         }
       ]
     },
@@ -3082,12 +3048,46 @@
       ]
     },
     {
+      "id": "2894fde6b0f8",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Microsoft CEO Satya Nadella has a confession about the AI boom; says: While often the scaling laws feel l",
+      "what_happened": "Microsoft CEO Satya Nadella has a confession about the AI boom; says: While often the scaling laws feel l.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-27T17:27:00Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Satya Nadella has a confession about the AI boom; says: While often the scaling laws feel l - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPeXVXa2IzNXl1aG1JLW1xRHAzUlB3bXRQRGI1VWFLV1VRanFHYVRqOVBETlVnVVJQNTNfQ09vM2JZWVJNYTNQdXlFbXNqTXZmalhRZ0lXWVRMOExqaE1jVlhjd0JCQVdxQl81YmFzeGJXbm5meUpFZXRFd056MGlnU3ZHNE90R3dueFVGVHdOcjlhZmo2ZmN4UWZYMy0xU2Y3QXhlX19kcDl0SU9zUUxiQjI2dmZFT2p6cC01bWx4dWlybHNpNFdycnkzcWRKWFhySHplOWJreTdnOERRZEQ2WkpIbzJ3VG1CbWNhNWJnenllNnFtUm96YWc3NE0zSmtSbllmdURKTnltdklPeExkdjV0TUFHLVhhV28tRVdpRXA4eng0dXkybUZfVEtMWmhuZEtNS3Z4ck53X0tObzhYRmVNU2ExOS0zUkYyYmUzOW1hUW1razZYelIwSnVXeUo2X3dEeGxIVXlhb0h5c0I1WjYtc2NERnhyVWpB0gGAA0FVX3lxTE5MaFlLcXpWdHB5eWk2cHdoNjB0Y1FfN2VNUTNzWGJwYkgxVDBXWkZMSDBreDVCTGhIUU5zMVRSVEhlWnU4NDBpam1FVnpSVVVQekxjSGVkTWtyZldMOUlOLVpQUDRlX1NqdGlxVXR0dmRNYWZRR01XMWdmSEMyTldEbVdXTHJvVFBrVnAyWTlubW8zVjJrcG9UMDgxVEY1RmlZMUR6dFB1SXhxZVNsdjE3WW5pOUU1X3RZTGFWQWhrb21RdFoxRUdscDN2MXZWMk92WklDUUV4TmlWUFk1bXVmb0hIbVNxSWgtbXJLTU5wQnh4dDFIOFlMa1VpWDF6SHpOZnk4dVdoaXkxdFpZa3kyT1psUFVtWU5nd0JoVVAtS3BWRExHXzJTcVBpNUJyTjJsX3ZnUTVHa0lDWUdmNHI5N2VmN29USjZpcE13Q19RU1VDY01odDV6RFVqWlE0OVpzamZCdm91dnVkMnFfOEczWjBkWDJiZ0ZoaGpqRmx3Sw?oc=5",
+          "publisher": "The Times of India",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-27T17:27:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "e47e822ac4d3",
       "ticker": "NVDA",
       "event_type": "Guidance",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 28,
+      "materiality": 25,
       "tier": "Low",
       "headline": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
       "what_happened": "Investing.com -- S&P Global Ratings lowered its long-term issuer credit rating on NVIDIA Corp. to ’AA-’ from ’AA’ on Tuesday, citing concerns about the company’s management and governance framework. The short-term issuer credit rating and commercial paper rating remain at ’A-1+’",
@@ -3101,7 +3101,7 @@
       "score_breakdown": [
         "base guidance 90",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-32 older than 7 days"
+        "-35 older than 8 days"
       ],
       "sources": [
         {
@@ -3122,7 +3122,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Positive",
       "watch": false,
-      "materiality": 28,
+      "materiality": 25,
       "tier": "Low",
       "headline": "Nebius Wins $778M Israeli Government AI Computing Contract: Report",
       "what_happened": "Nebius Wins $778M Israeli Government AI Computing Contract: Report.",
@@ -3137,7 +3137,7 @@
         "base major_contract 70",
         "+5 contains a quantified figure",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-32 older than 7 days"
+        "-35 older than 8 days"
       ],
       "sources": [
         {
