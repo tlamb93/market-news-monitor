@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T13:39:48Z",
+  "generated_at": "2026-12-31T14:38:54Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-30T21:00:00Z",
-    "end": "2026-12-31T13:39:48Z"
+    "end": "2026-12-31T14:38:54Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 98,
+      "items_fetched": 97,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 341,
+      "items_fetched": 339,
       "errors": []
     },
     {
@@ -45,7 +45,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 73,
+      "materiality": 70,
       "tier": "High",
       "headline": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
       "what_happened": "Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced its intent to acquire Terra Security, a pioneer in agentic offensive security, to unite AI-powered offense and defense in one platform. Terra's agent swarms attack like real adversaries, chaining exploits across surfaces and exploiting business context at machine speed, safely in production.",
@@ -61,7 +61,7 @@
         "+10 primary source (SEC filing or company release)",
         "+5 corroborated by 3+ distinct publishers",
         "+5 contains a quantified figure",
-        "-32 older than 7 days"
+        "-35 older than 8 days"
       ],
       "sources": [
         {
@@ -344,7 +344,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2026-12-31T13:39:48Z",
+      "first_seen_at": "2026-12-31T14:38:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -381,7 +381,7 @@
       "published_at": "2026-12-31T05:25:39Z",
       "first_seen_at": "2026-12-31T13:39:48Z",
       "is_new": true,
-      "cluster_size": 2,
+      "cluster_size": 3,
       "score_breakdown": [
         "base major_contract 70",
         "+5 contains a quantified figure",
@@ -402,6 +402,16 @@
         {
           "title": "Palantir stock hits record high as its biggest Pentagon contract surges",
           "url": "https://finance.yahoo.com/technology/article/palantir-stock-hits-record-high-as-its-biggest-pentagon-contract-surges-133636052.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T13:36:36Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palantir stock hits record high as its biggest Pentagon contract surges - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYWE1SEpjT3hxZnllSEZmU1BGZVYxc25WaTA4eC1PMEdJdmd3Qm9FY0drTHUxVWstNjczVGpmT21lc2FxVjc5U0dEMGZMLVVLUnozczlDbl9iR0Y4QVdhRXpwV1RnYWlLR1hvOHZfUGtwZ0hkemtING9MQ3pGM1Y4WnBtWkl3eXBzVGJBNTN1NDhMU05mc0xfR1dCRnpkVlgxT3lERFRuSzdoSEU1MFEtYWtfYXZCdHYxTVhPZ0JIamY1VGhJSmkzemFoQQ?oc=5",
           "publisher": "Yahoo Finance",
           "role": "secondary",
           "kind": "news",
@@ -518,54 +528,6 @@
       ]
     },
     {
-      "id": "30a51bf5188f",
-      "ticker": "AVGO",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
-      "what_happened": "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported. Oracle could then lease the chips to OpenAI, and the total purchase could",
-      "key_numbers": [
-        "Yahoo Finance's Julie Hyman and Jake Conley welcome Interactive Brokers Chief Strategist Steve Sosnick to \"The 8:30\" to discuss The Information reporting that Broadcom (AVGO) is the lender behind the $15.7 billion…"
-      ],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T14:18:46Z",
-      "first_seen_at": "2026-12-30T16:26:43Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
-          "url": "https://finance.yahoo.com/video/broadcom-reportedly-lending-oracle-157b-to-buy-openai-chips-141846467.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T14:18:46Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Broadcom Will Lend Oracle $15.7 Billion to Buy Broadcom’s Own Chips",
-          "url": "https://app.moby.co/home/news/news-broadcom-will-lend-oracle-157-billion-to-buy-broadcoms-own-chips?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-30T18:19:05Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "2a5b610bddb3",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
@@ -587,7 +549,7 @@
         "+10 primary source (SEC filing or company release)",
         "+5 corroborated by 3+ distinct publishers",
         "+5 contains a quantified figure",
-        "-45 older than 13 days"
+        "-45 older than 14 days"
       ],
       "sources": [
         {
@@ -977,6 +939,55 @@
       ]
     },
     {
+      "id": "30a51bf5188f",
+      "ticker": "AVGO",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
+      "what_happened": "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported. Oracle could then lease the chips to OpenAI, and the total purchase could",
+      "key_numbers": [
+        "Yahoo Finance's Julie Hyman and Jake Conley welcome Interactive Brokers Chief Strategist Steve Sosnick to \"The 8:30\" to discuss The Information reporting that Broadcom (AVGO) is the lender behind the $15.7 billion…"
+      ],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T14:18:46Z",
+      "first_seen_at": "2026-12-30T16:26:43Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
+          "url": "https://finance.yahoo.com/video/broadcom-reportedly-lending-oracle-157b-to-buy-openai-chips-141846467.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T14:18:46Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Broadcom Will Lend Oracle $15.7 Billion to Buy Broadcom’s Own Chips",
+          "url": "https://app.moby.co/home/news/news-broadcom-will-lend-oracle-157-billion-to-buy-broadcoms-own-chips?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T18:19:05Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "384ccc3585da",
       "ticker": "MSFT",
       "event_type": "M&A / Contract",
@@ -1060,7 +1071,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-31T13:39:48Z",
+      "first_seen_at": "2026-12-31T14:38:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1309,41 +1320,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T15:09:25Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "7e1ecb0494c7",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
-      "what_happened": "The extended partnership will see Palo Alto's Prisma AIRS incorporated into Cognizant Secure AI Services",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T14:30:03Z",
-      "first_seen_at": "2026-12-28T21:16:05Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
-          "url": "https://www.barchart.com/story/news/9453448/cognizant-enhances-security-partnership-with-palo-alto-what-this-means-for-ctshs-security-apparatus?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T14:30:03Z",
           "form": null,
           "accession": null
         }
@@ -1680,127 +1656,6 @@
       ]
     },
     {
-      "id": "290e7fd019a9",
-      "ticker": "NVDA",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
-      "what_happened": "Cathie Wood's flagship ARK Innovation fund increased its stake in Taiwan Semiconductor Manufacturing Co (ADR) (NYSE:TSM), the world's largest contract chipmaker, by about 29% in two weeks while nearly halving its Nvidia holding. The fund held 151,881 TSMC American depositary shares (US-listed",
-      "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T14:25:00Z",
-      "first_seen_at": "2026-12-30T15:25:38Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base insider_trade 40",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
-          "url": "https://www.proactiveinvestors.com/companies/news/1104146/cathie-wood-s-ark-boosts-tsmc-stake-while-halving-nvidia-holding-1104146.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T14:25:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-ark-raises-tsmc-215902193.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-30T21:59:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "8be4cc499ce6",
-      "ticker": "CRWD",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "CrowdStrike’s CEO Sold $61 Million of Stock in December as Cyber Stocks Ran Hot - 24/7 Wall St",
-      "what_happened": "CrowdStrike’s CEO Sold $61 Million of Stock in December as Cyber Stocks Ran Hot - 24/7 Wall St.",
-      "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T14:22:00Z",
-      "first_seen_at": "2026-12-30T14:29:08Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base insider_trade 40",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "CrowdStrike’s CEO Sold $61 Million of Stock in December as Cyber Stocks Ran Hot - 24/7 Wall St",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaWdHWEpyQ1FsUHRmUjkwdjEyM1lrY0J0UVRRN2dPNENsd2g4U0JNQUZxSGZ4Y250Ynh0bnJzX21KR1pZOV9EX3hjMDM0b3B6eGk1Xy03aVpmWWtmcF9uOGFrNHlvSXZxVmcxV1JPblFaeVNGcXlDN0JaZ0RVS2lLeVBBV2h2SFAwdXFlcFFQdW9sSUJBMVdBUzVSbHBiQU40TlZxOTJDcUswWTB3VTlWendlcVlPWjVpQTNTLTVB?oc=5",
-          "publisher": "24/7 Wall St.",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T14:22:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "CrowdStrike’s CEO Sold $61 Million of Stock in December as Cyber Stocks Ran Hot - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeU5IdXhVeUExakpRdU1oQ0sxVU9iWjUwYXhvT1VHZUo5TExYZEc4YVo0aXYzcWl0LTgwTDNac29wcUVUUzd4a2FhU2o0UFItZEV1NTFES0RncUxfV3k1d0FDWnM3cDhUXzNoeXZRVktmTUJtdkNBemdQbVBwUWxDRXl2Y0JXeWR3YWJHc0M4YV9IRnotYzBScTJmR0Q?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-30T14:22:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "904024100f5f",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’",
-      "what_happened": "Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T13:51:00Z",
-      "first_seen_at": "2026-12-30T14:29:08Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’ - Barron's",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTUk5JbFVmTUg1VWJ2QTl5R1lCRDNIdlhNQUFHdUN6Y2RWUDh3SDJhZllmZS0xVm9jRk9oNXpyYXhFRmRxNk9iQk9OT2dQZUVGLXdOUXk0V3NVS2o5cEVSNGZaUUtKcjcyQ1RmY0NRVTk3NU5ycDNoQ1AzMjhhRVk?oc=5",
-          "publisher": "Barron's",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T13:51:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "390572167268",
       "ticker": "RGTI",
       "event_type": "Other",
@@ -2037,7 +1892,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-31T13:39:48Z",
+      "first_seen_at": "2026-12-31T14:38:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2128,6 +1983,41 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T16:18:27Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "7e1ecb0494c7",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
+      "what_happened": "The extended partnership will see Palo Alto's Prisma AIRS incorporated into Cognizant Secure AI Services",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T14:30:03Z",
+      "first_seen_at": "2026-12-28T21:16:05Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
+          "url": "https://www.barchart.com/story/news/9453448/cognizant-enhances-security-partnership-with-palo-alto-what-this-means-for-ctshs-security-apparatus?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T14:30:03Z",
           "form": null,
           "accession": null
         }
@@ -2395,6 +2285,130 @@
           "published_at": "2026-12-22T11:33:23Z",
           "form": "8-K",
           "accession": "0001193125-26-506080"
+        }
+      ]
+    },
+    {
+      "id": "290e7fd019a9",
+      "ticker": "NVDA",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
+      "what_happened": "Cathie Wood's flagship ARK Innovation fund increased its stake in Taiwan Semiconductor Manufacturing Co (ADR) (NYSE:TSM), the world's largest contract chipmaker, by about 29% in two weeks while nearly halving its Nvidia holding. The fund held 151,881 TSMC American depositary shares (US-listed",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T14:25:00Z",
+      "first_seen_at": "2026-12-30T15:25:38Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base insider_trade 40",
+        "+5 contains a quantified figure",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
+          "url": "https://www.proactiveinvestors.com/companies/news/1104146/cathie-wood-s-ark-boosts-tsmc-stake-while-halving-nvidia-holding-1104146.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T14:25:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-ark-raises-tsmc-215902193.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T21:59:02Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "8be4cc499ce6",
+      "ticker": "CRWD",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "CrowdStrike’s CEO Sold $61 Million of Stock in December as Cyber Stocks Ran Hot - 24/7 Wall St",
+      "what_happened": "CrowdStrike’s CEO Sold $61 Million of Stock in December as Cyber Stocks Ran Hot - 24/7 Wall St.",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T14:22:00Z",
+      "first_seen_at": "2026-12-30T14:29:08Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base insider_trade 40",
+        "+5 contains a quantified figure",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike’s CEO Sold $61 Million of Stock in December as Cyber Stocks Ran Hot - 24/7 Wall St",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaWdHWEpyQ1FsUHRmUjkwdjEyM1lrY0J0UVRRN2dPNENsd2g4U0JNQUZxSGZ4Y250Ynh0bnJzX21KR1pZOV9EX3hjMDM0b3B6eGk1Xy03aVpmWWtmcF9uOGFrNHlvSXZxVmcxV1JPblFaeVNGcXlDN0JaZ0RVS2lLeVBBV2h2SFAwdXFlcFFQdW9sSUJBMVdBUzVSbHBiQU40TlZxOTJDcUswWTB3VTlWendlcVlPWjVpQTNTLTVB?oc=5",
+          "publisher": "24/7 Wall St.",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T14:22:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike’s CEO Sold $61 Million of Stock in December as Cyber Stocks Ran Hot - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeU5IdXhVeUExakpRdU1oQ0sxVU9iWjUwYXhvT1VHZUo5TExYZEc4YVo0aXYzcWl0LTgwTDNac29wcUVUUzd4a2FhU2o0UFItZEV1NTFES0RncUxfV3k1d0FDWnM3cDhUXzNoeXZRVktmTUJtdkNBemdQbVBwUWxDRXl2Y0JXeWR3YWJHc0M4YV9IRnotYzBScTJmR0Q?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T14:22:02Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "904024100f5f",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’",
+      "what_happened": "Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T13:51:00Z",
+      "first_seen_at": "2026-12-30T14:29:08Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft AI CEO Warns 2027 Could Be the Start of a ‘Battle Between Humanity and AIs’ - Barron's",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTUk5JbFVmTUg1VWJ2QTl5R1lCRDNIdlhNQUFHdUN6Y2RWUDh3SDJhZllmZS0xVm9jRk9oNXpyYXhFRmRxNk9iQk9OT2dQZUVGLXdOUXk0V3NVS2o5cEVSNGZaUUtKcjcyQ1RmY0NRVTk3NU5ycDNoQ1AzMjhhRVk?oc=5",
+          "publisher": "Barron's",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T13:51:00Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -2772,7 +2786,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-31T13:39:48Z",
+      "first_seen_at": "2026-12-31T14:38:54Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
