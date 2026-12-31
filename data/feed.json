@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T12:31:46Z",
+  "generated_at": "2026-12-31T13:39:48Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-30T21:00:00Z",
-    "end": "2026-12-31T12:31:46Z"
+    "end": "2026-12-31T13:39:48Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 96,
+      "items_fetched": 98,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 345,
+      "items_fetched": 341,
       "errors": []
     },
     {
@@ -297,6 +297,40 @@
       ]
     },
     {
+      "id": "6fb15ad2a23d",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "2 Stocks That Are Better Buys Than Nvidia Right Now",
+      "what_happened": "Intuitive Surgical and GSK are healthcare stocks that offer less risk than Nvidia",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-31T13:12:01Z",
+      "first_seen_at": "2026-12-31T13:39:48Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "2 Stocks That Are Better Buys Than Nvidia Right Now",
+          "url": "https://www.fool.com/investing/2026/12/31/2-stocks-that-are-better-buys-than-nvidia-right-now/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T13:12:01Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "96b6278daeba",
       "ticker": "CRWV",
       "event_type": "M&A / Contract",
@@ -310,7 +344,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2026-12-31T12:31:46Z",
+      "first_seen_at": "2026-12-31T13:39:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -345,9 +379,9 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T05:25:39Z",
-      "first_seen_at": "2026-12-31T12:31:46Z",
+      "first_seen_at": "2026-12-31T13:39:48Z",
       "is_new": true,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
         "base major_contract 70",
         "+5 contains a quantified figure",
@@ -362,6 +396,16 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-31T05:25:39Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palantir stock hits record high as its biggest Pentagon contract surges",
+          "url": "https://finance.yahoo.com/technology/article/palantir-stock-hits-record-high-as-its-biggest-pentagon-contract-surges-133636052.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T13:36:36Z",
           "form": null,
           "accession": null
         }
@@ -1016,7 +1060,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-31T12:31:46Z",
+      "first_seen_at": "2026-12-31T13:39:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1306,87 +1350,6 @@
       ]
     },
     {
-      "id": "79763a8846fd",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It",
-      "what_happened": "A commonly used approach to investing could be the best way to buy Nvidia stock right now",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T13:05:01Z",
-      "first_seen_at": "2026-12-28T14:12:45Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It",
-          "url": "https://www.fool.com/investing/2026/12/28/if-you-re-going-to-buy-nvidia-stock-now-here-s-how-you-should-do-it/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T13:05:01Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "972310286488",
-      "ticker": "IBM",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "FAA changes course, picks IBM for $488M modernization challenge contract",
-      "what_happened": "FAA changes course, picks IBM for $488M modernization challenge contract.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T13:00:00Z",
-      "first_seen_at": "2026-12-28T14:12:45Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "FAA changes course, picks IBM for $488M modernization challenge contract - Washington Technology",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSzN4OV93M0NqOW1aQ1N0MnIyNnZFMWpBcVVubmVaTnRmMTZKRUY0RmZ4aFoxM0dXRy1jVXlSY09ROWVEOWJrSGgxR2ZhN1ZCTUQxWGNYWk9QNUx0M0hqanFERU1tTU9LUHQ5LXI1Z3NoN3JYYmR5RWYxNWNQaTFhZnQtTHZYc25FakQwWWFJajczZHE5Qk8wUUlzYkVfanptRHRCSlBzaF9JVXd3a0ZfcnI2VG5YZ0tkemZ1ZERXWDNfQ09uMVN1QlNLN3h4TmNmUWR3LTE4d0lXc1hLeUdjb2owWVhxVjA?oc=5",
-          "publisher": "Washington Technology",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T13:00:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "FAA changes course, picks IBM for $488M modernization challenge contract - Washington Technology",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzR1Q1NQcjM0OHZSV3lfeFVVNzAwLXNBNllVa05OOW9QUnpBUG85XzIwb20yNVh0MUE3M05BdEIxSnNPNllXdXdrdkp1OTFjd0dLN3N3R2Mza05ad09BRG1QdFhiZGNvWkhTNzQ5OHlGR08wbFpBOUNHZjExNVFhZ1FJV1R2SU9QcjJkMU5DdG42bDNvNVhfQlFZT3daUEpPTUk2OVR4RDRmT0tBV2dxT0s2M0NEc0ttU3lPcXVLVktZV21lYV9aNg?oc=5",
-          "publisher": "Washington Technology",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T13:00:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "784d061627e9",
       "ticker": "NVDA",
       "event_type": "Executive Change",
@@ -1614,6 +1577,72 @@
           "published_at": "2026-12-18T00:58:29Z",
           "form": "425",
           "accession": "0001713683-26-000286"
+        }
+      ]
+    },
+    {
+      "id": "4e589e7c6225",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "EXCLUSIVE: Hedging Nvidia Chip Costs on Kalshi Is ‘Pure Gambling,’ AI Cloud CEO Says",
+      "what_happened": "Kalshi has pitched its markets as protection against swings in rental prices for Nvidia (NASDAQ:NVDA) chips. Chris Miglino, whose cloud company rents them out, isn’t convinced.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-31T12:45:31Z",
+      "first_seen_at": "2026-12-31T13:39:48Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "EXCLUSIVE: Hedging Nvidia Chip Costs on Kalshi Is ‘Pure Gambling,’ AI Cloud CEO Says",
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64525572/kalshi-nvidia-gpu-hedging-gambling?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T12:45:31Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "1c8cfcba5736",
+      "ticker": "NVDA",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Trump downplayed Nvidia CEO's affair with alleged spy to protect chip sales, report says | America News",
+      "what_happened": "Trump downplayed Nvidia CEO's affair with alleged spy to protect chip sales, report says | America News.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-31T09:05:20Z",
+      "first_seen_at": "2026-12-31T13:39:48Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Trump downplayed Nvidia CEO's affair with alleged spy to protect chip sales, report says | America News - Yeni Safak English",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbFBjakpyUzRzOW9hb0szWDROclVxeDlnVThVV1VDTFBIczFhYXRlT0tCWFRkc3FNNnVXRXk3Y3VheW9tcUNfaGVlQ1UtNnJERlpJOWRLQkRWQTZMaWZpR3ViSXFKcG1yU2oyMnpuNW43cUFmeEwwWVZSaktTVVowbjdwY3lZbHdaSmZYTllDQ05lTnN5OFNvejBLeUdLY2FlRzF1d09SN0owakxhY2RVTy15S0g4VU5pNXJ1Vm52bGdlVHc?oc=5",
+          "publisher": "Yeni Safak English",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T09:05:20Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -2008,7 +2037,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-31T12:31:46Z",
+      "first_seen_at": "2026-12-31T13:39:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2099,6 +2128,87 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T16:18:27Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "79763a8846fd",
+      "ticker": "NVDA",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It",
+      "what_happened": "A commonly used approach to investing could be the best way to buy Nvidia stock right now",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T13:05:01Z",
+      "first_seen_at": "2026-12-28T14:12:45Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It",
+          "url": "https://www.fool.com/investing/2026/12/28/if-you-re-going-to-buy-nvidia-stock-now-here-s-how-you-should-do-it/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T13:05:01Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "972310286488",
+      "ticker": "IBM",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "FAA changes course, picks IBM for $488M modernization challenge contract",
+      "what_happened": "FAA changes course, picks IBM for $488M modernization challenge contract.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T13:00:00Z",
+      "first_seen_at": "2026-12-28T14:12:45Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "FAA changes course, picks IBM for $488M modernization challenge contract - Washington Technology",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSzN4OV93M0NqOW1aQ1N0MnIyNnZFMWpBcVVubmVaTnRmMTZKRUY0RmZ4aFoxM0dXRy1jVXlSY09ROWVEOWJrSGgxR2ZhN1ZCTUQxWGNYWk9QNUx0M0hqanFERU1tTU9LUHQ5LXI1Z3NoN3JYYmR5RWYxNWNQaTFhZnQtTHZYc25FakQwWWFJajczZHE5Qk8wUUlzYkVfanptRHRCSlBzaF9JVXd3a0ZfcnI2VG5YZ0tkemZ1ZERXWDNfQ09uMVN1QlNLN3h4TmNmUWR3LTE4d0lXc1hLeUdjb2owWVhxVjA?oc=5",
+          "publisher": "Washington Technology",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T13:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "FAA changes course, picks IBM for $488M modernization challenge contract - Washington Technology",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzR1Q1NQcjM0OHZSV3lfeFVVNzAwLXNBNllVa05OOW9QUnpBUG85XzIwb20yNVh0MUE3M05BdEIxSnNPNllXdXdrdkp1OTFjd0dLN3N3R2Mza05ad09BRG1QdFhiZGNvWkhTNzQ5OHlGR08wbFpBOUNHZjExNVFhZ1FJV1R2SU9QcjJkMU5DdG42bDNvNVhfQlFZT3daUEpPTUk2OVR4RDRmT0tBV2dxT0s2M0NEc0ttU3lPcXVLVktZV21lYV9aNg?oc=5",
+          "publisher": "Washington Technology",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T13:00:00Z",
           "form": null,
           "accession": null
         }
@@ -2662,7 +2772,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-31T12:31:46Z",
+      "first_seen_at": "2026-12-31T13:39:48Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2847,7 +2957,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 34,
+      "materiality": 31,
       "tier": "Low",
       "headline": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
       "what_happened": "CoreWeave, a significant player in the AI cloud sector, has partnered with Bastille to enhance its security measures by implementing wireless countersurveillance at its AI data centers. This development is aimed at protecting customer data and AI intellectual property from wireless threats that escape traditional network defenses.",
@@ -2861,7 +2971,7 @@
       "score_breakdown": [
         "base major_contract 70",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-26 older than 5 days"
+        "-29 older than 6 days"
       ],
       "sources": [
         {
@@ -3457,41 +3567,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-22T17:36:08Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "e9876248954d",
-      "ticker": "NVDA",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Aptiv Expands NVIDIA Collaboration with Global Channel Program and Broader Commercial Linux Support for Jetson",
-      "what_happened": "SCHAFFHAUSEN, Switzerland, December 22, 2026--Aptiv PLC (NYSE: APTV), a global industrial technology company, today announced expanded collaboration with NVIDIA for commercial Yocto Project-based Linux to accelerate physical AI deployment at scale. This strategic collaboration enables customers to benefit from new Wind River Linux board support packages (BSPs) for NVIDIA Jetson Thor and Jetson Orin platforms, and…",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T13:00:00Z",
-      "first_seen_at": "2026-12-22T13:32:07Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "Aptiv Expands NVIDIA Collaboration with Global Channel Program and Broader Commercial Linux Support for Jetson",
-          "url": "https://finance.yahoo.com/technology/ai/articles/aptiv-expands-nvidia-collaboration-global-130000082.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T13:00:00Z",
           "form": null,
           "accession": null
         }
