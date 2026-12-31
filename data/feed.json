@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T21:24:56Z",
+  "generated_at": "2026-12-31T22:15:59Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-31T21:00:00Z",
-    "end": "2026-12-31T21:24:56Z"
+    "end": "2026-12-31T22:15:59Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 102,
+      "items_fetched": 101,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 335,
+      "items_fetched": 337,
       "errors": []
     },
     {
@@ -344,7 +344,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2026-12-31T21:24:56Z",
+      "first_seen_at": "2026-12-31T22:15:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -730,7 +730,7 @@
       "published_at": "2026-12-31T01:55:00Z",
       "first_seen_at": "2026-12-31T11:39:07Z",
       "is_new": false,
-      "cluster_size": 3,
+      "cluster_size": 4,
       "score_breakdown": [
         "base executive_statement 45",
         "+5 corroborated by 3+ distinct publishers"
@@ -741,6 +741,16 @@
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYlRNbjVSREt2RjhoLW1TYTBMU3VtMjZ0UGltUE5ZNGxPVjIzQ0ZXaXVuYmNMVEx5TmphR1ByTVlaa3dZc1FUVXF3bUhWWkUtSU0xb2lXTlJVN0JMV1FEU2d5d1pvM0hiQVktR29QRERrQUE3TVRWWTBLLWFlYjNMSGVVZ0NfM3J0YW5HUjAzdnZ2TEtUeWJoYWZqM2tRc2k3VUdzLTYwTkxRMU8xNDBiZkdGZF9QSzEwVFdySDJIZGgxeUptVi0yRFFlb2ZVWEMydWNydWdPSjdFV3l4T2VLQkZ5YjRVZw?oc=5",
           "publisher": "TradingView",
           "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T01:55:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’ - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdHYyNndHLXc1cC11ZEI2QTNWbmcySEotRjJyM01qME16bnNSYTdGNEotZVA4MVNnQzF1M2E0OTVDM3pOZmNpcDgwMHNsMXl4ekJScDhQMlp3bklBYzgwRFUzRlBXMldSdlYwVW1TM2h4dm1meEE4M2NoYmpIVU1PYm1fSnBpdWYtc21nMU9GOFMyVkRNRUE?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-31T01:55:00Z",
           "form": null,
@@ -1010,7 +1020,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-31T21:24:56Z",
+      "first_seen_at": "2026-12-31T22:15:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1428,7 +1438,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T17:42:43Z",
-      "first_seen_at": "2026-12-31T21:24:56Z",
+      "first_seen_at": "2026-12-31T22:15:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1848,7 +1858,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-31T21:24:56Z",
+      "first_seen_at": "2026-12-31T22:15:59Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2135,45 +2145,6 @@
           "published_at": "2026-12-27T22:23:00Z",
           "form": null,
           "accession": null
-        }
-      ]
-    },
-    {
-      "id": "8b149223af8f",
-      "ticker": "CRWD",
-      "event_type": "Executive Change",
-      "sentiment": "Negative",
-      "watch": true,
-      "materiality": 38,
-      "tier": "Low",
-      "headline": "CrowdStrike files 8-K: Item 5.02 Departure/Appointment of Certain Officers",
-      "what_happened": "On December 21, 2026, the Compensation Committee of the Board of Directors (the “ Committee ”) of CrowdStrike Holdings, Inc. (the “ Company ”) approved an amendment (the “ Amendment ”) to the CrowdStrike, Inc. Deferred Compensation Plan, as previously amended and restated as of January 1, 2024 (the “ DCP ” and together with the Amendment, the “ Amended DCP ”). The Amended DCP is a non-qualified deferred…",
-      "key_numbers": [
-        "Participants in the Amended DCP, who are members of a select group of management or highly compensated employees and are employed in the United States (unless otherwise determined by the administrator of the Amended…",
-        "Participants who defer Equity Awards will have the opportunity to elect during specified open window periods that up to 50% of the value of the deferred Equity Award will be deemed to be invested in a notional account…"
-      ],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-23T21:43:30Z",
-      "first_seen_at": "2026-12-23T21:43:30Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base officer_director_change 55",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-32 older than 7 days"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 5.02 Departure/Appointment of Certain Officers",
-          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/tm2632608d1_8k.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-23T21:43:30Z",
-          "form": "8-K",
-          "accession": "0001104659-26-140602"
         }
       ]
     },
@@ -2731,6 +2702,45 @@
           "published_at": "2026-12-29T01:00:05Z",
           "form": null,
           "accession": null
+        }
+      ]
+    },
+    {
+      "id": "8b149223af8f",
+      "ticker": "CRWD",
+      "event_type": "Executive Change",
+      "sentiment": "Negative",
+      "watch": true,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "CrowdStrike files 8-K: Item 5.02 Departure/Appointment of Certain Officers",
+      "what_happened": "On December 21, 2026, the Compensation Committee of the Board of Directors (the “ Committee ”) of CrowdStrike Holdings, Inc. (the “ Company ”) approved an amendment (the “ Amendment ”) to the CrowdStrike, Inc. Deferred Compensation Plan, as previously amended and restated as of January 1, 2024 (the “ DCP ” and together with the Amendment, the “ Amended DCP ”). The Amended DCP is a non-qualified deferred…",
+      "key_numbers": [
+        "Participants in the Amended DCP, who are members of a select group of management or highly compensated employees and are employed in the United States (unless otherwise determined by the administrator of the Amended…",
+        "Participants who defer Equity Awards will have the opportunity to elect during specified open window periods that up to 50% of the value of the deferred Equity Award will be deemed to be invested in a notional account…"
+      ],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T21:43:30Z",
+      "first_seen_at": "2026-12-23T21:43:30Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base officer_director_change 55",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-35 older than 8 days"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 5.02 Departure/Appointment of Certain Officers",
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/tm2632608d1_8k.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-23T21:43:30Z",
+          "form": "8-K",
+          "accession": "0001104659-26-140602"
         }
       ]
     },
