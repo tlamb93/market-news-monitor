@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T23:55:17Z",
+  "generated_at": "2026-12-31T00:49:43Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-30T21:00:00Z",
-    "end": "2026-12-30T23:55:17Z"
+    "end": "2026-12-31T00:49:43Z"
   },
   "source_health": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 93,
+      "items_fetched": 104,
       "errors": []
     },
     {
@@ -519,40 +519,6 @@
       ]
     },
     {
-      "id": "d0408c0fcf25",
-      "ticker": "IBM",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
-      "what_happened": "IBM (NYSE: IBM) today announced that the State of California has awarded a Quantum FAST (Funding for Accelerated Scale and Transformation) Challenge grant that will include IBM participation to fuel quantum innovation and workforce development across the state. The awards are part of new investments within the Quantum California initiative and build on IBM's commitment to foster an ecosystem of quantum research and…",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-30T23:55:17Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ibm-collaborate-state-california-advance-001200034.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T00:12:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "2a5b610bddb3",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
@@ -904,6 +870,41 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-30T15:39:47Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "d0408c0fcf25",
+      "ticker": "IBM",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
+      "what_happened": "IBM (NYSE: IBM) today announced that the State of California has awarded a Quantum FAST (Funding for Accelerated Scale and Transformation) Challenge grant that will include IBM participation to fuel quantum innovation and workforce development across the state. The awards are part of new investments within the Quantum California initiative and build on IBM's commitment to foster an ecosystem of quantum research and…",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T00:12:00Z",
+      "first_seen_at": "2026-12-31T00:49:43Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ibm-collaborate-state-california-advance-001200034.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T00:12:00Z",
           "form": null,
           "accession": null
         }
@@ -1503,7 +1504,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T22:10:32Z",
-      "first_seen_at": "2026-12-30T23:55:17Z",
+      "first_seen_at": "2026-12-31T00:49:43Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1803,6 +1804,49 @@
       ]
     },
     {
+      "id": "8de75c86c0ac",
+      "ticker": "CRWD",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "CrowdStrike CEO Kurtz Sells 20,000 Class A Shares",
+      "what_happened": "CrowdStrike CEO Kurtz Sells 20,000 Class A Shares.",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-31T00:00:00Z",
+      "first_seen_at": "2026-12-31T00:49:43Z",
+      "is_new": true,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base insider_trade 40"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike CEO Kurtz Sells 20,000 Class A Shares - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ3MzcGZsU2tBX3FpTDhGZGRzVkxlT09idlZUVkdLMHk2QVBYMlZDYThDRWRiODIzc044VHBtTk5KckFiMzYzb2pINzB4Ynl2eG5OVFVfUzh6WGJwTVNsaFBOdElzUk5YMHduS0lXemVsQ0ZTeUMxWjdFU2RUZnZ4LUNhelpDVms0dWdueHh1QWhYLVRpZUNjdjJDZk0xREV0el9qcktHUUlQYlFlQS1yZ2oxVmNWRjJFWnVF?oc=5",
+          "publisher": "StockTitan",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T00:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Kurtz Sells 19,500 Shares Dec 28-29 - kalkine.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbWlOVE5XcVZiR1paSTV6ZDRCN3JNZ3hWQ1lXOGM3WHREUU03VWx4VFpLWVBxbmpKUGs4QWNleXVTbWYzTlU0R1ZsYlNIUERxd0FqMUpUUF9tUXdsN0xZTHN2czZVQkZTdF9WTnVQa2haVlFSemJiOXNac2otc252c3ZNR1NFaHlpdV82Y08taHMwelU?oc=5",
+          "publisher": "kalkine.com",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T00:10:38Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "909cd6e2200c",
       "ticker": "PANW",
       "event_type": "Insider Trade",
@@ -1872,7 +1916,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-30T23:55:17Z",
+      "first_seen_at": "2026-12-31T00:49:43Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2503,7 +2547,7 @@
       "published_at": "2026-12-29T01:26:07Z",
       "first_seen_at": "2026-12-29T11:50:37Z",
       "is_new": false,
-      "cluster_size": 3,
+      "cluster_size": 4,
       "score_breakdown": [
         "base insider_trade 40",
         "+5 corroborated by 3+ distinct publishers",
@@ -2537,6 +2581,16 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T01:30:44Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Form 4 CrowdStrike Holdings Inc: George Kurtz (Director, PRESIDENT AND CEO) For: 28 December - Investing.com Australia",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUWIxbnF2MWI4YzQxcFpURUhGaWtESS1CMXMtR1h5UUVsWGtKS2lFd28yN1JWSzlNdFFwXzE1d21SZEM4UW54R0tGaURIT0xaVjN5VV9ZU1c4TWo3TTZBaEZRemFNTWx6Q2dZSjJ2T2NTVDg1OTJWOUVyU1dYMlc4TXpsNlQtNVF2RW1wSC1GamlEN3lqaG1KeHVGVW5vdVdNVlRZekk1TTY2YWJtaFRPRExYbm1FNEk1UUg0OTJadEk3cGV4YVNQcGR5LWFTenVlX3RHT0JrSzRoOTQ0Q0NRTERR?oc=5",
+          "publisher": "Investing.com Australia",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T00:31:10Z",
           "form": null,
           "accession": null
         }
@@ -2591,7 +2645,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-30T23:55:17Z",
+      "first_seen_at": "2026-12-31T00:49:43Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2756,42 +2810,6 @@
           "published_at": "2026-12-28T01:55:00Z",
           "form": null,
           "accession": null
-        }
-      ]
-    },
-    {
-      "id": "f379a72e323c",
-      "ticker": "AVGO",
-      "event_type": "SEC Filing",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Broadcom files 10-K: Annual report",
-      "what_happened": "Broadcom files 10-K: Annual report.",
-      "key_numbers": [],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-17T02:55:54Z",
-      "first_seen_at": "2026-12-30T23:55:17Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base periodic_report 60",
-        "+10 primary source (SEC filing or company release)",
-        "+10 restatement/material weakness/going concern",
-        "-45 older than 13 days"
-      ],
-      "sources": [
-        {
-          "title": "10-K: Annual report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-17T02:55:54Z",
-          "form": "10-K",
-          "accession": "0001730168-26-000094"
         }
       ]
     },
