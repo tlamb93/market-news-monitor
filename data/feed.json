@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T15:34:56Z",
+  "generated_at": "2026-12-31T16:28:25Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-30T21:00:00Z",
-    "end": "2026-12-31T15:34:56Z"
+    "end": "2026-12-31T16:28:25Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 6,
+      "items_fetched": 4,
       "errors": []
     },
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 99,
+      "items_fetched": 96,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 339,
+      "items_fetched": 337,
       "errors": []
     },
     {
@@ -344,7 +344,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2026-12-31T15:34:56Z",
+      "first_seen_at": "2026-12-31T16:28:25Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1008,7 +1008,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-31T15:34:56Z",
+      "first_seen_at": "2026-12-31T16:28:25Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1176,52 +1176,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T22:23:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "ce5fe7bc9e07",
-      "ticker": "NVDA",
-      "event_type": "Capital Return",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run",
-      "what_happened": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run.",
-      "key_numbers": [],
-      "why_it_matters": "Signals management's view of cash generation and valuation; compare size to market cap and free cash flow.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T16:19:02Z",
-      "first_seen_at": "2026-12-29T15:29:37Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base capital_return_program 65",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run - Gadget Review",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORkRwNWF2TDVGZHkyem9EZzZhUVJWWlNtYkZGNEZLeWlIaWlKT19FVjhMYjdXcWFubllpX1NFMHdUTWUyZnB5V1h6LU5CTnVkRnQyamc4U3B6cFlZM3NtVW9mazREQXpxZFg1N2FrNzJwamFiR0ZKYVZPTmNyUXRUWWZ4bHVxT0dVRlQ2bFBVZWpJVzVJV0syaFEtWlV1aWFWU0F3dUFsNHpBdG51amZJ?oc=5",
-          "publisher": "Gadget Review",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T16:19:02Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcHV1UWh5LVVaRDJMMFZULWtQcTVJd250MldHUWdYa0Q4dVc1RGhRcHdlcF9HRk0xcHBqcGEzTlViZWpmRDZPVHhNYlNpdDZMM3ZNeXJvSWR1ck53WFB3LV90WGtZNVhZVG5MaEVlRTlfQ1VmZkxIaDBpWHd2NFJ4NC13QjFvaGp2eDJ2MVRLTjBoeGFRTlVwSGhSTGUwN0JvQVVPazhZNTM?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T16:19:02Z",
           "form": null,
           "accession": null
         }
@@ -1859,7 +1813,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-31T15:34:56Z",
+      "first_seen_at": "2026-12-31T16:28:25Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1950,6 +1904,52 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T16:18:27Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "ce5fe7bc9e07",
+      "ticker": "NVDA",
+      "event_type": "Capital Return",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run",
+      "what_happened": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run.",
+      "key_numbers": [],
+      "why_it_matters": "Signals management's view of cash generation and valuation; compare size to market cap and free cash flow.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T16:19:02Z",
+      "first_seen_at": "2026-12-29T15:29:37Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base capital_return_program 65",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run - Gadget Review",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORkRwNWF2TDVGZHkyem9EZzZhUVJWWlNtYkZGNEZLeWlIaWlKT19FVjhMYjdXcWFubllpX1NFMHdUTWUyZnB5V1h6LU5CTnVkRnQyamc4U3B6cFlZM3NtVW9mazREQXpxZFg1N2FrNzJwamFiR0ZKYVZPTmNyUXRUWWZ4bHVxT0dVRlQ2bFBVZWpJVzVJV0syaFEtWlV1aWFWU0F3dUFsNHpBdG51amZJ?oc=5",
+          "publisher": "Gadget Review",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T16:19:02Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcHV1UWh5LVVaRDJMMFZULWtQcTVJd250MldHUWdYa0Q4dVc1RGhRcHdlcF9HRk0xcHBqcGEzTlViZWpmRDZPVHhNYlNpdDZMM3ZNeXJvSWR1ck53WFB3LV90WGtZNVhZVG5MaEVlRTlfQ1VmZkxIaDBpWHd2NFJ4NC13QjFvaGp2eDJ2MVRLTjBoeGFRTlVwSGhSTGUwN0JvQVVPazhZNTM?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T16:19:02Z",
           "form": null,
           "accession": null
         }
@@ -2788,7 +2788,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-31T15:34:56Z",
+      "first_seen_at": "2026-12-31T16:28:25Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2883,40 +2883,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T11:44:29Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "04da58c1bfd5",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin",
-      "what_happened": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T16:02:36Z",
-      "first_seen_at": "2026-12-28T17:14:20Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdktTSC0tZldQOFpEMkpGSkdoRG05S1BZRE5EOTMyZkpRUWtweHZDVVBCNUR3RnV2dHFLYmFGeVUtN01PZDlkTUNlNVhIN1dleWV6aklWNWQtNWVnWGQyb3FCSWllVmRNMHBvQUhKZXE0WHZjWXNQaXhHMDZiem9rZEh4empOUQ?oc=5",
-          "publisher": "Yahoo! Finance Canada",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T16:02:36Z",
           "form": null,
           "accession": null
         }
@@ -3032,42 +2998,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-24T21:11:17Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "a54523cdc280",
-      "ticker": "NVDA",
-      "event_type": "Guidance",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 31,
-      "tier": "Low",
-      "headline": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative",
-      "what_happened": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative.",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-24T16:20:00Z",
-      "first_seen_at": "2026-12-24T17:21:23Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-29 older than 6 days"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDd2VWszUDk2WkctNjVLMFBtZUVsLWROeTJqQUx1cXA3ZnhGdWtta0FULUkxUjNoU0dYMmFvdEZ4eUVQTUlQcHBqc1MtMU1xRmE4LUJPckk1bUpYTW4zMXl3akc3S0JHN0NMS1QwY2ZmbjI1eDJxcm9HMTRvRGxBY2Z2SU9ySWRTcllWTk5MSGgyTF9zYV9V?oc=5",
-          "publisher": "Fortune",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T16:20:00Z",
           "form": null,
           "accession": null
         }
@@ -3297,6 +3227,42 @@
       ]
     },
     {
+      "id": "a54523cdc280",
+      "ticker": "NVDA",
+      "event_type": "Guidance",
+      "sentiment": "Negative",
+      "watch": false,
+      "materiality": 28,
+      "tier": "Low",
+      "headline": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative",
+      "what_happened": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative.",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-24T16:20:00Z",
+      "first_seen_at": "2026-12-24T17:21:23Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-32 older than 7 days"
+      ],
+      "sources": [
+        {
+          "title": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDd2VWszUDk2WkctNjVLMFBtZUVsLWROeTJqQUx1cXA3ZnhGdWtta0FULUkxUjNoU0dYMmFvdEZ4eUVQTUlQcHBqc1MtMU1xRmE4LUJPckk1bUpYTW4zMXl3akc3S0JHN0NMS1QwY2ZmbjI1eDJxcm9HMTRvRGxBY2Z2SU9ySWRTcllWTk5MSGgyTF9zYV9V?oc=5",
+          "publisher": "Fortune",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-24T16:20:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "c84d9fa5d02e",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
@@ -3327,6 +3293,40 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-23T22:25:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "04da58c1bfd5",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin",
+      "what_happened": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T16:02:36Z",
+      "first_seen_at": "2026-12-28T17:14:20Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdktTSC0tZldQOFpEMkpGSkdoRG05S1BZRE5EOTMyZkpRUWtweHZDVVBCNUR3RnV2dHFLYmFGeVUtN01PZDlkTUNlNVhIN1dleWV6aklWNWQtNWVnWGQyb3FCSWllVmRNMHBvQUhKZXE0WHZjWXNQaXhHMDZiem9rZEh4empOUQ?oc=5",
+          "publisher": "Yahoo! Finance Canada",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T16:02:36Z",
           "form": null,
           "accession": null
         }
