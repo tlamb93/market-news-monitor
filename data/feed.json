@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T17:25:23Z",
+  "generated_at": "2026-12-31T18:18:40Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-30T21:00:00Z",
-    "end": "2026-12-31T17:25:23Z"
+    "end": "2026-12-31T18:18:40Z"
   },
   "source_health": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 99,
+      "items_fetched": 100,
       "errors": []
     },
     {
@@ -344,7 +344,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2026-12-31T17:25:23Z",
+      "first_seen_at": "2026-12-31T18:18:40Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1008,7 +1008,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-31T17:25:23Z",
+      "first_seen_at": "2026-12-31T18:18:40Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1413,6 +1413,39 @@
       ]
     },
     {
+      "id": "4713ebfe2390",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 45,
+      "tier": "Medium",
+      "headline": "Microsoft’s AI Chief Is “Deeply Shaken by What We’re Seeing.” That Adds Regulatory Risk to Microsoft’s AI Spending",
+      "what_happened": "Microsoft AI CEO Mustafa Suleyman said he is deeply shaken by what he’s seeing in AI and called it the greatest challenge humanity has ever faced. His warning comes weeks before top AI CEOs testify to Congress on Feb",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-31T17:42:43Z",
+      "first_seen_at": "2026-12-31T18:18:40Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft’s AI Chief Is “Deeply Shaken by What We’re Seeing.” That Adds Regulatory Risk to Microsoft’s AI Spending",
+          "url": "https://www.tikr.com/blog/microsofts-ai-chief-is-deeply-shaken-by-what-were-seeing-that-adds-regulatory-risk-to-microsofts-ai-spending?ref=yahoofinance&tlnk=yf-261231-97v8c6pc&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T17:42:43Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "4e589e7c6225",
       "ticker": "NVDA",
       "event_type": "Executive Statement",
@@ -1813,7 +1846,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-31T17:25:23Z",
+      "first_seen_at": "2026-12-31T18:18:40Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2788,7 +2821,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-31T17:25:23Z",
+      "first_seen_at": "2026-12-31T18:18:40Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -3401,40 +3434,6 @@
       ]
     },
     {
-      "id": "2894fde6b0f8",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Microsoft CEO Satya Nadella has a confession about the AI boom; says: While often the scaling laws feel l",
-      "what_happened": "Microsoft CEO Satya Nadella has a confession about the AI boom; says: While often the scaling laws feel l.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-27T17:27:00Z",
-      "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft CEO Satya Nadella has a confession about the AI boom; says: While often the scaling laws feel l - The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPeXVXa2IzNXl1aG1JLW1xRHAzUlB3bXRQRGI1VWFLV1VRanFHYVRqOVBETlVnVVJQNTNfQ09vM2JZWVJNYTNQdXlFbXNqTXZmalhRZ0lXWVRMOExqaE1jVlhjd0JCQVdxQl81YmFzeGJXbm5meUpFZXRFd056MGlnU3ZHNE90R3dueFVGVHdOcjlhZmo2ZmN4UWZYMy0xU2Y3QXhlX19kcDl0SU9zUUxiQjI2dmZFT2p6cC01bWx4dWlybHNpNFdycnkzcWRKWFhySHplOWJreTdnOERRZEQ2WkpIbzJ3VG1CbWNhNWJnenllNnFtUm96YWc3NE0zSmtSbllmdURKTnltdklPeExkdjV0TUFHLVhhV28tRVdpRXA4eng0dXkybUZfVEtMWmhuZEtNS3Z4ck53X0tObzhYRmVNU2ExOS0zUkYyYmUzOW1hUW1razZYelIwSnVXeUo2X3dEeGxIVXlhb0h5c0I1WjYtc2NERnhyVWpB0gGAA0FVX3lxTE5MaFlLcXpWdHB5eWk2cHdoNjB0Y1FfN2VNUTNzWGJwYkgxVDBXWkZMSDBreDVCTGhIUU5zMVRSVEhlWnU4NDBpam1FVnpSVVVQekxjSGVkTWtyZldMOUlOLVpQUDRlX1NqdGlxVXR0dmRNYWZRR01XMWdmSEMyTldEbVdXTHJvVFBrVnAyWTlubW8zVjJrcG9UMDgxVEY1RmlZMUR6dFB1SXhxZVNsdjE3WW5pOUU1X3RZTGFWQWhrb21RdFoxRUdscDN2MXZWMk92WklDUUV4TmlWUFk1bXVmb0hIbVNxSWgtbXJLTU5wQnh4dDFIOFlMa1VpWDF6SHpOZnk4dVdoaXkxdFpZa3kyT1psUFVtWU5nd0JoVVAtS3BWRExHXzJTcVBpNUJyTjJsX3ZnUTVHa0lDWUdmNHI5N2VmN29USjZpcE13Q19RU1VDY01odDV6RFVqWlE0OVpzamZCdm91dnVkMnFfOEczWjBkWDJiZ0ZoaGpqRmx3Sw?oc=5",
-          "publisher": "The Times of India",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-27T17:27:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "4df7ab09f6b8",
       "ticker": "CRWD",
       "event_type": "Guidance",
@@ -3512,77 +3511,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-22T20:51:03Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "e47e822ac4d3",
-      "ticker": "NVDA",
-      "event_type": "Guidance",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
-      "what_happened": "Investing.com -- S&P Global Ratings lowered its long-term issuer credit rating on NVIDIA Corp. to ’AA-’ from ’AA’ on Tuesday, citing concerns about the company’s management and governance framework. The short-term issuer credit rating and commercial paper rating remain at ’A-1+’",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T17:45:53Z",
-      "first_seen_at": "2026-12-22T18:18:41Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T17:45:53Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "89bc9f8b5c32",
-      "ticker": "NBIS",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Nebius Wins $778M Israeli Government AI Computing Contract: Report",
-      "what_happened": "Nebius Wins $778M Israeli Government AI Computing Contract: Report.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T17:36:08Z",
-      "first_seen_at": "2026-12-22T18:18:41Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "Nebius Wins $778M Israeli Government AI Computing Contract: Report - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWjdwdFk0YmE0b1ZxMlBlYmNqOHdIV1VRMDRCd2tKbGZJTHMzSHNwMkF6aG1MNkg5TnZNVXVCRXA2NWxSWlpmaHpxSzVydFotS0g3UXRoX25UNDdQR2gyWHNEN3Z4TkoyZWFJcFlTU1pXVUxYUTBPbzZnVk9mODI0OVJYWlozMXF3aVhVWXMyM0lkWnBfOGhpZFZNT0JIcWRORXRFaDV0UEtTYUdhWVkwTWR0WEh0V1R6NzZXWmQtVTBRdGM?oc=5",
-          "publisher": "Benzinga",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T17:36:08Z",
           "form": null,
           "accession": null
         }
