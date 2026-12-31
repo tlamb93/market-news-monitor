@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T00:49:43Z",
+  "generated_at": "2026-12-31T11:39:07Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-30T21:00:00Z",
-    "end": "2026-12-31T00:49:43Z"
+    "end": "2026-12-31T11:39:07Z"
   },
   "source_health": [
     {
       "source": "sec_edgar",
       "status": "ok",
-      "items_fetched": 7,
+      "items_fetched": 6,
       "errors": []
     },
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 104,
+      "items_fetched": 97,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 342,
+      "items_fetched": 343,
       "errors": []
     },
     {
@@ -297,6 +297,77 @@
       ]
     },
     {
+      "id": "96b6278daeba",
+      "ticker": "CRWV",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "CoreWeave Can Still Borrow at “More Like 7 Percent,” Less Than Half What Its Unsecured Bonds Yield, per Jim Lebenthal",
+      "what_happened": "CoreWeave (CRWV) closed a $4. 3 billion contract-backed loan with a 7",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-31T11:05:26Z",
+      "first_seen_at": "2026-12-31T11:39:07Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "CoreWeave Can Still Borrow at “More Like 7 Percent,” Less Than Half What Its Unsecured Bonds Yield, per Jim Lebenthal",
+          "url": "https://www.tikr.com/blog/coreweave-can-still-borrow-at-more-like-7-percent-less-than-half-what-its-unsecured-bonds-yield-per-jim-lebenthal?ref=yahoofinance&tlnk=yf-261231-pjc8vhmv&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T11:05:26Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "2656caf4a186",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027",
+      "what_happened": "William Blair estimates that annualized run-rate revenue from Palantir’s Maven contract with the U.S. Defense Department will double to around $2 billion next year",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-31T05:25:39Z",
+      "first_seen_at": "2026-12-31T11:39:07Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027",
+          "url": "https://stocktwits.com/news-articles/markets/equity/pltr-stock-hits-record-high-as-beth-kindig-flags-rare-ai-growth-analyst-sees-pentagon-ai-business-doubling-in-2027/cN3GweeRaXS?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T05:25:39Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "7dcbc000c22f",
       "ticker": "CRWV",
       "event_type": "M&A / Contract",
@@ -451,74 +522,6 @@
       ]
     },
     {
-      "id": "384ccc3585da",
-      "ticker": "MSFT",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "Cegeka named supplier on Antwerp framework Microsoft contract",
-      "what_happened": "Cegeka named supplier on Antwerp framework Microsoft contract.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T09:13:47Z",
-      "first_seen_at": "2026-12-30T11:32:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "Cegeka named supplier on Antwerp framework Microsoft contract - Telecompaper",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeVhtX2ltbmxnd2hud1JibUVzQWN6NFNDSC1rWm5ZdHlOTDR5Q253UGpOcmttZG90NGtvWFYydFpBc2FPOXktb25VUnBBVGtoUVA0ZEVsNkNLcHh0Y1EzWWFnYUt5QWxUWThlQ19EMkJhSWMtX0xFTEdmWFk0TUZmMFRBVTc2TGJ5Ujd2emtxd0s2OU1WckVuYkxXNHpaVTZZd3NJZDZRMA?oc=5",
-          "publisher": "Telecompaper",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T09:13:47Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "b93aaf3db682",
-      "ticker": "IBM",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "IBM and Mashreq expand long-standing technology partnership to advance banking modernisation",
-      "what_happened": "IBM and Mashreq expand long-standing technology partnership to advance banking modernisation.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T06:00:54Z",
-      "first_seen_at": "2026-12-30T11:32:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "IBM and Mashreq expand long-standing technology partnership to advance banking modernisation - TahawulTech.com",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcm5mRTdCQmN4dG1vQTI1SXI5aW1SenJvSk1qUVNUaVY3UnZfcWxWNF8wQW0zQmhCQl9mV0JmakdQMVl2bksyTkxsUGhBSnZDd0VOSkJ4S1FOc0hma3l4ZXB6amJRcTZUVGk1bFBYbldYcWI2Y0M0U3JMbFNrbVA0SnZCa3FVUXloTl8tQUNrMVRsTzJONHBuT0dCN1VRWDFEdWg3S05pZ2JfQTF3UjB3bTJIb0xXbEt6LWM5SmRSUjRqOFRUc0hlTA?oc=5",
-          "publisher": "TahawulTech.com",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T06:00:54Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "2a5b610bddb3",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
@@ -651,7 +654,7 @@
         "base earnings 90",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-45 older than 20 days"
+        "-45 older than 21 days"
       ],
       "sources": [
         {
@@ -692,7 +695,7 @@
         "base earnings 90",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-45 older than 26 days"
+        "-45 older than 27 days"
       ],
       "sources": [
         {
@@ -812,6 +815,60 @@
       ]
     },
     {
+      "id": "594069fb96a2",
+      "ticker": "CRWD",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
+      "what_happened": "Zscaler CEO Jay Chaudhry said rising AI-powered cyberattacks prompted its proposed CrowdStrike merger",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-31T01:55:00Z",
+      "first_seen_at": "2026-12-31T11:39:07Z",
+      "is_new": true,
+      "cluster_size": 3,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers"
+      ],
+      "sources": [
+        {
+          "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’ - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYlRNbjVSREt2RjhoLW1TYTBMU3VtMjZ0UGltUE5ZNGxPVjIzQ0ZXaXVuYmNMVEx5TmphR1ByTVlaa3dZc1FUVXF3bUhWWkUtSU0xb2lXTlJVN0JMV1FEU2d5d1pvM0hiQVktR29QRERrQUE3TVRWWTBLLWFlYjNMSGVVZ0NfM3J0YW5HUjAzdnZ2TEtUeWJoYWZqM2tRc2k3VUdzLTYwTkxRMU8xNDBiZkdGZF9QSzEwVFdySDJIZGgxeUptVi0yRFFlb2ZVWEMydWNydWdPSjdFV3l4T2VLQkZ5YjRVZw?oc=5",
+          "publisher": "TradingView",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T01:55:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
+          "url": "https://stocktwits.com/news-articles/markets/equity/zscaler-ceo-ai-attacks-cybersecurity-crowdstrike-deal-hackers/cN3GpZTRaX4?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T01:55:15Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’ - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRkU5cHUtcUFFb09rMnFjN0l2aXBjSFJTWjNxbURRXzBPb0FpOFpPM1g1MjNNTkVJcTFpM0JSaFF3dnZkWU1kelA4N0VHNWRzOFB2VFp1a3FDTTJaRlVMT183b3BIOENhdzh6eUo0bVZrYl9FeFg5d1VabUhXV1hEcmtSYXl0Wjd3QjhiS0NuMFJhME1mNlUxVWZ6dlhtcFg3NUZ1YkNqX01fNFJRcUdfTEM2dzZxVV95VlJ1RDZINHlnVUk?oc=5",
+          "publisher": "Stocktwits",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T01:58:40Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "87db0090f00a",
       "ticker": "CRWD",
       "event_type": "Executive Statement",
@@ -876,6 +933,76 @@
       ]
     },
     {
+      "id": "384ccc3585da",
+      "ticker": "MSFT",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "Cegeka named supplier on Antwerp framework Microsoft contract",
+      "what_happened": "Cegeka named supplier on Antwerp framework Microsoft contract.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T09:13:47Z",
+      "first_seen_at": "2026-12-30T11:32:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cegeka named supplier on Antwerp framework Microsoft contract - Telecompaper",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeVhtX2ltbmxnd2hud1JibUVzQWN6NFNDSC1rWm5ZdHlOTDR5Q253UGpOcmttZG90NGtvWFYydFpBc2FPOXktb25VUnBBVGtoUVA0ZEVsNkNLcHh0Y1EzWWFnYUt5QWxUWThlQ19EMkJhSWMtX0xFTEdmWFk0TUZmMFRBVTc2TGJ5Ujd2emtxd0s2OU1WckVuYkxXNHpaVTZZd3NJZDZRMA?oc=5",
+          "publisher": "Telecompaper",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T09:13:47Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "b93aaf3db682",
+      "ticker": "IBM",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "IBM and Mashreq expand long-standing technology partnership to advance banking modernisation",
+      "what_happened": "IBM and Mashreq expand long-standing technology partnership to advance banking modernisation.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T06:00:54Z",
+      "first_seen_at": "2026-12-30T11:32:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "IBM and Mashreq expand long-standing technology partnership to advance banking modernisation - TahawulTech.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcm5mRTdCQmN4dG1vQTI1SXI5aW1SenJvSk1qUVNUaVY3UnZfcWxWNF8wQW0zQmhCQl9mV0JmakdQMVl2bksyTkxsUGhBSnZDd0VOSkJ4S1FOc0hma3l4ZXB6amJRcTZUVGk1bFBYbldYcWI2Y0M0U3JMbFNrbVA0SnZCa3FVUXloTl8tQUNrMVRsTzJONHBuT0dCN1VRWDFEdWg3S05pZ2JfQTF3UjB3bTJIb0xXbEt6LWM5SmRSUjRqOFRUc0hlTA?oc=5",
+          "publisher": "TahawulTech.com",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T06:00:54Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "d0408c0fcf25",
       "ticker": "IBM",
       "event_type": "M&A / Contract",
@@ -889,7 +1016,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-31T00:49:43Z",
+      "first_seen_at": "2026-12-31T11:39:07Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1285,7 +1412,7 @@
         "base exec_change_c_suite 80",
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-45 older than 20 days"
+        "-45 older than 21 days"
       ],
       "sources": [
         {
@@ -1320,7 +1447,7 @@
       "score_breakdown": [
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
-        "-45 older than 21 days"
+        "-45 older than 22 days"
       ],
       "sources": [
         {
@@ -1385,7 +1512,7 @@
       "score_breakdown": [
         "base ma_definitive 85",
         "+10 primary source (SEC filing or company release)",
-        "-45 older than 26 days"
+        "-45 older than 27 days"
       ],
       "sources": [
         {
@@ -1491,34 +1618,33 @@
       ]
     },
     {
-      "id": "f922a371a989",
-      "ticker": "NVDA",
-      "event_type": "Insider Trade",
+      "id": "6c25836e6448",
+      "ticker": "NET",
+      "event_type": "Executive Statement",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 45,
       "tier": "Medium",
-      "headline": "Jensen Huang Gives Away $126 Million of Nvidia Stock in a Single Day",
-      "what_happened": "A December 28 filing shows 933,000 shares went to charity, while Nvidia itself keeps buying shares back",
+      "headline": "US agencies warn AI could break internet security and Cloudflare CEO says not a drill",
+      "what_happened": "US agencies warn AI could break internet security and Cloudflare CEO says not a drill.",
       "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
-      "published_at": "2026-12-30T22:10:32Z",
-      "first_seen_at": "2026-12-31T00:49:43Z",
+      "published_at": "2026-12-31T04:34:58Z",
+      "first_seen_at": "2026-12-31T11:39:07Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
-        "base insider_trade 40",
-        "+5 contains a quantified figure"
+        "base executive_statement 45"
       ],
       "sources": [
         {
-          "title": "Jensen Huang Gives Away $126 Million of Nvidia Stock in a Single Day",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-gives-away-126-221032920.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
+          "title": "US agencies warn AI could break internet security and Cloudflare CEO says not a drill - India Today",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYWRBSWcweUs1YW5WbFNLTnVuNS1UMFFnWXJlRzhyUzdHSzBNdTRyZGFLTlVURENZTWJpWkpKVXdaR19fN0NPWDhnTXFZNTlEU2NSLW5EUlRqdFZSZ1Rpb2x2Rm1HbUJnVjB4TmFIVGZNYWIxUDFpX0I3cTRoREhxMHhWSHVwbXVTeGk0NVF6RFhrQkVEN19KVThGOExJYnlrLXlSak9kUDJVbEdOZmRKZF9KSkI1b2FaY1VtczJnX1BGVEUwcWM1RWxfVEs5Uk1DRmttVlJfWTR3M2RKTHItbnl2RmdvQzA?oc=5",
+          "publisher": "India Today",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-30T22:10:32Z",
+          "published_at": "2026-12-31T04:34:58Z",
           "form": null,
           "accession": null
         }
@@ -1646,40 +1772,6 @@
       ]
     },
     {
-      "id": "1ac274021c0f",
-      "ticker": "PANW",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Palo Alto Networks (PANW) CFO Golechha sold 7,500 shares for $3.72M at an average $496.24 under a 10b5-1 plan",
-      "what_happened": "Palo Alto Networks (PANW) CFO Golechha sold 7,500 shares for $3.72M at an average $496.24 under a 10b5-1 plan.",
-      "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T10:25:21Z",
-      "first_seen_at": "2026-12-30T11:32:51Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base insider_trade 40",
-        "+5 contains a quantified figure"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks (PANW) CFO Golechha sold 7,500 shares for $3.72M at an average $496.24 under a 10b5-1 plan - Quantisnow",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbVlBLTNxc0JKMFE1UEtnZmMwVUdvNTE1RjUwNjNwVVBzdWgtTEZwMWxOS0Nsa1NjdzZ3NWNWODJIbF9ZUzZ0RlFLYlFRVml3Tjh0VWtnRUFzeWhIMGQ2VURzYmZrdTh5TXpkOUphcHFrMDRqeU9uM0JZVWxCT0dYd3Y3cFVxTHBlNHpyMllxUjdCbTFSTXVVaGNWWWR0blE5dzhSUXlwdkhSanc?oc=5",
-          "publisher": "Quantisnow",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T10:25:21Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "390572167268",
       "ticker": "RGTI",
       "event_type": "Other",
@@ -1746,7 +1838,7 @@
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
         "+5 disclosed value is large relative to the company",
-        "-45 older than 15 days"
+        "-45 older than 16 days"
       ],
       "sources": [
         {
@@ -1788,7 +1880,7 @@
         "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
         "+5 disclosed value is large relative to the company",
-        "-45 older than 15 days"
+        "-45 older than 16 days"
       ],
       "sources": [
         {
@@ -1916,7 +2008,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-31T00:49:43Z",
+      "first_seen_at": "2026-12-31T11:39:07Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2007,71 +2099,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T16:18:27Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "3d1d30368e75",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 40,
-      "tier": "Low",
-      "headline": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou",
-      "what_happened": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T06:51:29Z",
-      "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": false,
-      "cluster_size": 4,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "+5 corroborated by 3+ distinct publishers",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmp2SV9YQlNoMmUyV2ppUkFNTWFwa04zSUJiV3BCcXJuczgwLVRQLTYwdEo1Z3ktbGRYcDRvVF9sTm5DMXpTV3NHYy1iR1o1TlNwNHl0NGJRNTkwYU95RjNQUWlzeWJ4R2Z0T2FjWGRnUTY4dGxBekJ2NFp4SHpqYktpbnRJVVU?oc=5",
-          "publisher": "Benzinga",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T06:51:29Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off - Quartz",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EWVpFa3A4bnRxZ3B5U3o1ZWt5ZTZkM2R1dWpkQ1EtVllkejdBdUZUU2Q3Wl81Qnp5X0VxWEk1dlp1RmduYkxUcnZBbU9rT01XUEdjTWdyelZnSWhEZ3hEUXZIRlRZbDlsRWNIWlAyR1hXNVBfT0E?oc=5",
-          "publisher": "Quartz",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T12:21:31Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Satya Nadella Warns of Growing Global AI Risks - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbXp4bWl4LU1URHgxMHgwejRUZW0xaXJqdlI4VlZtWm9DRlVEUWthQnJqc3Q1SVAyb0REaHRXSjBpQ2dxa3ViaVhlMmpTLTdTaUxpclRlTFFnejl4Tl85U2NjOXlRamFBWnBDajJ1dUU5aV95YnBWLXlsVEZvQ1pQMFIzejM5dmt2VzlOT01TNEVLSG5MUTdLdTdzSjFZYUV5V2plcUFfOXZPQm1PZU9GMTI3N0VRcEk1b1pKbg?oc=5",
-          "publisher": "TradingView",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T11:38:53Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft CEO Satya Nadella Warns of Growing Global AI Risks",
-          "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-satya-nadella-warns-113853010.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T11:38:53Z",
           "form": null,
           "accession": null
         }
@@ -2185,44 +2212,6 @@
       ]
     },
     {
-      "id": "c9f08a6ad978",
-      "ticker": "IONQ",
-      "event_type": "SEC Filing",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 40,
-      "tier": "Low",
-      "headline": "IonQ files 8-K: Item 3.02 Unregistered Sales of Equity Securities",
-      "what_happened": "On December 22, 2026, IonQ, Inc. (the “Company”) filed with the Securities and Exchange Commission (the “SEC”) a prospectus supplement to the prospectus included in the Company’s Registration Statement on Form S-3ASR filed with the SEC on February 26, 2025 (File No. 333-285279) (the “Registration Statement”), covering the resale by the selling stockholder of an aggregate of 3,450,179 shares of Company common stock,…",
-      "key_numbers": [
-        "The issuance of shares of common stock of the Company, par value $0.0001 per share, in connection with the transaction was made in reliance on the private offering exemption of Section 4(a)(2) of the Securities Act of…"
-      ],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T11:33:23Z",
-      "first_seen_at": "2026-12-22T11:33:23Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base offering 60",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 3.02 Unregistered Sales of Equity Securities",
-          "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/ionq-20261222.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-22T11:33:23Z",
-          "form": "8-K",
-          "accession": "0001193125-26-506080"
-        }
-      ]
-    },
-    {
       "id": "8b149223af8f",
       "ticker": "CRWD",
       "event_type": "Executive Change",
@@ -2262,45 +2251,73 @@
       ]
     },
     {
-      "id": "b680a2606fd5",
-      "ticker": "AVGO",
-      "event_type": "M&A / Contract",
+      "id": "c9f08a6ad978",
+      "ticker": "IONQ",
+      "event_type": "SEC Filing",
       "sentiment": "Neutral",
-      "watch": false,
+      "watch": true,
       "materiality": 37,
       "tier": "Low",
-      "headline": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.",
-      "what_happened": "Broadcom's growth in 2027 and 2028 will push the stock to new heights",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "headline": "IonQ files 8-K: Item 3.02 Unregistered Sales of Equity Securities",
+      "what_happened": "On December 22, 2026, IonQ, Inc. (the “Company”) filed with the Securities and Exchange Commission (the “SEC”) a prospectus supplement to the prospectus included in the Company’s Registration Statement on Form S-3ASR filed with the SEC on February 26, 2025 (File No. 333-285279) (the “Registration Statement”), covering the resale by the selling stockholder of an aggregate of 3,450,179 shares of Company common stock,…",
+      "key_numbers": [
+        "The issuance of shares of common stock of the Company, par value $0.0001 per share, in connection with the transaction was made in reliance on the private offering exemption of Section 4(a)(2) of the Securities Act of…"
+      ],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
       "summary_method": "extractive",
-      "published_at": "2026-12-26T04:20:00Z",
-      "first_seen_at": "2026-12-28T11:52:43Z",
+      "published_at": "2026-12-22T11:33:23Z",
+      "first_seen_at": "2026-12-22T11:33:23Z",
       "is_new": false,
-      "cluster_size": 2,
+      "cluster_size": 1,
       "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-23 older than 4 days"
+        "base offering 60",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-38 older than 9 days"
       ],
       "sources": [
         {
-          "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbHZXSG1TUUJtYkNVaWszQXFNZVN3U3JWaXdTazhUUWhLUWdKSmp6NFlSUTlvWXRqUGZ3YTU0aEFjMDZ1RVRPTXV6V0FrRVJZQk9vWWdKVUxHZnpDMDQzME96ZEE3VS1sakdaUEVtZ2M3Vm5WekpXSnpUbFQ1YmZMY01yWnNiQTVYQkMyank4X0NHTHBwZzFaRFZ3?oc=5",
-          "publisher": "Yahoo Finance",
+          "title": "8-K: Item 3.02 Unregistered Sales of Equity Securities",
+          "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/ionq-20261222.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-22T11:33:23Z",
+          "form": "8-K",
+          "accession": "0001193125-26-506080"
+        }
+      ]
+    },
+    {
+      "id": "1ac274021c0f",
+      "ticker": "PANW",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 35,
+      "tier": "Low",
+      "headline": "Palo Alto Networks (PANW) CFO Golechha sold 7,500 shares for $3.72M at an average $496.24 under a 10b5-1 plan",
+      "what_happened": "Palo Alto Networks (PANW) CFO Golechha sold 7,500 shares for $3.72M at an average $496.24 under a 10b5-1 plan.",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T10:25:21Z",
+      "first_seen_at": "2026-12-30T11:32:51Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base insider_trade 40",
+        "+5 contains a quantified figure",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks (PANW) CFO Golechha sold 7,500 shares for $3.72M at an average $496.24 under a 10b5-1 plan - Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbVlBLTNxc0JKMFE1UEtnZmMwVUdvNTE1RjUwNjNwVVBzdWgtTEZwMWxOS0Nsa1NjdzZ3NWNWODJIbF9ZUzZ0RlFLYlFRVml3Tjh0VWtnRUFzeWhIMGQ2VURzYmZrdTh5TXpkOUphcHFrMDRqeU9uM0JZVWxCT0dYd3Y3cFVxTHBlNHpyMllxUjdCbTFSTXVVaGNWWWR0blE5dzhSUXlwdkhSanc?oc=5",
+          "publisher": "Quantisnow",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-26T04:20:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now",
-          "url": "https://www.fool.com/investing/2026/12/25/2027-is-about-to-be-a-banner-year-for-broadcom-the-time-to-buy-is-now/?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-26T04:20:02Z",
+          "published_at": "2026-12-30T10:25:21Z",
           "form": null,
           "accession": null
         }
@@ -2645,7 +2662,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-31T00:49:43Z",
+      "first_seen_at": "2026-12-31T11:39:07Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2780,34 +2797,45 @@
       ]
     },
     {
-      "id": "660d033af3eb",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
+      "id": "b680a2606fd5",
+      "ticker": "AVGO",
+      "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 35,
+      "materiality": 34,
       "tier": "Low",
-      "headline": "Microsoft CEO Satya Nadella Says AI Progress Should Be Measured by Real-World Outcomes, Not Model Benchmarks",
-      "what_happened": "Microsoft CEO Satya Nadella Says AI Progress Should Be Measured by Real-World Outcomes, Not Model Benchmarks.",
+      "headline": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.",
+      "what_happened": "Broadcom's growth in 2027 and 2028 will push the stock to new heights",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-28T01:55:00Z",
+      "published_at": "2026-12-26T04:20:00Z",
       "first_seen_at": "2026-12-28T11:52:43Z",
       "is_new": false,
-      "cluster_size": 1,
+      "cluster_size": 2,
       "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-26 older than 5 days"
       ],
       "sources": [
         {
-          "title": "Microsoft CEO Satya Nadella Says AI Progress Should Be Measured by Real-World Outcomes, Not Model Benchmarks - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeThaQndYWnd2OFM2VnhUUVVQYUxGNmVxTXlOc0dINm9OV3VwenJGb1lnckpNQzZrQlJLNG11WVFqTm9idmh0RlhFamY1UUtvOGJRNWs0Z3JvX0dRWFVkeUZ0SzBqa3RfVUFDWVpXeDRUbDlQT1lVSjdYRmVFQTI4Wko0SHBjVE0xdFFrVEJVNzNnVHpwOEZ3eXVuWmZDWEtLNk52Tm0yN29KaWFIdjZmLTVhU1NEQU9LeGt3R09YZUNqd21LWHQxOWV1U0dyUG80N09kYk9yT2VLR1lId2RhQ202MzB3Vk5fNWh5cU5GRG9MSU43cUR6OTdVOGRjUnM?oc=5",
-          "publisher": "TradingView",
+          "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbHZXSG1TUUJtYkNVaWszQXFNZVN3U3JWaXdTazhUUWhLUWdKSmp6NFlSUTlvWXRqUGZ3YTU0aEFjMDZ1RVRPTXV6V0FrRVJZQk9vWWdKVUxHZnpDMDQzME96ZEE3VS1sakdaUEVtZ2M3Vm5WekpXSnpUbFQ1YmZMY01yWnNiQTVYQkMyank4X0NHTHBwZzFaRFZ3?oc=5",
+          "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-28T01:55:00Z",
+          "published_at": "2026-12-26T04:20:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now",
+          "url": "https://www.fool.com/investing/2026/12/25/2027-is-about-to-be-a-banner-year-for-broadcom-the-time-to-buy-is-now/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-26T04:20:02Z",
           "form": null,
           "accession": null
         }
@@ -3078,6 +3106,71 @@
       ]
     },
     {
+      "id": "3d1d30368e75",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 30,
+      "tier": "Low",
+      "headline": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou",
+      "what_happened": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T06:51:29Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": false,
+      "cluster_size": 4,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmp2SV9YQlNoMmUyV2ppUkFNTWFwa04zSUJiV3BCcXJuczgwLVRQLTYwdEo1Z3ktbGRYcDRvVF9sTm5DMXpTV3NHYy1iR1o1TlNwNHl0NGJRNTkwYU95RjNQUWlzeWJ4R2Z0T2FjWGRnUTY4dGxBekJ2NFp4SHpqYktpbnRJVVU?oc=5",
+          "publisher": "Benzinga",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T06:51:29Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella says he sometimes wonders if AI will leave people better off - Quartz",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EWVpFa3A4bnRxZ3B5U3o1ZWt5ZTZkM2R1dWpkQ1EtVllkejdBdUZUU2Q3Wl81Qnp5X0VxWEk1dlp1RmduYkxUcnZBbU9rT01XUEdjTWdyelZnSWhEZ3hEUXZIRlRZbDlsRWNIWlAyR1hXNVBfT0E?oc=5",
+          "publisher": "Quartz",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T12:21:31Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella Warns of Growing Global AI Risks - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbXp4bWl4LU1URHgxMHgwejRUZW0xaXJqdlI4VlZtWm9DRlVEUWthQnJqc3Q1SVAyb0REaHRXSjBpQ2dxa3ViaVhlMmpTLTdTaUxpclRlTFFnejl4Tl85U2NjOXlRamFBWnBDajJ1dUU5aV95YnBWLXlsVEZvQ1pQMFIzejM5dmt2VzlOT01TNEVLSG5MUTdLdTdzSjFZYUV5V2plcUFfOXZPQm1PZU9GMTI3N0VRcEk1b1pKbg?oc=5",
+          "publisher": "TradingView",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T11:38:53Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella Warns of Growing Global AI Risks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-satya-nadella-warns-113853010.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T11:38:53Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "c84d9fa5d02e",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
@@ -3144,6 +3237,40 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-23T12:18:48Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "660d033af3eb",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Microsoft CEO Satya Nadella Says AI Progress Should Be Measured by Real-World Outcomes, Not Model Benchmarks",
+      "what_happened": "Microsoft CEO Satya Nadella Says AI Progress Should Be Measured by Real-World Outcomes, Not Model Benchmarks.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T01:55:00Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft CEO Satya Nadella Says AI Progress Should Be Measured by Real-World Outcomes, Not Model Benchmarks - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeThaQndYWnd2OFM2VnhUUVVQYUxGNmVxTXlOc0dINm9OV3VwenJGb1lnckpNQzZrQlJLNG11WVFqTm9idmh0RlhFamY1UUtvOGJRNWs0Z3JvX0dRWFVkeUZ0SzBqa3RfVUFDWVpXeDRUbDlQT1lVSjdYRmVFQTI4Wko0SHBjVE0xdFFrVEJVNzNnVHpwOEZ3eXVuWmZDWEtLNk52Tm0yN29KaWFIdjZmLTVhU1NEQU9LeGt3R09YZUNqd21LWHQxOWV1U0dyUG80N09kYk9yT2VLR1lId2RhQ202MzB3Vk5fNWh5cU5GRG9MSU43cUR6OTdVOGRjUnM?oc=5",
+          "publisher": "TradingView",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T01:55:00Z",
           "form": null,
           "accession": null
         }
@@ -3365,51 +3492,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-22T13:00:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "863d64e88dc0",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
-      "what_happened": "Cognizant (Nasdaq: CTSH) today announced the inclusion of Palo Alto Networks Prisma AIRS into Cognizant® Secure AI Services, extending protection for clients' AI systems across build-time, runtime, governance and compliance",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T05:00:00Z",
-      "first_seen_at": "2026-12-22T11:33:23Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "Cognizant expands Palo Alto Networks collaboration to secure AI across the AI lifecycle",
-          "url": "https://finance.yahoo.com/technology/ai/articles/cognizant-expands-palo-alto-networks-050000472.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-22T05:00:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Cognizant expands Palo Alto Networks partnership to address AI security risks - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa09Pc1FQdm54ZjZENVVRMmUzcXQ5QUo2aWNRRUc1WlE5VzJSc1IwVEFxQlh5UURyQkxOa1NzMVhTME54YXhBeGMyUU90Wlp6QXg0RGRULTc5ZTViMExBV3o2Y0s4RnpILXE3TS01cC11Y2ktd3Z4Q3pia1RzM2FncjFrbnVrQmppSDZvXzAtYjlqVlN2QURYcndydXphQmJpY1RnWTV3aDRPa0xDbnNHOVEyLXFZSDVFaFY0ZmNRMkVKcktta3p5U2FWVmZtdDlYUjBtUjI2UQ?oc=5",
-          "publisher": "TradingView",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-22T07:18:00Z",
           "form": null,
           "accession": null
         }
