@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T22:57:43Z",
+  "generated_at": "2026-12-31T23:40:24Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-31T21:00:00Z",
-    "end": "2026-12-31T22:57:43Z"
+    "end": "2026-12-31T23:40:24Z"
   },
   "source_health": [
     {
@@ -22,7 +22,7 @@
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 339,
+      "items_fetched": 340,
       "errors": []
     },
     {
@@ -344,7 +344,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2026-12-31T22:57:43Z",
+      "first_seen_at": "2026-12-31T23:40:24Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1020,7 +1020,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-31T22:57:43Z",
+      "first_seen_at": "2026-12-31T23:40:24Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1356,7 +1356,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T17:42:43Z",
-      "first_seen_at": "2026-12-31T22:57:43Z",
+      "first_seen_at": "2026-12-31T23:40:24Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1776,7 +1776,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-31T22:57:43Z",
+      "first_seen_at": "2026-12-31T23:40:24Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -3335,40 +3335,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T01:55:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "07e0f790e68e",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Microsoft CEO Says AI Progress Alone Won't 'Make Society Better,' Stresses Human Control and Speed of Adoption",
-      "what_happened": "Microsoft CEO Says AI Progress Alone Won't 'Make Society Better,' Stresses Human Control and Speed of Adoption.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-27T23:35:00Z",
-      "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "Microsoft CEO Says AI Progress Alone Won't 'Make Society Better,' Stresses Human Control and Speed of Adoption - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFNDkzNjM0NGxVMW11SU1aaktjd2dabk1QX1BxaTRaVl9xUUk3bEVSVTduR3NTN0gyOXJjc08tR2NJNWxjaXpVQWRZMlc5OWIxdlpxSjJIM2pvZFc0d3RLckZHMld1UE9taGR1dkRCY1pGclpEelE?oc=5",
-          "publisher": "BigGo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-27T23:35:00Z",
           "form": null,
           "accession": null
         }
