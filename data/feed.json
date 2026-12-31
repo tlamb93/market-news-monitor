@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T14:38:54Z",
+  "generated_at": "2026-12-31T15:34:56Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-30T21:00:00Z",
-    "end": "2026-12-31T14:38:54Z"
+    "end": "2026-12-31T15:34:56Z"
   },
   "source_health": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 97,
+      "items_fetched": 99,
       "errors": []
     },
     {
@@ -344,7 +344,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2026-12-31T14:38:54Z",
+      "first_seen_at": "2026-12-31T15:34:56Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -486,42 +486,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-30T19:04:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "f9db21017a92",
-      "ticker": "CRWV",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 60,
-      "tier": "Medium",
-      "headline": "CoreWeave Could Become a Microsoft Takeover Target Near Build Cost. Its $62 Billion of Debt Is the Catch",
-      "what_happened": "28 that Microsoft may have the strongest reason to buy CoreWeave, at an enterprise value near the cost of building its data centers",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-30T14:50:53Z",
-      "first_seen_at": "2026-12-30T16:26:43Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "+5 contains a quantified figure",
-        "+5 disclosed value is large relative to the company",
-        "capped at 60 (no primary source or tier-1 outlet)"
-      ],
-      "sources": [
-        {
-          "title": "CoreWeave Could Become a Microsoft Takeover Target Near Build Cost. Its $62 Billion of Debt Is the Catch",
-          "url": "https://www.tikr.com/blog/coreweave-could-become-a-microsoft-takeover-target-near-build-cost-its-62-billion-of-debt-is-the-catch?ref=yahoofinance&tlnk=yf-261230-5ghpmqfj&.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-30T14:50:53Z",
           "form": null,
           "accession": null
         }
@@ -875,64 +839,37 @@
       ]
     },
     {
-      "id": "87db0090f00a",
-      "ticker": "CRWD",
-      "event_type": "Executive Statement",
+      "id": "f9db21017a92",
+      "ticker": "CRWV",
+      "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
       "materiality": 50,
       "tier": "Medium",
-      "headline": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St",
-      "what_happened": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St.",
+      "headline": "CoreWeave Could Become a Microsoft Takeover Target Near Build Cost. Its $62 Billion of Debt Is the Catch",
+      "what_happened": "28 that Microsoft may have the strongest reason to buy CoreWeave, at an enterprise value near the cost of building its data centers",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
-      "published_at": "2026-12-30T15:18:00Z",
-      "first_seen_at": "2026-12-30T15:25:38Z",
+      "published_at": "2026-12-30T14:50:53Z",
+      "first_seen_at": "2026-12-30T16:26:43Z",
       "is_new": false,
-      "cluster_size": 4,
+      "cluster_size": 1,
       "score_breakdown": [
-        "base executive_statement 45",
-        "+5 corroborated by 3+ distinct publishers"
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
       ],
       "sources": [
         {
-          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUEpKNTVtMXUtaUlsRXh5ZGJwTjdwU2FPa0R2Y1lsdmF2ZFZzZHRWLTRKZ0t0anNLS3ZpbWZTbWZsbks3ZElLVUdFbzVWamt4UGNSR2hqZ2hDY3JPYnJicndzQjFWTldHbk55ZjlfbGlxYjFvMC11NTMta2RuWTNKbEJ0d3F0YlphVG9nOG95UzB5N1hzOUZITlB6RVBTeFRhU2pXWlE5QkVSZk5rNXc5T1FJUjkxbkQ1SnJsOWV2WEgtNm8ySFR6eTVfUVYxS2NQazVuUjVCXzZKcUoxcFh1Mm5leGZZQQ?oc=5",
-          "publisher": "24/7 Wall St.",
+          "title": "CoreWeave Could Become a Microsoft Takeover Target Near Build Cost. Its $62 Billion of Debt Is the Catch",
+          "url": "https://www.tikr.com/blog/coreweave-could-become-a-microsoft-takeover-target-near-build-cost-its-62-billion-of-debt-is-the-catch?ref=yahoofinance&tlnk=yf-261230-5ghpmqfj&.tsrc=rss",
+          "publisher": "Yahoo Finance",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-30T15:18:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust “in Buckets.” That Was Supposed to Be Its Competitive Advantage. - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNVRpZG1iLW1fMklhRGJyWnZ3N1J4NWVmX1l4QmtOd1M0TUtycGRYUy1uZlU5NHdudU9BRHFWNGtiMklUSU1VNUl3T0p5UVp0V3oydFBoekxyR01uYU9MSW9NQVQ1dWtqbUlOWUtTdDhSQ3BGV1JpSFlkM0JQVl84UFl6UUNqRWdvcFNCVWlmRXdQMExQUWlPY003X252S24yd3lR?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-30T15:18:16Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust “in Buckets.” That Was Supposed to Be Its Competitive Advantage. - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQRVpHalFrRTN1Mm9CYWtubTNsSXZDUjc1dWYweUl0dDcwV1d3RnQ5SkVoeTUtNDdGWElNdXZTd0dKU3hvek9TYVB3S1pwdEdnQjN6OTRuTXc4Mjg2WFNBa1ozMXhrb2RhcjFwbmtxT1VnWVFwc0RCQ1Vza2hzbXFSQ25iT1ZEazdkNkNkX1hIVm5wR2ticjNNZEtocHMxeVNhUlJCeEhBeEVGZUJONVltNnh2RVlmRlBFU0g4TGFJdDJqM2pOOG1UajdVRFdEWWVnUTc0LTY5T3FfRzc0b3QyMUVGdGVmZkM3U3V6am5nR1dlYUxBVDA4UHZ5RS1mYzg0UWh1MnFrWnBySUlISzgwcWFPUjB2MmhZdjNHcA?oc=5",
-          "publisher": "The Globe and Mail",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-30T15:28:39Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust “in Buckets.” That Was Supposed to Be Its Competitive Advantage. - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPa2tNakNJdW14NzFPYjlVT1Rkek0wMS1WMTJmNlNZZHhlcnFPdzcxRmtUNExzcVVpMzYtM3JGbXBXWkQ5NGFyTGJKMk5HcUZicWRuVnhHSjdCbWI1V2ozX2ZHdGJzNVhMaHlpUDBkU1hqSTJfalROcEZ2SnFCUDVONkI5ZGdlX21BQUZuWkxkMldLQzZQaHBDRjh0NVFKTDRoeXFHQ09XNm42SzU3bnI0M0J6TGt2SHZSYW5ZZlRJQ1g5RnctNExoN01hUHg5RnA1WWJzYXdHRmhwbWZQUzAzX3BkUmVmX1hha2kwLWlGNWNkOFpQT2tzSkRtZVRlWmhRT0VDOVRqdWlab3JnYkFsOWI4WE9zQU94MEJz?oc=5",
-          "publisher": "The Globe and Mail",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-30T15:39:47Z",
+          "published_at": "2026-12-30T14:50:53Z",
           "form": null,
           "accession": null
         }
@@ -1071,7 +1008,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-31T14:38:54Z",
+      "first_seen_at": "2026-12-31T15:34:56Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1285,41 +1222,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T16:19:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "58b5d1d31531",
-      "ticker": "AVGO",
-      "event_type": "Guidance",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance",
-      "what_happened": "How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance.",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T15:09:25Z",
-      "first_seen_at": "2026-12-30T23:14:45Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYjJGUW9pNkdCdGVyV1h5X2h6Y2JCSm5kZUZGTXpkTDEyalYwSHNmMHVCa0R5SDBldHhvNGdxcHRLWFJNU0xhYzd1U2hzaWR3cVp2Q19WdzA0clFuWjV3MlBERXRYbFdVNlJkQXNnVzQ5ZEVuY0RGb0Z0OFcyRDVOYVhtZWJmZC11cE1MT1g5dV9TcXJrWTJmM2FMVVhKOEF3?oc=5",
-          "publisher": "Yahoo Finance",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T15:09:25Z",
           "form": null,
           "accession": null
         }
@@ -1823,6 +1725,71 @@
       ]
     },
     {
+      "id": "87db0090f00a",
+      "ticker": "CRWD",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St",
+      "what_happened": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-30T15:18:00Z",
+      "first_seen_at": "2026-12-30T15:25:38Z",
+      "is_new": false,
+      "cluster_size": 4,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage. - 24/7 Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUEpKNTVtMXUtaUlsRXh5ZGJwTjdwU2FPa0R2Y1lsdmF2ZFZzZHRWLTRKZ0t0anNLS3ZpbWZTbWZsbks3ZElLVUdFbzVWamt4UGNSR2hqZ2hDY3JPYnJicndzQjFWTldHbk55ZjlfbGlxYjFvMC11NTMta2RuWTNKbEJ0d3F0YlphVG9nOG95UzB5N1hzOUZITlB6RVBTeFRhU2pXWlE5QkVSZk5rNXc5T1FJUjkxbkQ1SnJsOWV2WEgtNm8ySFR6eTVfUVYxS2NQazVuUjVCXzZKcUoxcFh1Mm5leGZZQQ?oc=5",
+          "publisher": "24/7 Wall St.",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-30T15:18:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust “in Buckets.” That Was Supposed to Be Its Competitive Advantage. - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNVRpZG1iLW1fMklhRGJyWnZ3N1J4NWVmX1l4QmtOd1M0TUtycGRYUy1uZlU5NHdudU9BRHFWNGtiMklUSU1VNUl3T0p5UVp0V3oydFBoekxyR01uYU9MSW9NQVQ1dWtqbUlOWUtTdDhSQ3BGV1JpSFlkM0JQVl84UFl6UUNqRWdvcFNCVWlmRXdQMExQUWlPY003X252S24yd3lR?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T15:18:16Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust “in Buckets.” That Was Supposed to Be Its Competitive Advantage. - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQRVpHalFrRTN1Mm9CYWtubTNsSXZDUjc1dWYweUl0dDcwV1d3RnQ5SkVoeTUtNDdGWElNdXZTd0dKU3hvek9TYVB3S1pwdEdnQjN6OTRuTXc4Mjg2WFNBa1ozMXhrb2RhcjFwbmtxT1VnWVFwc0RCQ1Vza2hzbXFSQ25iT1ZEazdkNkNkX1hIVm5wR2ticjNNZEtocHMxeVNhUlJCeEhBeEVGZUJONVltNnh2RVlmRlBFU0g4TGFJdDJqM2pOOG1UajdVRFdEWWVnUTc0LTY5T3FfRzc0b3QyMUVGdGVmZkM3U3V6am5nR1dlYUxBVDA4UHZ5RS1mYzg0UWh1MnFrWnBySUlISzgwcWFPUjB2MmhZdjNHcA?oc=5",
+          "publisher": "The Globe and Mail",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T15:28:39Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust “in Buckets.” That Was Supposed to Be Its Competitive Advantage. - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPa2tNakNJdW14NzFPYjlVT1Rkek0wMS1WMTJmNlNZZHhlcnFPdzcxRmtUNExzcVVpMzYtM3JGbXBXWkQ5NGFyTGJKMk5HcUZicWRuVnhHSjdCbWI1V2ozX2ZHdGJzNVhMaHlpUDBkU1hqSTJfalROcEZ2SnFCUDVONkI5ZGdlX21BQUZuWkxkMldLQzZQaHBDRjh0NVFKTDRoeXFHQ09XNm42SzU3bnI0M0J6TGt2SHZSYW5ZZlRJQ1g5RnctNExoN01hUHg5RnA1WWJzYXdHRmhwbWZQUzAzX3BkUmVmX1hha2kwLWlGNWNkOFpQT2tzSkRtZVRlWmhRT0VDOVRqdWlab3JnYkFsOWI4WE9zQU94MEJz?oc=5",
+          "publisher": "The Globe and Mail",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T15:39:47Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "909cd6e2200c",
       "ticker": "PANW",
       "event_type": "Insider Trade",
@@ -1892,7 +1859,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-31T14:38:54Z",
+      "first_seen_at": "2026-12-31T15:34:56Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1983,6 +1950,41 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T16:18:27Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "58b5d1d31531",
+      "ticker": "AVGO",
+      "event_type": "Guidance",
+      "sentiment": "Positive",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance",
+      "what_happened": "How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance.",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T15:09:25Z",
+      "first_seen_at": "2026-12-30T23:14:45Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYjJGUW9pNkdCdGVyV1h5X2h6Y2JCSm5kZUZGTXpkTDEyalYwSHNmMHVCa0R5SDBldHhvNGdxcHRLWFJNU0xhYzd1U2hzaWR3cVp2Q19WdzA0clFuWjV3MlBERXRYbFdVNlJkQXNnVzQ5ZEVuY0RGb0Z0OFcyRDVOYVhtZWJmZC11cE1MT1g5dV9TcXJrWTJmM2FMVVhKOEF3?oc=5",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T15:09:25Z",
           "form": null,
           "accession": null
         }
@@ -2177,41 +2179,6 @@
       ]
     },
     {
-      "id": "423a0197d204",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 40,
-      "tier": "Low",
-      "headline": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security",
-      "what_happened": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-27T15:23:24Z",
-      "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security - The Jerusalem Post",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HVDhnZzFWd0wxSUFIRGxLeGdzWTBnLTRZOUdESXVqQ0FOY3V6cEczUWxPeGFfMjNGQWRSdzFWZDZ4T0tiSTB4bUtLcTQ4cV9aVHVfUGlUWlFkUEFUVVBkLXVIVWkwQzZEaTR0aA?oc=5",
-          "publisher": "The Jerusalem Post",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-27T15:23:24Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "8b149223af8f",
       "ticker": "CRWD",
       "event_type": "Executive Change",
@@ -2247,6 +2214,41 @@
           "published_at": "2026-12-23T21:43:30Z",
           "form": "8-K",
           "accession": "0001104659-26-140602"
+        }
+      ]
+    },
+    {
+      "id": "423a0197d204",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 37,
+      "tier": "Low",
+      "headline": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security",
+      "what_happened": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-27T15:23:24Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-23 older than 4 days"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security - The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HVDhnZzFWd0wxSUFIRGxLeGdzWTBnLTRZOUdESXVqQ0FOY3V6cEczUWxPeGFfMjNGQWRSdzFWZDZ4T0tiSTB4bUtLcTQ4cV9aVHVfUGlUWlFkUEFUVVBkLXVIVWkwQzZEaTR0aA?oc=5",
+          "publisher": "The Jerusalem Post",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-27T15:23:24Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
@@ -2786,7 +2788,7 @@
       "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
       "summary_method": "extractive",
       "published_at": "2026-12-28T18:36:55Z",
-      "first_seen_at": "2026-12-31T14:38:54Z",
+      "first_seen_at": "2026-12-31T15:34:56Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
