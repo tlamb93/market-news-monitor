@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T15:36:34Z",
+  "generated_at": "2027-01-01T16:28:40Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-31T21:00:00Z",
-    "end": "2027-01-01T15:36:34Z"
+    "end": "2027-01-01T16:28:40Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 89,
+      "items_fetched": 86,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 330,
+      "items_fetched": 328,
       "errors": []
     },
     {
@@ -638,7 +638,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2027-01-01T15:36:34Z",
+      "first_seen_at": "2027-01-01T16:28:40Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -969,7 +969,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2027-01-01T15:36:34Z",
+      "first_seen_at": "2027-01-01T16:28:40Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1020,41 +1020,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-29T22:06:02Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "91884d768d3f",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 50,
-      "tier": "Medium",
-      "headline": "Palo Alto Networks to acquire Terra Security for agentic offensive security",
-      "what_happened": "Palo Alto Networks to acquire Terra Security for agentic offensive security.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T16:23:13Z",
-      "first_seen_at": "2026-12-30T19:20:06Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks to acquire Terra Security for agentic offensive security - MSSP Alert",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNczlBY1RuVFRZWDVaM2FhekMycXRjLXNXRnlaazVKaTZDNzRqOWRRZ2ZFVE93aHRrSFlBWVBOelJLSUhwQTF6MGRUY3NZdXdLMUFYcTRtV3BKckt2bzA1MTNJUXluUXhYWWV6SERtazc0T2Yzbmxqb0IzMmdYS0tDM3NKVU9fbW5mbmhYV3F6NVpVemxtSnhyTnZpeVJ6RklUYVBqSHpLekpseEk?oc=5",
-          "publisher": "MSSP Alert",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T16:23:13Z",
           "form": null,
           "accession": null
         }
@@ -1595,6 +1560,41 @@
       ]
     },
     {
+      "id": "91884d768d3f",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "Palo Alto Networks to acquire Terra Security for agentic offensive security",
+      "what_happened": "Palo Alto Networks to acquire Terra Security for agentic offensive security.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T16:23:13Z",
+      "first_seen_at": "2026-12-30T19:20:06Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks to acquire Terra Security for agentic offensive security - MSSP Alert",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNczlBY1RuVFRZWDVaM2FhekMycXRjLXNXRnlaazVKaTZDNzRqOWRRZ2ZFVE93aHRrSFlBWVBOelJLSUhwQTF6MGRUY3NZdXdLMUFYcTRtV3BKckt2bzA1MTNJUXluUXhYWWV6SERtazc0T2Yzbmxqb0IzMmdYS0tDM3NKVU9fbW5mbmhYV3F6NVpVemxtSnhyTnZpeVJ6RklUYVBqSHpLekpseEk?oc=5",
+          "publisher": "MSSP Alert",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T16:23:13Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "2a4ef594aded",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -1682,7 +1682,7 @@
       "event_type": "Capital Return",
       "sentiment": "Positive",
       "watch": false,
-      "materiality": 40,
+      "materiality": 37,
       "tier": "Low",
       "headline": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run",
       "what_happened": "Nvidia’s $227 Billion Buyback Authorization Is Set to Top Apple’s Record Buyback Run.",
@@ -1697,7 +1697,7 @@
         "base capital_return_program 65",
         "+5 contains a quantified figure",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-20 older than 72 hours"
+        "-23 older than 4 days"
       ],
       "sources": [
         {
@@ -1942,44 +1942,6 @@
           "published_at": "2026-12-27T22:23:00Z",
           "form": null,
           "accession": null
-        }
-      ]
-    },
-    {
-      "id": "c9f08a6ad978",
-      "ticker": "IONQ",
-      "event_type": "SEC Filing",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 37,
-      "tier": "Low",
-      "headline": "IonQ files 8-K: Item 3.02 Unregistered Sales of Equity Securities",
-      "what_happened": "On December 22, 2026, IonQ, Inc. (the “Company”) filed with the Securities and Exchange Commission (the “SEC”) a prospectus supplement to the prospectus included in the Company’s Registration Statement on Form S-3ASR filed with the SEC on February 26, 2025 (File No. 333-285279) (the “Registration Statement”), covering the resale by the selling stockholder of an aggregate of 3,450,179 shares of Company common stock,…",
-      "key_numbers": [
-        "The issuance of shares of common stock of the Company, par value $0.0001 per share, in connection with the transaction was made in reliance on the private offering exemption of Section 4(a)(2) of the Securities Act of…"
-      ],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T16:02:15Z",
-      "first_seen_at": "2027-01-01T12:24:28Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base offering 60",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-38 older than 9 days"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 3.02 Unregistered Sales of Equity Securities",
-          "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/ionq-20261222.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-22T16:02:15Z",
-          "form": "8-K",
-          "accession": "0001193125-26-506080"
         }
       ]
     },
@@ -2717,42 +2679,6 @@
       ]
     },
     {
-      "id": "a54523cdc280",
-      "ticker": "NVDA",
-      "event_type": "Guidance",
-      "sentiment": "Negative",
-      "watch": false,
-      "materiality": 28,
-      "tier": "Low",
-      "headline": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative",
-      "what_happened": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative.",
-      "key_numbers": [],
-      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-24T16:20:00Z",
-      "first_seen_at": "2026-12-24T17:21:23Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base guidance 90",
-        "+5 contains a quantified figure",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-32 older than 7 days"
-      ],
-      "sources": [
-        {
-          "title": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDd2VWszUDk2WkctNjVLMFBtZUVsLWROeTJqQUx1cXA3ZnhGdWtta0FULUkxUjNoU0dYMmFvdEZ4eUVQTUlQcHBqc1MtMU1xRmE4LUJPckk1bUpYTW4zMXl3akc3S0JHN0NMS1QwY2ZmbjI1eDJxcm9HMTRvRGxBY2Z2SU9ySWRTcllWTk5MSGgyTF9zYV9V?oc=5",
-          "publisher": "Fortune",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-24T16:20:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "3d1d30368e75",
       "ticker": "MSFT",
       "event_type": "Executive Statement",
@@ -3178,34 +3104,36 @@
       ]
     },
     {
-      "id": "04da58c1bfd5",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Positive",
+      "id": "a54523cdc280",
+      "ticker": "NVDA",
+      "event_type": "Guidance",
+      "sentiment": "Negative",
       "watch": false,
       "materiality": 25,
       "tier": "Low",
-      "headline": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin",
-      "what_happened": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin.",
+      "headline": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative",
+      "what_happened": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative.",
       "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
       "summary_method": "extractive",
-      "published_at": "2026-12-28T16:02:36Z",
-      "first_seen_at": "2026-12-28T17:14:20Z",
+      "published_at": "2026-12-24T16:20:00Z",
+      "first_seen_at": "2026-12-24T17:21:23Z",
       "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
-        "base executive_statement 45",
-        "-20 older than 72 hours"
+        "base guidance 90",
+        "+5 contains a quantified figure",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-35 older than 8 days"
       ],
       "sources": [
         {
-          "title": "Microsoft CEO Satya Nadella says spending more on smarter AI models won’t build a better society by itself. His new essay also argues that people need to stay in charge as AI agents get access to important systems, and that the industry has to focus on puttin - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdktTSC0tZldQOFpEMkpGSkdoRG05S1BZRE5EOTMyZkpRUWtweHZDVVBCNUR3RnV2dHFLYmFGeVUtN01PZDlkTUNlNVhIN1dleWV6aklWNWQtNWVnWGQyb3FCSWllVmRNMHBvQUhKZXE0WHZjWXNQaXhHMDZiem9rZEh4empOUQ?oc=5",
-          "publisher": "Yahoo! Finance Canada",
+          "title": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative - Fortune",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDd2VWszUDk2WkctNjVLMFBtZUVsLWROeTJqQUx1cXA3ZnhGdWtta0FULUkxUjNoU0dYMmFvdEZ4eUVQTUlQcHBqc1MtMU1xRmE4LUJPckk1bUpYTW4zMXl3akc3S0JHN0NMS1QwY2ZmbjI1eDJxcm9HMTRvRGxBY2Z2SU9ySWRTcllWTk5MSGgyTF9zYV9V?oc=5",
+          "publisher": "Fortune",
           "role": "primary",
           "kind": "news",
-          "published_at": "2026-12-28T16:02:36Z",
+          "published_at": "2026-12-24T16:20:00Z",
           "form": null,
           "accession": null
         }
