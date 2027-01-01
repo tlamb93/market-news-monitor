@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T21:14:34Z",
+  "generated_at": "2027-01-01T21:55:18Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-31T21:00:00Z",
-    "end": "2027-01-01T21:14:34Z"
+    "end": "2027-01-01T21:55:18Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 81,
+      "items_fetched": 80,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 322,
+      "items_fetched": 320,
       "errors": []
     },
     {
@@ -603,7 +603,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T16:12:30Z",
-      "first_seen_at": "2027-01-01T21:14:34Z",
+      "first_seen_at": "2027-01-01T21:55:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -675,7 +675,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2027-01-01T21:14:34Z",
+      "first_seen_at": "2027-01-01T21:55:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1006,7 +1006,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2027-01-01T21:14:34Z",
+      "first_seen_at": "2027-01-01T21:55:18Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1601,62 +1601,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-30T15:39:47Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "909cd6e2200c",
-      "ticker": "PANW",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 40,
-      "tier": "Low",
-      "headline": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com",
-      "what_happened": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com.",
-      "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T21:46:00Z",
-      "first_seen_at": "2026-12-29T22:02:05Z",
-      "is_new": false,
-      "cluster_size": 3,
-      "score_breakdown": [
-        "base insider_trade 40",
-        "+5 corroborated by 3+ distinct publishers",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com - Investing.com UK",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkVXLVBDNDRWeTV5U3FOQU0wOUk0UTF5SUI5Zy1KbWV4V0J4ZktzOHJ2MHBVYzE0WkVMX3BlM0toU24tVC1sWjgzU19ISEFTSjdOQ0NCejNpSDJ4TnpWTjdFdy1VRktVVlRXX0NxOGZSR0RrVGtQSkN3anZEdFdDc19DTC1HVzJhYzYxNU43LUM0WVo4VXFZenpHUUJMUHlyWkNub253c0RoLXc?oc=5",
-          "publisher": "Investing.com UK",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T21:46:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com - Investing.com Nigeria",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZlU5NnB5Q2VqMDBkNDJjSnc0Y3g2OHF0T3lIYWJCb2F1Ym1NZXlBUV9mLW9VNEYxUmd2dXl3Rnpjc2ZIRmVHUzgtUXpKdHVBdm1pRzF5d0hjUVRSZzZsdDQ0WW5mVl96ZzVIYW4yWVlOZG90QkJwQkFOMnVBSG5LSmNEeWdEU2RqaGI2ZEpBVEZCN3ZCVk1GV3NaLVpxck5QTFRNRGZoN2YyYkU?oc=5",
-          "publisher": "Investing.com Nigeria",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T21:55:59Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palo Alto Networks CFO sells shares worth $3.72M - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmtEZks4RmRoV3JmUWJ0bHh4SmVOZ0xwUlhMLWluTnU5cDUyZ3JmUHVCUWhPeUdJSklzeHp4cmxrYTc4dmxHaWFPa2hseFB3MFZ0cUo5SlhyUDAxSERuNFA4YWhxckdaZDluSmZBT21NeVA3UTNPVWM3d0J5eEFJN2FGTDV0WGF1Vnh4eFNXUW5UZHJRM2x6NUZzbEJXV3BMNnRUdEpNbEE0d0M0RUQ2NQ?oc=5",
-          "publisher": "Investing.com",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T22:10:41Z",
           "form": null,
           "accession": null
         }
@@ -2310,50 +2254,6 @@
       ]
     },
     {
-      "id": "9ad40ef17737",
-      "ticker": "MSFT",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027",
-      "what_happened": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T21:19:12Z",
-      "first_seen_at": "2026-12-30T11:32:51Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027 - Inven Global",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUFc1UnlsNlVDeUV0enZLVEhKanFfdXV5OFJ5T2thM21pZks2Q3J3MkV2eWR3Skx6TUFyU09fTWwwYTZudTkweVBsWUF4eUxoVGVMRHpYSGJwVjZkVURQcU5ONTBUTzhEeU1wcHQ1R25NelVzYWdhZjA4QnA5QVVvU040aUotYU5QRW83MHBhbFpDVVhCN1kwQ3pVQ2xNQ0VhMTM4RkUzZWp1YU5zVjZVVDllc0RUc0QzSU5QUm15eGxBZHlkUWVhUHgtSS1ET09PaEJR?oc=5",
-          "publisher": "Inven Global",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T21:19:12Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Microsoft AI CEO Mustafa Suleyman shares '15 predictions for AI in 2027', warns the year will see ‘AI dis - The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPRlZGejRkUFBlRWdvNWFOUGFlTmk2TnEyUmhnOUJULUlUT3dndU5fem12NkoxTldDdVFWTUxCOHRiR1FuR080Q2wyVi14Ulh5OC1xeFlmQmtTQVVtSXJVSW5ma2RNMTVDMU13dDRPZzZ0b1QybjVRR0Y3MlR6TC1rODVybm5ZbXpRQXpqRHNFWWgtRUdybEtLY3VWcVZhQXFxYnN2V3lJRXFLb1Z0TUtocUFUaThFeWZqdGthQWlxVUJvZC1jandyMk1lbXE0ZnlqbUt2c0M1blA3eG9rZkc3VG5BVTJYY0poNGdqMkRPVTJMOWFza1dFQUpCVzVBWFNDenJsU2g4ZGU2Y1F5TTFhdUF4Z1NWVUJyWC1GYlNrdms3M2xlZDd4QVBnSkI5T243MHozeWdybnFseTlHQnVjRzg0T3BsaXg1T1Z5QkhmU21GWHBwRm5hVzkzNlhJYmlYY1JpM2RNVU5ENlJWcnVjY0tyMjA3QdIB-wJBVV95cUxOMzkyZDdvdXMybkszMnJjMlhzeFdab2VUTXdXQXVveFBtTE42djU1WlZwd3AyU2JFUllOT0JmVmxxc2ozaXhWS09xblZ3akdQOU9KZURKNXdxQjJwWDlwbTgyd0dWeXVqLWdUajRrc2NLYU1oSEN5VTVnOU54eDI0TnZOcXBDaGdyRDVDUVB2UFNleUdjNEFUZElXeENLLU44ak9LWThIOHBLNF9yMDZkbjNBZHctb2Etb1UzQmhpTHFuQWZ4dmZkZkRCRnNZTDdPQlNGVHk5M0lCS1VNWUVHWmY1Rm9XaHJDeTZsbnBkTWNIQ3FOV2YybHNwV1M5blIweXRIdWRnMVBRVV9XUU4ya3p2NU1kN3MtMWNfZlRGQl9jMXdUSVkyNF84Nk1lVWhjeGYwTmNHSWMyanZYVTBRNDJDbGxzUHpjRXIzbElpVmNzTzJ0VEc3aVNuYlp5cGtyc2V4RERoODlrdHFqSmQyNThJSmhfREVER3Bj?oc=5",
-          "publisher": "The Times of India",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-30T08:34:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "390572167268",
       "ticker": "RGTI",
       "event_type": "Other",
@@ -2394,45 +2294,6 @@
       ]
     },
     {
-      "id": "8b149223af8f",
-      "ticker": "CRWD",
-      "event_type": "Executive Change",
-      "sentiment": "Negative",
-      "watch": true,
-      "materiality": 35,
-      "tier": "Low",
-      "headline": "CrowdStrike files 8-K: Item 5.02 Departure/Appointment of Certain Officers",
-      "what_happened": "On December 21, 2026, the Compensation Committee of the Board of Directors (the “ Committee ”) of CrowdStrike Holdings, Inc. (the “ Company ”) approved an amendment (the “ Amendment ”) to the CrowdStrike, Inc. Deferred Compensation Plan, as previously amended and restated as of January 1, 2024 (the “ DCP ” and together with the Amendment, the “ Amended DCP ”). The Amended DCP is a non-qualified deferred…",
-      "key_numbers": [
-        "Participants in the Amended DCP, who are members of a select group of management or highly compensated employees and are employed in the United States (unless otherwise determined by the administrator of the Amended…",
-        "Participants who defer Equity Awards will have the opportunity to elect during specified open window periods that up to 50% of the value of the deferred Equity Award will be deemed to be invested in a notional account…"
-      ],
-      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-23T21:43:30Z",
-      "first_seen_at": "2026-12-23T21:43:30Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base officer_director_change 55",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-35 older than 8 days"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 5.02 Departure/Appointment of Certain Officers",
-          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/tm2632608d1_8k.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-23T21:43:30Z",
-          "form": "8-K",
-          "accession": "0001104659-26-140602"
-        }
-      ]
-    },
-    {
       "id": "423a0197d204",
       "ticker": "PANW",
       "event_type": "M&A / Contract",
@@ -2464,6 +2325,83 @@
           "published_at": "2026-12-27T15:23:24Z",
           "form": null,
           "accession": null
+        }
+      ]
+    },
+    {
+      "id": "c9f08a6ad978",
+      "ticker": "IONQ",
+      "event_type": "SEC Filing",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 34,
+      "tier": "Low",
+      "headline": "IonQ files 8-K: Item 3.02 Unregistered Sales of Equity Securities",
+      "what_happened": "On December 22, 2026, IonQ, Inc. (the “Company”) filed with the Securities and Exchange Commission (the “SEC”) a prospectus supplement to the prospectus included in the Company’s Registration Statement on Form S-3ASR filed with the SEC on February 26, 2025 (File No. 333-285279) (the “Registration Statement”), covering the resale by the selling stockholder of an aggregate of 3,450,179 shares of Company common stock,…",
+      "key_numbers": [
+        "The issuance of shares of common stock of the Company, par value $0.0001 per share, in connection with the transaction was made in reliance on the private offering exemption of Section 4(a)(2) of the Securities Act of…"
+      ],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T16:02:15Z",
+      "first_seen_at": "2027-01-01T21:55:18Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base offering 60",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-41 older than 10 days"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 3.02 Unregistered Sales of Equity Securities",
+          "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/ionq-20261222.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-22T16:02:15Z",
+          "form": "8-K",
+          "accession": "0001193125-26-506080"
+        }
+      ]
+    },
+    {
+      "id": "8b149223af8f",
+      "ticker": "CRWD",
+      "event_type": "Executive Change",
+      "sentiment": "Negative",
+      "watch": true,
+      "materiality": 32,
+      "tier": "Low",
+      "headline": "CrowdStrike files 8-K: Item 5.02 Departure/Appointment of Certain Officers",
+      "what_happened": "On December 21, 2026, the Compensation Committee of the Board of Directors (the “ Committee ”) of CrowdStrike Holdings, Inc. (the “ Company ”) approved an amendment (the “ Amendment ”) to the CrowdStrike, Inc. Deferred Compensation Plan, as previously amended and restated as of January 1, 2024 (the “ DCP ” and together with the Amendment, the “ Amended DCP ”). The Amended DCP is a non-qualified deferred…",
+      "key_numbers": [
+        "Participants in the Amended DCP, who are members of a select group of management or highly compensated employees and are employed in the United States (unless otherwise determined by the administrator of the Amended…",
+        "Participants who defer Equity Awards will have the opportunity to elect during specified open window periods that up to 50% of the value of the deferred Equity Award will be deemed to be invested in a notional account…"
+      ],
+      "why_it_matters": "Leadership change can shift strategy or execution; note succession terms and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-23T21:43:30Z",
+      "first_seen_at": "2026-12-23T21:43:30Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base officer_director_change 55",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-38 older than 9 days"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 5.02 Departure/Appointment of Certain Officers",
+          "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/tm2632608d1_8k.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-23T21:43:30Z",
+          "form": "8-K",
+          "accession": "0001104659-26-140602"
         }
       ]
     },
@@ -2670,6 +2608,62 @@
       ]
     },
     {
+      "id": "909cd6e2200c",
+      "ticker": "PANW",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 30,
+      "tier": "Low",
+      "headline": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com",
+      "what_happened": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com.",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T21:46:00Z",
+      "first_seen_at": "2026-12-29T22:02:05Z",
+      "is_new": false,
+      "cluster_size": 3,
+      "score_breakdown": [
+        "base insider_trade 40",
+        "+5 corroborated by 3+ distinct publishers",
+        "+5 contains a quantified figure",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com - Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkVXLVBDNDRWeTV5U3FOQU0wOUk0UTF5SUI5Zy1KbWV4V0J4ZktzOHJ2MHBVYzE0WkVMX3BlM0toU24tVC1sWjgzU19ISEFTSjdOQ0NCejNpSDJ4TnpWTjdFdy1VRktVVlRXX0NxOGZSR0RrVGtQSkN3anZEdFdDc19DTC1HVzJhYzYxNU43LUM0WVo4VXFZenpHUUJMUHlyWkNub253c0RoLXc?oc=5",
+          "publisher": "Investing.com UK",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T21:46:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks CFO sells shares worth $3.72M By Investing.com - Investing.com Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZlU5NnB5Q2VqMDBkNDJjSnc0Y3g2OHF0T3lIYWJCb2F1Ym1NZXlBUV9mLW9VNEYxUmd2dXl3Rnpjc2ZIRmVHUzgtUXpKdHVBdm1pRzF5d0hjUVRSZzZsdDQ0WW5mVl96ZzVIYW4yWVlOZG90QkJwQkFOMnVBSG5LSmNEeWdEU2RqaGI2ZEpBVEZCN3ZCVk1GV3NaLVpxck5QTFRNRGZoN2YyYkU?oc=5",
+          "publisher": "Investing.com Nigeria",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T21:55:59Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Palo Alto Networks CFO sells shares worth $3.72M - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmtEZks4RmRoV3JmUWJ0bHh4SmVOZ0xwUlhMLWluTnU5cDUyZ3JmUHVCUWhPeUdJSklzeHp4cmxrYTc4dmxHaWFPa2hseFB3MFZ0cUo5SlhyUDAxSERuNFA4YWhxckdaZDluSmZBT21NeVA3UTNPVWM3d0J5eEFJN2FGTDV0WGF1Vnh4eFNXUW5UZHJRM2x6NUZzbEJXV3BMNnRUdEpNbEE0d0M0RUQ2NQ?oc=5",
+          "publisher": "Investing.com",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T22:10:41Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "b01f8bb93473",
       "ticker": "CRWV",
       "event_type": "M&A / Contract",
@@ -2839,6 +2833,50 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T11:38:53Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "9ad40ef17737",
+      "ticker": "MSFT",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027",
+      "what_happened": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T21:19:12Z",
+      "first_seen_at": "2026-12-30T11:32:51Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027 - Inven Global",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUFc1UnlsNlVDeUV0enZLVEhKanFfdXV5OFJ5T2thM21pZks2Q3J3MkV2eWR3Skx6TUFyU09fTWwwYTZudTkweVBsWUF4eUxoVGVMRHpYSGJwVjZkVURQcU5ONTBUTzhEeU1wcHQ1R25NelVzYWdhZjA4QnA5QVVvU040aUotYU5QRW83MHBhbFpDVVhCN1kwQ3pVQ2xNQ0VhMTM4RkUzZWp1YU5zVjZVVDllc0RUc0QzSU5QUm15eGxBZHlkUWVhUHgtSS1ET09PaEJR?oc=5",
+          "publisher": "Inven Global",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T21:19:12Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Microsoft AI CEO Mustafa Suleyman shares '15 predictions for AI in 2027', warns the year will see ‘AI dis - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPRlZGejRkUFBlRWdvNWFOUGFlTmk2TnEyUmhnOUJULUlUT3dndU5fem12NkoxTldDdVFWTUxCOHRiR1FuR080Q2wyVi14Ulh5OC1xeFlmQmtTQVVtSXJVSW5ma2RNMTVDMU13dDRPZzZ0b1QybjVRR0Y3MlR6TC1rODVybm5ZbXpRQXpqRHNFWWgtRUdybEtLY3VWcVZhQXFxYnN2V3lJRXFLb1Z0TUtocUFUaThFeWZqdGthQWlxVUJvZC1jandyMk1lbXE0ZnlqbUt2c0M1blA3eG9rZkc3VG5BVTJYY0poNGdqMkRPVTJMOWFza1dFQUpCVzVBWFNDenJsU2g4ZGU2Y1F5TTFhdUF4Z1NWVUJyWC1GYlNrdms3M2xlZDd4QVBnSkI5T243MHozeWdybnFseTlHQnVjRzg0T3BsaXg1T1Z5QkhmU21GWHBwRm5hVzkzNlhJYmlYY1JpM2RNVU5ENlJWcnVjY0tyMjA3QdIB-wJBVV95cUxOMzkyZDdvdXMybkszMnJjMlhzeFdab2VUTXdXQXVveFBtTE42djU1WlZwd3AyU2JFUllOT0JmVmxxc2ozaXhWS09xblZ3akdQOU9KZURKNXdxQjJwWDlwbTgyd0dWeXVqLWdUajRrc2NLYU1oSEN5VTVnOU54eDI0TnZOcXBDaGdyRDVDUVB2UFNleUdjNEFUZElXeENLLU44ak9LWThIOHBLNF9yMDZkbjNBZHctb2Etb1UzQmhpTHFuQWZ4dmZkZkRCRnNZTDdPQlNGVHk5M0lCS1VNWUVHWmY1Rm9XaHJDeTZsbnBkTWNIQ3FOV2YybHNwV1M5blIweXRIdWRnMVBRVV9XUU4ya3p2NU1kN3MtMWNfZlRGQl9jMXdUSVkyNF84Nk1lVWhjeGYwTmNHSWMyanZYVTBRNDJDbGxzUHpjRXIzbElpVmNzTzJ0VEc3aVNuYlp5cGtyc2V4RERoODlrdHFqSmQyNThJSmhfREVER3Bj?oc=5",
+          "publisher": "The Times of India",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-30T08:34:00Z",
           "form": null,
           "accession": null
         }
