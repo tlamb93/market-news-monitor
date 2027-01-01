@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T23:40:24Z",
+  "generated_at": "2027-01-01T00:23:41Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-31T21:00:00Z",
-    "end": "2026-12-31T23:40:24Z"
+    "end": "2027-01-01T00:23:41Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 100,
+      "items_fetched": 98,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 340,
+      "items_fetched": 341,
       "errors": []
     },
     {
@@ -344,7 +344,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2026-12-31T23:40:24Z",
+      "first_seen_at": "2027-01-01T00:23:41Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1020,7 +1020,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2026-12-31T23:40:24Z",
+      "first_seen_at": "2027-01-01T00:23:41Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1356,7 +1356,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T17:42:43Z",
-      "first_seen_at": "2026-12-31T23:40:24Z",
+      "first_seen_at": "2027-01-01T00:23:41Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1599,49 +1599,6 @@
       ]
     },
     {
-      "id": "8de75c86c0ac",
-      "ticker": "CRWD",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 40,
-      "tier": "Low",
-      "headline": "CrowdStrike CEO Kurtz Sells 20,000 Class A Shares",
-      "what_happened": "CrowdStrike CEO Kurtz Sells 20,000 Class A Shares.",
-      "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-31T00:00:00Z",
-      "first_seen_at": "2026-12-31T00:49:43Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base insider_trade 40"
-      ],
-      "sources": [
-        {
-          "title": "CrowdStrike CEO Kurtz Sells 20,000 Class A Shares - StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ3MzcGZsU2tBX3FpTDhGZGRzVkxlT09idlZUVkdLMHk2QVBYMlZDYThDRWRiODIzc044VHBtTk5KckFiMzYzb2pINzB4Ynl2eG5OVFVfUzh6WGJwTVNsaFBOdElzUk5YMHduS0lXemVsQ0ZTeUMxWjdFU2RUZnZ4LUNhelpDVms0dWdueHh1QWhYLVRpZUNjdjJDZk0xREV0el9qcktHUUlQYlFlQS1yZ2oxVmNWRjJFWnVF?oc=5",
-          "publisher": "StockTitan",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-31T00:00:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "CrowdStrike CEO Kurtz Sells 19,500 Shares Dec 28-29 - kalkine.com",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbWlOVE5XcVZiR1paSTV6ZDRCN3JNZ3hWQ1lXOGM3WHREUU03VWx4VFpLWVBxbmpKUGs4QWNleXVTbWYzTlU0R1ZsYlNIUERxd0FqMUpUUF9tUXdsN0xZTHN2czZVQkZTdF9WTnVQa2haVlFSemJiOXNac2otc252c3ZNR1NFaHlpdV82Y08taHMwelU?oc=5",
-          "publisher": "kalkine.com",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-31T00:10:38Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "87db0090f00a",
       "ticker": "CRWD",
       "event_type": "Executive Statement",
@@ -1776,7 +1733,7 @@
       "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
       "summary_method": "extractive",
       "published_at": "2026-12-29T10:16:48Z",
-      "first_seen_at": "2026-12-31T23:40:24Z",
+      "first_seen_at": "2027-01-01T00:23:41Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2819,6 +2776,50 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-25T12:37:48Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "8de75c86c0ac",
+      "ticker": "CRWD",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 30,
+      "tier": "Low",
+      "headline": "CrowdStrike CEO Kurtz Sells 20,000 Class A Shares",
+      "what_happened": "CrowdStrike CEO Kurtz Sells 20,000 Class A Shares.",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-31T00:00:00Z",
+      "first_seen_at": "2026-12-31T00:49:43Z",
+      "is_new": false,
+      "cluster_size": 2,
+      "score_breakdown": [
+        "base insider_trade 40",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike CEO Kurtz Sells 20,000 Class A Shares - StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ3MzcGZsU2tBX3FpTDhGZGRzVkxlT09idlZUVkdLMHk2QVBYMlZDYThDRWRiODIzc044VHBtTk5KckFiMzYzb2pINzB4Ynl2eG5OVFVfUzh6WGJwTVNsaFBOdElzUk5YMHduS0lXemVsQ0ZTeUMxWjdFU2RUZnZ4LUNhelpDVms0dWdueHh1QWhYLVRpZUNjdjJDZk0xREV0el9qcktHUUlQYlFlQS1yZ2oxVmNWRjJFWnVF?oc=5",
+          "publisher": "StockTitan",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T00:00:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Kurtz Sells 19,500 Shares Dec 28-29 - kalkine.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbWlOVE5XcVZiR1paSTV6ZDRCN3JNZ3hWQ1lXOGM3WHREUU03VWx4VFpLWVBxbmpKUGs4QWNleXVTbWYzTlU0R1ZsYlNIUERxd0FqMUpUUF9tUXdsN0xZTHN2czZVQkZTdF9WTnVQa2haVlFSemJiOXNac2otc252c3ZNR1NFaHlpdV82Y08taHMwelU?oc=5",
+          "publisher": "kalkine.com",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-31T00:10:38Z",
           "form": null,
           "accession": null
         }
