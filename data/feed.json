@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T14:37:45Z",
+  "generated_at": "2027-01-01T15:36:34Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-31T21:00:00Z",
-    "end": "2027-01-01T14:37:45Z"
+    "end": "2027-01-01T15:36:34Z"
   },
   "source_health": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 87,
+      "items_fetched": 89,
       "errors": []
     },
     {
@@ -638,7 +638,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2027-01-01T14:37:45Z",
+      "first_seen_at": "2027-01-01T15:36:34Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -969,7 +969,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2027-01-01T14:37:45Z",
+      "first_seen_at": "2027-01-01T15:36:34Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1376,6 +1376,39 @@
       ]
     },
     {
+      "id": "00f68a5c86b4",
+      "ticker": "NVDA",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 40,
+      "tier": "Low",
+      "headline": "A Congressman on the Panel Investigating Nvidia Just Sold Nvidia Stock",
+      "what_happened": "Tom Suozzi says he dumped some of his chip stock so it wouldn't become a distraction. But a second account still holds shares, his own pledge slipped, and the committee he sits on has Jensen Huang in its sights",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2027-01-01T14:22:47Z",
+      "first_seen_at": "2027-01-01T15:36:34Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base insider_trade 40"
+      ],
+      "sources": [
+        {
+          "title": "A Congressman on the Panel Investigating Nvidia Just Sold Nvidia Stock",
+          "url": "https://247wallst.com/investing/2027/01/01/a-congressman-on-the-panel-investigating-nvidia-just-sold-nvidia-stock/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2027-01-01T14:22:47Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "594069fb96a2",
       "ticker": "CRWD",
       "event_type": "Executive Statement",
@@ -1695,7 +1728,7 @@
       "event_type": "Guidance",
       "sentiment": "Positive",
       "watch": false,
-      "materiality": 40,
+      "materiality": 37,
       "tier": "Low",
       "headline": "How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance",
       "what_happened": "How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance.",
@@ -1709,7 +1742,7 @@
       "score_breakdown": [
         "base guidance 90",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-20 older than 72 hours"
+        "-23 older than 4 days"
       ],
       "sources": [
         {
@@ -1907,41 +1940,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-27T22:23:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "423a0197d204",
-      "ticker": "PANW",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 37,
-      "tier": "Low",
-      "headline": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security",
-      "what_happened": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-27T15:23:24Z",
-      "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base ma_definitive 85",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-23 older than 4 days"
-      ],
-      "sources": [
-        {
-          "title": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security - The Jerusalem Post",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HVDhnZzFWd0wxSUFIRGxLeGdzWTBnLTRZOUdESXVqQ0FOY3V6cEczUWxPeGFfMjNGQWRSdzFWZDZ4T0tiSTB4bUtLcTQ4cV9aVHVfUGlUWlFkUEFUVVBkLXVIVWkwQzZEaTR0aA?oc=5",
-          "publisher": "The Jerusalem Post",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-27T15:23:24Z",
           "form": null,
           "accession": null
         }
@@ -2366,6 +2364,41 @@
           "published_at": "2026-12-23T21:43:30Z",
           "form": "8-K",
           "accession": "0001104659-26-140602"
+        }
+      ]
+    },
+    {
+      "id": "423a0197d204",
+      "ticker": "PANW",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 34,
+      "tier": "Low",
+      "headline": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security",
+      "what_happened": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-27T15:23:24Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-26 older than 5 days"
+      ],
+      "sources": [
+        {
+          "title": "Palo Alto Networks to acquire Israeli cybersecurity startup Terra Security - The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HVDhnZzFWd0wxSUFIRGxLeGdzWTBnLTRZOUdESXVqQ0FOY3V6cEczUWxPeGFfMjNGQWRSdzFWZDZ4T0tiSTB4bUtLcTQ4cV9aVHVfUGlUWlFkUEFUVVBkLXVIVWkwQzZEaTR0aA?oc=5",
+          "publisher": "The Jerusalem Post",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-27T15:23:24Z",
+          "form": null,
+          "accession": null
         }
       ]
     },
