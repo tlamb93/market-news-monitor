@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T13:38:31Z",
+  "generated_at": "2027-01-01T14:37:45Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-31T21:00:00Z",
-    "end": "2027-01-01T13:38:31Z"
+    "end": "2027-01-01T14:37:45Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 85,
+      "items_fetched": 87,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 331,
+      "items_fetched": 330,
       "errors": []
     },
     {
@@ -45,7 +45,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 70,
+      "materiality": 67,
       "tier": "High",
       "headline": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
       "what_happened": "Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced its intent to acquire Terra Security, a pioneer in agentic offensive security, to unite AI-powered offense and defense in one platform. Terra's agent swarms attack like real adversaries, chaining exploits across surfaces and exploiting business context at machine speed, safely in production.",
@@ -61,7 +61,7 @@
         "+10 primary source (SEC filing or company release)",
         "+5 corroborated by 3+ distinct publishers",
         "+5 contains a quantified figure",
-        "-35 older than 8 days"
+        "-38 older than 9 days"
       ],
       "sources": [
         {
@@ -318,7 +318,7 @@
         "+10 primary source (SEC filing or company release)",
         "+5 corroborated by 3+ distinct publishers",
         "+5 contains a quantified figure",
-        "-45 older than 14 days"
+        "-45 older than 15 days"
       ],
       "sources": [
         {
@@ -638,7 +638,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2027-01-01T13:38:31Z",
+      "first_seen_at": "2027-01-01T14:37:45Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -969,7 +969,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2027-01-01T13:38:31Z",
+      "first_seen_at": "2027-01-01T14:37:45Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1288,46 +1288,6 @@
           "published_at": "2026-12-18T00:58:29Z",
           "form": "425",
           "accession": "0001713683-26-000286"
-        }
-      ]
-    },
-    {
-      "id": "390572167268",
-      "ticker": "RGTI",
-      "event_type": "Other",
-      "sentiment": "Positive",
-      "watch": false,
-      "materiality": 45,
-      "tier": "Medium",
-      "headline": "Rigetti Computing files 8-K: Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events",
-      "what_happened": "Rigetti Deploys India’s Largest Operational Quantum Computer: 108-Qubit System Accepted by C-DAC . Delivery and acceptance of a 100-plus-qubit modular superconducting system in a customer facility marks a key milestone . for Rigetti and India’s quantum computing ecosystem .",
-      "key_numbers": [
-        "With customer acceptance complete, Rigetti expects to recognize the associated revenue in the fourth quarter of 2026.",
-        "The Company reaffirms its outlook for full-year 2026 revenue of approximately $20 million, up significantly from 2025.",
-        "On December 29, 2026, Rigetti Computing, Inc. (the “Company”) issued a press release announcing the successful installation and customer acceptance of its 108-qubit Cepheus-class quantum computing system at the…"
-      ],
-      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T13:47:37Z",
-      "first_seen_at": "2026-12-29T13:47:37Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base reg_fd_other 40",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events",
-          "url": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926141165/tm2632842d1_8k.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-29T13:47:37Z",
-          "form": "8-K",
-          "accession": "0001104659-26-141165"
         }
       ]
     },
@@ -1770,7 +1730,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 40,
+      "materiality": 37,
       "tier": "Low",
       "headline": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus",
       "what_happened": "The extended partnership will see Palo Alto's Prisma AIRS incorporated into Cognizant Secure AI Services",
@@ -1784,7 +1744,7 @@
       "score_breakdown": [
         "base major_contract 70",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-20 older than 72 hours"
+        "-23 older than 4 days"
       ],
       "sources": [
         {
@@ -2331,37 +2291,42 @@
       ]
     },
     {
-      "id": "3b0539374d3c",
-      "ticker": "PLTR",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
+      "id": "390572167268",
+      "ticker": "RGTI",
+      "event_type": "Other",
+      "sentiment": "Positive",
       "watch": false,
       "materiality": 35,
       "tier": "Low",
-      "headline": "Cathie Wood Dumps $4 Million Worth of Palantir Stock",
-      "what_happened": "Cathie Wood Pulls Back From Palantir Stock Again as ARK Rotates Into Semiconductor Shares",
-      "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "headline": "Rigetti Computing files 8-K: Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events",
+      "what_happened": "Rigetti Deploys India’s Largest Operational Quantum Computer: 108-Qubit System Accepted by C-DAC . Delivery and acceptance of a 100-plus-qubit modular superconducting system in a customer facility marks a key milestone . for Rigetti and India’s quantum computing ecosystem .",
+      "key_numbers": [
+        "With customer acceptance complete, Rigetti expects to recognize the associated revenue in the fourth quarter of 2026.",
+        "The Company reaffirms its outlook for full-year 2026 revenue of approximately $20 million, up significantly from 2025.",
+        "On December 29, 2026, Rigetti Computing, Inc. (the “Company”) issued a press release announcing the successful installation and customer acceptance of its 108-qubit Cepheus-class quantum computing system at the…"
+      ],
+      "why_it_matters": "Company-specific development; assess relevance to the investment thesis.",
       "summary_method": "extractive",
-      "published_at": "2026-12-29T13:53:11Z",
-      "first_seen_at": "2026-12-29T14:34:36Z",
+      "published_at": "2026-12-29T13:47:37Z",
+      "first_seen_at": "2026-12-29T13:47:37Z",
       "is_new": false,
       "cluster_size": 1,
       "score_breakdown": [
-        "base insider_trade 40",
+        "base reg_fd_other 40",
+        "+10 primary source (SEC filing or company release)",
         "+5 contains a quantified figure",
-        "-10 older than 24 hours"
+        "-20 older than 72 hours"
       ],
       "sources": [
         {
-          "title": "Cathie Wood Dumps $4 Million Worth of Palantir Stock",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumps-4-million-135311949.html?.tsrc=rss",
-          "publisher": "Yahoo Finance",
+          "title": "8-K: Item 7.01 Regulation FD Disclosure; Item 8.01 Other Events",
+          "url": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926141165/tm2632842d1_8k.htm",
+          "publisher": "SEC EDGAR",
           "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T13:53:11Z",
-          "form": null,
-          "accession": null
+          "kind": "sec_filing",
+          "published_at": "2026-12-29T13:47:37Z",
+          "form": "8-K",
+          "accession": "0001104659-26-141165"
         }
       ]
     },
@@ -2814,6 +2779,41 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-29T11:38:53Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "3b0539374d3c",
+      "ticker": "PLTR",
+      "event_type": "Insider Trade",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 25,
+      "tier": "Low",
+      "headline": "Cathie Wood Dumps $4 Million Worth of Palantir Stock",
+      "what_happened": "Cathie Wood Pulls Back From Palantir Stock Again as ARK Rotates Into Semiconductor Shares",
+      "key_numbers": [],
+      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-29T13:53:11Z",
+      "first_seen_at": "2026-12-29T14:34:36Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base insider_trade 40",
+        "+5 contains a quantified figure",
+        "-20 older than 72 hours"
+      ],
+      "sources": [
+        {
+          "title": "Cathie Wood Dumps $4 Million Worth of Palantir Stock",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumps-4-million-135311949.html?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-29T13:53:11Z",
           "form": null,
           "accession": null
         }
