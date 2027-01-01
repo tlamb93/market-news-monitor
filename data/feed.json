@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T22:40:55Z",
+  "generated_at": "2027-01-01T23:19:00Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-31T21:00:00Z",
-    "end": "2027-01-01T22:40:55Z"
+    "end": "2027-01-01T23:19:00Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 80,
+      "items_fetched": 78,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 317,
+      "items_fetched": 314,
       "errors": []
     },
     {
@@ -291,6 +291,40 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-24T20:08:52Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "887168781eca",
+      "ticker": "NVDA",
+      "event_type": "Guidance",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 60,
+      "tier": "Medium",
+      "headline": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
+      "what_happened": "Despite the Jensen Huang debacle and concerns over whether Nvidia violated export controls, Nvidia actually raised its forward guidance in November",
+      "key_numbers": [],
+      "why_it_matters": "Guidance change resets the forward estimate baseline; check the size and direction versus consensus.",
+      "summary_method": "extractive",
+      "published_at": "2027-01-01T22:53:02Z",
+      "first_seen_at": "2027-01-01T23:19:00Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base guidance 90",
+        "capped at 60 (no primary source or tier-1 outlet)"
+      ],
+      "sources": [
+        {
+          "title": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
+          "url": "https://www.fool.com/investing/2027/01/01/prediction-nvidia-will-cut-forward-guidance-within-the-first-few-months-of-2027/?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2027-01-01T22:53:02Z",
           "form": null,
           "accession": null
         }
@@ -603,7 +637,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T16:12:30Z",
-      "first_seen_at": "2027-01-01T22:40:55Z",
+      "first_seen_at": "2027-01-01T23:19:00Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -675,7 +709,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2027-01-01T22:40:55Z",
+      "first_seen_at": "2027-01-01T23:19:00Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1006,7 +1040,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2027-01-01T22:40:55Z",
+      "first_seen_at": "2027-01-01T23:19:00Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1647,7 +1681,7 @@
       "event_type": "M&A / Contract",
       "sentiment": "Neutral",
       "watch": false,
-      "materiality": 40,
+      "materiality": 37,
       "tier": "Low",
       "headline": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
       "what_happened": "Investing.com -- Starting Friday, Amazon can tap a loan of up to $80 billion to help pay for the machines behind its artificial intelligence push",
@@ -1663,7 +1697,7 @@
         "+5 contains a quantified figure",
         "+5 disclosed value is large relative to the company",
         "capped at 60 (no primary source or tier-1 outlet)",
-        "-20 older than 72 hours"
+        "-23 older than 4 days"
       ],
       "sources": [
         {
@@ -1915,41 +1949,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-28T13:00:00Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "2f5778484a9c",
-      "ticker": "PLTR",
-      "event_type": "M&A / Contract",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 37,
-      "tier": "Low",
-      "headline": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide",
-      "what_happened": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide.",
-      "key_numbers": [],
-      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-27T22:53:00Z",
-      "first_seen_at": "2026-12-28T11:52:43Z",
-      "is_new": false,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base major_contract 70",
-        "capped at 60 (no primary source or tier-1 outlet)",
-        "-23 older than 4 days"
-      ],
-      "sources": [
-        {
-          "title": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide - Foreign Policy Journal",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNGo0aWNVRWJ4bGxQbmZCRGVodnE0RE9JWTduUktnRzhnakVmcjJPcHdkNGtiM2tEY2h5ZnBKcC1lYUJDVm5uVllLbzJQb2JXRHZLQ2JxcXotSVFtS2RDdmlqVXhkZDlTWm16OVhqRGl6ZHY0WnRHZ2VqMnhBNDNFYjZ5TFdxREFoYkxXWlhtVTlhMlpDb0J5UzNGeXJQbVZzYW1sS0dXT0FkWFE0MFFYd0FDN2lfNEhDb0dKZ25ibm1WbVJ2LXVzTkwtXy1FN1A2T1ZjWFlRVWR1SFhwZDNDekNrZU5URU4xaVln?oc=5",
-          "publisher": "Foreign Policy Journal",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-27T22:53:00Z",
           "form": null,
           "accession": null
         }
@@ -2257,6 +2256,41 @@
       ]
     },
     {
+      "id": "2f5778484a9c",
+      "ticker": "PLTR",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 34,
+      "tier": "Low",
+      "headline": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide",
+      "what_happened": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide.",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-27T22:53:00Z",
+      "first_seen_at": "2026-12-28T11:52:43Z",
+      "is_new": false,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base major_contract 70",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-26 older than 5 days"
+      ],
+      "sources": [
+        {
+          "title": "Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide - Foreign Policy Journal",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNGo0aWNVRWJ4bGxQbmZCRGVodnE0RE9JWTduUktnRzhnakVmcjJPcHdkNGtiM2tEY2h5ZnBKcC1lYUJDVm5uVllLbzJQb2JXRHZLQ2JxcXotSVFtS2RDdmlqVXhkZDlTWm16OVhqRGl6ZHY0WnRHZ2VqMnhBNDNFYjZ5TFdxREFoYkxXWlhtVTlhMlpDb0J5UzNGeXJQbVZzYW1sS0dXT0FkWFE0MFFYd0FDN2lfNEhDb0dKZ25ibm1WbVJ2LXVzTkwtXy1FN1A2T1ZjWFlRVWR1SFhwZDNDekNrZU5URU4xaVln?oc=5",
+          "publisher": "Foreign Policy Journal",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-27T22:53:00Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "32537e053be3",
       "ticker": "MSFT",
       "event_type": "M&A / Contract",
@@ -2325,6 +2359,44 @@
           "published_at": "2026-12-27T15:23:24Z",
           "form": null,
           "accession": null
+        }
+      ]
+    },
+    {
+      "id": "c9f08a6ad978",
+      "ticker": "IONQ",
+      "event_type": "SEC Filing",
+      "sentiment": "Neutral",
+      "watch": true,
+      "materiality": 34,
+      "tier": "Low",
+      "headline": "IonQ files 8-K: Item 3.02 Unregistered Sales of Equity Securities",
+      "what_happened": "On December 22, 2026, IonQ, Inc. (the “Company”) filed with the Securities and Exchange Commission (the “SEC”) a prospectus supplement to the prospectus included in the Company’s Registration Statement on Form S-3ASR filed with the SEC on February 26, 2025 (File No. 333-285279) (the “Registration Statement”), covering the resale by the selling stockholder of an aggregate of 3,450,179 shares of Company common stock,…",
+      "key_numbers": [
+        "The issuance of shares of common stock of the Company, par value $0.0001 per share, in connection with the transaction was made in reliance on the private offering exemption of Section 4(a)(2) of the Securities Act of…"
+      ],
+      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-22T16:02:15Z",
+      "first_seen_at": "2027-01-01T23:19:00Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base offering 60",
+        "+10 primary source (SEC filing or company release)",
+        "+5 contains a quantified figure",
+        "-41 older than 10 days"
+      ],
+      "sources": [
+        {
+          "title": "8-K: Item 3.02 Unregistered Sales of Equity Securities",
+          "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/ionq-20261222.htm",
+          "publisher": "SEC EDGAR",
+          "role": "primary",
+          "kind": "sec_filing",
+          "published_at": "2026-12-22T16:02:15Z",
+          "form": "8-K",
+          "accession": "0001193125-26-506080"
         }
       ]
     },
@@ -2484,50 +2556,6 @@
           "role": "secondary",
           "kind": "news",
           "published_at": "2026-12-31T00:10:38Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "e6512f005fdf",
-      "ticker": "ZS",
-      "event_type": "Insider Trade",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "Zscaler CFO Kevin Rubin Sells 529 Shares of Common Stock",
-      "what_happened": "Zscaler CFO Kevin Rubin Sells 529 Shares of Common Stock.",
-      "key_numbers": [],
-      "why_it_matters": "Shows how insiders or large investors are positioned; check whether a sale is a pre-planned 10b5-1 trade and how large it is versus their holdings.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-29T23:11:45Z",
-      "first_seen_at": "2026-12-29T23:58:33Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base insider_trade 40",
-        "-10 older than 24 hours"
-      ],
-      "sources": [
-        {
-          "title": "Zscaler CFO Kevin Rubin Sells 529 Shares of Common Stock - StockTitan",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNUt5WHVSbVkxbTZidU5wUFVzMVBUUzFGdEltNEFfWTBrcVFCbGFfZXhEdHN3aktVSlVWZnlrYkRiMzEzVTJPZUtJODF4T3JYdHprc2p4RVZGR01Kb2xPeDV4Y2dYdXI5NFFzbUtDRlBYUm5RdEJXSTZOMVo3ZFFoRzdLTzF6b0NRZHJndU4zcDZERzJncEp1cEc0YVpLdFZlT19uWmJB?oc=5",
-          "publisher": "StockTitan",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-29T23:11:45Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Zscaler CFO Kevin Rubin Sells 529 Shares on Dec. 28, 2026 - kalkine.com",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWTZ6T2dRU3FrMlpHVVhoaXF3WVotdWVzZ0V2ZFpXMEFSQWx4d3UybzE5Y0UwQzNoQVRBZnRFSC1CSDMwUmpCUGtvcUxjTzQtck9nOF93ZnJUcEoydFdOV1NxYjI2aDZXeFMxeEMybkhtRXF4aFdINEVrTUhna0VwOHduOFFyLTFxUV84Mno0WmNCTlU4RHhaT1Vn?oc=5",
-          "publisher": "kalkine.com",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T23:14:15Z",
           "form": null,
           "accession": null
         }
