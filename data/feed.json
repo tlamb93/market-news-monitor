@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T18:51:30Z",
+  "generated_at": "2027-01-01T19:37:17Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-31T21:00:00Z",
-    "end": "2027-01-01T18:51:30Z"
+    "end": "2027-01-01T19:37:17Z"
   },
   "source_health": [
     {
@@ -16,13 +16,13 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 85,
+      "items_fetched": 84,
       "errors": []
     },
     {
       "source": "yahoo_finance",
       "status": "ok",
-      "items_fetched": 326,
+      "items_fetched": 324,
       "errors": []
     },
     {
@@ -603,7 +603,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T16:12:30Z",
-      "first_seen_at": "2027-01-01T18:51:30Z",
+      "first_seen_at": "2027-01-01T19:37:17Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -675,7 +675,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2027-01-01T18:51:30Z",
+      "first_seen_at": "2027-01-01T19:37:17Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -1006,7 +1006,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2027-01-01T18:51:30Z",
+      "first_seen_at": "2027-01-01T19:37:17Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2402,44 +2402,6 @@
       ]
     },
     {
-      "id": "c9f08a6ad978",
-      "ticker": "IONQ",
-      "event_type": "SEC Filing",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 34,
-      "tier": "Low",
-      "headline": "IonQ files 8-K: Item 3.02 Unregistered Sales of Equity Securities",
-      "what_happened": "On December 22, 2026, IonQ, Inc. (the “Company”) filed with the Securities and Exchange Commission (the “SEC”) a prospectus supplement to the prospectus included in the Company’s Registration Statement on Form S-3ASR filed with the SEC on February 26, 2025 (File No. 333-285279) (the “Registration Statement”), covering the resale by the selling stockholder of an aggregate of 3,450,179 shares of Company common stock,…",
-      "key_numbers": [
-        "The issuance of shares of common stock of the Company, par value $0.0001 per share, in connection with the transaction was made in reliance on the private offering exemption of Section 4(a)(2) of the Securities Act of…"
-      ],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T16:02:15Z",
-      "first_seen_at": "2027-01-01T18:51:30Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base offering 60",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-41 older than 10 days"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 3.02 Unregistered Sales of Equity Securities",
-          "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/ionq-20261222.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-22T16:02:15Z",
-          "form": "8-K",
-          "accession": "0001193125-26-506080"
-        }
-      ]
-    },
-    {
       "id": "b680a2606fd5",
       "ticker": "AVGO",
       "event_type": "M&A / Contract",
@@ -2642,81 +2604,6 @@
       ]
     },
     {
-      "id": "922a973cf6fd",
-      "ticker": "CRWD",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 30,
-      "tier": "Low",
-      "headline": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
-      "what_happened": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T19:02:00Z",
-      "first_seen_at": "2026-12-28T19:51:52Z",
-      "is_new": false,
-      "cluster_size": 5,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "+5 corroborated by 3+ distinct publishers",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool - Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY3JNeC12M2owYXVuZHRfbkdBWnhvS0hzQWZxNFdPYjFFQ1AxTXVXb3ltRW5lbnNVUWdoUGRFVWIyRnVLSWQ2WE1FYTJrMVkwY3dvaXo3aS02Qm05SDRzTEdZM01hU2JETmUwV2NnTHBnaHc5YmhEYWZRbmlaQ0VrZjlneEJqSFdpaGJUU2JkR0o1ckc3T3I4LWtQNDJ0czdJcDM4SXVjWE9ndmJ3SjRhampsd1JhaUNZS1RObFZRSVpUOWxtTms1ejR1TFlBOElNNHIyQ0l2V0ZRaHNueEIzN09VVFhpaDh4ZmlkY29DcUZrclE?oc=5",
-          "publisher": "Stocktwits",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T19:02:00Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNW10bEdlaDlQN3RwOWF1X1BCbC1vUkZkZVBPRVBPQVk0VlFNQi1LdU9Mb2VUcnVVY1hvV201QWJ4eklqRmpDeUtvOTNEVDY2M2tVZnY2azQ2OVFqNHFZSTRCWFpKMWRxWWRFaV9Idkl1dmwwOXd4cld6UHoxN0Vua3lHcUpTYTlvZTZqeTRNaGlubmstQklMQjczMUFNaGROcHpHbV9RRlA2UkNQUUU4WXZIREZyMkk4dTdDb0MtOFZfUzFKZzhHUkFLSjFSWFF0U2lYUHNpVGNuem9rb2tlOWhhQjBrTUl2Z3VnU1l3?oc=5",
-          "publisher": "TradingView",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T19:02:47Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
-          "url": "https://stocktwits.com/news-articles/markets/equity/crowd-strike-ceo-says-anthropic-lost-one-big-bucket-of-trust-after-undisclosed-pc-inspection-tool/cNdMvNeRaag?.tsrc=rss",
-          "publisher": "Yahoo Finance",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-28T19:02:47Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Anthropic Lost ‘One Big Bucket’ of Trust Over Hidden Claude Tool, Crowdstrike CEO Says - Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGRVd1NnbHktZnNFak5oTjg4VXpDU1hJSVlPN2lWRW9Rb3dzNTRSdVplam5PVTFqaktsczV5REZBejlJeEVLY2x2d0JZRVMtTEVRc1Q3NjdCcVJETXVXbVFReHBUeENDVGgteUp0XzRiRjM3S3hBZ1R4N1ZtQmN5SHl5cmNVWDZhRXRGcjJ6dVRraEp5NHk5UkdwV0hiRE9CakQ5aGJRWmlkazg3UlV0S0VXRUpVQQ?oc=5",
-          "publisher": "Benzinga",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T16:18:27Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Anthropic Lost ‘One Big Bucket’ of Trust Over Hidden Claude Tool, Crowdstrike CEO Says - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRV9QdHFxbFhXcGw4cmZqOVc3VFk0N3dvaVRqY1FBelgwOWcwX1NOVXk3UnZGT2thUDVuYURZZXZFeEVxRFY4R0RWdUFRRzVzbnZhdjZuV1h4b0dwTGlsSTI1dzVmRWtYNUFISmE1M2d2M2VPcDNVc0xIVU1LLVpreVZtck9kMUZGWV90U093Y3UtaFhaQ2NVVlJLcEFfNUhoYllWN3RiUFFNVm16blgxWmt1TUZiTVhGV0pEMUs0UkY3Ri00NUlsWUxEVFZkZjhJY2VJckZpVU42UQ?oc=5",
-          "publisher": "TradingView",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T16:18:27Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
       "id": "b01f8bb93473",
       "ticker": "CRWV",
       "event_type": "M&A / Contract",
@@ -2781,6 +2668,81 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-24T21:11:17Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
+      "id": "922a973cf6fd",
+      "ticker": "CRWD",
+      "event_type": "Executive Statement",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 27,
+      "tier": "Low",
+      "headline": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
+      "what_happened": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool.",
+      "key_numbers": [],
+      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-28T19:02:00Z",
+      "first_seen_at": "2026-12-28T19:51:52Z",
+      "is_new": false,
+      "cluster_size": 5,
+      "score_breakdown": [
+        "base executive_statement 45",
+        "+5 corroborated by 3+ distinct publishers",
+        "-23 older than 4 days"
+      ],
+      "sources": [
+        {
+          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPY3JNeC12M2owYXVuZHRfbkdBWnhvS0hzQWZxNFdPYjFFQ1AxTXVXb3ltRW5lbnNVUWdoUGRFVWIyRnVLSWQ2WE1FYTJrMVkwY3dvaXo3aS02Qm05SDRzTEdZM01hU2JETmUwV2NnTHBnaHc5YmhEYWZRbmlaQ0VrZjlneEJqSFdpaGJUU2JkR0o1ckc3T3I4LWtQNDJ0czdJcDM4SXVjWE9ndmJ3SjRhampsd1JhaUNZS1RObFZRSVpUOWxtTms1ejR1TFlBOElNNHIyQ0l2V0ZRaHNueEIzN09VVFhpaDh4ZmlkY29DcUZrclE?oc=5",
+          "publisher": "Stocktwits",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-28T19:02:00Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNW10bEdlaDlQN3RwOWF1X1BCbC1vUkZkZVBPRVBPQVk0VlFNQi1LdU9Mb2VUcnVVY1hvV201QWJ4eklqRmpDeUtvOTNEVDY2M2tVZnY2azQ2OVFqNHFZSTRCWFpKMWRxWWRFaV9Idkl1dmwwOXd4cld6UHoxN0Vua3lHcUpTYTlvZTZqeTRNaGlubmstQklMQjczMUFNaGROcHpHbV9RRlA2UkNQUUU4WXZIREZyMkk4dTdDb0MtOFZfUzFKZzhHUkFLSjFSWFF0U2lYUHNpVGNuem9rb2tlOWhhQjBrTUl2Z3VnU1l3?oc=5",
+          "publisher": "TradingView",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T19:02:47Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "CrowdStrike CEO Says Anthropic Lost ‘One Big Bucket’ Of Trust After Undisclosed PC Inspection Tool",
+          "url": "https://stocktwits.com/news-articles/markets/equity/crowd-strike-ceo-says-anthropic-lost-one-big-bucket-of-trust-after-undisclosed-pc-inspection-tool/cNdMvNeRaag?.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-28T19:02:47Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Anthropic Lost ‘One Big Bucket’ of Trust Over Hidden Claude Tool, Crowdstrike CEO Says - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGRVd1NnbHktZnNFak5oTjg4VXpDU1hJSVlPN2lWRW9Rb3dzNTRSdVplam5PVTFqaktsczV5REZBejlJeEVLY2x2d0JZRVMtTEVRc1Q3NjdCcVJETXVXbVFReHBUeENDVGgteUp0XzRiRjM3S3hBZ1R4N1ZtQmN5SHl5cmNVWDZhRXRGcjJ6dVRraEp5NHk5UkdwV0hiRE9CakQ5aGJRWmlkazg3UlV0S0VXRUpVQQ?oc=5",
+          "publisher": "Benzinga",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T16:18:27Z",
+          "form": null,
+          "accession": null
+        },
+        {
+          "title": "Anthropic Lost ‘One Big Bucket’ of Trust Over Hidden Claude Tool, Crowdstrike CEO Says - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRV9QdHFxbFhXcGw4cmZqOVc3VFk0N3dvaVRqY1FBelgwOWcwX1NOVXk3UnZGT2thUDVuYURZZXZFeEVxRFY4R0RWdUFRRzVzbnZhdjZuV1h4b0dwTGlsSTI1dzVmRWtYNUFISmE1M2d2M2VPcDNVc0xIVU1LLVpreVZtck9kMUZGWV90U093Y3UtaFhaQ2NVVlJLcEFfNUhoYllWN3RiUFFNVm16blgxWmt1TUZiTVhGV0pEMUs0UkY3Ri00NUlsWUxEVFZkZjhJY2VJckZpVU42UQ?oc=5",
+          "publisher": "TradingView",
+          "role": "secondary",
+          "kind": "news",
+          "published_at": "2026-12-29T16:18:27Z",
           "form": null,
           "accession": null
         }
