@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T17:21:12Z",
+  "generated_at": "2027-01-01T17:58:16Z",
   "watchlist_version": "2026-12-17.1",
   "window": {
     "start": "2026-12-31T21:00:00Z",
-    "end": "2027-01-01T17:21:12Z"
+    "end": "2027-01-01T17:58:16Z"
   },
   "source_health": [
     {
@@ -16,7 +16,7 @@
     {
       "source": "google_news",
       "status": "ok",
-      "items_fetched": 86,
+      "items_fetched": 84,
       "errors": []
     },
     {
@@ -590,6 +590,43 @@
       ]
     },
     {
+      "id": "88a94be2f651",
+      "ticker": "CRWV",
+      "event_type": "M&A / Contract",
+      "sentiment": "Neutral",
+      "watch": false,
+      "materiality": 50,
+      "tier": "Medium",
+      "headline": "OpenAI Is Getting Its Own Chips. CoreWeave Holds Up to $22.4 Billion of Its Contracts",
+      "what_happened": "Broadcom is lending OpenAI’s new landlord up to $15. 7 billion to buy Jalapeño, the chip Broadcom custom-designed with OpenAI, The Information reported",
+      "key_numbers": [],
+      "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
+      "summary_method": "extractive",
+      "published_at": "2026-12-31T16:12:30Z",
+      "first_seen_at": "2027-01-01T17:58:16Z",
+      "is_new": true,
+      "cluster_size": 1,
+      "score_breakdown": [
+        "base ma_definitive 85",
+        "+5 contains a quantified figure",
+        "+5 disclosed value is large relative to the company",
+        "capped at 60 (no primary source or tier-1 outlet)",
+        "-10 older than 24 hours"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI Is Getting Its Own Chips. CoreWeave Holds Up to $22.4 Billion of Its Contracts",
+          "url": "https://www.tikr.com/blog/openai-is-getting-its-own-chips-coreweave-holds-up-to-22-4-billion-of-its-contracts?ref=yahoofinance&tlnk=yf-261231-prqg257c&.tsrc=rss",
+          "publisher": "Yahoo Finance",
+          "role": "primary",
+          "kind": "news",
+          "published_at": "2026-12-31T16:12:30Z",
+          "form": null,
+          "accession": null
+        }
+      ]
+    },
+    {
       "id": "6fb15ad2a23d",
       "ticker": "NVDA",
       "event_type": "M&A / Contract",
@@ -638,7 +675,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-31T11:05:26Z",
-      "first_seen_at": "2027-01-01T17:21:12Z",
+      "first_seen_at": "2027-01-01T17:58:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -969,7 +1006,7 @@
       "why_it_matters": "Could change the revenue mix or capital allocation; check deal size, financing, and timing.",
       "summary_method": "extractive",
       "published_at": "2026-12-30T00:12:00Z",
-      "first_seen_at": "2027-01-01T17:21:12Z",
+      "first_seen_at": "2027-01-01T17:58:16Z",
       "is_new": true,
       "cluster_size": 1,
       "score_breakdown": [
@@ -2365,44 +2402,6 @@
       ]
     },
     {
-      "id": "c9f08a6ad978",
-      "ticker": "IONQ",
-      "event_type": "SEC Filing",
-      "sentiment": "Neutral",
-      "watch": true,
-      "materiality": 34,
-      "tier": "Low",
-      "headline": "IonQ files 8-K: Item 3.02 Unregistered Sales of Equity Securities",
-      "what_happened": "On December 22, 2026, IonQ, Inc. (the “Company”) filed with the Securities and Exchange Commission (the “SEC”) a prospectus supplement to the prospectus included in the Company’s Registration Statement on Form S-3ASR filed with the SEC on February 26, 2025 (File No. 333-285279) (the “Registration Statement”), covering the resale by the selling stockholder of an aggregate of 3,450,179 shares of Company common stock,…",
-      "key_numbers": [
-        "The issuance of shares of common stock of the Company, par value $0.0001 per share, in connection with the transaction was made in reliance on the private offering exemption of Section 4(a)(2) of the Securities Act of…"
-      ],
-      "why_it_matters": "Primary-source filing; review the document for risk factors, financing terms, or compliance flags.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-22T16:02:15Z",
-      "first_seen_at": "2027-01-01T17:21:12Z",
-      "is_new": true,
-      "cluster_size": 1,
-      "score_breakdown": [
-        "base offering 60",
-        "+10 primary source (SEC filing or company release)",
-        "+5 contains a quantified figure",
-        "-41 older than 10 days"
-      ],
-      "sources": [
-        {
-          "title": "8-K: Item 3.02 Unregistered Sales of Equity Securities",
-          "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506080/ionq-20261222.htm",
-          "publisher": "SEC EDGAR",
-          "role": "primary",
-          "kind": "sec_filing",
-          "published_at": "2026-12-22T16:02:15Z",
-          "form": "8-K",
-          "accession": "0001193125-26-506080"
-        }
-      ]
-    },
-    {
       "id": "b680a2606fd5",
       "ticker": "AVGO",
       "event_type": "M&A / Contract",
@@ -3092,50 +3091,6 @@
           "role": "primary",
           "kind": "news",
           "published_at": "2026-12-28T18:29:42Z",
-          "form": null,
-          "accession": null
-        }
-      ]
-    },
-    {
-      "id": "cc6141e1e714",
-      "ticker": "PLTR",
-      "event_type": "Executive Statement",
-      "sentiment": "Neutral",
-      "watch": false,
-      "materiality": 25,
-      "tier": "Low",
-      "headline": "Palantir CEO Alex Karp Warns That AI Leaders Need to Share the Wealth",
-      "what_happened": "Palantir CEO Alex Karp Warns That AI Leaders Need to Share the Wealth.",
-      "key_numbers": [],
-      "why_it_matters": "Management commentary may signal demand trends; verify against formal guidance.",
-      "summary_method": "extractive",
-      "published_at": "2026-12-28T17:22:48Z",
-      "first_seen_at": "2026-12-28T18:02:26Z",
-      "is_new": false,
-      "cluster_size": 2,
-      "score_breakdown": [
-        "base executive_statement 45",
-        "-20 older than 72 hours"
-      ],
-      "sources": [
-        {
-          "title": "Palantir CEO Alex Karp Warns That AI Leaders Need to Share the Wealth - TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLXVXTmh3cE9BMEhoZENkdTdHSWRCOTRxQ1ZUdzE2dkQtanpWM3lNUXE3cmE1aTlfRnhNZmZVenFrYnJuVzRLX0RyUjJ2Z0l3djQzYmRLTktJOE9pT0hiVnFtd2JWNEhVTkpsRGtNSDBWSWtNSUY0NjVrTzlnb0tjb3QtNExJd0ZqY2pSSzlnb2phWnhmRmNITkRFRHNJSmt3?oc=5",
-          "publisher": "TipRanks",
-          "role": "primary",
-          "kind": "news",
-          "published_at": "2026-12-28T17:22:48Z",
-          "form": null,
-          "accession": null
-        },
-        {
-          "title": "Palantir CEO Alex Karp Warns AI Wealth Must Be Shared as Billionaires Risk Public Backlash - Tekedia",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTkxWZkY1RUpCQ2dRV1FJLXVEeldDVFVDc1N4cVRpZFdGWDB5bGNneTdpc1gwUEE0MUp0VllGYllmWFdUUHZORGRNYzRWb1NMcmpUQllfdkZnc1BLZFZ6ZUJCVm5PRGJhTDFoQVdpNG0yNmFGTTQ0RUpjMTdlUFZnRUlraVpRalRNajFTVjR1WDZNSzBRVDVscUtPbTk1cnhvU2otbGxOampyMnJWRzZZd2NtR1ZRQQ?oc=5",
-          "publisher": "Tekedia",
-          "role": "secondary",
-          "kind": "news",
-          "published_at": "2026-12-29T11:44:29Z",
           "form": null,
           "accession": null
         }
